@@ -1,0 +1,2629 @@
+{
+  "country_code": "OM",
+  "country": "Oman",
+  "banking": {
+    "country_code": "OM",
+    "country": "Oman",
+    "summary": "Oman's banking system is modern and well-regulated, offering a range of services suitable for expatriates. Most banks provide English support and have branches in major expat areas. Foreign currency accounts are available, and the banking culture is generally accommodating to foreigners.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Employment Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Investor Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Business"
+        ],
+        "additional_documents": [
+          "Proof of investment"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Employment letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": false,
+      "tax_treaties": [
+        "United Kingdom",
+        "India",
+        "United States"
+      ],
+      "reporting_requirements": [
+        "Annual financial statement"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "أود فتح حساب مصرفي.",
+          "pronunciation": "Awad fatah hisab masrafi."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "ما هي الرسوم؟",
+          "pronunciation": "Ma hiya al-rusum?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Omani banks are generally conservative with lending to expatriates.",
+      "It is common for banks to require a minimum balance for account maintenance."
+    ],
+    "legal_notes": [
+      {
+        "note": "Banking regulations in Oman are governed by the Central Bank of Oman."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank Muscat",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bankmuscat.com",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 200,
+          "currency": "OMR"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Fixed Deposit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Muscat",
+          "Salalah"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 2,
+          "international_transfer_outgoing": 10,
+          "international_transfer_incoming": 5,
+          "atm_withdrawal_domestic": 0.5,
+          "atm_withdrawal_international": 2,
+          "currency": "OMR"
+        },
+        "locations": {
+          "headquarters": "Muscat",
+          "branch_locator_url": "https://www.bankmuscat.com/en/Pages/Branch-Locator.aspx"
+        },
+        "legal_notes": [
+          {
+            "note": "Bank Muscat is regulated by the Central Bank of Oman."
+          }
+        ]
+      },
+      {
+        "name": "HSBC Oman",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.co.om",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 300,
+          "currency": "OMR"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Premier"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Muscat",
+          "Sohar"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 3,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 7,
+          "atm_withdrawal_domestic": 0.5,
+          "atm_withdrawal_international": 2.5,
+          "currency": "OMR"
+        },
+        "locations": {
+          "headquarters": "Muscat",
+          "branch_locator_url": "https://www.hsbc.co.om/en-gb/branch-finder"
+        },
+        "legal_notes": [
+          {
+            "note": "HSBC Oman is a subsidiary of HSBC Holdings plc."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Omani cuisine is a rich blend of Arabic, Persian, Indian, and African influences, characterized by its use of spices, herbs, and marinades. Meals often feature rice, meat, and seafood, with an emphasis on hospitality and communal dining.",
+    "cost_of_living": {
+      "budget_meal": "2-4 OMR",
+      "mid_range_meal": "5-10 OMR",
+      "high_end_meal": "15-30 OMR",
+      "grocery_comparison": "Grocery prices are moderate, with local products being affordable and imported goods slightly more expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Muscat",
+        "description": "The capital city offers a diverse range of traditional Omani dishes as well as international cuisine.",
+        "signature_dishes": [
+          {
+            "name": "Shuwa",
+            "description": "A traditional Omani dish of slow-cooked lamb marinated with spices and cooked underground.",
+            "typical_price_range": "10-15 OMR",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat"
+            ],
+            "image_url": "https://example.com/shuwa.jpg"
+          },
+          {
+            "name": "Mashuai",
+            "description": "Grilled kingfish served with lemon rice.",
+            "typical_price_range": "8-12 OMR",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains fish"
+            ],
+            "image_url": "https://example.com/mashuai.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Lamb",
+      "Fish",
+      "Dates",
+      "Spices"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Baking",
+      "Boiling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While Omani cuisine is meat-heavy, vegetarian options are available, especially in urban areas.",
+        "common_options": [
+          "Vegetable curries",
+          "Salads",
+          "Rice dishes"
+        ],
+        "challenges": [
+          "Limited options in traditional restaurants"
+        ],
+        "tips": [
+          "Seek out Indian or international restaurants for more variety."
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "All meat in Oman is halal, adhering to Islamic dietary laws.",
+        "common_options": [
+          "All meat dishes"
+        ],
+        "challenges": [],
+        "tips": [
+          "Feel confident that all local meat is halal."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure meat is well-cooked."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Avoid raw or undercooked dishes."
+      ],
+      "water_safety": "Tap water is generally safe, but bottled water is recommended.",
+      "common_issues": [
+        "Occasional foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Royal Hospital, Muscat",
+          "Sultan Qaboos University Hospital"
+        ],
+        "poison_control": "2456 9999"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Indian",
+        "availability": "Widely available",
+        "price_comparison": "Generally affordable",
+        "notable_restaurants": [
+          {
+            "name": "Mumtaz Mahal",
+            "location": "Muscat",
+            "price_range": "10-20 OMR",
+            "description": "A popular spot for authentic Indian cuisine."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Available in major cities",
+        "price_comparison": "Moderate to high",
+        "notable_restaurants": [
+          {
+            "name": "Trattoria",
+            "location": "Muscat",
+            "price_range": "15-30 OMR",
+            "description": "Offers a range of classic Italian dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Lulu Hypermarket",
+        "Carrefour",
+        "Spar"
+      ],
+      "local_markets": [
+        {
+          "name": "Muttrah Souq",
+          "location": "Muscat",
+          "specialty": "Spices and local produce",
+          "operating_hours": "9 AM - 1 PM, 4 PM - 9 PM"
+        }
+      ],
+      "imported_goods_availability": "Widely available but more expensive",
+      "cost_comparison": "Local products are cheaper than imported goods.",
+      "online_options": [
+        "Talabat",
+        "Akeed"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared.",
+        "It is customary to eat with the right hand."
+      ],
+      "tipping_practices": "Tipping is appreciated but not obligatory, typically 5-10%.",
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Use the right hand for eating."
+      ],
+      "cultural_notes": [
+        "Hospitality is highly valued, and guests are often offered coffee and dates."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Ramadan",
+        "foods": [
+          "Dates",
+          "Harees",
+          "Samboosa"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Omani Cooking Class",
+        "location": "Muscat",
+        "focus": "Traditional Omani dishes",
+        "price_range": "20-40 OMR",
+        "languages_offered": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Talabat",
+      "Akeed"
+    ]
+  },
+  "cultural": {
+    "country": "Oman",
+    "summary": "Oman's cultural landscape is rich with traditions, religious observances, and vibrant festivals that offer expatriates numerous opportunities for cultural integration and participation. The country observes a mix of Islamic and national holidays, with events that allow expats to experience the local customs and hospitality.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic (Hijri)",
+      "offset": 622
+    },
+    "public_holidays": [
+      {
+        "name": "National Day",
+        "local_name": "العيد الوطني",
+        "description": "Celebrates Oman's independence and the birthday of Sultan Qaboos.",
+        "date": {
+          "fixed_date": "November 18",
+          "date_description": "Annually on November 18th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the foundation of the modern state of Oman.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join public celebrations and parades.",
+            "Respect local customs and dress modestly."
+          ]
+        }
+      },
+      {
+        "name": "Renaissance Day",
+        "local_name": "يوم النهضة",
+        "description": "Commemorates the ascension of Sultan Qaboos to the throne.",
+        "date": {
+          "fixed_date": "July 23",
+          "date_description": "Annually on July 23rd"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the beginning of the modern development era in Oman.",
+        "typical_activities": [
+          "Public speeches",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Attend public events and learn about Oman's history."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Muscat Festival",
+        "local_name": "مهرجان مسقط",
+        "description": "A cultural festival showcasing Omani heritage, arts, and international performances.",
+        "date": {
+          "date_description": "Typically held in January and February"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Promotes cultural exchange and tourism.",
+        "typical_activities": [
+          "Concerts",
+          "Exhibitions",
+          "Traditional dances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Muscat"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in workshops and cultural activities.",
+            "Explore food stalls and crafts."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Salalah Tourism Festival",
+        "local_name": "مهرجان صلالة السياحي",
+        "description": "A festival celebrating the monsoon season in Salalah with cultural events and activities.",
+        "date": {
+          "date_description": "Held during the Khareef season, typically from July to August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 60,
+        "significance": "Highlights the unique climate and culture of the Dhofar region.",
+        "typical_activities": [
+          "Cultural shows",
+          "Traditional markets",
+          "Outdoor activities"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Dhofar"
+          ],
+          "main_celebration_locations": [
+            "Salalah"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Engage in local tours and nature excursions.",
+            "Experience traditional Dhofari hospitality."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "Marks the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1st Shawwal",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Celebrates the conclusion of fasting and spiritual reflection.",
+        "typical_activities": [
+          "Family gatherings",
+          "Feasting",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect local customs and dress modestly.",
+            "Participate in community events if invited."
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Adha",
+        "local_name": "عيد الأضحى",
+        "description": "Commemorates the willingness of Ibrahim to sacrifice his son as an act of obedience to God.",
+        "date": {
+          "lunar_date": "10th Dhu al-Hijjah",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 4,
+        "significance": "Symbolizes faith and sacrifice.",
+        "typical_activities": [
+          "Animal sacrifice",
+          "Family meals",
+          "Charitable acts"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Understand the religious significance.",
+            "Respect the traditions and participate if invited."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in Oman are determined by the government and may vary slightly based on lunar observations."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Oman's education system is structured to provide a comprehensive learning experience from primary to tertiary levels, with a strong emphasis on both national and international curricula. The country offers a range of educational opportunities for expatriates, including numerous international schools that cater to diverse linguistic and cultural needs.",
+    "structure": {
+      "levels": [
+        "Kindergarten",
+        "Primary",
+        "Secondary",
+        "Higher Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "Ages 6 to 18",
+      "progression_path": "Students progress from primary to secondary education, followed by higher secondary and tertiary education, based on examination results."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering primarily to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "3,000-15,000 OMR annually",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "Widely available in major cities",
+        "notable_examples": [
+          "The American International School of Muscat",
+          "British School Muscat"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Schools that offer a mix of national and international curricula, often bilingual.",
+        "curriculum": [
+          "Omani National Curriculum",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "Arabic",
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "1,500-10,000 OMR annually",
+        "admission_requirements": [
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Available in urban areas"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Omani National Curriculum emphasizes Arabic language, Islamic studies, and mathematics, alongside sciences and humanities.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "Proficiency in English is required for international schools, while Arabic is essential for national curriculum schools.",
+      "examination_systems": [
+        "IGCSE",
+        "A-Levels",
+        "IB Diploma"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Term 1: September to December",
+        "Term 2: January to March",
+        "Term 3: April to June"
+      ],
+      "major_holidays": [
+        "Winter Break: December",
+        "Spring Break: March",
+        "Summer Break: July to August"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Sultan Qaboos University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions offering specialized programs, often in partnership with international universities.",
+          "notable_examples": [
+            "University of Nizwa",
+            "Dhofar University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with European and American universities",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination",
+        "English proficiency test"
+      ],
+      "visa_information": "Student visas are required for international students, typically sponsored by the educational institution."
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support",
+        "Speech therapy",
+        "Occupational therapy"
+      ],
+      "schools": [
+        "Al Wafa School for Special Education",
+        "The Special Education Center"
+      ],
+      "legal_rights": "Students with special needs are entitled to appropriate educational accommodations under Omani law."
+    },
+    "language_considerations": [
+      "Arabic is the official language, but English is widely used in international schools and higher education.",
+      "Expatriate families may need to consider language support for children not fluent in English or Arabic."
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide previous academic records",
+      "Attend interview or assessment"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "3,000-15,000 OMR annually for international schools",
+        "1,500-10,000 OMR annually for private schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for outstanding students",
+        "Financial assistance programs"
+      ]
+    },
+    "accreditation_information": [
+      "International schools often hold accreditation from bodies such as the Council of International Schools (CIS) or the New England Association of Schools and Colleges (NEASC)."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education in Oman is regulated by the Ministry of Education, which sets standards and guidelines for all educational institutions."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Oman's job market is primarily driven by the oil and gas sector, but there are growing opportunities in tourism, logistics, and technology. The country encourages foreign investment and offers various incentives for businesses. Expatriates are a significant part of the workforce, especially in specialized roles.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "2 years",
+      "application_process": [
+        "Obtain a job offer from an Omani employer",
+        "Submit application through the employer to the Ministry of Manpower",
+        "Provide necessary documentation including passport, medical certificate, and educational qualifications"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Medical certificate",
+        "Educational qualifications",
+        "Employment contract"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "Approximately 300 OMR",
+      "renewal_process": [
+        "Submit renewal application through employer",
+        "Provide updated medical certificate",
+        "Pay renewal fees"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are tied to the sponsoring employer and require a no-objection certificate for transfer."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Employment Visa",
+        "purpose": "To work in Oman under a specific employer",
+        "eligibility": [
+          "Must have a job offer from an Omani company",
+          "Must meet health and qualification requirements"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Employment visas are specific to the employer and job role."
+          }
+        ]
+      },
+      {
+        "name": "Investor Visa",
+        "purpose": "For individuals investing in Omani businesses",
+        "eligibility": [
+          "Proof of investment in an Omani company",
+          "Minimum investment amount as per regulations"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Allows management and oversight of the invested business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Investor visas require maintaining the investment for the duration of the visa."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals are considered tax residents if they spend more than 183 days in Oman in a calendar year."
+      ],
+      "income_tax_rates": "No personal income tax",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "Not applicable for personal income tax",
+      "tax_treaties": [
+        "United Kingdom",
+        "India",
+        "United States"
+      ],
+      "special_expat_provisions": [
+        "No personal income tax for expatriates"
+      ],
+      "double_taxation_agreements": [
+        "United Kingdom",
+        "India",
+        "United States"
+      ],
+      "legal_notes": [
+        {
+          "note": "Oman does not levy personal income tax on individuals."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": false,
+      "benefits_available": [
+        "Healthcare",
+        "End-of-service gratuity"
+      ],
+      "contribution_rates": "Not applicable for expatriates",
+      "legal_notes": [
+        {
+          "note": "Expatriates are not required to contribute to Omani social security but may receive certain benefits."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": false,
+      "visa_requirements": [],
+      "business_registration_required": false,
+      "taxation": "Not applicable as freelance work is generally not permitted",
+      "legal_notes": [
+        {
+          "note": "Freelance work is not typically allowed under Omani law without proper business registration."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Oman does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "No official minimum wage for expatriates",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "Overtime pay is required for hours worked beyond the standard workweek",
+      "paid_leave_entitlement": "30 days of annual leave",
+      "maternity_paternity_leave": "50 days of maternity leave; no statutory paternity leave",
+      "termination_rules": "Notice period and end-of-service benefits apply",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with Omani labor laws."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreigners must partner with an Omani national for certain business types"
+      ],
+      "company_types": [
+        "Limited Liability Company (LLC)",
+        "Joint Stock Company",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "150,000 OMR for LLCs",
+      "foreign_ownership_limits": "Up to 70% foreign ownership allowed in certain sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investment is encouraged, but certain sectors have restrictions on foreign ownership."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment and business regulations in Oman are subject to change and should be verified with local authorities."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Oman",
+    "summary": "Oman is known for its warm hospitality and rich cultural traditions. Understanding and respecting local customs, especially in social and business settings, is essential for expatriates. Omani society values politeness, modesty, and respect for elders and traditions.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Greet with a handshake and a smile.",
+          "Use the right hand for giving and receiving items.",
+          "Offer refreshments to guests."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Dress code",
+        "practices": [
+          "Dress modestly, covering shoulders and knees.",
+          "Women may choose to wear a headscarf in conservative areas."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public places",
+        "recommendation": "Avoid holding hands or kissing in public."
+      },
+      {
+        "description": "Criticizing the Sultan or government",
+        "severity": "Severe",
+        "context": "Public discussions",
+        "recommendation": "Refrain from making negative comments about the government."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Begin meetings with small talk.",
+        "Be punctual, but expect some flexibility."
+      ],
+      "gift_giving": [
+        "Gifts are not expected but appreciated.",
+        "Avoid giving alcohol unless you are sure it is acceptable."
+      ],
+      "negotiation_style": [
+        "Be patient and allow time for relationship building.",
+        "Decisions may take time as consensus is valued."
+      ],
+      "business_card_etiquette": [
+        "Present and receive cards with the right hand.",
+        "Take a moment to read the card before putting it away."
+      ],
+      "dress_code": "Business attire is conservative; men wear suits, women wear modest dresses or suits."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Use the right hand for eating."
+      ],
+      "common_dishes": [
+        "Shuwa",
+        "Mashuai",
+        "Majboos"
+      ],
+      "dining_customs": [
+        "Meals are often shared.",
+        "It is customary to offer guests coffee and dates."
+      ],
+      "tipping_practices": "Tipping is appreciated but not obligatory, typically 5-10%."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "As-salamu alaykum",
+          "pronunciation": "As-sa-la-mu alay-kum",
+          "meaning": "Peace be upon you",
+          "context": "Greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "Shook-ran",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Sheikh",
+        "Hajji"
+      ],
+      "tone_and_volume": "Speak softly and politely; avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal wealth"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use to show agreement or satisfaction",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid using; gesture with the whole hand instead",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Maintain an arm's length distance during conversations.",
+      "touching": "Avoid touching members of the opposite gender unless you know it is acceptable.",
+      "eye_contact": "Maintain eye contact to show attentiveness, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting mosques.",
+        "Remove shoes before entering prayer areas."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1st Shawwal",
+          "significance": "Marks the end of Ramadan",
+          "public_observances": "Family gatherings, feasting, and charity"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "10th Dhu al-Hijjah",
+          "significance": "Commemorates Ibrahim's willingness to sacrifice his son",
+          "public_observances": "Animal sacrifice, family meals, charitable acts"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing covering shoulders and knees.",
+      "business": "Conservative business attire; suits for men, modest dresses or suits for women.",
+      "religious_sites": "Long sleeves and trousers or skirts; women may need to cover their hair.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at private beaches and pools; modest dress elsewhere."
+    },
+    "tipping_culture": "Tipping is appreciated but not obligatory, typically 5-10%.",
+    "gift_giving": [
+      "Gifts are not expected, but small tokens of appreciation are welcomed.",
+      "Avoid giving alcohol unless certain it is acceptable."
+    ],
+    "public_behavior": [
+      "Avoid loud or boisterous behavior.",
+      "Respect local customs and traditions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering the home.",
+      "Bring a small gift, such as sweets or dates, for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Dhofar",
+        "notable_differences": [
+          "More relaxed dress code due to the Khareef season.",
+          "Distinct cultural practices and festivals."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Omani laws are influenced by Islamic principles and local customs."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Oman",
+    "summary": "Oman offers a well-developed internet infrastructure with widespread mobile coverage and competitive internet speeds, making it a suitable destination for expatriates and digital nomads. The country has made significant investments in digital services, ensuring reliable connectivity across urban and rural areas.",
+    "introduction": "Oman's internet landscape is characterized by robust infrastructure and a growing emphasis on digital transformation. With high internet penetration and extensive mobile network coverage, Oman is increasingly accommodating the needs of expatriates and digital nomads.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Oman has several major internet service providers offering a range of packages for home and business use.",
+        "apps_websites": [
+          {
+            "name": "Omantel",
+            "type": "both",
+            "description": "The largest telecommunications provider in Oman, offering a variety of internet and mobile services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on speed and data limits.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by both locals and expatriates for reliable internet services.",
+            "international_alternatives": [
+              {
+                "name": "Vodafone",
+                "type": "both",
+                "description": "A global telecommunications company offering services in Oman.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "Arabic",
+                    "code": "ar",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android",
+                  "Web"
+                ],
+                "pricing_model": "subscription",
+                "popularity_score": 8,
+                "user_base_description": "Popular among expatriates for international connectivity.",
+                "links": {
+                  "website": "https://www.vodafone.om"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.omantel.om",
+              "app_store": "https://apps.apple.com/app/omantel/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.omantel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Oman has a competitive mobile network market with extensive coverage across the country.",
+        "apps_websites": [
+          {
+            "name": "Ooredoo Oman",
+            "type": "both",
+            "description": "A leading mobile network operator in Oman, providing comprehensive mobile services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Offers a variety of prepaid and postpaid plans.",
+            "popularity_score": 8,
+            "user_base_description": "Preferred by many expatriates for its flexible plans and good coverage.",
+            "links": {
+              "website": "https://www.ooredoo.om",
+              "app_store": "https://apps.apple.com/app/ooredoo-oman/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.ooredoo"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "95%",
+      "mobile_usage": "90%",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "High-speed internet is available in major cities.",
+        "4G LTE coverage is widespread, with 5G being gradually rolled out.",
+        "Rural areas may experience slower speeds but are generally well-connected."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet content is regulated by the Telecommunications Regulatory Authority (TRA) in Oman."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for communication and networking.",
+      "Online privacy is a concern, and users are advised to be cautious with personal information."
+    ],
+    "recent_trends": [
+      "Increased adoption of 5G technology.",
+      "Growth in e-commerce and online services."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for additional privacy.",
+      "Choose a mobile plan with sufficient data for streaming and online activities."
+    ]
+  },
+  "language": {
+    "summary": "Arabic is the official language of Oman, with English widely used in business and tourism. Expats often find it beneficial to learn basic Arabic phrases to enhance communication and cultural integration.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية",
+      "nativeScript": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Abjad",
+    "writingDirection": "RTL",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Arabic has a complex script and grammar structure.",
+      "Pronunciation can be challenging for native English speakers.",
+      "The language uses a different alphabet."
+    ],
+    "percentageOfSpeakers": 85,
+    "useInBusiness": "English is commonly used in business settings, but knowledge of Arabic is advantageous.",
+    "useInTourism": "English is widely spoken in tourist areas, but Arabic is useful for deeper cultural experiences.",
+    "keyPhrases": [
+      {
+        "phrase": "As-salamu alaykum",
+        "pronunciation": "As-sa-la-mu alay-kum",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "Shook-ran",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Ma ismuka?",
+        "pronunciation": "Ma is-mu-ka?",
+        "meaning": "What is your name?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Omani Arabic",
+        "regions": [
+          "Muscat",
+          "Dhofar"
+        ],
+        "speakers": "Approximately 2 million",
+        "description": "A dialect of Arabic spoken in Oman, with influences from Swahili and Persian."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 15,
+        "regions": [
+          "Urban areas",
+          "Tourist destinations"
+        ],
+        "usefulnessForExpats": "Essential for business and daily interactions in urban areas."
+      },
+      {
+        "name": "Baluchi",
+        "percentage": 5,
+        "regions": [
+          "Muscat",
+          "Batinah"
+        ],
+        "usefulnessForExpats": "Useful in specific communities, especially for cultural integration."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Arabic courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo Website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Rosetta Stone",
+        "description": "Comprehensive language learning software for Arabic.",
+        "link": {
+          "url": "https://www.rosettastone.com",
+          "description": "Rosetta Stone Website"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "In-depth learning",
+          "Structured courses"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Oman Language Exchange",
+        "description": "A community group for language exchange and practice in Oman.",
+        "bestFor": [
+          "Conversational practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Arabic is the official language of Oman and is used in all government documentation."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Oman is governed by Islamic law, with specific requirements for both Omani nationals and expatriates. Civil marriages are not recognized, and all marriages must be conducted through religious ceremonies. Expatriates must adhere to specific documentation and procedural requirements to marry in Oman.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Oman is governed by Sharia law, and civil marriages are not recognized."
+      }
+    ],
+    "can_naturalize": false,
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Oman are generally recognized abroad, but it is advisable to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification purposes.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Residency Visa",
+        "description": "Valid residency visa for foreigners residing in Oman.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "No Objection Certificate",
+        "description": "A certificate from the expatriate's embassy stating no objection to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Proof of Marital Status",
+        "description": "Document proving single status, divorce, or widowhood.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain No Objection Certificate",
+          "description": "Visit the embassy to obtain a No Objection Certificate.",
+          "estimated_time": "1-2 days",
+          "location": "Embassy of the expatriate's country",
+          "documents_needed": [
+            "Passport",
+            "Residency Visa"
+          ]
+        },
+        {
+          "name": "Submit Documents to the Ministry of Justice",
+          "description": "Submit all required documents to the Ministry of Justice for approval.",
+          "estimated_time": "1 week",
+          "estimated_cost": "20 OMR",
+          "location": "Ministry of Justice, Oman",
+          "documents_needed": [
+            "No Objection Certificate",
+            "Proof of Marital Status"
+          ]
+        },
+        {
+          "name": "Conduct Marriage Ceremony",
+          "description": "Arrange and conduct the marriage ceremony according to Islamic rites.",
+          "estimated_time": "1 day",
+          "location": "Mosque or approved venue",
+          "documents_needed": [
+            "Approved documents from the Ministry of Justice"
+          ]
+        }
+      ],
+      "total_estimated_time": "2-3 weeks",
+      "total_estimated_cost": "20 OMR"
+    },
+    "religious_vs_civil": {
+      "civil_required": false,
+      "recognized_religious_ceremonies": [
+        "Islamic"
+      ],
+      "notes": "Only Islamic marriages are recognized in Oman. Non-Muslims must convert to Islam to marry in Oman."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be drafted in accordance with Sharia law"
+      ],
+      "notes": "Prenuptial agreements are recognized if they comply with Islamic principles."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless specified otherwise.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Inheritance is governed by Sharia law, with specific shares allocated to heirs."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Joining Visa",
+      "duration": "2 years",
+      "extension_options": [
+        "Renewable for additional 2-year periods"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of spouse's residency"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce must be filed through the Sharia court, with both parties present.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Divided according to Sharia law, considering contributions and needs.",
+      "child_custody": "Decided by the court, with preference for the mother until a certain age."
+    }
+  },
+  "media": {
+    "summary": "Oman's media landscape is characterized by a mix of state-owned and private outlets, with a focus on both Arabic and English content. While press freedom is limited, there are several English-language sources that cater to expatriates, providing news and information relevant to their needs.",
+    "media_landscape_overview": "The media in Oman is primarily state-controlled, with the government owning major outlets. However, there is a growing presence of private media companies, particularly online, which offer more diverse perspectives. English-language media is prevalent, catering to the expatriate community and offering news on local and international events.",
+    "press_freedom_info": {
+      "rating": "Not Free",
+      "description": "Oman's press freedom is limited, with strict regulations on media content and government oversight. Journalists often practice self-censorship to avoid repercussions.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Oman Daily Observer",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.omanobserver.om",
+        "description": "A leading English-language daily newspaper in Oman, covering national and international news.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Times of Oman",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.timesofoman.com",
+        "description": "An English-language daily newspaper providing news, business, and lifestyle content.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Muscat Daily",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.muscatdaily.com",
+        "description": "A popular English-language newspaper in Oman, offering comprehensive news coverage.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Muscat",
+        "description": "The capital city, Muscat, hosts a variety of media outlets that provide both local and international news.",
+        "local_outlets": [
+          {
+            "name": "Hi FM",
+            "type": "radio",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.hifmradio.com",
+            "description": "An English-language radio station popular among expatriates, playing contemporary music and providing news updates.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 7,
+            "available_platforms": [
+              "FM Radio",
+              "Online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Y Magazine",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.y-oman.com",
+        "description": "A lifestyle magazine targeting expatriates in Oman, covering topics such as culture, events, and local news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Oman Observer Social Media",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/omanobserver",
+          "description": "The social media presence of Oman Observer, providing news updates and engaging with readers.",
+          "coverage": "national",
+          "ownership": "State-owned",
+          "political_leaning": "state-owned",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook",
+            "Twitter"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Oman News",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.omannews.gov.om",
+          "description": "An online news aggregator providing the latest headlines from various Omani news sources.",
+          "coverage": "national",
+          "ownership": "State-owned",
+          "political_leaning": "state-owned",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Web"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=oman",
+          "description": "Expat.com forum for Oman, where expatriates discuss living and working in the country."
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Use a VPN to access a wider range of international news websites.",
+      "Follow local English-language media for updates on events and regulations affecting expatriates.",
+      "Engage with expat forums and social media groups for community insights and news."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Oman is regulated by the Ministry of Information, and content is subject to censorship."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Oman offers a variety of meetups and social groups that cater to expatriates looking to integrate into the local community. From language exchange programs to industry-specific networks, there are numerous opportunities for expats to connect, learn, and socialize.",
+    "legal_notes": [
+      {
+        "note": "Meetups and social gatherings in Oman must comply with local laws and cultural norms. It is advisable to check with local authorities if organizing large events."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A global platform for organizing and joining local meetups, widely used by expatriates in Oman.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in social and professional networking",
+        "cost": "Free to join; some events may have fees"
+      },
+      {
+        "name": "Internations",
+        "type": "online",
+        "description": "A social network for expatriates, offering events and activities to help expats connect and integrate.",
+        "url": "https://www.internations.org",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "International expatriates living in Oman",
+        "cost": "Free basic membership; premium membership available"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "The Chedi Muscat",
+        "type": "offline",
+        "description": "A luxury hotel in Muscat that frequently hosts social and networking events for expatriates.",
+        "url": "https://www.ghmhotels.com/en/muscat/",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ],
+        "typical_demographics": "Expats, business professionals, and tourists",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Al Mouj Golf Club",
+        "type": "offline",
+        "description": "A popular venue for social and networking events, offering a relaxed atmosphere for expatriates.",
+        "url": "https://www.almoujgolf.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in golf and social events",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Muscat Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular gathering for expatriates in Muscat to meet, network, and share experiences.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Muscat-Expat-Meetup/",
+            "description": "Muscat Expat Meetup on Meetup.com"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Qurum",
+          "Al Khuwair"
+        ],
+        "entry_requirements": "Open to all expatriates",
+        "cost_range": "Free to attend; attendees cover their own expenses"
+      },
+      {
+        "name": "Oman Language Exchange",
+        "frequency": "Bi-weekly",
+        "description": "A language exchange event for expats and locals to practice languages and engage in cultural exchange.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.internations.org/oman-expats/events",
+            "description": "Oman Language Exchange on Internations"
+          }
+        ],
+        "platforms": [
+          "Internations"
+        ],
+        "neighborhoods": [
+          "Madinat Al Sultan Qaboos"
+        ],
+        "entry_requirements": "Open to all interested in language exchange",
+        "cost_range": "Free to attend"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Muscat Expat Community",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expatriates in Muscat to connect, share experiences, and participate in social events.",
+        "membership_requirements": "Open to all expatriates",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural tours",
+          "Networking events"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org/oman-expats",
+            "description": "Muscat Expat Community on Internations"
+          }
+        ],
+        "platforms": [
+          "Internations"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Omani Cultural Society",
+        "focus": [
+          "Cultural Exchange",
+          "Language Learning"
+        ],
+        "size": "Medium",
+        "established": "2005",
+        "description": "A society aimed at promoting Omani culture and facilitating cultural exchange between locals and expatriates.",
+        "membership_requirements": "Open to all interested in Omani culture",
+        "typical_activities": [
+          "Cultural workshops",
+          "Language classes",
+          "Heritage tours"
+        ],
+        "links": [
+          {
+            "url": "https://www.omanculturalsociety.org",
+            "description": "Omani Cultural Society Website"
+          }
+        ],
+        "platforms": [
+          "Website"
+        ],
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Oman Business Network",
+        "industry": "Business",
+        "description": "A network for business professionals in Oman to connect, share insights, and explore opportunities.",
+        "key_organizations": [
+          {
+            "name": "Oman Chamber of Commerce",
+            "type": "Chamber of Commerce",
+            "description": "The official chamber of commerce in Oman, supporting business activities and networking.",
+            "links": [
+              {
+                "url": "https://www.chamberoman.om",
+                "description": "Oman Chamber of Commerce Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Networking Event",
+            "frequency": "Monthly",
+            "description": "A monthly event for business professionals to network and discuss industry trends.",
+            "typical_attendance": "100-200 people",
+            "links": [
+              {
+                "url": "https://www.chamberoman.om/events",
+                "description": "Oman Chamber of Commerce Events"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Ruwi"
+            ],
+            "entry_requirements": "Open to business professionals",
+            "cost_range": "Free to attend"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Omani culture places a strong emphasis on hospitality and community.",
+        "Social interactions often involve sharing food and drinks."
+      ],
+      "etiquette_tips": [
+        "Dress modestly, especially in public and during social gatherings.",
+        "Always greet with a handshake and a smile."
+      ],
+      "common_misconceptions": [
+        "Oman is often perceived as a conservative society, but it is quite open and welcoming to expatriates."
+      ],
+      "friendship_formation": "Friendships are often formed through shared activities and mutual interests.",
+      "business_networking": "Business networking is formal but friendly, with an emphasis on building long-term relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Muscat",
+        "description": "The capital city of Oman, known for its vibrant expat community and cultural diversity.",
+        "popular_areas": [
+          "Qurum",
+          "Madinat Al Sultan Qaboos",
+          "Al Khuwair"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Muscat is generally safe, but it's advisable to take standard precautions.",
+        "transportation_tips": "Taxis and car rentals are popular; public transportation is limited."
+      }
+    ],
+    "seasonal_considerations": [
+      "During Ramadan, social activities may be limited, and it's important to respect local customs."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange programs in Oman provide opportunities for expats to learn Arabic and for locals to practice English.",
+      "options": [
+        "Language exchange meetups",
+        "Online language partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Internations"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Oman Retiree Group",
+          "focus": [
+            "Social Activities",
+            "Travel"
+          ],
+          "size": "Small",
+          "established": "2015",
+          "description": "A group for retirees in Oman to connect and participate in social and travel activities.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Monthly lunches",
+            "Day trips",
+            "Cultural tours"
+          ],
+          "links": [
+            {
+              "url": "https://www.retireeoman.org",
+              "description": "Oman Retiree Group Website"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Travel excursions"
+      ],
+      "considerations": [
+        "Consider the climate and healthcare facilities when planning retirement in Oman."
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Oman Family Network",
+          "focus": [
+            "Family Activities",
+            "Support"
+          ],
+          "size": "Medium",
+          "established": "2012",
+          "description": "A network for families in Oman to connect, share resources, and participate in family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Family picnics",
+            "Children's workshops",
+            "Parent support groups"
+          ],
+          "links": [
+            {
+              "url": "https://www.familyoman.org",
+              "description": "Oman Family Network Website"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English",
+            "Arabic"
+          ]
+        }
+      ],
+      "activities": [
+        "Family outings",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Ensure activities are suitable for children and consider the cultural context."
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Oman",
+    "summary": "Oman's real estate market offers a variety of options for expatriates, with a growing number of expat-friendly areas. While foreign ownership of property is restricted, there are specific zones where expatriates can purchase property. Renting is a common option for expatriates, with a range of housing types available.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "50 years",
+        "99 years"
+      ],
+      "renewal_options": [
+        "Renewable upon agreement"
+      ],
+      "notes": [
+        "Leasehold properties are available in Integrated Tourism Complexes (ITCs)"
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can only purchase property in designated Integrated Tourism Complexes (ITCs)."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "30,000-150,000 OMR",
+        "notes": [
+          "Common in urban areas",
+          "Often located in ITCs"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "Purchase only in ITCs"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "150,000-500,000 OMR",
+        "notes": [
+          "Popular among families",
+          "Usually include gardens"
+        ],
+        "suitable_for": [
+          "Families",
+          "High-income expats"
+        ],
+        "restrictions_for_foreigners": [
+          "Purchase only in ITCs"
+        ]
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "100,000-300,000 OMR",
+        "notes": [
+          "Often part of gated communities"
+        ],
+        "suitable_for": [
+          "Families",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "Purchase only in ITCs"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "The Wave, Muscat",
+        "description": "A modern, upscale community with a marina, golf course, and shopping facilities.",
+        "average_price_per_sqm": 1200,
+        "currency": "OMR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Golf course",
+          "Marina",
+          "Shopping mall"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Madinat Al Sultan Qaboos",
+        "description": "An established residential area known for its large villas and proximity to international schools.",
+        "average_price_per_sqm": 1000,
+        "currency": "OMR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Parks",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Identify property in an ITC",
+        "Negotiate terms with seller",
+        "Sign preliminary contract",
+        "Obtain necessary approvals",
+        "Finalize purchase with a notary"
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Registration fee",
+          "approximate_percentage": 3
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "15 years",
+        "25 years"
+      ],
+      "notes": [
+        "Mortgages available through local banks"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Property purchase in ITC",
+          "Minimum investment amount"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Investor visa tied to property ownership"
+        ]
+      },
+      {
+        "visa_type": "Employment Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Employment contract",
+          "Sponsorship by employer"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Property purchase allowed in ITCs"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 10,
+      "stamp_duty": 3,
+      "inheritance_tax": 0,
+      "notes": [
+        "No property tax, but rental income is taxable"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Savills Oman",
+        "website": "https://www.savills.om",
+        "contact": "John Doe",
+        "email": "contact@savills.om",
+        "phone": "+968 1234 5678",
+        "legal_notes": [
+          {
+            "note": "Savills Oman is a licensed real estate agency in Oman."
+          }
+        ],
+        "image_url": "https://www.savills.om/logo.jpg",
+        "specializes_in": [
+          "Residential",
+          "Commercial"
+        ],
+        "languages_spoken": [
+          "English",
+          "Arabic"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "OMR",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Arabic",
+        "Limited English in some areas"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent",
+        "Use translation services"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.expat.com/en/guide/middle-east/oman/5-real-estate.html",
+        "description": "Expat.com Real Estate Guide for Oman"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Oman",
+    "summary": "Oman's transportation system is developing, with a focus on road infrastructure and limited public transport options. Expats often rely on private vehicles or ride-hailing services for local mobility, while intercity travel is facilitated by buses and flights.",
+    "majorCities": [
+      {
+        "name": "Muscat",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Limited public transport",
+          "Heavy reliance on private cars"
+        ]
+      },
+      {
+        "name": "Salalah",
+        "transportationQuality": "Basic",
+        "uniqueFeatures": [
+          "Seasonal tourism influx",
+          "Limited public transport"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Mwasalat",
+        "type": "bus",
+        "coverage": [
+          "Muscat",
+          "Salalah",
+          "Sohar"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Mwasalat Card"
+        ],
+        "fareEstimates": {
+          "basic": "0.5 OMR",
+          "monthly": "15 OMR"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.mwasalat",
+            "description": "Mwasalat App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.mwasalat.om",
+            "description": "Mwasalat Official Website"
+          }
+        ],
+        "tips": [
+          "Check schedules online as they may vary.",
+          "Buses can be infrequent, especially outside peak hours."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Otaxi",
+        "availability": [
+          "Muscat",
+          "Salalah",
+          "Sohar"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card"
+        ],
+        "averageCost": "3-5 OMR for short trips",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.otaxi",
+            "description": "Otaxi App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use the app to estimate fares before booking.",
+          "Availability may vary during peak hours."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Omani driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good in urban areas, variable in rural regions",
+      "trafficLevels": "Moderate to heavy in Muscat, light in rural areas",
+      "parkingAvailability": "Varies, limited in city centers",
+      "fuelCost": "0.22 OMR per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Europcar",
+          "Budget"
+        ],
+        "averageCosts": "20-50 OMR per day",
+        "insuranceRequirements": "Mandatory third-party insurance"
+      },
+      "tips": [
+        "Carry a map or GPS as signage can be inconsistent.",
+        "Be cautious of camels and livestock on rural roads."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "bus",
+          "routes": [
+            "Muscat to Salalah",
+            "Muscat to Sohar"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.mwasalat.om",
+              "description": "Mwasalat Booking"
+            }
+          ],
+          "averageCost": "10-15 OMR",
+          "comfort": "Basic",
+          "duration": "10-12 hours"
+        },
+        {
+          "type": "flight",
+          "routes": [
+            "Muscat to Salalah",
+            "Muscat to Khasab"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.omanair.com",
+              "description": "Oman Air Booking"
+            }
+          ],
+          "averageCost": "30-50 OMR",
+          "comfort": "Comfortable",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Book flights in advance for better rates.",
+        "Bus travel is economical but can be lengthy."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Car rental",
+        "Ride-hailing services"
+      ],
+      "costEfficiency": "Moderate, with car rentals being more economical for long-term stays",
+      "safetyTips": [
+        "Always wear seat belts.",
+        "Avoid driving during sandstorms."
+      ],
+      "accessibilityNotes": "Public transport is limited and not fully accessible for those with disabilities."
+    },
+    "seasonalConsiderations": [
+      "During the summer, temperatures can be extreme; ensure vehicles are well-maintained.",
+      "Monsoon season in Salalah may affect road conditions."
+    ],
+    "legal_notes": [
+      {
+        "note": "Traffic laws in Oman are strictly enforced, with heavy fines for violations."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Oman experiences a hot desert climate with high temperatures and low rainfall throughout the year. The coastal areas are humid, while the interior regions are dry. The country has distinct seasonal variations, with the best time for expats being the cooler months from October to March.",
+    "climate_classification": "Hot desert climate (BWh)",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 3
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "The winter season in Oman is mild and pleasant, making it the most comfortable time for outdoor activities.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and exploring the country.",
+          "Lower humidity levels make it more comfortable for expats."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 10,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 55,
+          "morning_percent": 65,
+          "evening_percent": 45
+        },
+        "description": "Spring is warm with occasional rainfall, transitioning towards the hotter months.",
+        "expat_considerations": [
+          "Temperatures begin to rise, but still comfortable for most activities.",
+          "Prepare for occasional rain showers."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 40,
+          "average_low_celsius": 30,
+          "average_high_fahrenheit": 104,
+          "average_low_fahrenheit": 86
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Summers in Oman are extremely hot and humid, especially in coastal areas.",
+        "expat_considerations": [
+          "Limit outdoor activities during peak heat hours.",
+          "Ensure adequate hydration and sun protection."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 35,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 95,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 15,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 75,
+          "evening_percent": 55
+        },
+        "description": "Autumn sees a gradual cooling down from the summer heat, with more comfortable temperatures.",
+        "expat_considerations": [
+          "A good time to start resuming outdoor activities.",
+          "Humidity decreases, making it more comfortable."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 70,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "PM10",
+            "PM2.5"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 80,
+          "primary_pollutants": [
+            "Ozone",
+            "PM10"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups may experience health effects.",
+        "General public is not likely to be affected."
+      ],
+      "best_regions": [
+        "Muscat",
+        "Salalah"
+      ],
+      "worst_regions": [
+        "Sohar",
+        "Buraimi"
+      ]
+    },
+    "humidity_overview": "Humidity levels in Oman vary significantly between coastal and inland areas, with coastal regions experiencing higher humidity, especially during summer.",
+    "natural_disasters": [
+      {
+        "type": "Cyclones",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas",
+          "Muscat"
+        ],
+        "typical_season": [
+          "May",
+          "June",
+          "October"
+        ],
+        "preparation_tips": [
+          "Stay informed through local news.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ncema.gov.om",
+            "description": "National Emergency Management Agency"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Muscat",
+        "cities": [
+          "Muscat"
+        ],
+        "climate_type": "Hot desert",
+        "description": "Muscat experiences hot and humid conditions, especially during summer.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher humidity compared to inland areas."
+        ]
+      },
+      {
+        "region": "Dhofar",
+        "cities": [
+          "Salalah"
+        ],
+        "climate_type": "Monsoon-influenced",
+        "description": "Dhofar experiences a unique monsoon season known as Khareef, bringing cooler temperatures and greenery.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Cooler and greener during Khareef season."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Muscat",
+          "Salalah"
+        ],
+        "why": "These regions offer milder climates during the cooler months, making them ideal for expats."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Light jacket",
+          "Long sleeves"
+        ],
+        "optional": [
+          "Sweater"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunglasses",
+          "Hat"
+        ],
+        "optional": [
+          "Sunscreen"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially during summer.",
+      "Use sunscreen to protect against strong UV rays.",
+      "Be aware of potential heat exhaustion during peak summer months."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related advisories are issued by the Oman Meteorology Department."
+      }
+    ]
+  }
+}

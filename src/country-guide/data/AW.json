@@ -1,0 +1,3241 @@
+{
+  "country_code": "AW",
+  "country": "Aruba",
+  "banking": {
+    "country_code": "AW",
+    "country": "Aruba",
+    "summary": "A well-developed banking system with international banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "additional_documents": [
+          "Employment letter",
+          "Proof of income"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Return ticket",
+          "Hotel booking"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Employment letter",
+      "Bank statements",
+      "Tax identification number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Netherlands",
+        "United States"
+      ],
+      "reporting_requirements": [
+        "Annual tax returns required",
+        "Foreign account reporting if over AWG 50,000"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "Bon dia",
+          "translation": "Good morning",
+          "pronunciation": "bon DEE-ah"
+        },
+        {
+          "phrase": "Bon tardi",
+          "translation": "Good afternoon",
+          "pronunciation": "bon TAR-dee"
+        },
+        {
+          "phrase": "Danki",
+          "translation": "Thank you",
+          "pronunciation": "DAN-kee"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 4:00 PM, Monday-Friday",
+      "Papiamento is commonly used in banks.",
+      "Personal relationships are important in banking",
+      "Appointments recommended for account opening",
+      "Cash is still widely used for small transactions"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Exchange Controls",
+        "content": [
+          "Foreign exchange controls apply to large transactions",
+          "May require additional documentation for transfers over AWG 25,000"
+        ],
+        "links": []
+      },
+      {
+        "title": "Anti-Money Laundering",
+        "content": [
+          "Strict AML regulations enforced",
+          "Enhanced due diligence for foreign accounts"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Aruba Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.arubabank.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 1000,
+          "currency": "AWG"
+        },
+        "account_types": [
+          "Personal accounts",
+          "Business accounts",
+          "Investment accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Oranjestad",
+          "Palm Beach",
+          "Noord"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 2,
+          "atm_withdrawal_international": 5,
+          "currency": "AWG"
+        },
+        "locations": {
+          "headquarters": "Oranjestad",
+          "branch_locator_url": "https://www.arubabank.com/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Caribbean Mercantile Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.cmb.aw",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 300,
+          "checking": 800,
+          "currency": "AWG"
+        },
+        "account_types": [
+          "Personal banking",
+          "Corporate banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Bank statements"
+        ],
+        "branches_in_expat_areas": [
+          "Oranjestad",
+          "San Nicolas"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Small",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 12,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 8,
+          "atm_withdrawal_domestic": 1.5,
+          "atm_withdrawal_international": 4,
+          "currency": "AWG"
+        },
+        "locations": {
+          "headquarters": "Oranjestad"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "RBC Royal Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.rbcroyalbank.com/aw",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 2000,
+          "currency": "AWG"
+        },
+        "account_types": [
+          "Personal accounts",
+          "Business accounts",
+          "Investment accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter",
+          "Bank statements"
+        ],
+        "branches_in_expat_areas": [
+          "Oranjestad",
+          "Palm Beach"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 20,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 2.5,
+          "atm_withdrawal_international": 6,
+          "currency": "AWG"
+        },
+        "locations": {
+          "headquarters": "Oranjestad",
+          "branch_locator_url": "https://www.rbcroyalbank.com/aw/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Banco di Caribe",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.bancodicaribe.com",
+        "expat_friendly_score": 6,
+        "mobile_app_available": false,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 500,
+          "currency": "AWG"
+        },
+        "account_types": [
+          "Personal banking",
+          "Business banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Oranjestad",
+          "San Nicolas"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Small",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 18,
+          "international_transfer_incoming": 7,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 3,
+          "currency": "AWG"
+        },
+        "locations": {
+          "headquarters": "Oranjestad"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse cuisine influenced by Caribbean and Dutch flavors.",
+    "cost_of_living": {
+      "budget_meal": "AWG 15-25",
+      "mid_range_meal": "AWG 30-50",
+      "high_end_meal": "AWG 60+",
+      "grocery_comparison": "High"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Caribbean",
+        "description": "Fresh seafood, tropical fruits, and spicy flavors",
+        "signature_dishes": [
+          {
+            "name": "Keshi yena",
+            "description": "Stuffed cheese with meat and vegetables",
+            "typical_price_range": "AWG 20-30",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains dairy"
+            ]
+          },
+          {
+            "name": "Sopi di pisca",
+            "description": "Fish soup with vegetables and spices",
+            "typical_price_range": "AWG 15-25",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains fish"
+            ]
+          },
+          {
+            "name": "Funchi",
+            "description": "Cornmeal porridge, similar to polenta",
+            "typical_price_range": "AWG 5-10",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Gluten-free",
+              "Vegan"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Dutch",
+        "description": "Influences from Netherlands colonial period",
+        "signature_dishes": [
+          {
+            "name": "Stroopwafels",
+            "description": "Thin waffle cookies with caramel syrup",
+            "typical_price_range": "AWG 3-8",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains gluten",
+              "Contains dairy"
+            ]
+          },
+          {
+            "name": "Dutch cheese",
+            "description": "Various Dutch-style cheeses",
+            "typical_price_range": "AWG 10-20",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains dairy"
+            ]
+          },
+          {
+            "name": "Bitterballen",
+            "description": "Deep-fried meatballs with mustard",
+            "typical_price_range": "AWG 8-15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains gluten"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Latin American",
+        "description": "Venezuelan and Colombian influences",
+        "signature_dishes": [
+          {
+            "name": "Arepas",
+            "description": "Cornmeal patties filled with various ingredients",
+            "typical_price_range": "AWG 8-15",
+            "spice_level": "Mild to medium",
+            "dietary_notes": [
+              "Gluten-free",
+              "Can be vegetarian"
+            ]
+          },
+          {
+            "name": "Empanadas",
+            "description": "Stuffed pastries with meat or vegetables",
+            "typical_price_range": "AWG 5-12",
+            "spice_level": "Mild to medium",
+            "dietary_notes": [
+              "Contains gluten",
+              "Can be vegetarian"
+            ]
+          },
+          {
+            "name": "Cachapas",
+            "description": "Sweet corn pancakes",
+            "typical_price_range": "AWG 6-12",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Gluten-free",
+              "Vegan"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Seafood",
+      "Rice",
+      "Vegetables",
+      "Plantains",
+      "Coconut",
+      "Hot peppers"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Stewing",
+      "Baking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited but growing vegetarian options",
+        "common_options": [
+          "Fresh vegetables",
+          "Rice dishes",
+          "Fruit salads",
+          "Plantains"
+        ],
+        "challenges": [
+          "Limited vegetarian restaurants",
+          "Meat-heavy traditional cuisine"
+        ],
+        "tips": [
+          "Ask for vegetarian options",
+          "Learn key phrases in Papiamento",
+          "Shop at local markets"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Very limited vegan options available",
+        "common_options": [
+          "Fruit",
+          "Some vegetable dishes",
+          "Rice",
+          "Plantains"
+        ],
+        "challenges": [
+          "Few vegan restaurants",
+          "Limited awareness of veganism"
+        ],
+        "tips": [
+          "Cook at home",
+          "Bring supplements",
+          "Learn to communicate dietary needs"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Limited gluten-free awareness and options",
+        "common_options": [
+          "Rice dishes",
+          "Grilled fish",
+          "Fresh fruits",
+          "Plantains"
+        ],
+        "challenges": [
+          "Limited awareness",
+          "Cross-contamination risks"
+        ],
+        "tips": [
+          "Ask specifically about gluten",
+          "Learn key phrases",
+          "Stick to naturally gluten-free foods"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Limited halal options, mostly in tourist areas",
+        "common_options": [
+          "Some seafood dishes",
+          "Vegetarian options",
+          "Fruit"
+        ],
+        "challenges": [
+          "Few halal restaurants",
+          "Limited halal meat availability"
+        ],
+        "tips": [
+          "Look for tourist areas",
+          "Ask about halal options",
+          "Consider vegetarian alternatives"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is safe to drink",
+        "High food safety standards",
+        "Restaurants are regularly inspected",
+        "Avoid raw seafood from street vendors"
+      ],
+      "street_food_guidance": [
+        "Generally safe in tourist areas",
+        "Look for busy vendors with high turnover",
+        "Avoid food that has been sitting out",
+        "Stick to cooked items"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Occasional stomach upset from spicy food",
+        "Dehydration from hot weather"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "High",
+        "price_comparison": "Mid to high",
+        "notable_restaurants": [
+          {
+            "name": "Piazza Ristorante",
+            "location": "Palm Beach",
+            "price_range": "High",
+            "description": "Authentic Italian cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "American",
+        "availability": "High",
+        "price_comparison": "Mid to high",
+        "notable_restaurants": [
+          {
+            "name": "Hard Rock Cafe",
+            "location": "Palm Beach",
+            "price_range": "High",
+            "description": "American chain restaurant"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Moderate",
+        "price_comparison": "Low to mid",
+        "notable_restaurants": [
+          {
+            "name": "Golden Dragon",
+            "location": "Oranjestad",
+            "price_range": "Mid",
+            "description": "Traditional Chinese cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Low",
+        "price_comparison": "Mid",
+        "notable_restaurants": [
+          {
+            "name": "Taj Mahal",
+            "location": "Oranjestad",
+            "price_range": "Mid",
+            "description": "Limited Indian options"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Super Food",
+        "Ling & Sons",
+        "Kong Hing",
+        "Vons"
+      ],
+      "local_markets": [
+        {
+          "name": "Oranjestad Market",
+          "location": "Downtown Oranjestad",
+          "specialty": "Fresh produce, local crafts, street food",
+          "operating_hours": "Saturday-Sunday 8AM-6PM"
+        },
+        {
+          "name": "San Nicolas Market",
+          "location": "San Nicolas",
+          "specialty": "Fresh fish, local vegetables",
+          "operating_hours": "Friday-Saturday 7AM-5PM"
+        }
+      ],
+      "imported_goods_availability": "Widely available",
+      "cost_comparison": "High"
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common",
+        "Tipping is appreciated (15%)",
+        "Meals are social occasions",
+        "Dress is generally casual"
+      ],
+      "tipping_practices": "Expected in restaurants",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Keep hands visible on table",
+        "Wait for host to begin eating",
+        "Finish everything on your plate"
+      ],
+      "cultural_notes": [
+        "Lunch is the main meal of the day",
+        "Dinner is often late (8-9 PM)",
+        "Family-style dining is common",
+        "Respect for elders is important"
+      ]
+    }
+  },
+  "cultural": {
+    "country": "Aruba",
+    "summary": "A vibrant culture known for its festivals and music.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "description": "National holiday celebrating the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Family gatherings and celebrations",
+        "typical_activities": [
+          "Family meals",
+          "Fireworks",
+          "Beach parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations",
+            "Respect local customs"
+          ]
+        }
+      },
+      {
+        "name": "Carnival Monday",
+        "description": "Major carnival celebration with parades and music",
+        "date": {
+          "date_description": "February (varies by year)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Biggest cultural event of the year",
+        "typical_activities": [
+          "Parades",
+          "Music",
+          "Dancing",
+          "Costumes"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Oranjestad",
+            "San Nicolas"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Highly encouraged to participate",
+            "Great cultural experience"
+          ]
+        }
+      },
+      {
+        "name": "Good Friday",
+        "description": "Christian holiday commemorating the crucifixion",
+        "date": {
+          "date_description": "March/April (varies by year)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Religious observance, many businesses closed",
+        "typical_activities": [
+          "Church services",
+          "Family time",
+          "Quiet reflection"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious customs",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "King's Day",
+        "description": "Celebration of the Dutch King's birthday",
+        "date": {
+          "fixed_date": "April 27",
+          "date_description": "April 27th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Dutch cultural heritage celebration",
+        "typical_activities": [
+          "Orange-themed celebrations",
+          "Street parties",
+          "Music"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Wear orange clothing",
+            "Join celebrations"
+          ]
+        }
+      },
+      {
+        "name": "Flag Day",
+        "description": "Celebration of Aruba's flag and autonomy",
+        "date": {
+          "fixed_date": "March 18",
+          "date_description": "March 18th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National pride and cultural identity",
+        "typical_activities": [
+          "Flag ceremonies",
+          "Cultural events",
+          "Parades"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Show respect for national symbols",
+            "Learn about local history"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Aruba Carnival",
+        "description": "Month-long carnival celebration with parades, music, and dancing",
+        "date": {
+          "date_description": "January-February annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Biggest cultural event, showcases local music and dance",
+        "typical_activities": [
+          "Parades",
+          "Music competitions",
+          "Dancing",
+          "Costume contests"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Oranjestad",
+            "San Nicolas"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Highly encouraged to participate",
+            "Great way to experience local culture"
+          ]
+        }
+      },
+      {
+        "name": "Aruba Soul Beach Music Festival",
+        "description": "International music festival featuring R&B and soul artists",
+        "date": {
+          "date_description": "May annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Major tourism event and cultural showcase",
+        "typical_activities": [
+          "Live music",
+          "Beach parties",
+          "International artists"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Palm Beach",
+            "Oranjestad"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Popular with international visitors",
+            "Book accommodations early"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "San Nicolas Day",
+        "description": "Celebration of the city's patron saint",
+        "date": {
+          "date_description": "September annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Local community celebration",
+        "typical_activities": [
+          "Religious processions",
+          "Street parties",
+          "Local food"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "San Nicolas"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Welcome to observe and participate",
+            "Respect religious customs"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "description": "Christian holiday celebrating the birth of Jesus",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Family gatherings and gift-giving",
+        "typical_activities": [
+          "Family meals",
+          "Gift exchange",
+          "Church services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Many businesses closed",
+            "Family-oriented celebrations"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Closures",
+        "content": [
+          "Most businesses close on public holidays",
+          "Essential services remain available",
+          "Tourist areas may have limited services"
+        ],
+        "links": []
+      },
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect local customs and traditions",
+          "Dress appropriately for religious sites",
+          "Ask permission before photographing people"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 18.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 4-18",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following national curriculum",
+        "curriculum": [
+          "Aruban national curriculum"
+        ],
+        "language_of_instruction": [
+          "Papiamento",
+          "Dutch"
+        ],
+        "age_range": "4-18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence permit",
+          "Immunization records"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Colegio Arubano",
+          "Mariaschool"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Independent schools with various curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "American",
+          "Dutch"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Dutch"
+        ],
+        "age_range": "4-18 years",
+        "fees_range": "AWG 5,000-15,000/year",
+        "admission_requirements": [
+          "Application",
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Limited",
+        "notable_examples": [
+          "International School of Aruba",
+          "Colegio San Nicolas"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "American"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "AWG 8,000-20,000/year",
+        "admission_requirements": [
+          "Application",
+          "Language assessment",
+          "Previous records"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "International School of Aruba"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Aruban national curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American",
+        "Dutch"
+      ],
+      "language_requirements": "Papiamento and English required",
+      "examination_systems": [
+        "Aruban Secondary Education Examination",
+        "International Baccalaureate Diploma",
+        "Dutch Secondary Education Certificate"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First",
+        "Second"
+      ],
+      "major_holidays": [
+        "Christmas Break (2 weeks)",
+        "Easter Break (1 week)",
+        "Carnival Break (3 days)",
+        "Summer Break (2 months)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "University of Aruba",
+          "description": "Public university offering local and international programs",
+          "notable_examples": [
+            "Faculty of Business",
+            "Faculty of Education"
+          ]
+        },
+        {
+          "name": "International University of the Caribbean",
+          "description": "Private university with international focus",
+          "notable_examples": [
+            "School of Business",
+            "School of Technology"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Study Abroad Programs with Dutch universities",
+        "Online distance learning programs",
+        "Exchange programs with Caribbean universities"
+      ],
+      "admission_requirements": [
+        "Secondary school diploma",
+        "Language proficiency (Dutch/English)",
+        "Entrance examination for some programs",
+        "Visa for non-Aruban residents"
+      ],
+      "visa_information": "Student visa required for non-Aruban residents"
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support programs",
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized schools"
+      ],
+      "schools": [
+        "Special Education Center (Oranjestad)",
+        "Learning Support Center (San Nicolas)"
+      ],
+      "legal_rights": "Limited access"
+    },
+    "language_considerations": [
+      "Papiamento required for public schools",
+      "English widely spoken in private schools",
+      "Dutch language support available",
+      "ESL programs for international students"
+    ],
+    "registration_process": [
+      "Document preparation (birth certificate, immunization records, previous school records)",
+      "School application submission (3-6 months before start date)",
+      "Visa application if required (2-3 months processing time)",
+      "Enrollment completion and payment (1-2 weeks before start date)"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "AWG 5,000-20,000/year for private schools"
+      ],
+      "additional_costs": [
+        "Books and supplies: AWG 200-500/year",
+        "Uniforms: AWG 100-300/year",
+        "Transportation: AWG 50-100/month",
+        "Lunch: AWG 5-10/day"
+      ],
+      "financial_aid_options": [
+        "Government scholarships for public schools",
+        "Merit-based scholarships for private schools",
+        "International student grants",
+        "Payment plans available"
+      ]
+    },
+    "accreditation_information": [
+      "Aruban Ministry of Education - National accreditation for all public and private schools",
+      "International Baccalaureate Organization - International accreditation for IB schools"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education",
+        "content": [
+          "Education is compulsory from ages 4-18",
+          "Parents can be fined for non-attendance",
+          "Homeschooling is not legally recognized"
+        ],
+        "links": []
+      },
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Papiamento is the primary language of instruction",
+          "Dutch is taught as a second language",
+          "English is widely used in private schools"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Job market is competitive, with opportunities in tourism and services.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Employer submits application to Department of Labor",
+        "Required documents submitted",
+        "Application reviewed (2-4 weeks)",
+        "Work permit issued if approved"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Educational certificates",
+        "Police clearance certificate",
+        "Medical examination",
+        "Proof of accommodation"
+      ],
+      "processing_time": "1-2 months",
+      "cost": "AWG 500-1,000",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Restrictions",
+          "content": [
+            "Work permit is tied to specific employer",
+            "Cannot change jobs without new permit",
+            "Must leave country if employment ends"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Aruba",
+        "eligibility": [
+          "Job offer",
+          "Work permit",
+          "Valid passport"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business meetings and negotiations",
+        "eligibility": [
+          "Business invitation",
+          "Valid passport"
+        ],
+        "duration": "3 months",
+        "extendable": false,
+        "work_rights": "No work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Tourist Visa",
+        "purpose": "Tourism and leisure",
+        "eligibility": [
+          "Valid passport",
+          "Return ticket"
+        ],
+        "duration": "30 days",
+        "extendable": false,
+        "work_rights": "No work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Non-residents taxed only on Aruban income",
+        "Residents taxed on worldwide income"
+      ],
+      "income_tax_rates": "Progressive 0-50%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "Individual returns: April 30",
+        "Business returns: March 31",
+        "Extensions available with valid reason"
+      ],
+      "tax_treaties": [
+        "Netherlands",
+        "United States"
+      ],
+      "double_taxation_agreements": [
+        "Netherlands - Full DTA",
+        "United States - Limited DTA"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Obligations",
+          "content": [
+            "All residents must file annual tax returns",
+            "Foreign income must be declared",
+            "Penalties for late filing"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Unemployment benefits",
+        "Disability benefits",
+        "Pension contributions"
+      ],
+      "contribution_rates": "5% employee, 10% employer",
+      "legal_notes": [
+        {
+          "title": "Social Security Coverage",
+          "content": [
+            "Mandatory for all employees",
+            "Contributions based on salary",
+            "Benefits available after qualifying period"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Work permit required",
+        "Business registration"
+      ],
+      "business_registration_required": true,
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Must register as business",
+            "Separate tax filing required",
+            "Social security contributions mandatory"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa",
+            "Must obtain work permit for remote work",
+            "Tax obligations apply to local income"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "AWG 1,500/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "15 days/year",
+      "maternity_paternity_leave": "16 weeks maternity, 2 weeks paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "Equal treatment under labor law",
+            "Right to unionize",
+            "Protection against unfair dismissal"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Must have local partner for certain industries",
+        "Tourism sector open to foreigners",
+        "Real estate restrictions apply"
+      ],
+      "company_types": [
+        "Limited Liability",
+        "Sole Proprietorship",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "AWG 10,000 for Limited Liability",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Must register with Chamber of Commerce",
+            "Tax registration required",
+            "Annual reporting obligations"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law",
+        "content": [
+          "Aruban labor law applies to all workers",
+          "Equal treatment regardless of nationality",
+          "Dispute resolution through labor court"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Aruba",
+    "summary": "Friendly and welcoming culture with strong community ties.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Greet everyone with a handshake and smile",
+          "Use titles and formal address initially",
+          "Show respect for elders",
+          "Dress modestly in public",
+          "Be punctual for appointments",
+          "Accept offered refreshments"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Business interactions",
+        "practices": [
+          "Arrive on time for meetings",
+          "Dress in business casual attire",
+          "Bring business cards",
+          "Start with small talk"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with index finger",
+        "severity": "Moderate",
+        "context": "General social interactions",
+        "recommendation": "Use open hand or thumb to point"
+      },
+      {
+        "description": "Showing soles of feet",
+        "severity": "Mild",
+        "context": "Sitting or relaxing",
+        "recommendation": "Keep feet on ground or crossed"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Keep physical contact minimal in public"
+      },
+      {
+        "description": "Refusing offered food",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Accept at least a small portion"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Dress in business casual attire",
+        "Bring business cards",
+        "Start with small talk",
+        "Maintain eye contact",
+        "Use formal titles initially"
+      ],
+      "gift_giving": [
+        "Small gifts from your home country",
+        "Avoid expensive or extravagant gifts",
+        "Present gifts with both hands",
+        "Flowers are always appreciated"
+      ],
+      "negotiation_style": [
+        "Relationship-building is important",
+        "Patience is valued",
+        "Avoid high-pressure tactics",
+        "Build trust over time"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Receive with both hands",
+        "Study the card before putting it away",
+        "Have cards translated into Dutch/Papiamento"
+      ],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Keep hands visible on table",
+        "Use utensils for most foods",
+        "Finish everything on your plate",
+        "Compliment the food"
+      ],
+      "common_dishes": [
+        "Keshi yena (stuffed cheese)",
+        "Sopi di pisca (fish soup)",
+        "Funchi (cornmeal porridge)",
+        "Fresh seafood"
+      ],
+      "dining_customs": [
+        "Meals are social occasions",
+        "Lunch is the main meal",
+        "Dinner is often late (8-9 PM)",
+        "Sharing food is common"
+      ],
+      "tipping_practices": "Expected (15%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Bon dia",
+          "pronunciation": "bon DEE-ah",
+          "meaning": "Good morning",
+          "context": "Morning greetings"
+        },
+        {
+          "phrase": "Bon tardi",
+          "pronunciation": "bon TAR-dee",
+          "meaning": "Good afternoon",
+          "context": "Afternoon greetings"
+        },
+        {
+          "phrase": "Bon nochi",
+          "pronunciation": "bon NO-chee",
+          "meaning": "Good night",
+          "context": "Evening greetings"
+        },
+        {
+          "phrase": "Danki",
+          "pronunciation": "DAN-kee",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "Por fabor",
+          "pronunciation": "por fa-BOR",
+          "meaning": "Please",
+          "context": "Making requests"
+        }
+      ],
+      "honorifics": [
+        "Sr. (Mr.)",
+        "Sra. (Mrs.)",
+        "Dr. (Doctor)",
+        "Prof. (Professor)"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Personal finances",
+        "Political controversies",
+        "Religious differences",
+        "Negative comments about the Netherlands"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Casual situations",
+          "avoid": false
+        },
+        {
+          "description": "Open palm",
+          "meaning": "Emphasis or explanation",
+          "appropriate_use": "Conversations",
+          "avoid": false
+        },
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "General communication",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude gesture",
+          "appropriate_use": "Never",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Close",
+      "touching": "Common among same gender",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity"
+      ],
+      "common_practices": [
+        "Sunday church attendance",
+        "Prayer before meals",
+        "Religious holidays observed",
+        "Respect for religious sites"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Remove shoes if required",
+        "Speak quietly",
+        "Ask permission before taking photos"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Jesus Christ",
+          "public_observances": "Family gatherings, church services"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "March/April (varies)",
+          "significance": "Resurrection of Jesus Christ",
+          "public_observances": "Church services, family meals"
+        },
+        {
+          "name": "Good Friday",
+          "date_or_period": "March/April (varies)",
+          "significance": "Crucifixion of Jesus Christ",
+          "public_observances": "Church services, quiet reflection"
+        },
+        {
+          "name": "All Saints' Day",
+          "date_or_period": "November 1",
+          "significance": "Honoring all saints",
+          "public_observances": "Church services, cemetery visits"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual",
+      "business": "Business casual",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected (15%)",
+    "gift_giving": [
+      "Small gifts from home country",
+      "Flowers for hosts",
+      "Avoid expensive gifts",
+      "Present with both hands"
+    ],
+    "public_behavior": [
+      "Be friendly and polite",
+      "Respect local customs",
+      "Dress appropriately",
+      "Keep voice moderate",
+      "Show respect for elders"
+    ],
+    "home_visit_customs": [
+      "Remove shoes if others do",
+      "Bring a small gift",
+      "Compliment the home",
+      "Accept offered refreshments",
+      "Stay for appropriate time"
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect local customs and traditions",
+          "Avoid cultural appropriation",
+          "Learn basic phrases in Papiamento",
+          "Show respect for religious practices"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Aruba",
+    "summary": "Good internet access with high mobile usage.",
+    "introduction": "Developing digital landscape",
+    "categories": [
+      {
+        "name": "Mobile Internet",
+        "description": "High-speed mobile data widely available with excellent island-wide coverage",
+        "apps_websites": [
+          {
+            "name": "Digicel",
+            "type": "app",
+            "description": "Major mobile provider with 4G/LTE coverage",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Papiamento",
+                "code": "pap",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "AWG 30-80/month for data plans",
+            "popularity_score": 9,
+            "user_base_description": "Primary mobile provider for locals and tourists",
+            "links": {
+              "website": "https://www.digicelgroup.com/aw"
+            }
+          },
+          {
+            "name": "Setar",
+            "type": "app",
+            "description": "Local telecommunications provider",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "AWG 25-75/month for data plans",
+            "popularity_score": 8,
+            "user_base_description": "Alternative mobile provider with good coverage",
+            "links": {
+              "website": "https://www.setar.aw"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Home Internet",
+        "description": "Fiber and cable internet available in urban areas",
+        "apps_websites": [
+          {
+            "name": "Setar Home Internet",
+            "type": "website",
+            "description": "Primary home internet provider",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "AWG 50-150/month for 10-100 Mbps",
+            "popularity_score": 8,
+            "user_base_description": "Main home internet provider",
+            "links": {
+              "website": "https://www.setar.aw/internet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Public WiFi",
+        "description": "Widely available in tourist areas and public spaces",
+        "apps_websites": [
+          {
+            "name": "Aruba Free WiFi",
+            "type": "website",
+            "description": "Public WiFi network in tourist areas",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "free",
+            "popularity_score": 7,
+            "user_base_description": "Tourists and visitors",
+            "links": {
+              "website": "https://www.aruba.com/wifi"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High",
+      "mobile_usage": "Very High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Tourist areas have excellent connectivity",
+        "Rural areas may have limited options",
+        "International calls can be expensive",
+        "Video streaming works well in most areas"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "No significant internet restrictions",
+          "Standard data protection laws apply",
+          "VPN usage is legal and common"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Social media widely used for communication",
+      "WhatsApp is the primary messaging platform",
+      "Online banking is popular and secure",
+      "Digital payments becoming more common"
+    ],
+    "recent_trends": [
+      "Increasing fiber optic deployment",
+      "Growth in mobile payment adoption",
+      "Rising demand for streaming services",
+      "Expansion of public WiFi networks"
+    ],
+    "expert_recommendations": [
+      "Get a local SIM card for better rates",
+      "Consider a mobile hotspot for backup",
+      "Use WhatsApp for local communication",
+      "Download offline maps before arrival",
+      "Check with accommodation about WiFi quality"
+    ]
+  },
+  "language": {
+    "summary": "Papiamento is the official language, with Dutch and English widely spoken.",
+    "official": true,
+    "name": {
+      "english": "Papiamento",
+      "native": "Papiamento"
+    },
+    "iso639Code": "pap",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Unique vocabulary",
+      "Mixed influences"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Papiamento required for most jobs",
+    "useInTourism": "English and Dutch spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Bon dia",
+        "pronunciation": "bon DEE-ah",
+        "meaning": "Good morning"
+      },
+      {
+        "phrase": "Bon tardi",
+        "pronunciation": "bon TAR-dee",
+        "meaning": "Good afternoon"
+      },
+      {
+        "phrase": "Bon nochi",
+        "pronunciation": "bon NO-chee",
+        "meaning": "Good night"
+      },
+      {
+        "phrase": "Danki",
+        "pronunciation": "DAN-kee",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Por fabor",
+        "pronunciation": "por fa-BOR",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Kon ta bai?",
+        "pronunciation": "kon ta BAI",
+        "meaning": "How are you?"
+      },
+      {
+        "phrase": "Mi ta bon",
+        "pronunciation": "mee ta BON",
+        "meaning": "I am fine"
+      },
+      {
+        "phrase": "Ayo",
+        "pronunciation": "ah-YO",
+        "meaning": "Goodbye"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Aruban Papiamento",
+        "regions": [
+          "Aruba"
+        ],
+        "speakers": "Primary dialect",
+        "description": "Standard dialect spoken in Aruba with Dutch and Spanish influences"
+      },
+      {
+        "name": "Curaçao Papiamento",
+        "regions": [
+          "Curaçao"
+        ],
+        "speakers": "Secondary dialect",
+        "description": "Dialect spoken in Curaçao with more Spanish influence"
+      },
+      {
+        "name": "Bonaire Papiamento",
+        "regions": [
+          "Bonaire"
+        ],
+        "speakers": "Minor dialect",
+        "description": "Dialect spoken in Bonaire with some unique expressions"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Dutch",
+        "percentage": 8,
+        "usefulnessForExpats": "Essential for government and education"
+      },
+      {
+        "name": "English",
+        "percentage": 6,
+        "usefulnessForExpats": "Widely understood in tourist areas"
+      },
+      {
+        "name": "Spanish",
+        "percentage": 4,
+        "usefulnessForExpats": "Useful for regional communication"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "Course",
+        "name": "Papiamento Language Course",
+        "description": "Comprehensive online learning platform",
+        "cost": "Free to moderate",
+        "bestFor": [
+          "Beginners",
+          "Intermediate learners"
+        ],
+        "link": {
+          "url": "https://www.papiamento.aw",
+          "title": "Papiamento Language Course"
+        }
+      },
+      {
+        "type": "Course",
+        "name": "Aruba Language Institute",
+        "description": "Local language school offering Papiamento courses",
+        "cost": "AWG 200-500 per course",
+        "bestFor": [
+          "All levels",
+          "In-person learning"
+        ],
+        "link": {
+          "url": "https://www.arubalanguageinstitute.com",
+          "title": "Aruba Language Institute"
+        }
+      },
+      {
+        "type": "App",
+        "name": "Papiamento Dictionary App",
+        "description": "Comprehensive dictionary and phrasebook",
+        "cost": "Free",
+        "bestFor": [
+          "All levels",
+          "Quick reference"
+        ],
+        "link": {
+          "url": "https://play.google.com/store/apps/papiamento",
+          "title": "Papiamento Dictionary App"
+        }
+      },
+      {
+        "type": "Community",
+        "name": "Language Exchange Groups",
+        "description": "Local groups for language practice",
+        "cost": "Free",
+        "bestFor": [
+          "All levels",
+          "Conversation practice"
+        ],
+        "link": {
+          "url": "https://www.meetup.com/aruba-language-exchange",
+          "title": "Language Exchange Groups"
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Papiamento is the official language of Aruba",
+          "Dutch is used in government and education",
+          "English is widely understood in tourist areas",
+          "Some jobs require proficiency in multiple languages"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil marriages recognized with straightforward process.",
+    "legal_notes": [
+      {
+        "title": "Marriage Requirements",
+        "content": [
+          "Both parties must be 18 years or older",
+          "Valid passports or identification required",
+          "Single status certificate needed",
+          "Medical certificate may be required"
+        ],
+        "links": []
+      },
+      {
+        "title": "Marriage Recognition",
+        "content": [
+          "Civil marriages are legally binding",
+          "Religious ceremonies require civil registration first",
+          "International marriages are recognized",
+          "Same-sex marriage is legal"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence for 3 years",
+      "Basic knowledge of Papiamento",
+      "Clean criminal record",
+      "Proof of financial stability",
+      "Integration into Aruban society"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Valid passports",
+        "description": "Current passports for both parties",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth certificates",
+        "description": "Original birth certificates",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Single status certificate",
+        "description": "Proof of single status or divorce decree",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Medical certificate",
+        "description": "Health certificate from approved doctor",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Proof of residence",
+        "description": "Address verification in Aruba",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Witness statements",
+        "description": "Two witness statements",
+        "for_foreigner": false,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit application",
+          "description": "Submit marriage application to Civil Registry",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "AWG 100",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Application form",
+            "Passports",
+            "Birth certificates"
+          ]
+        },
+        {
+          "name": "Document verification",
+          "description": "Verification of submitted documents",
+          "estimated_time": "2-3 weeks",
+          "estimated_cost": "AWG 50",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "All required documents"
+          ]
+        },
+        {
+          "name": "Civil ceremony",
+          "description": "Attend civil marriage ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "AWG 200",
+          "location": "Civil Registry Office or approved venue",
+          "documents_needed": [
+            "Witness statements",
+            "Marriage license"
+          ]
+        },
+        {
+          "name": "Certificate issuance",
+          "description": "Receive official marriage certificate",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "AWG 50",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Marriage ceremony completion"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "AWG 500-1,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Catholic",
+        "Protestant"
+      ],
+      "notes": "Civil ceremony must be performed before religious ceremony"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Notarized by public notary",
+        "Both parties must have legal representation",
+        "Full financial disclosure required"
+      ],
+      "notes": "Must be notarized and registered with court"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Aruban inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [
+        "Annual renewals available",
+        "Path to permanent residence after 3 years",
+        "Can lead to citizenship after 5 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of financial support",
+        "Medical examination",
+        "Criminal background check"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault",
+        "Mutual consent"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A mix of local and international media outlets.",
+    "media_landscape_overview": "Diverse media landscape with strong local presence",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Independent media with minimal government influence",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Aruba Today",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.arubatoday.com",
+        "description": "Primary English-language newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "english_section": true
+      },
+      {
+        "name": "Diario",
+        "type": "newspaper",
+        "language": [
+          "Papiamento"
+        ],
+        "website": "https://www.diario.aw",
+        "description": "Main Papiamento newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 6,
+        "english_section": false
+      },
+      {
+        "name": "Bon Dia Aruba",
+        "type": "newspaper",
+        "language": [
+          "Papiamento"
+        ],
+        "website": "https://www.bondiaaruba.com",
+        "description": "Daily news in Papiamento",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 5,
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Aruba Today",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.arubatoday.com",
+        "description": "Primary English-language news source",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "english_section": true
+      },
+      {
+        "name": "Aruba Herald",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.arubaherald.com",
+        "description": "English-language online news platform",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 8,
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Oranjestad",
+        "description": "Capital city media outlets",
+        "local_outlets": [
+          {
+            "name": "Oranjestad News",
+            "type": "online",
+            "language": [
+              "English",
+              "Papiamento"
+            ],
+            "website": "https://www.oranjestadnews.com",
+            "description": "City-specific news coverage",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 7
+          }
+        ]
+      },
+      {
+        "region_name": "San Nicolas",
+        "description": "Southern region media",
+        "local_outlets": [
+          {
+            "name": "San Nicolas Daily",
+            "type": "online",
+            "language": [
+              "Papiamento"
+            ],
+            "website": "https://www.sannicolasdaily.com",
+            "description": "Regional news and events",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 5
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Aruba Expat Community",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.arubaexpatcommunity.com",
+        "description": "Community platform for expats",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 10,
+        "english_section": true
+      },
+      {
+        "name": "Aruba Insider",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.arubainsider.com",
+        "description": "Expat-focused lifestyle blog",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Aruba Today Facebook",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/arubatoday",
+          "description": "Social media news updates",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 8,
+          "english_section": true
+        },
+        {
+          "name": "Diario Aruba Instagram",
+          "type": "online",
+          "language": [
+            "Papiamento"
+          ],
+          "website": "https://www.instagram.com/diarioaruba",
+          "description": "Visual news content",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 6,
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Aruba News Hub",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.arubanewshub.com",
+          "description": "Aggregates local news sources",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 8,
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.arubaexpatforum.com",
+          "title": "Aruba Expat Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow local newspapers for current events",
+      "Use social media for real-time updates",
+      "Join expat groups for community information",
+      "Subscribe to government social media for official announcements",
+      "Check multiple sources for balanced perspective"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Freedom of press is protected by law",
+          "No significant government censorship",
+          "Libel laws apply to all media",
+          "Social media is widely used for news"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [
+      {
+        "title": "Community Guidelines",
+        "content": [
+          "Respect local customs and traditions",
+          "Follow group rules and guidelines",
+          "Be mindful of cultural differences",
+          "Support local businesses when possible"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat communities",
+        "url": "https://www.facebook.com/groups/arubaexpats",
+        "popularity_score": 9,
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Real-time communication platform",
+        "popularity_score": 8,
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Event organization platform",
+        "url": "https://www.meetup.com/aruba",
+        "popularity_score": 7,
+        "typical_demographics": "Expats and professionals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Palm Beach Plaza",
+        "type": "offline",
+        "description": "Shopping center with restaurants and cafes",
+        "popularity_score": 8,
+        "typical_demographics": "Tourists and expats",
+        "cost": "Free entry"
+      },
+      {
+        "name": "Oranjestad Downtown",
+        "type": "offline",
+        "description": "Historic downtown area with restaurants",
+        "popularity_score": 7,
+        "typical_demographics": "Locals and expats",
+        "cost": "Free entry"
+      },
+      {
+        "name": "Eagle Beach",
+        "type": "offline",
+        "description": "Popular beach for social gatherings",
+        "popularity_score": 9,
+        "typical_demographics": "Tourists and expats",
+        "cost": "Free"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Expat Coffee Morning",
+        "frequency": "Weekly",
+        "description": "Weekly coffee meetup for expats",
+        "typical_attendance": "20-30 people",
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Palm Beach"
+        ],
+        "cost_range": "AWG 5-15"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Monthly",
+        "description": "Papiamento and English language exchange",
+        "typical_attendance": "15-25 people",
+        "platforms": [
+          "Meetup.com"
+        ],
+        "neighborhoods": [
+          "Oranjestad"
+        ],
+        "cost_range": "Free"
+      },
+      {
+        "name": "Business Networking Lunch",
+        "frequency": "Monthly",
+        "description": "Professional networking for expats",
+        "typical_attendance": "30-50 people",
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Palm Beach",
+          "Oranjestad"
+        ],
+        "cost_range": "AWG 20-40"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Aruba Expats Community",
+        "focus": [
+          "General expat support",
+          "Social activities"
+        ],
+        "size": "500+ members",
+        "established": "2018",
+        "description": "Primary expat community for social activities and support",
+        "typical_activities": [
+          "Social events",
+          "Information sharing",
+          "Cultural activities"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/arubaexpats",
+            "title": "Aruba Expats Community"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ]
+      },
+      {
+        "name": "Aruba Digital Nomads",
+        "focus": [
+          "Remote work",
+          "Digital nomad lifestyle"
+        ],
+        "size": "100+ members",
+        "established": "2020",
+        "description": "Community for remote workers and digital nomads",
+        "typical_activities": [
+          "Coworking sessions",
+          "Skill sharing",
+          "Networking"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/arubadigitalnomads",
+            "title": "Aruba Digital Nomads"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ]
+      },
+      {
+        "name": "Aruba International Women",
+        "focus": [
+          "Women expats",
+          "Professional development"
+        ],
+        "size": "200+ members",
+        "established": "2019",
+        "description": "Community for women expats and professionals",
+        "typical_activities": [
+          "Women's events",
+          "Professional development",
+          "Social support"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/arubainternationalwomen",
+            "title": "Aruba International Women"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Aruba Cultural Association",
+        "focus": [
+          "Cultural preservation",
+          "Traditional arts"
+        ],
+        "size": "100+ members",
+        "established": "1995",
+        "description": "Local cultural preservation group",
+        "typical_activities": [
+          "Cultural events",
+          "Traditional music",
+          "Local crafts"
+        ],
+        "links": [
+          {
+            "url": "https://www.arubaculturalassociation.com",
+            "title": "Aruba Cultural Association"
+          }
+        ]
+      },
+      {
+        "name": "Aruba Sports Club",
+        "focus": [
+          "Sports",
+          "Fitness",
+          "Community"
+        ],
+        "size": "200+ members",
+        "established": "2000",
+        "description": "Local sports and fitness community",
+        "typical_activities": [
+          "Beach volleyball",
+          "Soccer",
+          "Fitness classes"
+        ],
+        "links": [
+          {
+            "url": "https://www.arubasportsclub.com",
+            "title": "Aruba Sports Club"
+          }
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Aruba Business Network",
+        "industry": "General business",
+        "description": "Professional networking for business owners",
+        "key_organizations": [
+          {
+            "name": "Aruba Chamber of Commerce",
+            "type": "Business organization",
+            "description": "Official business chamber"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Lunch",
+            "frequency": "Monthly",
+            "description": "Professional networking for business owners",
+            "typical_attendance": "30-50 people",
+            "cost_range": "AWG 20-40"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      },
+      {
+        "name": "Aruba Tourism Professionals",
+        "industry": "Tourism and hospitality",
+        "description": "Tourism industry professionals",
+        "key_organizations": [
+          {
+            "name": "Aruba Tourism Authority",
+            "type": "Government agency",
+            "description": "Official tourism authority"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tourism Industry Meetup",
+            "frequency": "Quarterly",
+            "description": "Tourism industry networking and training",
+            "typical_attendance": "50-100 people",
+            "cost_range": "AWG 30-60"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More relaxed pace of life compared to many countries",
+        "Strong emphasis on family and community",
+        "Informal business culture",
+        "Tourism-focused economy"
+      ],
+      "etiquette_tips": [
+        "Greet everyone with a smile and handshake",
+        "Dress appropriately for the climate",
+        "Respect local customs and traditions",
+        "Learn basic Papiamento phrases"
+      ],
+      "common_misconceptions": [
+        "That everyone speaks English fluently",
+        "That the island is only for tourists",
+        "That there's no local culture beyond tourism",
+        "That everything is expensive"
+      ],
+      "friendship_formation": "Through social activities and shared interests",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Oranjestad",
+        "description": "Capital city with cultural attractions",
+        "popular_areas": [
+          "Downtown",
+          "Historic district",
+          "Shopping areas"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Generally safe, tourist-friendly",
+        "transportation_tips": "Walkable downtown, good public transport"
+      },
+      {
+        "city": "Palm Beach",
+        "description": "Tourist area with high expat presence",
+        "popular_areas": [
+          "Beach area",
+          "Shopping centers",
+          "Restaurants"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Very safe, tourist-focused",
+        "transportation_tips": "Easy access to beaches and amenities"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Aruba Language Exchange - Monthly meetups",
+        "Online Language Partners - Virtual exchange",
+        "Community Center Classes - Weekly sessions",
+        "University Language Programs - Formal courses"
+      ],
+      "platforms": [
+        "Facebook groups",
+        "WhatsApp groups",
+        "Language exchange apps",
+        "Local community centers"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Aruba",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "Long-term leases (30-99 years)",
+        "Renewable lease agreements",
+        "Lease-to-own options available"
+      ],
+      "renewal_options": [
+        "Automatic renewal clauses",
+        "Negotiable extension terms",
+        "Conversion to freehold possible"
+      ],
+      "notes": [
+        "Leasehold is common for beachfront properties",
+        "Lease terms vary by location and property type",
+        "Professional legal advice recommended"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "content": [
+          "No major restrictions on foreign property ownership",
+          "Some beachfront properties may have leasehold requirements",
+          "Professional legal representation required",
+          "Title insurance recommended"
+        ],
+        "links": []
+      },
+      {
+        "title": "Property Taxes",
+        "content": [
+          "Annual property tax: 0.1% of assessed value",
+          "Transfer tax: 4% of purchase price",
+          "Capital gains tax: 20% on profits",
+          "Rental income tax: 20%"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Beachfront Condos",
+        "typical_size_range": "80-200 sqm",
+        "average_price_range": "AWG 500,000 - 2,000,000",
+        "notes": [
+          "Luxury beachfront condominiums",
+          "High rental potential",
+          "Tourist area location"
+        ],
+        "suitable_for": [
+          "Investment",
+          "Vacation home",
+          "Retirement"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Inland Houses",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "AWG 300,000 - 800,000",
+        "notes": [
+          "Single-family homes in residential areas",
+          "Good for families",
+          "More affordable than beachfront"
+        ],
+        "suitable_for": [
+          "Primary residence",
+          "Family home",
+          "Long-term investment"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Tourist Area Apartments",
+        "typical_size_range": "60-120 sqm",
+        "average_price_range": "AWG 200,000 - 600,000",
+        "notes": [
+          "Investment properties in tourist zones",
+          "High rental income potential",
+          "Tourist demand"
+        ],
+        "suitable_for": [
+          "Investment",
+          "Rental income",
+          "Short-term stays"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Rural Properties",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "AWG 150,000 - 500,000",
+        "notes": [
+          "Land and houses in rural areas",
+          "More space and privacy",
+          "Lower prices"
+        ],
+        "suitable_for": [
+          "Primary residence",
+          "Privacy",
+          "Large families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Palm Beach",
+        "description": "Tourist area with luxury properties",
+        "average_price_per_sqm": 8000,
+        "currency": "AWG",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beach access",
+          "Shopping",
+          "Restaurants",
+          "Hotels"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Eagle Beach",
+        "description": "Quiet beach area with residential properties",
+        "average_price_per_sqm": 6000,
+        "currency": "AWG",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beach access",
+          "Peaceful environment",
+          "Family-friendly"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Oranjestad",
+        "description": "Capital city with mixed properties",
+        "average_price_per_sqm": 5000,
+        "currency": "AWG",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "City amenities",
+          "Shopping",
+          "Cultural attractions"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Noord",
+        "description": "Residential area with good value",
+        "average_price_per_sqm": 4000,
+        "currency": "AWG",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Quiet residential",
+          "Good schools",
+          "Family-friendly"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Offer and negotiation",
+        "Due diligence and inspection",
+        "Contract signing and deposit",
+        "Financing approval (if applicable)",
+        "Closing and transfer of ownership"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Valid passport",
+        "Proof of funds",
+        "Bank statements",
+        "Employment verification",
+        "Property inspection report",
+        "Legal representation documents"
+      ],
+      "closing_costs": [
+        {
+          "description": "Transfer tax",
+          "approximate_percentage": 4
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Title insurance",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30-40%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years",
+        "30 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners",
+        "International banks may have stricter requirements",
+        "Proof of income and employment required",
+        "Property appraisal mandatory"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "30 days",
+        "requirements": [
+          "Valid passport",
+          "Return ticket"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Can buy property but no residency rights",
+          "Must leave country when visa expires"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1 year",
+        "requirements": [
+          "Employment contract",
+          "Proof of accommodation",
+          "Medical examination"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Full property rights",
+          "Can live in purchased property"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 20,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are relatively low",
+        "Rental income is taxable",
+        "Capital gains apply to investment properties",
+        "No inheritance tax on property"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Aruba Real Estate Association",
+        "website": "https://www.arubarealestateassociation.com",
+        "contact": "Professional association",
+        "email": "info@arubarealestateassociation.com",
+        "phone": "+297-123-4567",
+        "legal_notes": [],
+        "image_url": "https://www.arubarealestateassociation.com/logo.png",
+        "specializes_in": [
+          "Agent referrals",
+          "Market information",
+          "Professional standards"
+        ],
+        "languages_spoken": [
+          "English",
+          "Dutch",
+          "Papiamento"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 50
+        }
+      },
+      {
+        "name": "Aruba Property Management",
+        "website": "https://www.arubapropertymanagement.com",
+        "contact": "Property management services",
+        "email": "info@arubapropertymanagement.com",
+        "phone": "+297-123-4568",
+        "legal_notes": [],
+        "image_url": "https://www.arubapropertymanagement.com/logo.png",
+        "specializes_in": [
+          "Rental management",
+          "Property maintenance",
+          "Tenant screening"
+        ],
+        "languages_spoken": [
+          "English",
+          "Dutch",
+          "Papiamento"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.2,
+          "count": 30
+        }
+      }
+    ],
+    "currency": "AWG",
+    "language_barriers": {
+      "level": "moderate",
+      "common_challenges": [
+        "Legal documents in Dutch and Papiamento",
+        "Local real estate terminology",
+        "Cultural differences in negotiation"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent",
+        "Use a local attorney for legal matters",
+        "Learn basic real estate terms in Dutch",
+        "Ask for translations of important documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.aruba.gov.aw/real-estate",
+        "title": "Aruba Government Real Estate Portal"
+      },
+      {
+        "url": "https://www.arubataxcalculator.com",
+        "title": "Aruba Property Tax Calculator"
+      },
+      {
+        "url": "https://www.arubamarketreport.com",
+        "title": "Aruba Real Estate Market Report"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Aruba",
+    "summary": "Developing transportation infrastructure with increasing options.",
+    "majorCities": [],
+    "publicTransportation": [],
+    "rideHailingServices": [],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Good",
+      "trafficLevels": "Low",
+      "parkingAvailability": "Good",
+      "fuelCost": "AWG 2-3/liter",
+      "rentalOptions": {
+        "companies": [],
+        "averageCosts": "AWG 50-100/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": []
+    },
+    "intercityTravel": {
+      "options": [],
+      "tips": []
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "Tropical climate with warm temperatures year-round.",
+    "climate_classification": "Tropical",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Warm and dry with plenty of sunshine.",
+        "expat_considerations": [
+          "Ideal for outdoor activities"
+        ]
+      },
+      {
+        "name": "Wet Season",
+        "months": [
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Warm and humid with occasional rain.",
+        "expat_considerations": [
+          "Stay hydrated"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 30,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 50,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality"
+      ],
+      "best_regions": [
+        "Oranjestad",
+        "Palm Beach"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [],
+    "regional_variations": [],
+    "best_times_to_visit": [
+      "January to April for pleasant weather"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Oranjestad"
+        ],
+        "why": "Major city with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Hat",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Light clothing",
+          "Umbrella"
+        ],
+        "optional": [
+          "Waterproof jacket"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months"
+    ],
+    "legal_notes": []
+  }
+}

@@ -1,0 +1,3030 @@
+{
+  "country_code": "FR",
+  "country": "France",
+  "banking": {
+    "country_code": "FR",
+    "country": "France",
+    "summary": "France offers a robust banking system with a variety of services tailored to expats, including multi-currency accounts and extensive online banking options. While English is not universally spoken, many banks provide English support and documentation.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of address in France"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student Account",
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of enrollment"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Visa or residence permit",
+      "Proof of income or employment"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration",
+        "Foreign account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "zhuh voo-dray oh-vreer uh kohmpt ban-kair"
+        },
+        {
+          "phrase": "Do you have services in English?",
+          "translation": "Avez-vous des services en anglais?",
+          "pronunciation": "ah-veh voo day sair-vees ahn ahn-glay"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Appointments are often required for opening accounts.",
+      "French banks may require a local address even for non-residents.",
+      "It's common for banks to charge monthly maintenance fees."
+    ],
+    "legal_notes": [
+      {
+        "note": "Banking regulations in France are governed by the Autorité de Contrôle Prudentiel et de Résolution (ACPR)."
+      }
+    ],
+    "banks": [
+      {
+        "name": "BNP Paribas",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bnpparibas.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-Currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Visa or residence permit"
+        ],
+        "branches_in_expat_areas": [
+          "Paris",
+          "Lyon",
+          "Nice"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 3,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Paris, France",
+          "branch_locator_url": "https://www.bnpparibas.com/en/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "BNP Paribas is subject to French banking regulations and the ACPR."
+          }
+        ]
+      },
+      {
+        "name": "Société Générale",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.societegenerale.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 50,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Visa or residence permit"
+        ],
+        "branches_in_expat_areas": [
+          "Marseille",
+          "Bordeaux",
+          "Toulouse"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 6,
+          "international_transfer_outgoing": 12,
+          "international_transfer_incoming": 8,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 4,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Paris, France",
+          "branch_locator_url": "https://www.societegenerale.com/en/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "Société Générale complies with French financial regulations and the ACPR."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "France is renowned for its rich culinary heritage, offering a diverse range of flavors and dishes that reflect its regional diversity. From the buttery pastries of Paris to the hearty cassoulets of the southwest, French cuisine is a delight for food lovers. Expats will find a variety of dining options, including vegetarian and vegan-friendly restaurants, as well as international cuisines.",
+    "cost_of_living": {
+      "budget_meal": "10-15 EUR",
+      "mid_range_meal": "25-40 EUR",
+      "high_end_meal": "70+ EUR",
+      "grocery_comparison": "Grocery prices in France are generally moderate, with local produce being affordable while imported goods can be more expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Provence",
+        "description": "Known for its Mediterranean influence, Provençal cuisine features olive oil, herbs, and fresh vegetables.",
+        "signature_dishes": [
+          {
+            "name": "Ratatouille",
+            "description": "A stewed vegetable dish made with tomatoes, zucchini, peppers, and eggplant.",
+            "typical_price_range": "8-12 EUR",
+            "dietary_notes": [
+              "Vegetarian",
+              "Vegan"
+            ]
+          },
+          {
+            "name": "Bouillabaisse",
+            "description": "A traditional fish stew originating from Marseille, made with various kinds of fish and shellfish.",
+            "typical_price_range": "30-50 EUR"
+          }
+        ]
+      },
+      {
+        "region": "Brittany",
+        "description": "Famous for its seafood and crepes, Brittany offers a unique taste of the Atlantic coast.",
+        "signature_dishes": [
+          {
+            "name": "Galette",
+            "description": "A savory buckwheat crepe often filled with cheese, ham, and eggs.",
+            "typical_price_range": "5-10 EUR",
+            "dietary_notes": [
+              "Gluten-Free"
+            ]
+          },
+          {
+            "name": "Kouign-amann",
+            "description": "A buttery, sugary pastry that is a specialty of the region.",
+            "typical_price_range": "3-5 EUR"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Butter",
+      "Cheese",
+      "Wine",
+      "Olive oil",
+      "Herbs de Provence"
+    ],
+    "common_cooking_methods": [
+      "Sautéing",
+      "Braising",
+      "Baking",
+      "Grilling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are widely available, especially in urban areas.",
+        "common_options": [
+          "Salads",
+          "Vegetable tarts",
+          "Cheese platters"
+        ],
+        "challenges": [
+          "Traditional dishes often include meat or fish"
+        ],
+        "tips": [
+          "Look for 'végétarien' on menus",
+          "Visit vegetarian-friendly restaurants"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Veganism is growing in popularity, with more restaurants offering vegan options.",
+        "common_options": [
+          "Vegan burgers",
+          "Plant-based stews"
+        ],
+        "challenges": [
+          "Dairy is a common ingredient in many dishes"
+        ],
+        "tips": [
+          "Seek out vegan-specific eateries",
+          "Communicate dietary needs clearly"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables before consumption",
+        "Ensure meat is cooked thoroughly"
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but ensure stalls are busy and food is freshly prepared"
+      ],
+      "water_safety": "Tap water is safe to drink in most areas of France.",
+      "common_issues": [
+        "Food allergies",
+        "Lactose intolerance"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Osteria Francescana",
+            "location": "Paris",
+            "price_range": "50-100 EUR",
+            "description": "Authentic Italian dishes with a modern twist."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Common in larger cities",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Yam'Tcha",
+            "location": "Paris",
+            "price_range": "70-150 EUR",
+            "description": "Fusion of French and Asian flavors."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Carrefour",
+        "Auchan",
+        "Leclerc"
+      ],
+      "local_markets": [
+        {
+          "name": "Marché Bastille",
+          "location": "Paris",
+          "specialty": "Fresh produce",
+          "operating_hours": "7 AM - 2:30 PM, Thursdays and Sundays"
+        },
+        {
+          "name": "Marché des Capucins",
+          "location": "Bordeaux",
+          "specialty": "Seafood",
+          "operating_hours": "6 AM - 1 PM, daily"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are readily available but can be expensive.",
+      "cost_comparison": "Local products are generally cheaper than imported ones.",
+      "online_options": [
+        "Amazon Fresh",
+        "Monoprix Online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often a social event",
+        "Lunch is typically the main meal of the day"
+      ],
+      "tipping_practices": "Service charge is included, but rounding up the bill or leaving small change is appreciated.",
+      "table_manners": [
+        "Keep hands on the table, but not elbows",
+        "Wait for the host to start the meal"
+      ],
+      "cultural_notes": [
+        "Wine is often served with meals",
+        "Cheese is typically served before dessert"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Asparagus",
+          "Strawberries",
+          "Lamb"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Mushrooms",
+          "Game meats",
+          "Chestnuts"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Le Cordon Bleu",
+        "location": "Paris",
+        "focus": "French culinary techniques",
+        "price_range": "200-500 EUR",
+        "languages_offered": [
+          "French",
+          "English"
+        ]
+      },
+      {
+        "name": "Cook'n With Class",
+        "location": "Paris",
+        "focus": "Hands-on cooking experience",
+        "price_range": "100-250 EUR",
+        "languages_offered": [
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Uber Eats",
+      "Deliveroo",
+      "Just Eat"
+    ]
+  },
+  "cultural": {
+    "country": "France",
+    "summary": "France is a country rich in cultural heritage, known for its art, fashion, gastronomy, and festivals. Expats can immerse themselves in a variety of cultural events and traditions that reflect the diverse history and regional differences across the country.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Bastille Day",
+        "local_name": "Fête Nationale",
+        "description": "Celebrates the French Revolution and the storming of the Bastille prison on July 14, 1789.",
+        "date": {
+          "fixed_date": "07-14",
+          "date_description": "July 14th every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the beginning of the French Revolution and symbolizes the unity of the French people.",
+        "typical_activities": [
+          "Fireworks",
+          "Military parades",
+          "Public parties"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Paris"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Expect large crowds, especially in Paris.",
+            "Public transport may be limited due to celebrations."
+          ]
+        }
+      },
+      {
+        "name": "Armistice Day",
+        "local_name": "Jour d'Armistice",
+        "description": "Commemorates the end of World War I on November 11, 1918.",
+        "date": {
+          "fixed_date": "11-11",
+          "date_description": "November 11th every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Honors the soldiers who died in World War I and other conflicts.",
+        "typical_activities": [
+          "Ceremonies at war memorials",
+          "Moment of silence"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Public ceremonies are solemn events.",
+            "Participation in moments of silence is appreciated."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Cannes Film Festival",
+        "local_name": "Festival de Cannes",
+        "description": "An annual film festival held in Cannes, showcasing new films of all genres from around the world.",
+        "date": {
+          "date_description": "Held annually in May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 12,
+        "significance": "One of the most prestigious and publicized film festivals in the world.",
+        "typical_activities": [
+          "Film screenings",
+          "Red carpet events",
+          "Award ceremonies"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Provence-Alpes-Côte d'Azur"
+          ],
+          "main_celebration_locations": [
+            "Cannes"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Tickets for screenings can be difficult to obtain.",
+            "Dress code is often formal for events."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Lyon Festival of Lights",
+        "local_name": "Fête des Lumières",
+        "description": "A festival held in Lyon to express gratitude towards Mary, mother of Jesus, for sparing the city from the plague.",
+        "date": {
+          "date_description": "Held annually around December 8th"
+        },
+        "is_public_holiday": false,
+        "duration_days": 4,
+        "significance": "Celebrates the Virgin Mary and the city's history.",
+        "typical_activities": [
+          "Light installations",
+          "Public art displays",
+          "Street performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Auvergne-Rhône-Alpes"
+          ],
+          "main_celebration_locations": [
+            "Lyon"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Expect large crowds and vibrant street activities.",
+            "Public transport may be crowded."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "local_name": "Noël",
+        "description": "A Christian holiday celebrating the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "12-25",
+          "date_description": "December 25th every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the birth of Jesus Christ.",
+        "typical_activities": [
+          "Family gatherings",
+          "Gift exchanges",
+          "Church services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Many businesses close for the holiday.",
+            "Public transport operates on a limited schedule."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in France are governed by the Code du Travail (Labor Code)."
+      }
+    ]
+  },
+  "education": {
+    "summary": "France offers a comprehensive education system with a strong emphasis on academic excellence and cultural enrichment. The system is divided into primary, secondary, and higher education, with numerous options for international students and expat families.",
+    "structure": {
+      "levels": [
+        "École maternelle (Preschool)",
+        "École élémentaire (Primary School)",
+        "Collège (Middle School)",
+        "Lycée (High School)",
+        "Université (University)"
+      ],
+      "compulsory_education": "Ages 3 to 16",
+      "progression_path": "Students progress from primary to secondary education, culminating in the Baccalauréat exam, which is required for university admission."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "State-funded schools following the national curriculum.",
+        "curriculum": [
+          "French National Curriculum"
+        ],
+        "language_of_instruction": [
+          "French"
+        ],
+        "age_range": "3-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Vaccination records"
+        ],
+        "availability": "Widely available across France"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Schools that may follow the national curriculum or offer alternative programs.",
+        "curriculum": [
+          "French National Curriculum",
+          "International Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "French",
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "2,000-15,000 EUR per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Available in urban areas",
+        "notable_examples": [
+          "Lycée Saint-Louis-de-Gonzague",
+          "École Jeannine Manuel"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, often catering to expat families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3-18",
+        "fees_range": "5,000-30,000 EUR per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records"
+        ],
+        "availability": "Common in major cities",
+        "notable_examples": [
+          "International School of Paris",
+          "British School of Paris"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The French National Curriculum is structured around core subjects including French, mathematics, science, history, and geography.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "French is the primary language of instruction, with English and other languages available in international schools.",
+      "examination_systems": [
+        "Baccalauréat",
+        "International Baccalaureate",
+        "IGCSE"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to July",
+      "terms": [
+        "Autumn Term",
+        "Spring Term",
+        "Summer Term"
+      ],
+      "major_holidays": [
+        "Toussaint (All Saints' Day)",
+        "Christmas",
+        "Winter Break",
+        "Spring Break",
+        "Summer Holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Université Paris-Sorbonne",
+            "Université de Strasbourg"
+          ]
+        },
+        {
+          "name": "Grandes Écoles",
+          "description": "Prestigious institutions offering specialized programs, often in engineering, business, and public administration.",
+          "notable_examples": [
+            "École Polytechnique",
+            "HEC Paris"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Exchange programs with partner universities"
+      ],
+      "admission_requirements": [
+        "Baccalauréat or equivalent",
+        "Language proficiency tests"
+      ],
+      "visa_information": "Non-EU students require a student visa, which can be applied for through the French consulate.",
+      "scholarship_opportunities": [
+        "Eiffel Excellence Scholarship",
+        "Erasmus Mundus Joint Master Degrees"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support",
+        "Individualized education plans",
+        "Speech therapy"
+      ],
+      "schools": [
+        "Institut National des Jeunes Aveugles",
+        "École Maternelle et Primaire Spécialisée"
+      ],
+      "legal_rights": "Students with disabilities are entitled to appropriate accommodations and support under French law."
+    },
+    "language_considerations": [
+      "French is the primary language of instruction in public schools.",
+      "International schools offer instruction in English and other languages.",
+      "Language support programs are available for non-French speakers."
+    ],
+    "registration_process": [
+      "Obtain proof of residence in France.",
+      "Submit application to the chosen school.",
+      "Provide necessary documentation such as birth certificate and vaccination records."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: 2,000-15,000 EUR per year",
+        "International schools: 5,000-30,000 EUR per year"
+      ],
+      "additional_costs": [
+        "School supplies",
+        "Extracurricular activities",
+        "Uniforms"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international students",
+        "State financial aid for eligible families"
+      ]
+    },
+    "accreditation_information": [
+      "Schools are accredited by the French Ministry of National Education.",
+      "International schools may hold additional accreditations such as CIS or NEASC."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education in France is regulated by the Code de l'Éducation, which outlines the rights and responsibilities of students and educational institutions."
+      }
+    ]
+  },
+  "employment": {
+    "country": "France",
+    "summary": "France offers a diverse job market with opportunities in various sectors such as technology, finance, and tourism. The country has a comprehensive labor law system that protects employee rights and provides a high standard of living. Expats can find opportunities, but may face challenges such as language barriers and complex administrative procedures.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-3 years",
+      "application_process": [
+        "Obtain a job offer from a French employer",
+        "Employer submits application to the French labor authorities",
+        "Receive approval and apply for a work visa"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a French employer",
+        "Proof of qualifications",
+        "Proof of financial means"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "100-300 EUR",
+      "renewal_process": [
+        "Submit renewal application before current permit expires",
+        "Provide updated employment contract",
+        "Proof of continued financial means"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits in France are typically tied to a specific employer and job position."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Talent Passport",
+        "purpose": "For highly skilled workers and professionals",
+        "eligibility": [
+          "Highly skilled professionals",
+          "Artists",
+          "Researchers"
+        ],
+        "duration": "4 years",
+        "extendable": true,
+        "extension_duration": "4 years",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "The Talent Passport is designed to attract skilled workers to France."
+          }
+        ]
+      },
+      {
+        "name": "Short-Stay Work Visa",
+        "purpose": "For temporary work assignments",
+        "eligibility": [
+          "Short-term contracts",
+          "Seasonal work"
+        ],
+        "duration": "Up to 90 days",
+        "extendable": false,
+        "work_rights": "Limited to specific job and employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Short-stay work visas are not extendable and are specific to the job and employer."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if spending more than 183 days in France",
+        "Primary economic interests in France"
+      ],
+      "income_tax_rates": "Progressive rates from 0% to 45%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "May 31 for paper returns, June for online returns",
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "special_expat_provisions": [
+        "Impatriate tax regime for new residents"
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "legal_notes": [
+        {
+          "note": "France has a comprehensive network of tax treaties to prevent double taxation."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Unemployment benefits",
+        "Pension"
+      ],
+      "contribution_rates": "Around 15-25% of gross salary",
+      "exemptions": [
+        "Certain international agreements may exempt foreign workers"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for employees and employers."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Freelance visa",
+        "Talent Passport for freelancers"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register as a micro-entrepreneur",
+        "Obtain SIRET number"
+      ],
+      "taxation": "Subject to income tax and social contributions",
+      "legal_notes": [
+        {
+          "note": "Freelancers must register and comply with French tax and social security regulations."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "France does not have a specific digital nomad visa, but remote work may be possible under other visa categories."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "11.07 EUR per hour",
+      "working_hours": "35 hours per week",
+      "overtime_regulations": "Overtime paid at 25% above normal rate for first 8 hours, 50% thereafter",
+      "paid_leave_entitlement": "5 weeks per year",
+      "maternity_paternity_leave": "16 weeks maternity, 11 days paternity",
+      "termination_rules": "Notice period required, severance pay based on tenure",
+      "legal_notes": [
+        {
+          "note": "French labor laws provide strong protections for employees, including minimum wage and leave entitlements."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Must register a legal entity in France",
+        "Compliance with French business laws"
+      ],
+      "company_types": [
+        "Sole proprietorship",
+        "Société à responsabilité limitée (SARL)",
+        "Société anonyme (SA)"
+      ],
+      "minimum_capital_requirements": "1 EUR for SARL, 37,000 EUR for SA",
+      "foreign_ownership_limits": "No specific limits for EU citizens, restrictions may apply for non-EU",
+      "legal_notes": [
+        {
+          "note": "Starting a business in France requires compliance with local regulations and registration with the appropriate authorities."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment laws in France are governed by the Code du Travail, which outlines the rights and obligations of employers and employees."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "France",
+    "summary": "France is known for its rich cultural heritage and distinct social customs. Understanding French etiquette is crucial for expats to integrate smoothly into both social and professional settings.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Use 'Bonjour' (Good day) or 'Bonsoir' (Good evening) as a polite greeting.",
+          "Kissing on both cheeks (la bise) is common among acquaintances.",
+          "A firm handshake is typical in business settings."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Punctuality",
+        "practices": [
+          "Arrive on time for business meetings.",
+          "Being fashionably late (10-15 minutes) is acceptable for social gatherings."
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Gift Giving",
+        "practices": [
+          "Bring a small gift such as wine or chocolates when invited to someone's home.",
+          "Avoid giving chrysanthemums as they are associated with funerals."
+        ],
+        "importance_level": "Good to know"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing personal income or asking about someone's salary.",
+        "severity": "Moderate",
+        "context": "Social and business settings",
+        "recommendation": "Avoid discussing personal financial matters unless the topic is brought up by the other party."
+      },
+      {
+        "description": "Making jokes about French culture or history.",
+        "severity": "Severe",
+        "context": "Social settings",
+        "recommendation": "Be respectful and avoid making jokes that could be perceived as offensive."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Begin meetings with a formal greeting and handshake.",
+        "Business cards are exchanged after the initial introduction."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings, but a small token of appreciation can be well-received."
+      ],
+      "negotiation_style": [
+        "Expect thorough discussions and a focus on detail.",
+        "Decisions may take time as consensus is often sought."
+      ],
+      "business_card_etiquette": [
+        "Present business cards with the French side facing up.",
+        "Take a moment to look at the card before putting it away."
+      ],
+      "dress_code": "Business attire is typically formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Keep hands on the table, but not elbows.",
+        "Wait for the host to start eating before you begin."
+      ],
+      "common_dishes": [
+        "Coq au vin",
+        "Bouillabaisse",
+        "Ratatouille"
+      ],
+      "dining_customs": [
+        "Meals are often leisurely and can last several hours.",
+        "Wine is commonly served with meals."
+      ],
+      "tipping_practices": "Service charge is included in the bill, but rounding up or leaving small change is appreciated."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Bonjour",
+          "pronunciation": "bohn-zhoor",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Merci",
+          "pronunciation": "mehr-see",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Monsieur",
+        "Madame",
+        "Mademoiselle"
+      ],
+      "tone_and_volume": "Maintain a polite and moderate tone. Avoid speaking too loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal finances"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Casual settings"
+        },
+        {
+          "description": "Shrugging shoulders",
+          "meaning": "Indifference or uncertainty",
+          "appropriate_use": "Informal conversations"
+        }
+      ],
+      "personal_space": "French people may stand closer than in some cultures, but respect personal space in professional settings.",
+      "touching": "Light touches on the arm or shoulder are common among friends.",
+      "eye_contact": "Maintain direct eye contact as a sign of confidence and sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Catholicism",
+        "Islam",
+        "Judaism"
+      ],
+      "common_practices": [
+        "Attending mass",
+        "Observing religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly and speak quietly in churches and religious sites."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Family gatherings, gift exchanges, and church services."
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies (March/April)",
+          "significance": "Commemorates the resurrection of Jesus Christ.",
+          "public_observances": "Church services and family meals."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Smart casual is common, with an emphasis on style and neatness.",
+      "business": "Formal business attire is expected, such as suits and ties for men and dresses or suits for women.",
+      "religious_sites": "Modest clothing is recommended, covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Casual beachwear is acceptable, but topless sunbathing is common on some beaches.",
+      "regional_variations": [
+        {
+          "region": "Paris",
+          "specific_guidance": "Fashion-forward and chic attire is common."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is not obligatory as service charges are included, but leaving small change or rounding up is appreciated.",
+    "gift_giving": [
+      "Bring a gift when invited to a French home, such as wine, chocolates, or flowers.",
+      "Avoid giving chrysanthemums or red roses."
+    ],
+    "public_behavior": [
+      "Maintain a polite demeanor in public.",
+      "Avoid speaking loudly or drawing unnecessary attention."
+    ],
+    "home_visit_customs": [
+      "Arrive on time or slightly late (5-10 minutes).",
+      "Bring a small gift for the host.",
+      "Compliment the host on their home and cooking."
+    ],
+    "regional_differences": [
+      {
+        "region": "Southern France",
+        "notable_differences": [
+          "More relaxed and informal compared to Paris.",
+          "Greetings may include more cheek kisses."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "French laws on privacy and data protection are strict, and it is important to respect personal boundaries."
+      }
+    ]
+  },
+  "internet": {
+    "country": "France",
+    "summary": "France boasts a well-developed internet infrastructure with high-speed broadband widely available across the country. Mobile coverage is extensive, with 4G and 5G networks expanding rapidly. Digital nomads will find France a convenient location with numerous coworking spaces and reliable connectivity.",
+    "introduction": "France is a leader in digital connectivity, offering robust internet services and extensive mobile networks. The country's commitment to technological advancement makes it an attractive destination for expats and digital nomads.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in France offer a range of broadband packages with competitive pricing.",
+        "apps_websites": [
+          {
+            "name": "Orange",
+            "type": "both",
+            "description": "Orange is the largest telecommunications provider in France, offering a variety of internet and mobile services.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Packages start at 20 EUR/month for basic broadband.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across France by both residents and businesses.",
+            "local_alternatives": [
+              {
+                "name": "SFR",
+                "type": "both",
+                "description": "SFR offers competitive internet and mobile packages with nationwide coverage.",
+                "languages": [
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Packages start at 15 EUR/month.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among urban residents and businesses.",
+                "links": {
+                  "website": "https://www.sfr.fr",
+                  "app_store": "https://apps.apple.com/fr/app/sfr/id444934666",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.sfr"
+                }
+              }
+            ],
+            "international_alternatives": [
+              {
+                "name": "Free",
+                "type": "both",
+                "description": "Free provides affordable internet and mobile services with no contract options.",
+                "languages": [
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Packages start at 10 EUR/month.",
+                "popularity_score": 7,
+                "user_base_description": "Favored by budget-conscious consumers.",
+                "links": {
+                  "website": "https://www.free.fr",
+                  "app_store": "https://apps.apple.com/fr/app/free/id444934666",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.free"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.orange.fr",
+              "app_store": "https://apps.apple.com/fr/app/orange-et-moi/id444934666",
+              "play_store": "https://play.google.com/store/apps/details?id=com.orange.orangeetmoi"
+            },
+            "media": [
+              {
+                "url": "https://www.orange.fr/logo.png",
+                "type": "image",
+                "caption": "Orange logo",
+                "alt": "Orange logo"
+              }
+            ],
+            "legal_considerations": [
+              "Subject to French telecommunications regulations."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Networks",
+        "description": "France has extensive mobile network coverage, with major providers offering 4G and expanding 5G services.",
+        "apps_websites": [
+          {
+            "name": "Bouygues Telecom",
+            "type": "both",
+            "description": "Bouygues Telecom provides comprehensive mobile services with competitive data plans.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile plans start at 10 EUR/month.",
+            "popularity_score": 8,
+            "user_base_description": "Popular among both urban and rural users.",
+            "links": {
+              "website": "https://www.bouyguestelecom.fr",
+              "app_store": "https://apps.apple.com/fr/app/bouygues-telecom/id371118835",
+              "play_store": "https://play.google.com/store/apps/details?id=com.bouyguestelecom.ecm.android.sso"
+            },
+            "media": [
+              {
+                "url": "https://www.bouyguestelecom.fr/logo.png",
+                "type": "image",
+                "caption": "Bouygues Telecom logo",
+                "alt": "Bouygues Telecom logo"
+              }
+            ],
+            "legal_considerations": [
+              "Complies with French mobile network regulations."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Over 90% of the population has internet access.",
+      "mobile_usage": "Mobile phone usage is widespread, with over 100% penetration rate due to multiple device ownership.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Public Wi-Fi is available in many urban areas and public spaces.",
+        "5G networks are being rolled out in major cities."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet and telecommunications services in France are regulated by ARCEP (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse)."
+      }
+    ],
+    "cultural_notes": [
+      "The French value privacy, so ensure secure internet practices.",
+      "Online streaming services like Netflix and Amazon Prime are popular."
+    ],
+    "recent_trends": [
+      "Increasing adoption of fiber-optic internet.",
+      "Expansion of 5G networks in urban areas."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure browsing.",
+      "Explore local SIM card options for affordable mobile data."
+    ]
+  },
+  "language": {
+    "summary": "French is the official language of France and is widely used in all aspects of life, including business, education, and daily communication. While many French people speak English, especially in urban areas and tourist destinations, learning French is highly recommended for expats to fully integrate into the local culture and society.",
+    "official": true,
+    "name": {
+      "english": "French",
+      "native": "Français",
+      "nativeScript": "Français"
+    },
+    "iso639Code": "fr",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "French grammar and pronunciation can be challenging for English speakers.",
+      "The language has a number of irregular verbs and complex tenses."
+    ],
+    "percentageOfSpeakers": 88,
+    "useInBusiness": "French is the primary language used in business settings. While English may be spoken in international companies, proficiency in French is often expected.",
+    "useInTourism": "French is widely used in tourism, but English is also commonly spoken in tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "Bonjour",
+        "pronunciation": "bohn-zhoor",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Merci",
+        "pronunciation": "mehr-see",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "S'il vous plaît",
+        "pronunciation": "seel voo pleh",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Excusez-moi",
+        "pronunciation": "ehk-skew-zay mwah",
+        "meaning": "Excuse me"
+      },
+      {
+        "phrase": "Parlez-vous anglais?",
+        "pronunciation": "par-lay voo ahn-glay?",
+        "meaning": "Do you speak English?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Occitan",
+        "regions": [
+          "Southern France"
+        ],
+        "speakers": "Approximately 1 million",
+        "description": "Occitan is a Romance language spoken in the Occitania region. It has several dialects and is recognized as a regional language."
+      },
+      {
+        "name": "Breton",
+        "regions": [
+          "Brittany"
+        ],
+        "speakers": "Approximately 200,000",
+        "description": "Breton is a Celtic language spoken in Brittany. It has seen a revival in recent years, with efforts to preserve the language."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 39,
+        "regions": [
+          "Urban areas, tourist destinations"
+        ],
+        "usefulnessForExpats": "English is commonly spoken in major cities and tourist areas, making it useful for communication, especially for those who do not speak French."
+      },
+      {
+        "name": "German",
+        "percentage": 3,
+        "regions": [
+          "Alsace, Lorraine"
+        ],
+        "usefulnessForExpats": "German is spoken in regions close to the German border, useful for expats from German-speaking countries."
+      },
+      {
+        "name": "Arabic",
+        "percentage": 2,
+        "regions": [
+          "Urban areas"
+        ],
+        "usefulnessForExpats": "Arabic is spoken by communities of North African descent, useful for expats from Arabic-speaking countries."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering French courses for beginners and advanced learners.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers free French language resources, including audio, video, games, and vocabulary.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages/french/",
+          "title": "BBC Languages"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Intermediate learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française",
+        "description": "Provides French language courses worldwide, focusing on immersive learning experiences.",
+        "link": {
+          "url": "https://www.alliancefr.org",
+          "title": "Alliance Française"
+        },
+        "cost": "Varies by location",
+        "bestFor": [
+          "All levels",
+          "Immersive learning"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "French for Dummies",
+        "description": "A comprehensive guide to learning French, covering grammar, vocabulary, and pronunciation.",
+        "cost": "Approximately 20 EUR",
+        "bestFor": [
+          "Beginners",
+          "Self-learners"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Meetup",
+        "description": "Join local French language groups to practice speaking and improve fluency.",
+        "link": {
+          "url": "https://www.meetup.com",
+          "title": "Meetup"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "Social learners",
+          "Conversational practice"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "French is the only official language of France, as stipulated by the French Constitution."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "In France, marriage is a legally binding contract that requires a civil ceremony to be recognized. Foreigners can marry in France, but must comply with specific legal requirements. Civil marriages are mandatory, while religious ceremonies are optional and not legally binding.",
+    "legal_notes": [
+      {
+        "note": "Marriage in France is governed by the French Civil Code, which requires a civil ceremony for legal recognition."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "4 years",
+    "naturalization_requirements": [
+      "Continuous residence in France",
+      "Demonstrated integration into French society",
+      "Sufficient knowledge of the French language"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Marriages performed in France are generally recognized abroad, but it's advisable to check with the respective country's authorities.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "A full copy of the birth certificate issued within the last three months.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Proof of Residence",
+        "description": "Proof of residence in the town where the marriage will take place.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "ID or Passport",
+        "description": "Valid identification document.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Publication of Banns",
+          "description": "Announcement of the intended marriage at the town hall where the marriage will take place.",
+          "estimated_time": "10 days",
+          "location": "Local town hall",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Proof of Residence",
+            "ID or Passport"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Official marriage ceremony conducted by a civil authority.",
+          "estimated_time": "1 day",
+          "location": "Local town hall",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "ID or Passport"
+          ]
+        }
+      ],
+      "total_estimated_time": "11 days",
+      "total_estimated_cost": "Free to low cost, depending on the municipality"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Jewish",
+        "Muslim"
+      ],
+      "notes": "Religious ceremonies can be performed but must follow the civil ceremony to have legal standing."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be drafted by a notary",
+        "Signed before the marriage"
+      ],
+      "notes": "Prenuptial agreements are recognized and enforceable under French law."
+    },
+    "property_rights": {
+      "joint_property": "Community property regime applies by default unless otherwise specified.",
+      "separate_property": "Couples can opt for a separate property regime through a prenuptial agreement.",
+      "inheritance": "Spouses have inheritance rights under French law, but these can be modified by a will."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year, renewable",
+      "extension_options": [
+        "Renewable annually",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of residence in France",
+        "Sufficient financial means"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by mutual consent or through legal proceedings for fault-based grounds.",
+      "grounds": [
+        "Mutual consent",
+        "Adultery",
+        "Cruelty",
+        "Desertion"
+      ],
+      "property_division": "Property is divided according to the marital regime, with community property split equally.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "France has a diverse media landscape with a mix of public and private outlets offering content in various languages. While French is the predominant language, there are several English-language media sources catering to expats and international audiences. Press freedom is generally respected, though there are occasional concerns about media ownership and influence.",
+    "media_landscape_overview": "The French media landscape is characterized by a variety of national and regional outlets, including newspapers, television, radio, and online platforms. Public broadcasters like France Télévisions and Radio France play a significant role, alongside private media groups such as TF1 and Canal+.",
+    "press_freedom_info": {
+      "rating": "Good",
+      "description": "France generally upholds press freedom, though there are occasional concerns about media concentration and the influence of business interests.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Le Monde",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.lemonde.fr",
+        "description": "A leading French daily newspaper known for its in-depth analysis and international coverage.",
+        "coverage": "national",
+        "ownership": "Le Monde Group",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "9.99 EUR/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web",
+          "Mobile App"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "France 24",
+        "type": "television",
+        "language": [
+          "French",
+          "English",
+          "Arabic",
+          "Spanish"
+        ],
+        "website": "https://www.france24.com",
+        "description": "An international news and current affairs television network based in Paris.",
+        "coverage": "international",
+        "ownership": "France Médias Monde",
+        "political_leaning": "state-owned",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile App",
+          "Satellite"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Local France",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thelocal.fr",
+        "description": "An online news source providing French news in English, focusing on expat-related topics.",
+        "coverage": "national",
+        "ownership": "The Local Europe AB",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Web"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Connexion France",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.connexionfrance.com",
+        "description": "A monthly newspaper and website offering news and practical information for English-speaking expats in France.",
+        "coverage": "national",
+        "ownership": "French Connections Media Group",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "5 EUR/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Print"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Île-de-France",
+        "description": "The region surrounding Paris, home to a variety of local media outlets.",
+        "local_outlets": [
+          {
+            "name": "Le Parisien",
+            "type": "newspaper",
+            "language": [
+              "French"
+            ],
+            "website": "https://www.leparisien.fr",
+            "description": "A major daily newspaper with a focus on Paris and its suburbs.",
+            "coverage": "regional",
+            "ownership": "LVMH Group",
+            "political_leaning": "center",
+            "subscription_info": {
+              "has_paywall": true,
+              "price_info": "8 EUR/month",
+              "foreign_subscription_available": true
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Web",
+              "Mobile App"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expatica France",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatica.com/fr",
+        "description": "A comprehensive resource for expats in France, offering news, guides, and community forums.",
+        "coverage": "national",
+        "ownership": "Expatica Communications BV",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Web"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "France Info",
+          "type": "online",
+          "language": [
+            "French"
+          ],
+          "website": "https://www.francetvinfo.fr",
+          "description": "A leading online news platform providing up-to-date news and information.",
+          "coverage": "national",
+          "ownership": "France Télévisions",
+          "political_leaning": "state-owned",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Web",
+            "Mobile App"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News France",
+          "type": "online",
+          "language": [
+            "French",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "An aggregator offering a wide range of news from various French and international sources.",
+          "coverage": "international",
+          "ownership": "Google LLC",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Web",
+            "Mobile App"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatforum.com/expats/france-expat-forum-expats-living-france/",
+          "title": "France Expat Forum"
+        },
+        {
+          "url": "https://www.frenchentree.com/forums/",
+          "title": "FrenchEntrée Forums"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to English-language news sources for expat-focused content.",
+      "Use news aggregators like Google News to access a variety of perspectives.",
+      "Engage with local media to improve French language skills and cultural understanding."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in France is subject to regulations by the Conseil supérieur de l'audiovisuel (CSA), which oversees broadcasting standards."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "France offers a vibrant social scene for expats, with numerous opportunities for networking, language exchange, and community building. From bustling cities like Paris to charming towns, expats can find groups and events that cater to a variety of interests and help facilitate social integration.",
+    "legal_notes": [
+      {
+        "note": "Meetup groups and events must comply with local regulations, including health and safety guidelines."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for organizing and finding local groups and events based on shared interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats, locals, and international students",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Internations",
+        "type": "online",
+        "description": "A global network for expats to connect, share experiences, and attend events.",
+        "url": "https://www.internations.org",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professional expats and international workers",
+        "cost": "Free basic membership, premium membership available"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Café de Flore",
+        "type": "offline",
+        "description": "A historic café in Paris known for its intellectual and artistic clientele, ideal for informal meetups.",
+        "popularity_score": 8,
+        "typical_demographics": "Locals, tourists, and expats",
+        "cost": "Moderate"
+      },
+      {
+        "name": "La Bellevilloise",
+        "type": "offline",
+        "description": "A cultural venue in Paris offering concerts, exhibitions, and social events, popular among young expats.",
+        "popularity_score": 7,
+        "typical_demographics": "Young professionals, creatives",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Paris Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A social gathering for expats in Paris to network and share experiences.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Paris-Expat-Meetup/",
+            "title": "Paris Expat Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Le Marais",
+          "Saint-Germain-des-Prés"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to low cost"
+      },
+      {
+        "name": "Lyon Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language learners to practice French and other languages.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Lyon-Language-Exchange/",
+            "title": "Lyon Language Exchange"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Vieux Lyon",
+          "Presqu'île"
+        ],
+        "entry_requirements": "Interest in language learning",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "American Club of Paris",
+        "focus": [
+          "Networking",
+          "Cultural exchange"
+        ],
+        "size": "Large",
+        "established": "1903",
+        "description": "A community for Americans living in Paris, offering social events and cultural activities.",
+        "membership_requirements": "Membership application",
+        "typical_activities": [
+          "Social gatherings",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.americanclubparis.org",
+            "title": "American Club of Paris"
+          }
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "British Community Committee of France",
+        "focus": [
+          "Support",
+          "Cultural exchange"
+        ],
+        "size": "Medium",
+        "established": "1946",
+        "description": "An umbrella organization for British associations in France, providing support and organizing events.",
+        "membership_requirements": "Open to British nationals",
+        "typical_activities": [
+          "Community support",
+          "Social events"
+        ],
+        "links": [
+          {
+            "url": "https://www.britishinfrance.com",
+            "title": "British Community Committee of France"
+          }
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Les Franglish",
+        "focus": [
+          "Language exchange",
+          "Social integration"
+        ],
+        "size": "Small",
+        "established": "2010",
+        "description": "A language exchange community in Paris that pairs French and English speakers for conversation practice.",
+        "membership_requirements": "Interest in language exchange",
+        "typical_activities": [
+          "Language meetups",
+          "Social events"
+        ],
+        "links": [
+          {
+            "url": "https://www.lesfranglish.com",
+            "title": "Les Franglish"
+          }
+        ],
+        "language_requirements": [
+          "French",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "French Tech Hub",
+        "industry": "Technology",
+        "description": "A network for tech professionals and startups in France, offering events and networking opportunities.",
+        "key_organizations": [
+          {
+            "name": "La French Tech",
+            "type": "Government initiative",
+            "description": "Supports the growth of French startups and tech companies.",
+            "links": [
+              {
+                "url": "https://www.lafrenchtech.com",
+                "title": "La French Tech"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Meetups Paris",
+            "frequency": "Monthly",
+            "description": "Networking events for tech professionals in Paris.",
+            "typical_attendance": "100-200 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/Tech-Meetups-Paris/",
+                "title": "Tech Meetups Paris"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "La Défense",
+              "Silicon Sentier"
+            ],
+            "entry_requirements": "Interest in technology",
+            "cost_range": "Free to low cost"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social interactions in France often involve more formality compared to some other cultures.",
+        "Networking is often done in social settings rather than formal events."
+      ],
+      "etiquette_tips": [
+        "Use formal greetings such as 'Bonjour' and 'Bonsoir'.",
+        "Be punctual for meetings and social events."
+      ],
+      "common_misconceptions": [
+        "French people are often perceived as unfriendly, but they are generally polite and formal.",
+        "Not everyone in France speaks English fluently."
+      ],
+      "friendship_formation": "Friendships in France may take time to develop, but once established, they are often deep and long-lasting.",
+      "business_networking": "Business networking often occurs in informal settings, such as lunches or after-work gatherings."
+    },
+    "city_specific_info": [
+      {
+        "city": "Paris",
+        "description": "The capital city, known for its vibrant cultural scene and diverse expat community.",
+        "popular_areas": [
+          "Le Marais",
+          "Montmartre",
+          "Saint-Germain-des-Prés"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious of pickpockets in tourist areas.",
+        "transportation_tips": "Extensive public transport system; consider using a Navigo pass for convenience."
+      },
+      {
+        "city": "Lyon",
+        "description": "A gastronomic hub with a growing expat community and a rich cultural heritage.",
+        "popular_areas": [
+          "Vieux Lyon",
+          "Presqu'île",
+          "Croix-Rousse"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Safe, with a lower crime rate compared to larger cities.",
+        "transportation_tips": "Efficient public transport; cycling is popular in the city."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer months in France are popular for outdoor events and festivals.",
+      "Winter can be quieter, with more indoor activities and cultural events."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange is a popular activity in France, offering expats the chance to improve their French while meeting locals.",
+      "options": [
+        "Language meetups",
+        "Tandem partners",
+        "Language cafes"
+      ],
+      "platforms": [
+        "Meetup",
+        "Tandem",
+        "ConversationExchange"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retired Expats in France",
+          "focus": [
+            "Retirement",
+            "Social activities"
+          ],
+          "size": "Medium",
+          "established": "2015",
+          "description": "A community for retired expats living in France, offering social events and support.",
+          "membership_requirements": "Retired status",
+          "typical_activities": [
+            "Coffee mornings",
+            "Day trips"
+          ],
+          "links": [
+            {
+              "url": "https://www.retiredexpatsfrance.com",
+              "title": "Retired Expats in France"
+            }
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural tours",
+        "Wine tasting",
+        "Gardening clubs"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in France",
+          "focus": [
+            "Family activities",
+            "Parenting support"
+          ],
+          "size": "Large",
+          "established": "2010",
+          "description": "A network for families living in France, providing support and organizing family-friendly events.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playgroups",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.familiesinfrance.com",
+              "title": "Families in France"
+            }
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Picnics",
+        "Educational workshops",
+        "Sports clubs"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Childcare availability"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "France",
+    "summary": "France offers a diverse real estate market with options ranging from urban apartments to rural farmhouses. The property market is generally stable, with certain areas experiencing high demand. Expats can purchase property in France, although the process involves specific legal requirements.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "3, 6, or 9 years for residential leases",
+        "Commercial leases typically 9 years"
+      ],
+      "renewal_options": [
+        "Automatic renewal unless terminated",
+        "Negotiable terms"
+      ],
+      "notes": [
+        "Leasehold agreements are common in urban areas",
+        "Lease terms can vary significantly"
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Property transactions in France are governed by the French Civil Code."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "30-150 sqm",
+        "average_price_range": "100,000-1,000,000 EUR",
+        "notes": [
+          "Common in urban areas",
+          "May include shared amenities"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "80-300 sqm",
+        "average_price_range": "150,000-2,000,000 EUR",
+        "notes": [
+          "Variety of styles from modern to traditional",
+          "Often include gardens"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-500 sqm",
+        "average_price_range": "500,000-5,000,000 EUR",
+        "notes": [
+          "Luxury properties often found in coastal or rural areas",
+          "May include pools and large gardens"
+        ],
+        "suitable_for": [
+          "High-net-worth individuals",
+          "Luxury seekers"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Paris",
+        "description": "The capital city, known for its cultural landmarks and vibrant lifestyle.",
+        "average_price_per_sqm": 11000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Restaurants",
+          "Museums",
+          "Shopping"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Lyon",
+        "description": "A gastronomic hub with a rich history and a growing expat community.",
+        "average_price_per_sqm": 5000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Cultural sites",
+          "Parks",
+          "Cafes"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Nice",
+        "description": "A coastal city on the French Riviera, known for its beaches and mild climate.",
+        "average_price_per_sqm": 7000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Beaches",
+          "Art galleries",
+          "Boutiques"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer",
+        "Sign a preliminary contract (Compromis de Vente)",
+        "Conduct due diligence and secure financing",
+        "Sign the final deed (Acte de Vente) in front of a notary"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Agency fees",
+          "approximate_percentage": 3
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "1.5-3%",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "French banks offer mortgages to non-residents",
+        "Proof of income and assets required"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Long-Stay Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of accommodation",
+          "Financial means",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Necessary for stays over 90 days",
+          "Can be converted to a residence permit"
+        ]
+      },
+      {
+        "visa_type": "Schengen Visa",
+        "duration": "90 days",
+        "requirements": [
+          "Travel itinerary",
+          "Proof of accommodation",
+          "Travel insurance"
+        ],
+        "allows_property_purchase": false,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "For short stays only",
+          "Does not allow for property purchase"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 19,
+      "rental_income_tax": 20,
+      "stamp_duty": 5.8,
+      "inheritance_tax": 45,
+      "notes": [
+        "Tax rates can vary by region",
+        "Exemptions available for primary residences"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Agence Immobilière Paris",
+        "website": "https://www.agenceparis.com",
+        "contact": "Jean Dupont",
+        "email": "contact@agenceparis.com",
+        "phone": "+33 1 23 45 67 89",
+        "legal_notes": [
+          {
+            "note": "Licensed under French real estate law."
+          }
+        ],
+        "image_url": "https://www.agenceparis.com/logo.png",
+        "specializes_in": [
+          "Luxury properties",
+          "Urban apartments"
+        ],
+        "languages_spoken": [
+          "French",
+          "English"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "EUR",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in French",
+        "Real estate jargon"
+      ],
+      "tips": [
+        "Hire a bilingual agent",
+        "Use translation services for documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.notaires.fr/en",
+        "title": "Notaires de France"
+      },
+      {
+        "url": "https://www.service-public.fr",
+        "title": "French Public Services"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "France",
+    "summary": "France offers a comprehensive transportation network, including an extensive public transport system, well-maintained roads, and efficient intercity travel options. Expats will find it easy to navigate both urban and rural areas, with numerous options for local and international travel.",
+    "majorCities": [
+      {
+        "name": "Paris",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Extensive metro system",
+          "Vélib' bike-sharing"
+        ]
+      },
+      {
+        "name": "Lyon",
+        "transportationQuality": "Very Good",
+        "uniqueFeatures": [
+          "Efficient tram network",
+          "Bike-friendly infrastructure"
+        ]
+      },
+      {
+        "name": "Marseille",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Comprehensive bus network",
+          "Ferry services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "RATP",
+        "type": "metro",
+        "coverage": [
+          "Paris",
+          "Île-de-France"
+        ],
+        "operatingHours": "5:30 AM - 1:15 AM",
+        "paymentOptions": [
+          "Contactless card",
+          "Mobile app",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "1.90 EUR",
+          "monthly": "75.20 EUR"
+        },
+        "accessibility": "Most stations have elevators and ramps",
+        "apps": [
+          {
+            "url": "https://www.ratp.fr/en",
+            "title": "RATP App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.ratp.fr/en",
+            "title": "RATP Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride.",
+          "Use the Navigo card for unlimited travel."
+        ]
+      },
+      {
+        "name": "SNCF",
+        "type": "train",
+        "coverage": [
+          "Nationwide"
+        ],
+        "operatingHours": "Varies by route",
+        "paymentOptions": [
+          "Credit card",
+          "Mobile app",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "10 EUR",
+          "premium": "50 EUR"
+        },
+        "accessibility": "Assistance available for disabled passengers",
+        "apps": [
+          {
+            "url": "https://www.sncf.com/en",
+            "title": "SNCF App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.sncf.com/en",
+            "title": "SNCF Website"
+          }
+        ],
+        "tips": [
+          "Book tickets in advance for discounts.",
+          "Check for rail strikes before traveling."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "PayPal"
+        ],
+        "averageCost": "1 EUR/km",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check fare estimates before booking.",
+          "Use promo codes for discounts."
+        ]
+      },
+      {
+        "name": "Bolt",
+        "availability": [
+          "Paris",
+          "Lyon"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "0.90 EUR/km",
+        "apps": [
+          {
+            "url": "https://bolt.eu",
+            "title": "Bolt App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Compare prices with other services.",
+          "Look for special offers in the app."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid home country license"
+        ],
+        "residents": [
+          "French license after 1 year"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "High in urban areas, moderate in rural areas",
+      "parkingAvailability": "Limited in city centers, ample in suburbs",
+      "fuelCost": "1.70 EUR/liter",
+      "rentalOptions": {
+        "companies": [
+          "Europcar",
+          "Hertz",
+          "Avis"
+        ],
+        "averageCosts": "40-70 EUR/day",
+        "insuranceRequirements": "Basic insurance included, additional coverage recommended"
+      },
+      "tips": [
+        "Use toll roads for faster travel.",
+        "Avoid driving in Paris during rush hour."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "TGV",
+          "routes": [
+            "Paris to Lyon",
+            "Paris to Marseille"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.sncf.com/en",
+              "title": "SNCF Booking"
+            }
+          ],
+          "averageCost": "50-100 EUR",
+          "comfort": "High",
+          "duration": "2-3 hours"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Paris to Lille",
+            "Lyon to Nice"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.flixbus.com",
+              "title": "FlixBus Booking"
+            }
+          ],
+          "averageCost": "10-30 EUR",
+          "comfort": "Moderate",
+          "duration": "4-8 hours"
+        }
+      ],
+      "tips": [
+        "Consider buses for budget travel.",
+        "Check for last-minute train deals."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Ride-hailing services"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option.",
+      "safetyTips": [
+        "Keep an eye on personal belongings in crowded areas.",
+        "Use official taxi services."
+      ],
+      "accessibilityNotes": "Most public transport systems are accessible to those with disabilities."
+    },
+    "seasonalConsiderations": [
+      "Winter weather can affect road conditions in mountainous areas.",
+      "Summer is peak travel season, expect crowded transport."
+    ],
+    "legal_notes": [
+      {
+        "note": "Transportation regulations in France are governed by the Ministry of Transport."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "France experiences a diverse climate, ranging from Mediterranean in the south to oceanic in the west and continental in the east. This variety offers expats a wide range of weather conditions to suit different preferences. The country is generally characterized by mild winters and warm summers, with regional variations that can significantly affect local weather patterns.",
+    "climate_classification": "Varied: Mediterranean, Oceanic, Continental",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 18,
+          "average_low_celsius": 8,
+          "average_high_fahrenheit": 64,
+          "average_low_fahrenheit": 46
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Spring in France is mild and pleasant, with blooming flowers and moderate rainfall. It's a great time for outdoor activities and exploring the countryside.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and sightseeing.",
+          "Allergy sufferers should be prepared for pollen."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 27,
+          "average_low_celsius": 16,
+          "average_high_fahrenheit": 81,
+          "average_low_fahrenheit": 61
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Summers are warm and sunny, especially in the south. Coastal areas offer a refreshing escape from the heat.",
+        "expat_considerations": [
+          "Popular time for festivals and outdoor events.",
+          "Tourist areas can be crowded."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "Autumn is marked by cooler temperatures and colorful foliage. The weather is generally mild, with increased rainfall.",
+        "expat_considerations": [
+          "Great for enjoying the changing landscapes.",
+          "Prepare for occasional rain showers."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 8,
+          "average_low_celsius": 1,
+          "average_high_fahrenheit": 46,
+          "average_low_fahrenheit": 34
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 90,
+          "evening_percent": 70
+        },
+        "description": "Winters are cold, especially in the north and east, with occasional snowfall. The south remains milder.",
+        "expat_considerations": [
+          "Ideal for winter sports in the Alps.",
+          "Ensure adequate heating in homes."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Spring",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "Pollen",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "Ozone",
+            "PM2.5"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "PM10",
+            "NO2"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "PM2.5",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups may experience respiratory issues.",
+        "High pollen levels in spring can affect allergy sufferers."
+      ],
+      "best_regions": [
+        "Brittany",
+        "Normandy"
+      ],
+      "worst_regions": [
+        "Paris",
+        "Lyon"
+      ]
+    },
+    "humidity_overview": "Humidity levels in France vary by region and season, with coastal areas experiencing higher humidity, especially in summer. Inland areas tend to be drier, particularly in winter.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Seine Basin",
+          "Loire Valley"
+        ],
+        "typical_season": [
+          "Spring",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather alerts.",
+          "Ensure proper drainage around properties."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.gouvernement.fr/en/flooding",
+            "title": "French Government Flooding Information"
+          }
+        ]
+      },
+      {
+        "type": "Heatwaves",
+        "frequency": "Frequent",
+        "risk_level": "High",
+        "affected_regions": [
+          "Southern France",
+          "Paris"
+        ],
+        "typical_season": [
+          "Summer"
+        ],
+        "preparation_tips": [
+          "Stay hydrated and avoid outdoor activities during peak heat.",
+          "Use air conditioning or fans to cool indoor spaces."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.santepubliquefrance.fr/en/heatwave",
+            "title": "Public Health France Heatwave Information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Provence-Alpes-Côte d'Azur",
+        "cities": [
+          "Nice",
+          "Marseille"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Mild, wet winters and hot, dry summers. Known for its sunny weather.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Long, sunny summers.",
+          "Mild winters with little snowfall."
+        ]
+      },
+      {
+        "region": "Île-de-France",
+        "cities": [
+          "Paris"
+        ],
+        "climate_type": "Oceanic",
+        "description": "Mild and moderately wet, with no extreme temperatures.",
+        "expat_popularity": 10,
+        "notable_differences": [
+          "Frequent rain showers.",
+          "Occasional heatwaves in summer."
+        ]
+      },
+      {
+        "region": "Alsace",
+        "cities": [
+          "Strasbourg"
+        ],
+        "climate_type": "Continental",
+        "description": "Cold winters and warm summers, with a distinct seasonal contrast.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Cold, snowy winters.",
+          "Warm, humid summers."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring",
+      "Autumn"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Brittany",
+          "Normandy"
+        ],
+        "why": "These regions offer a moderate climate with fewer extremes, making them comfortable year-round."
+      },
+      {
+        "preference": "Sunny weather",
+        "regions": [
+          "Provence-Alpes-Côte d'Azur"
+        ],
+        "why": "This region is known for its long, sunny summers and mild winters, ideal for those who enjoy outdoor activities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Umbrella",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Scarf"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Shorts",
+          "T-shirts",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Hat",
+          "Swimwear"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Raincoat",
+          "Sweaters",
+          "Boots"
+        ],
+        "optional": [
+          "Layered clothing",
+          "Scarf"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Gloves",
+          "Boots"
+        ],
+        "optional": [
+          "Thermal wear",
+          "Hat"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during summer heatwaves.",
+      "Prepare for pollen allergies in spring.",
+      "Ensure adequate heating in homes during winter."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies are managed by local authorities in coordination with national agencies."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2600 @@
+{
+  "country_code": "RW",
+  "country": "Rwanda",
+  "banking": {
+    "country_code": "RW",
+    "country": "Rwanda",
+    "summary": "Rwanda's banking system is modern and growing, with several local and international banks offering services to expats. The banking sector is regulated by the National Bank of Rwanda, ensuring stability and security. Expats can access a range of banking services, including foreign currency accounts, though English proficiency may vary across different banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Work permit",
+          "Proof of employment"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Student ID",
+          "Enrollment confirmation"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of residence",
+      "Visa"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "South Africa",
+        "Mauritius",
+        "Belgium"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open an account.",
+          "translation": "Nifuza gufungura konti.",
+          "pronunciation": "Nee-foo-za goo-foo-ngoo-ra kon-tee."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Ni ayahe mafaranga yishyurwa?",
+          "pronunciation": "Nee ah-yah-heh mah-fah-ran-gah yeesh-yoo-rah?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Rwandan banks are generally open from 8 AM to 5 PM, Monday to Friday.",
+      "It is common for banks to close for an hour during lunch.",
+      "ATMs are widely available in urban areas but may be limited in rural regions."
+    ],
+    "legal_notes": [
+      {
+        "note": "All financial transactions are subject to the regulations of the National Bank of Rwanda."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank of Kigali",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.bk.rw",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 5000,
+          "currency": "RWF"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Fixed Deposit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of residence",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Kigali",
+          "Musanze"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 2000,
+          "international_transfer_outgoing": 5000,
+          "international_transfer_incoming": 3000,
+          "atm_withdrawal_domestic": 300,
+          "atm_withdrawal_international": 1000,
+          "currency": "RWF"
+        },
+        "locations": {
+          "headquarters": "Kigali",
+          "branch_locator_url": "https://www.bk.rw/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Bank of Kigali is regulated by the National Bank of Rwanda."
+          }
+        ]
+      },
+      {
+        "name": "Equity Bank Rwanda",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.equitybankgroup.com/rw",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 2000,
+          "currency": "RWF"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of residence",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Kigali",
+          "Huye"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 1500,
+          "international_transfer_outgoing": 4500,
+          "international_transfer_incoming": 2500,
+          "atm_withdrawal_domestic": 250,
+          "atm_withdrawal_international": 900,
+          "currency": "RWF"
+        },
+        "locations": {
+          "headquarters": "Kigali",
+          "branch_locator_url": "https://www.equitybankgroup.com/rw/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Equity Bank Rwanda operates under the regulations of the National Bank of Rwanda."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Rwandan cuisine is characterized by its use of fresh, locally-sourced ingredients and simple preparation methods. The diet is largely plant-based, with a focus on grains, vegetables, and fruits. Meat is consumed less frequently, often reserved for special occasions. Dining in Rwanda is a communal affair, with an emphasis on sharing food and enjoying meals together.",
+    "cost_of_living": {
+      "budget_meal": "1,500-3,000 RWF",
+      "mid_range_meal": "5,000-10,000 RWF",
+      "high_end_meal": "15,000-30,000 RWF",
+      "grocery_comparison": "Grocery prices in Rwanda are generally lower than in Western countries, especially for local produce."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Kigali",
+        "description": "As the capital city, Kigali offers a diverse range of dining options, from traditional Rwandan dishes to international cuisines.",
+        "signature_dishes": [
+          {
+            "name": "Brochettes",
+            "description": "Grilled meat skewers, often served with vegetables or potatoes.",
+            "typical_price_range": "2,000-5,000 RWF",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat"
+            ],
+            "image_url": "https://example.com/brochettes.jpg"
+          },
+          {
+            "name": "Isombe",
+            "description": "A dish made from cassava leaves cooked with ground peanuts.",
+            "typical_price_range": "1,500-3,000 RWF",
+            "dietary_notes": [
+              "Vegan",
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/isombe.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Cassava",
+      "Sweet potatoes",
+      "Beans",
+      "Maize",
+      "Plantains"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Grilling",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Rwandan cuisine is naturally vegetarian-friendly due to its reliance on plant-based ingredients.",
+        "common_options": [
+          "Beans",
+          "Plantains",
+          "Vegetable stews"
+        ],
+        "challenges": [
+          "Limited variety of vegetarian-specific restaurants"
+        ],
+        "tips": [
+          "Ask for dishes without meat or fish when dining out."
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Many traditional Rwandan dishes are naturally gluten-free.",
+        "common_options": [
+          "Cassava-based dishes",
+          "Rice",
+          "Isombe"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly when ordering."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly before consumption.",
+        "Ensure meat is well-cooked to avoid foodborne illnesses."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid raw or undercooked foods from street vendors."
+      ],
+      "water_safety": "Tap water is not considered safe for drinking. Use bottled or boiled water.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "King Faisal Hospital",
+          "Kigali University Teaching Hospital"
+        ]
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Indian",
+        "availability": "Widely available in major cities like Kigali.",
+        "price_comparison": "Similar to local dining prices.",
+        "notable_restaurants": [
+          {
+            "name": "Khazana",
+            "location": "Kigali",
+            "price_range": "10,000-20,000 RWF",
+            "description": "Popular for its authentic Indian flavors."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Available in urban areas.",
+        "price_comparison": "Higher than local cuisine.",
+        "notable_restaurants": [
+          {
+            "name": "Sole Luna",
+            "location": "Kigali",
+            "price_range": "15,000-25,000 RWF",
+            "description": "Known for its wood-fired pizzas and pasta dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Simba Supermarket",
+        "Nakumatt"
+      ],
+      "local_markets": [
+        {
+          "name": "Kimironko Market",
+          "location": "Kigali",
+          "specialty": "Fresh produce",
+          "operating_hours": "8 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are cheaper compared to imported goods.",
+      "online_options": [
+        "Kasha",
+        "Jumia Food"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "It is polite to wash hands before eating.",
+        "Meals are often shared from a communal plate."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; 5-10% is customary.",
+      "table_manners": [
+        "Wait for the host to start eating before you begin.",
+        "Use your right hand for eating if using hands."
+      ],
+      "cultural_notes": [
+        "Rwandans value hospitality and sharing meals is a sign of friendship."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season",
+        "foods": [
+          "Fresh vegetables",
+          "Mushrooms"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Nyamirambo Women's Center Cooking Class",
+        "location": "Kigali",
+        "focus": "Traditional Rwandan dishes",
+        "price_range": "20,000-30,000 RWF",
+        "languages_offered": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Jumia Food",
+      "Vuba Vuba"
+    ]
+  },
+  "cultural": {
+    "country": "Rwanda",
+    "summary": "Rwanda is a country rich in cultural heritage and traditions, with a strong emphasis on community and social harmony. The country celebrates a variety of cultural events and public holidays that reflect its history, religious beliefs, and national pride. Expats in Rwanda have numerous opportunities to engage with local customs and participate in cultural events, fostering a deeper understanding and appreciation of Rwandan culture.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Genocide Memorial Day",
+        "local_name": "Kwibuka",
+        "description": "A day to remember the victims of the 1994 Genocide against the Tutsi.",
+        "date": {
+          "fixed_date": "April 7",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemoration of the genocide victims and a reminder of the importance of peace and reconciliation.",
+        "typical_activities": [
+          "Memorial services",
+          "Candlelight vigils",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "It is a somber occasion; respectful behavior is expected.",
+            "Participation in memorial services is encouraged to show solidarity."
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Umunsi w'Ubwigenge",
+        "description": "Celebration of Rwanda's independence from Belgium in 1962.",
+        "date": {
+          "fixed_date": "July 1",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the day Rwanda gained independence.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join in community celebrations and parades.",
+            "Engage with locals to learn about Rwanda's history."
+          ]
+        }
+      },
+      {
+        "name": "Liberation Day",
+        "local_name": "Kwibohora",
+        "description": "Commemorates the end of the genocide and the liberation of Rwanda by the Rwandan Patriotic Front.",
+        "date": {
+          "fixed_date": "July 4",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the liberation and the progress made since the genocide.",
+        "typical_activities": [
+          "Military parades",
+          "Cultural events",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in public events and celebrations.",
+            "Engage with locals to understand the significance of the day."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "KigaliUp Festival",
+        "description": "A music festival celebrating African music and culture.",
+        "date": {
+          "date_description": "Annually in August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Promotes African music and provides a platform for local and international artists.",
+        "typical_activities": [
+          "Live music performances",
+          "Cultural exhibitions",
+          "Food stalls"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Kigali"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Purchase tickets in advance.",
+            "Engage with local artists and enjoy the diverse music genres."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "description": "Islamic festival marking the end of Ramadan.",
+        "date": {
+          "lunar_date": "1st of Shawwal",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the end of fasting and the beginning of a new month.",
+        "typical_activities": [
+          "Special prayers",
+          "Family gatherings",
+          "Charity donations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respectful attire is recommended when visiting mosques.",
+            "Join in community celebrations if invited."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in Rwanda are regulated by the government and may be subject to change."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Rwanda's education system is structured to provide comprehensive education from primary to tertiary levels. The government emphasizes quality education and has made significant strides in improving access and infrastructure. For expats, international schools offer a familiar curriculum and language of instruction, making them a popular choice.",
+    "structure": {
+      "levels": [
+        "Pre-primary",
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "6 to 16 years",
+      "progression_path": "Primary (6 years) -> Lower Secondary (3 years) -> Upper Secondary (3 years) -> Tertiary"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Cambridge International",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3 to 18 years",
+        "fees_range": "5,000 USD to 25,000 USD per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "Limited to major urban areas",
+        "notable_examples": [
+          "International School of Kigali",
+          "Green Hills Academy"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Rwandan National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Kinyarwanda",
+          "English"
+        ],
+        "age_range": "6 to 18 years",
+        "fees_range": "Free or minimal fees",
+        "admission_requirements": [
+          "Residence in the school catchment area"
+        ],
+        "availability": "Nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Rwandan National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge International"
+      ],
+      "language_requirements": "English is the primary language of instruction from upper primary onwards.",
+      "examination_systems": [
+        "Primary Leaving Examination",
+        "O-Level Exams",
+        "A-Level Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January to November",
+      "terms": [
+        "Term 1: January to April",
+        "Term 2: May to July",
+        "Term 3: September to November"
+      ],
+      "major_holidays": [
+        "April (Easter Break)",
+        "August (Summer Break)",
+        "December (Christmas Break)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Rwanda"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions, often with international affiliations.",
+          "notable_examples": [
+            "Kigali Independent University",
+            "Carnegie Mellon University Africa"
+          ]
+        }
+      ],
+      "international_programs": [
+        "MBA programs",
+        "Engineering",
+        "Information Technology"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exams",
+        "English proficiency"
+      ],
+      "visa_information": "Student visas are required for international students, obtainable through the Directorate General of Immigration and Emigration.",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs assessment",
+        "Individualized Education Plans (IEPs)"
+      ],
+      "schools": [
+        "Gahini Special School",
+        "HVP Gatagara"
+      ],
+      "legal_rights": "The Rwandan government supports inclusive education policies."
+    },
+    "language_considerations": [
+      "English is widely used in international schools.",
+      "Kinyarwanda is the national language and used in early education."
+    ],
+    "registration_process": [
+      "Submit application forms",
+      "Provide previous academic records",
+      "Attend interviews or assessments"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "5,000 USD to 25,000 USD per year for international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Transportation",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "School-specific financial aid",
+        "Scholarships for high-achieving students"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are accredited by bodies such as the Council of International Schools (CIS).",
+      "Public schools follow the Ministry of Education's standards."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education in Rwanda is governed by the Ministry of Education, which sets policies and standards for all educational institutions."
+      }
+    ]
+  },
+  "employment": {
+    "country": "Rwanda",
+    "summary": "Rwanda offers a growing job market with opportunities in sectors such as technology, agriculture, and tourism. The government encourages foreign investment and entrepreneurship, making it an attractive destination for expats seeking employment or business opportunities.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years",
+      "application_process": [
+        "Submit application to Directorate General of Immigration and Emigration",
+        "Provide employment contract",
+        "Submit educational and professional qualifications",
+        "Provide passport and photographs"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications",
+        "Police clearance certificate"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "100,000 RWF",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract",
+        "Pay renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed if changing jobs."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Valid work permit",
+          "Employment offer from a Rwandan company"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Work visa holders must maintain valid employment to stay in Rwanda."
+          }
+        ]
+      },
+      {
+        "name": "Investor Visa",
+        "purpose": "Business investment",
+        "eligibility": [
+          "Significant investment in a Rwandan business",
+          "Business plan approval"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Business management and operation",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Investor visa requires proof of ongoing business operations."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Rwanda for more than 183 days in a calendar year",
+        "Permanent home in Rwanda"
+      ],
+      "income_tax_rates": "0% to 30% based on income brackets",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "March 31",
+      "tax_treaties": [
+        "South Africa",
+        "Mauritius",
+        "Belgium"
+      ],
+      "special_expat_provisions": [
+        "Expatriates may be eligible for tax exemptions on certain allowances"
+      ],
+      "double_taxation_agreements": [
+        "South Africa",
+        "Mauritius",
+        "Belgium"
+      ],
+      "legal_notes": [
+        {
+          "note": "Rwanda has a progressive income tax system with specific provisions for expatriates."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension",
+        "Health insurance",
+        "Maternity benefits"
+      ],
+      "contribution_rates": "5% employee, 5% employer",
+      "exemptions": [
+        "Diplomats",
+        "Certain international organization staff"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees, including foreigners."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business visa",
+        "Freelancer permit"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with Rwanda Development Board",
+        "Obtain tax identification number"
+      ],
+      "taxation": "Subject to personal income tax rates",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax regulations."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Rwanda does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "100,000 RWF per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "1.5 times regular pay for overtime",
+      "paid_leave_entitlement": "18 days per year",
+      "maternity_paternity_leave": "12 weeks maternity, 4 days paternity",
+      "termination_rules": "Notice period required, severance pay applicable",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with Rwandan labor laws."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors may require local partnerships"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Sole Proprietorship",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "Varies by sector",
+      "foreign_ownership_limits": "None",
+      "legal_notes": [
+        {
+          "note": "Rwanda encourages foreign investment with minimal restrictions on ownership."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment and business activities in Rwanda are regulated by the Rwanda Development Board and the Directorate General of Immigration and Emigration."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Rwanda",
+    "summary": "Rwandan etiquette is characterized by politeness, respect, and a strong sense of community. Understanding local customs and communication styles is essential for expats to integrate smoothly into Rwandan society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes are common, often accompanied by a slight nod or bow.",
+          "Use both hands when shaking hands to show respect.",
+          "It's polite to inquire about someone's well-being before discussing business."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Community and Family",
+        "practices": [
+          "Family and community are highly valued, and gatherings are frequent.",
+          "Respect for elders is paramount, and their opinions are highly regarded."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing the genocide in a casual or insensitive manner.",
+        "severity": "Severe",
+        "context": "Social and public settings",
+        "recommendation": "Approach the topic with sensitivity and respect."
+      },
+      {
+        "description": "Pointing with the index finger.",
+        "severity": "Mild",
+        "context": "Social interactions",
+        "recommendation": "Use the whole hand to gesture instead."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may start late.",
+        "Begin with greetings and small talk before business discussions."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but appreciated.",
+        "Avoid overly expensive gifts, as they may be seen as bribery."
+      ],
+      "negotiation_style": [
+        "Rwandans value consensus and may take time to make decisions.",
+        "Be patient and avoid high-pressure tactics."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards after the initial greeting.",
+        "Present and receive cards with both hands."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to invite you to start eating.",
+        "Use your right hand if eating with hands."
+      ],
+      "common_dishes": [
+        "Ugali",
+        "Isombe",
+        "Brochettes"
+      ],
+      "dining_customs": [
+        "Meals are often communal, and sharing is common.",
+        "Compliment the host on the food."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is customary."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Muraho",
+          "pronunciation": "Moo-rah-ho",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Murakoze",
+          "pronunciation": "Moo-rah-ko-zeh",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Bwana (Mr.)",
+        "Madame (Mrs.)"
+      ],
+      "tone_and_volume": "Polite and moderate; avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Ethnic relations"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Use in conversations to show attentiveness."
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use to show agreement or satisfaction."
+        }
+      ],
+      "personal_space": "Rwandans may stand close during conversations; personal space is less than in Western cultures.",
+      "touching": "Handshakes are common; hugging is reserved for close friends.",
+      "eye_contact": "Maintain eye contact to show interest, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "Islam"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays",
+        "Prayer five times a day for Muslims"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches or mosques.",
+        "Remove shoes before entering a mosque."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebration of the birth of Jesus Christ.",
+          "public_observances": "Church services, family gatherings"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "Varies based on lunar calendar",
+          "significance": "Festival of Sacrifice in Islam.",
+          "public_observances": "Prayers, feasts, charity"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest; avoid overly revealing clothing.",
+      "business": "Formal attire such as suits and dresses.",
+      "religious_sites": "Modest clothing covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches, but cover up when leaving the area."
+    },
+    "tipping_culture": "Tipping is not obligatory but appreciated, especially in restaurants and for service staff.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings, especially when visiting someone's home.",
+      "Avoid giving overly expensive gifts."
+    ],
+    "public_behavior": [
+      "Public displays of affection are uncommon and may be frowned upon.",
+      "Littering is discouraged; Rwanda is known for its cleanliness."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as fruit or pastries, when visiting a home.",
+      "Remove shoes if the host does so."
+    ],
+    "regional_differences": [
+      {
+        "region": "Kigali",
+        "notable_differences": [
+          "More cosmopolitan with diverse cultural influences."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Rwandan law prohibits discrimination based on ethnicity or religion."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Rwanda",
+    "summary": "Rwanda's internet infrastructure is rapidly developing, with significant investments in broadband and mobile networks. The country aims to become a regional technology hub, offering reliable connectivity for residents and digital nomads.",
+    "introduction": "Rwanda has made significant strides in improving its internet infrastructure, with a focus on expanding broadband access and mobile coverage. The government has implemented policies to encourage digital innovation and connectivity, making it an attractive destination for tech-savvy expats and digital nomads.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Rwanda has several ISPs offering a range of internet services, including fiber, DSL, and mobile broadband.",
+        "apps_websites": [
+          {
+            "name": "MTN Rwanda",
+            "type": "both",
+            "description": "MTN Rwanda is a leading telecommunications provider offering mobile and internet services across the country.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Kinyarwanda",
+                "code": "rw",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various data plans available, starting from 1,000 RWF for daily bundles.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by locals and expats for mobile and broadband internet services.",
+            "local_alternatives": [],
+            "international_alternatives": [
+              {
+                "name": "Airtel Rwanda",
+                "type": "both",
+                "description": "Airtel provides competitive mobile and internet services in Rwanda.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "Kinyarwanda",
+                    "code": "rw",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android",
+                  "Web"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Affordable data plans with various options for different needs.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among both locals and expats for reliable connectivity.",
+                "links": {
+                  "website": "https://www.airtel.co.rw",
+                  "app_store": "https://apps.apple.com/app/airtel-rwanda/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.airtel.rwanda"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.mtn.co.rw",
+              "app_store": "https://apps.apple.com/app/mtn-rwanda/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.mtn.rwanda"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "63%",
+      "mobile_usage": "Over 80% of the population uses mobile phones, with a growing number of smartphone users.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Rwanda's internet is generally reliable in urban areas but may be slower in rural regions.",
+        "The government is investing in expanding fiber optic networks to improve speeds and coverage."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet usage in Rwanda is subject to regulations by the Rwanda Utilities Regulatory Authority."
+      }
+    ],
+    "cultural_notes": [
+      "Internet cafes are popular in urban areas for those without personal internet access.",
+      "Social media is widely used for communication and business purposes."
+    ],
+    "recent_trends": [
+      "Increased investment in 4G LTE networks to enhance mobile internet speeds.",
+      "Growing interest in e-commerce and digital services among Rwandan consumers."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for affordable mobile internet access.",
+      "Explore co-working spaces in Kigali for reliable internet and networking opportunities."
+    ]
+  },
+  "language": {
+    "summary": "Rwanda is a multilingual country with Kinyarwanda, French, and English as its official languages. Kinyarwanda is the most widely spoken language and is used in everyday communication. French and English are prevalent in business and government settings, with English becoming increasingly dominant in education and international business.",
+    "official": true,
+    "name": {
+      "english": "Kinyarwanda",
+      "native": "Ikinyarwanda",
+      "nativeScript": "Ikinyarwanda"
+    },
+    "iso639Code": "kin",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Kinyarwanda has a complex noun class system.",
+      "Pronunciation can be challenging for non-native speakers."
+    ],
+    "percentageOfSpeakers": 90,
+    "useInBusiness": "Kinyarwanda is primarily used in local business settings, while English is preferred in international business contexts.",
+    "useInTourism": "Kinyarwanda is useful for basic communication with locals, but English is widely used in the tourism industry.",
+    "keyPhrases": [
+      {
+        "phrase": "Muraho",
+        "pronunciation": "Moo-rah-ho",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Murakoze",
+        "pronunciation": "Moo-rah-ko-zeh",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Amakuru?",
+        "pronunciation": "Ah-mah-koo-roo?",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Northern Kinyarwanda",
+        "regions": [
+          "Northern Province"
+        ],
+        "speakers": "Approximately 2 million",
+        "description": "A dialect with slight variations in pronunciation and vocabulary compared to standard Kinyarwanda."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 6,
+        "regions": [
+          "Urban areas"
+        ],
+        "usefulnessForExpats": "Useful in formal settings and for communication with older generations who were educated in French."
+      },
+      {
+        "name": "English",
+        "percentage": 4,
+        "regions": [
+          "Urban areas"
+        ],
+        "usefulnessForExpats": "Widely used in business, education, and government, making it essential for expats."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A language learning app offering basic Kinyarwanda courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Kinyarwanda-English Dictionary",
+        "description": "A comprehensive dictionary for translating between Kinyarwanda and English.",
+        "link": {
+          "url": "https://www.amazon.com",
+          "title": "Amazon"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "Intermediate learners",
+          "Reference"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Kinyarwanda Language Course at University of Rwanda",
+        "description": "An academic course offering in-depth study of Kinyarwanda.",
+        "cost": "Tuition fees apply",
+        "bestFor": [
+          "Serious learners",
+          "Students"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "The official languages of Rwanda are Kinyarwanda, French, and English, as per the Rwandan Constitution."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Rwanda is governed by civil law, and both civil and religious ceremonies are recognized. Foreign marriages are generally recognized, and marriage can have implications for visa status and property rights.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Rwanda is regulated by the Civil Code, and couples must comply with legal requirements for their marriage to be recognized."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in Rwanda",
+      "Proof of marriage to a Rwandan citizen",
+      "Basic knowledge of Kinyarwanda"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Rwandan marriages are generally recognized abroad, but it is advisable to check with the specific country's embassy or consulate.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate issued by the relevant authority.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification purposes.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Documents",
+          "description": "Submit all required documents to the local civil registry office.",
+          "estimated_time": "1-2 days",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "Birth Certificate",
+            "Passport",
+            "Certificate of No Impediment",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Attend a civil ceremony at the civil registry office.",
+          "estimated_time": "1 day",
+          "location": "Civil registry office",
+          "documents_needed": []
+        },
+        {
+          "name": "Receive Marriage Certificate",
+          "description": "Obtain the official marriage certificate after the ceremony.",
+          "estimated_time": "1-2 weeks",
+          "location": "Civil registry office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "2-3 weeks",
+      "total_estimated_cost": "50,000 RWF"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Muslim"
+      ],
+      "notes": "Religious ceremonies must be followed by a civil registration to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be signed before marriage",
+        "Witnessed by a notary"
+      ],
+      "notes": "Prenuptial agreements are recognized under Rwandan law and can outline property division and financial arrangements."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Spouses have inheritance rights, but a will can specify different arrangements."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spousal Visa",
+      "duration": "2 years",
+      "extension_options": [
+        "Renewable every 2 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial support",
+        "Police clearance certificate"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce must be filed through the civil court system and can be contested or uncontested.",
+      "grounds": [
+        "Adultery",
+        "Desertion",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Property is divided equitably, considering contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody possible."
+    }
+  },
+  "media": {
+    "summary": "Rwanda's media landscape is diverse, with a mix of state-owned and private outlets. The country has made strides in expanding its media presence, though press freedom remains a concern. English-language media is available, catering to both locals and expats.",
+    "media_landscape_overview": "Rwanda's media environment includes newspapers, radio, television, and online platforms. The government plays a significant role in media operations, and while there is a growing number of private outlets, state influence is notable. Press freedom is limited, with restrictions on critical reporting.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Rwanda's press freedom is constrained by government regulations and self-censorship among journalists. Critical reporting on government policies is often discouraged.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The New Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.newtimes.co.rw",
+        "description": "A leading English-language daily newspaper covering national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Rwanda Broadcasting Agency (RBA)",
+        "type": "television",
+        "language": [
+          "Kinyarwanda",
+          "English",
+          "French"
+        ],
+        "website": "https://www.rba.co.rw",
+        "description": "State-owned broadcaster providing news and entertainment in multiple languages.",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "television",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "KT Press",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.ktpress.rw",
+        "description": "An online news portal offering coverage of Rwandan and international news in English.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Kigali",
+        "description": "Kigali, as the capital city, hosts a variety of media outlets that cater to both local and international audiences.",
+        "local_outlets": [
+          {
+            "name": "Kigali Today",
+            "type": "online",
+            "language": [
+              "Kinyarwanda",
+              "English"
+            ],
+            "website": "https://www.kigalitoday.com",
+            "description": "A popular online platform providing news and events updates in Kigali.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Rwanda",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatrwanda.com",
+        "description": "A website dedicated to providing news, events, and resources for expats living in Rwanda.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Twitter - Rwanda News",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://twitter.com/RwandaNews",
+          "description": "A Twitter account aggregating news about Rwanda from various sources.",
+          "coverage": "international",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "AllAfrica - Rwanda",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://allafrica.com/rwanda",
+          "description": "An aggregator of news articles from across Africa, including Rwanda.",
+          "coverage": "international",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/network/africa/rwanda/",
+          "title": "Expat.com Rwanda Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to a VPN for unrestricted access to international news sites.",
+      "Follow multiple sources to get a balanced view of news and events.",
+      "Engage with local media to better understand cultural and social dynamics."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media operations in Rwanda are regulated by the Rwanda Media Commission, which enforces compliance with national laws."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Rwanda offers a vibrant social scene for expats, with numerous opportunities for networking, language exchange, and community building. Kigali, the capital city, is the hub for most expat activities, providing a range of events and platforms for social integration.",
+    "legal_notes": [
+      {
+        "note": "Meetups and social gatherings in Rwanda must comply with local laws and regulations, including any public health guidelines."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, Meetup is popular among expats in Kigali for organizing social events and activities.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, locals interested in international culture",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Facebook hosts several groups for expats in Rwanda, offering a space to share information, organize events, and connect with others.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats, locals, international students",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Kigali Convention Centre",
+        "type": "offline",
+        "description": "A major venue in Kigali for conferences, exhibitions, and social events, often hosting expat and international gatherings.",
+        "url": "https://www.kcc.rw",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Business professionals, expats, tourists",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Inema Arts Center",
+        "type": "offline",
+        "description": "A cultural hub in Kigali offering art exhibitions, workshops, and social events, popular among the expat community.",
+        "url": "https://www.inemaartcenter.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Artists, expats, art enthusiasts",
+        "cost": "Free entry, some events may have fees"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Kigali International Community School (KICS) Fair",
+        "frequency": "Annual",
+        "description": "An annual fair organized by KICS, featuring food stalls, games, and cultural performances, attracting both locals and expats.",
+        "typical_attendance": "Families, expats, local community",
+        "links": [
+          {
+            "url": "https://www.kicsrw.org",
+            "title": "KICS Website"
+          }
+        ],
+        "platforms": [
+          "Meetup",
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Kacyiru"
+        ],
+        "entry_requirements": "Open to the public",
+        "cost_range": "Free to moderate"
+      },
+      {
+        "name": "Kigali Language Exchange",
+        "frequency": "Weekly",
+        "description": "A weekly meetup for language enthusiasts to practice different languages, including Kinyarwanda, English, and French.",
+        "typical_attendance": "Language learners, expats, students",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Kigali-Language-Exchange/",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Nyarutarama"
+        ],
+        "entry_requirements": "Open to all language levels",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Kigali Expat Club",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "A community of expats in Kigali organizing regular social events, networking opportunities, and cultural activities.",
+        "membership_requirements": "Open to all expats and locals interested in international culture",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural outings",
+          "Networking events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/KigaliExpatClub",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Rwanda Cultural Heritage Academy",
+        "focus": [
+          "Cultural Preservation",
+          "Education",
+          "Community Engagement"
+        ],
+        "size": "200+ members",
+        "established": "2010",
+        "description": "An organization dedicated to preserving and promoting Rwandan culture through educational programs and community events.",
+        "membership_requirements": "Open to all interested in Rwandan culture",
+        "typical_activities": [
+          "Workshops",
+          "Cultural festivals",
+          "Educational tours"
+        ],
+        "links": [
+          {
+            "url": "https://www.culturalheritage.rw",
+            "title": "Official Website"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "Kinyarwanda",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Rwanda ICT Chamber",
+        "industry": "Technology",
+        "description": "A network for professionals in the ICT sector, offering events, workshops, and networking opportunities.",
+        "key_organizations": [
+          {
+            "name": "Rwanda Development Board",
+            "type": "Government Agency",
+            "description": "Facilitates investment and promotes economic development in Rwanda.",
+            "links": [
+              {
+                "url": "https://www.rdb.rw",
+                "title": "RDB Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "ICT Networking Night",
+            "frequency": "Monthly",
+            "description": "A monthly networking event for ICT professionals to connect and share industry insights.",
+            "typical_attendance": "ICT professionals, entrepreneurs, investors",
+            "links": [
+              {
+                "url": "https://www.ictchamber.rw",
+                "title": "ICT Chamber Website"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Kigali City Center"
+            ],
+            "entry_requirements": "Registration required",
+            "cost_range": "Free to moderate"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Rwandans place a high value on community and social harmony.",
+        "Punctuality is appreciated but not strictly adhered to."
+      ],
+      "etiquette_tips": [
+        "Greet everyone with a handshake and a smile.",
+        "Avoid discussing sensitive topics like politics and ethnicity."
+      ],
+      "common_misconceptions": [
+        "All Rwandans speak French fluently.",
+        "Rwanda is not safe for foreigners."
+      ],
+      "friendship_formation": "Friendships are often formed through community events and shared activities.",
+      "business_networking": "Networking is essential in Rwanda, with a focus on building trust and long-term relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Kigali",
+        "description": "Kigali is the capital and largest city of Rwanda, known for its cleanliness and safety. It is the main hub for expat activities and social events.",
+        "popular_areas": [
+          "Nyarutarama",
+          "Kacyiru",
+          "Kigali City Center"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Kigali is generally safe, but it's advisable to take standard precautions.",
+        "transportation_tips": "Public transportation is available, but many expats prefer using taxis or ride-sharing services."
+      }
+    ],
+    "seasonal_considerations": [
+      "The rainy season (March to May and October to December) may affect outdoor events."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange opportunities in Rwanda are abundant, with many locals eager to practice English and French.",
+      "options": [
+        "Language exchange meetups",
+        "Online language partner platforms"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Rwanda Retiree Network",
+          "focus": [
+            "Retirement Planning",
+            "Social Activities"
+          ],
+          "size": "100+ members",
+          "established": "2018",
+          "description": "A community for retirees in Rwanda to connect, share experiences, and participate in social activities.",
+          "membership_requirements": "Open to retirees and those planning retirement",
+          "typical_activities": [
+            "Monthly meetups",
+            "Travel excursions"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/RwandaRetireeNetwork",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Volunteer opportunities",
+        "Cultural tours"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Kigali Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "300+ families",
+          "established": "2016",
+          "description": "A network for families in Kigali to connect, share resources, and organize family-friendly activities.",
+          "membership_requirements": "Open to families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings",
+            "Parenting workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/KigaliFamilyNetwork",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Educational workshops",
+        "Outdoor adventures",
+        "Cultural experiences"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child-friendly facilities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Rwanda",
+    "summary": "Rwanda's real estate market is growing, with opportunities for both buying and renting properties. Kigali, the capital, is the most popular area for expats, offering a range of housing options from modern apartments to traditional homes.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "49 years",
+        "99 years"
+      ],
+      "renewal_options": [
+        "Renewable upon agreement"
+      ],
+      "notes": [
+        "Leasehold is the primary option for foreigners as freehold is restricted."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can own property but not land; they can lease land for up to 99 years."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "50,000-150,000 USD",
+        "notes": [
+          "Apartments are popular among expats due to their modern amenities."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "100,000-300,000 USD",
+        "notes": [
+          "Houses offer more space and privacy, often with gardens."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "200,000-500,000 USD",
+        "notes": [
+          "Villas are luxurious and often located in gated communities."
+        ],
+        "suitable_for": [
+          "Wealthy expats",
+          "Diplomats"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Kigali",
+        "description": "The capital city, known for its cleanliness and safety, offers a range of housing options.",
+        "average_price_per_sqm": 1500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping malls",
+          "International schools",
+          "Hospitals"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Musanze",
+        "description": "A city near Volcanoes National Park, popular for its scenic views and cooler climate.",
+        "average_price_per_sqm": 800,
+        "currency": "USD",
+        "popular_with_expats": false,
+        "safety_rating": 7,
+        "amenities": [
+          "Nature trails",
+          "Local markets"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property through a real estate agent",
+        "Negotiate the price and terms",
+        "Sign a preliminary agreement",
+        "Conduct due diligence",
+        "Sign the final contract and register the property"
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Property purchase agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "8-12%",
+      "term_lengths": [
+        "10 years",
+        "20 years"
+      ],
+      "notes": [
+        "Mortgages are available through local banks, but terms may vary."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Significant investment in property",
+          "Business plan"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Investor visas facilitate property purchase and business operations."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 30,
+      "rental_income_tax": 15,
+      "stamp_duty": 0.5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are relatively low, but capital gains tax can be significant."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Kigali Real Estate",
+        "website": "https://www.kigalirealestate.com",
+        "contact": "info@kigalirealestate.com",
+        "email": "info@kigalirealestate.com",
+        "phone": "+250 788 123 456",
+        "legal_notes": [
+          {
+            "note": "Kigali Real Estate is licensed by the Rwanda Development Board."
+          }
+        ],
+        "image_url": "https://www.kigalirealestate.com/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "French",
+          "Kinyarwanda"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "RWF",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Kinyarwanda",
+        "Limited English proficiency among local agents"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent",
+        "Use translation services for legal documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.rdb.rw",
+        "title": "Rwanda Development Board"
+      },
+      {
+        "url": "https://www.kigalirealestate.com/blog",
+        "title": "Kigali Real Estate Blog"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Rwanda",
+    "summary": "Rwanda offers a range of transportation options suitable for expats, including public buses, ride-hailing services, and private car rentals. The country's road infrastructure is improving, making it easier to navigate both urban and rural areas. Kigali, the capital, serves as the hub for most transportation services.",
+    "majorCities": [
+      {
+        "name": "Kigali",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Well-organized public bus system",
+          "Availability of ride-hailing services"
+        ]
+      },
+      {
+        "name": "Musanze",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Proximity to tourist attractions",
+          "Limited public transport options"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Kigali Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Kigali",
+          "Suburban areas"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Tap&Go card"
+        ],
+        "fareEstimates": {
+          "basic": "300 RWF",
+          "monthly": "10,000 RWF"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [
+          {
+            "url": "https://www.tapandgo.rw",
+            "title": "Tap&Go App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.rftc.rw",
+            "title": "RFTC Website"
+          }
+        ],
+        "tips": [
+          "Purchase a Tap&Go card for convenience",
+          "Buses can be crowded during peak hours"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yego Moto",
+        "availability": [
+          "Kigali",
+          "Musanze"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Mobile money"
+        ],
+        "averageCost": "500 RWF per km",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.yego.rider",
+            "title": "Yego Moto App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Mobile money account"
+        ],
+        "tips": [
+          "Negotiate fare before starting the ride",
+          "Use the app for estimated costs"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Home country license"
+        ],
+        "residents": [
+          "Rwandan driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good in urban areas, variable in rural regions",
+      "trafficLevels": "Moderate to heavy in Kigali",
+      "parkingAvailability": "Limited in city centers, more available in suburban areas",
+      "fuelCost": "1,200 RWF per liter",
+      "rentalOptions": {
+        "companies": [
+          "Europcar",
+          "Avis"
+        ],
+        "averageCosts": "50-100 USD per day",
+        "insuranceRequirements": "Mandatory third-party insurance"
+      },
+      "tips": [
+        "Drive cautiously, especially in rural areas",
+        "Be aware of local traffic rules"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Kigali to Musanze",
+            "Kigali to Huye"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.volcanoexpress.rw",
+              "title": "Volcano Express"
+            }
+          ],
+          "averageCost": "3,000 RWF",
+          "comfort": "Moderate",
+          "duration": "2-3 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for popular routes",
+        "Carry snacks and water for long journeys"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Public buses are the most cost-effective option",
+      "safetyTips": [
+        "Avoid traveling at night in rural areas",
+        "Use reputable taxi services"
+      ],
+      "accessibilityNotes": "Limited options for individuals with disabilities"
+    },
+    "seasonalConsiderations": [
+      "Roads can be slippery during the rainy season",
+      "Traffic may increase during major holidays"
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving in Rwanda requires adherence to local traffic laws and possession of a valid driving license."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Rwanda experiences a temperate tropical highland climate, with two rainy seasons and two dry seasons. The country's elevation moderates the temperatures, making it generally pleasant year-round. Kigali, the capital, has a mild climate with less variation in temperature compared to other regions.",
+    "climate_classification": "Tropical savanna climate (Aw)",
+    "seasons": [
+      {
+        "name": "Long Dry Season",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 27,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 81,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "The long dry season is characterized by sunny days and cooler nights, making it an ideal time for outdoor activities and travel.",
+        "expat_considerations": [
+          "Best time for hiking and exploring national parks.",
+          "Air quality is generally better due to lower humidity."
+        ]
+      },
+      {
+        "name": "Short Rainy Season",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 26,
+          "average_low_celsius": 16,
+          "average_high_fahrenheit": 79,
+          "average_low_fahrenheit": 61
+        },
+        "precipitation": {
+          "average_mm": 120,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "The short rainy season brings frequent showers, often in the afternoon, with lush landscapes and vibrant greenery.",
+        "expat_considerations": [
+          "Carry an umbrella or raincoat.",
+          "Expect occasional travel delays due to rain."
+        ]
+      },
+      {
+        "name": "Short Dry Season",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 17,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 63
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 75,
+          "evening_percent": 55
+        },
+        "description": "The short dry season is warm and relatively dry, with occasional light showers, making it a popular time for tourists.",
+        "expat_considerations": [
+          "Ideal for visiting cultural sites and engaging in community events.",
+          "Sunscreen and hydration are important due to increased sun exposure."
+        ]
+      },
+      {
+        "name": "Long Rainy Season",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 16,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 61
+        },
+        "precipitation": {
+          "average_mm": 150,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 90,
+          "evening_percent": 70
+        },
+        "description": "The long rainy season features heavy rainfall and high humidity, with cooler temperatures and lush vegetation.",
+        "expat_considerations": [
+          "Prepare for potential flooding in low-lying areas.",
+          "Suitable for indoor activities and cultural experiences."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 50,
+      "seasonal_variations": [
+        {
+          "season": "Long Dry Season",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "Dust",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Short Rainy Season",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Short Dry Season",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "Dust",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Long Rainy Season",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally safe for most individuals, but sensitive groups should monitor air quality during the rainy seasons."
+      ],
+      "best_regions": [
+        "Kigali",
+        "Musanze"
+      ],
+      "worst_regions": [
+        "Nyagatare",
+        "Rusizi"
+      ]
+    },
+    "humidity_overview": "Rwanda experiences moderate to high humidity levels, with the highest humidity occurring during the rainy seasons. Morning humidity is typically higher than in the evening.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Western Province",
+          "Northern Province"
+        ],
+        "typical_season": [
+          "Long Rainy Season"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Avoid traveling through flooded areas."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.meteorwanda.gov.rw",
+            "title": "Rwanda Meteorology Agency"
+          }
+        ]
+      },
+      {
+        "type": "Landslides",
+        "frequency": "Rare",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Northern Province",
+          "Western Province"
+        ],
+        "typical_season": [
+          "Long Rainy Season"
+        ],
+        "preparation_tips": [
+          "Be cautious when traveling in hilly areas during heavy rains.",
+          "Follow local advisories and evacuation orders."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.meteorwanda.gov.rw",
+            "title": "Rwanda Meteorology Agency"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Kigali",
+        "cities": [
+          "Kigali"
+        ],
+        "climate_type": "Tropical savanna",
+        "description": "Kigali has a mild climate with less temperature variation and moderate rainfall.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Less rainfall compared to other regions.",
+          "More urban heat due to city infrastructure."
+        ]
+      },
+      {
+        "region": "Northern Province",
+        "cities": [
+          "Musanze"
+        ],
+        "climate_type": "Tropical highland",
+        "description": "The Northern Province is cooler with more rainfall, especially near the mountains.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Cooler temperatures due to higher elevation.",
+          "Frequent mist and fog in the mornings."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "June to August",
+      "December to February"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban living",
+        "regions": [
+          "Kigali"
+        ],
+        "why": "Kigali offers modern amenities, international schools, and a vibrant expat community."
+      },
+      {
+        "preference": "Scenic and cooler climate",
+        "regions": [
+          "Northern Province"
+        ],
+        "why": "The Northern Province provides beautiful landscapes and a cooler climate, ideal for nature enthusiasts."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Long Dry Season",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunglasses",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Light jacket for evenings"
+        ]
+      },
+      {
+        "season": "Short Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Short Dry Season",
+        "essentials": [
+          "Comfortable clothing",
+          "Hat",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Light scarf"
+        ]
+      },
+      {
+        "season": "Long Rainy Season",
+        "essentials": [
+          "Rain boots",
+          "Waterproof jacket",
+          "Umbrella"
+        ],
+        "optional": [
+          "Warm layers"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated to cope with varying humidity levels.",
+      "Use mosquito repellent, especially during the rainy seasons.",
+      "Be aware of potential respiratory issues during high pollution days."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related advisories and warnings are issued by the Rwanda Meteorology Agency."
+      }
+    ]
+  }
+}

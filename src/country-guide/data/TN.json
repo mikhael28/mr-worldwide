@@ -1,0 +1,2793 @@
+{
+  "country_code": "TN",
+  "country": "Tunisia",
+  "banking": {
+    "country_code": "TN",
+    "country": "Tunisia",
+    "summary": "Tunisia's banking system is a mix of local and international banks, offering a range of services suitable for expats. While English is not widely spoken, some banks provide English support. Expats can open accounts with the right documentation, and foreign currency accounts are available.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of Address",
+          "Employment Letter"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Work Contract"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Residence Permit",
+      "Proof of Address",
+      "Employment Letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "Germany",
+        "Italy"
+      ],
+      "reporting_requirements": [
+        "Annual Tax Declaration"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "zhuh voo-dray oh-vreer uhn kont ban-kair"
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Quels sont les frais?",
+          "pronunciation": "kel sohn lay fray"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Appointments are recommended for opening accounts.",
+      "Cash is still widely used, but card payments are becoming more common."
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking Regulations",
+        "note": "All financial transactions are subject to Tunisian banking regulations and oversight."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banque Internationale Arabe de Tunisie (BIAT)",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.biat.com.tn",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 200,
+          "currency": "TND"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Foreign Currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence Permit",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Tunis",
+          "Sfax",
+          "Sousse"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 5,
+          "currency": "TND"
+        },
+        "locations": {
+          "headquarters": "Tunis",
+          "branch_locator_url": "https://www.biat.com.tn/nos-agences"
+        },
+        "legal_notes": [
+          {
+            "title": "Account Terms",
+            "note": "Terms and conditions apply to all accounts."
+          }
+        ]
+      },
+      {
+        "name": "Attijari Bank",
+        "international": true,
+        "english_support": false,
+        "website": "https://www.attijaribank.com.tn",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 150,
+          "checking": 250,
+          "currency": "TND"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence Permit"
+        ],
+        "branches_in_expat_areas": [
+          "Tunis",
+          "La Marsa",
+          "Carthage"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 4,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 1.5,
+          "atm_withdrawal_international": 6,
+          "currency": "TND"
+        },
+        "locations": {
+          "headquarters": "Tunis",
+          "branch_locator_url": "https://www.attijaribank.com.tn/nos-agences"
+        },
+        "legal_notes": [
+          {
+            "title": "International Transfers",
+            "note": "International transfers are subject to Tunisian regulations."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Tunisian cuisine is a vibrant blend of Mediterranean and North African flavors, characterized by its use of spices, olive oil, and fresh ingredients. It offers a variety of dishes that cater to different dietary preferences, making it accessible for expats.",
+    "cost_of_living": {
+      "budget_meal": "5-10 TND",
+      "mid_range_meal": "20-40 TND",
+      "high_end_meal": "50-100 TND",
+      "grocery_comparison": "Groceries are generally affordable, with local produce being cheaper than imported goods."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Tunis",
+        "description": "The capital city offers a mix of traditional and modern Tunisian dishes, often with a cosmopolitan twist.",
+        "signature_dishes": [
+          {
+            "name": "Brik",
+            "description": "A thin pastry filled with egg, tuna, and capers, deep-fried to a crispy texture.",
+            "typical_price_range": "2-5 TND",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains gluten",
+              "Contains eggs"
+            ]
+          },
+          {
+            "name": "Couscous",
+            "description": "A staple dish made with steamed semolina grains, served with meat or vegetables.",
+            "typical_price_range": "10-20 TND",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Vegetarian options available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Sfax",
+        "description": "Known for its seafood dishes, Sfax offers a unique taste of the Mediterranean.",
+        "signature_dishes": [
+          {
+            "name": "Seafood Paella",
+            "description": "A Tunisian twist on the Spanish classic, featuring local seafood and spices.",
+            "typical_price_range": "15-30 TND",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains shellfish"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Olive oil",
+      "Harissa",
+      "Couscous",
+      "Chickpeas",
+      "Tomatoes"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Frying",
+      "Baking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are widely available, especially in urban areas.",
+        "common_options": [
+          "Couscous with vegetables",
+          "Salads",
+          "Brik"
+        ],
+        "challenges": [
+          "Limited options in rural areas"
+        ],
+        "tips": [
+          "Ask for 'sans viande' to ensure no meat is included."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Vegan options are less common but can be found with some effort.",
+        "common_options": [
+          "Salads",
+          "Grilled vegetables"
+        ],
+        "challenges": [
+          "Dairy and eggs are commonly used in many dishes"
+        ],
+        "tips": [
+          "Communicate dietary restrictions clearly to avoid confusion."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is well-cooked"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Avoid raw or undercooked foods"
+      ],
+      "water_safety": "Tap water is generally safe in urban areas, but bottled water is recommended.",
+      "common_issues": [
+        "Stomach upset due to spice levels",
+        "Food allergies"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Charles Nicolle Hospital, Tunis",
+          "Habib Bourguiba Hospital, Sfax"
+        ],
+        "poison_control": "71 335 500"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "La Mamma",
+            "location": "Tunis",
+            "price_range": "20-50 TND",
+            "description": "Authentic Italian dishes with a Tunisian twist."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Limited but growing",
+        "price_comparison": "Slightly more expensive than local cuisine"
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Carrefour",
+        "Monoprix",
+        "Magasin Général"
+      ],
+      "local_markets": [
+        {
+          "name": "Marché Central de Tunis",
+          "location": "Tunis",
+          "specialty": "Fresh produce and seafood",
+          "operating_hours": "6 AM - 2 PM"
+        }
+      ],
+      "imported_goods_availability": "Available but can be expensive",
+      "cost_comparison": "Local products are cheaper than imported goods",
+      "online_options": [
+        "Jumia",
+        "Founa"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared",
+        "Bread is a staple at every meal"
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is customary.",
+      "table_manners": [
+        "Eat with the right hand",
+        "Wait for the host to start the meal"
+      ],
+      "cultural_notes": [
+        "Hospitality is highly valued",
+        "Guests are often offered more food than they can eat"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Summer",
+        "foods": [
+          "Watermelon",
+          "Melon",
+          "Figs"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Citrus fruits",
+          "Dates"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Tunisian Cooking Experience",
+        "location": "Tunis",
+        "focus": "Traditional Tunisian dishes",
+        "price_range": "50-100 TND",
+        "languages_offered": [
+          "English",
+          "French",
+          "Arabic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Eddelivery",
+      "Jumia Food",
+      "Tayara"
+    ]
+  },
+  "cultural": {
+    "country": "Tunisia",
+    "summary": "Tunisia is a country rich in cultural heritage, blending Arab, Berber, and Mediterranean influences. Expats can immerse themselves in a variety of cultural events and traditions that reflect the country's diverse history and vibrant community life.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Hijri",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "عيد الاستقلال",
+        "description": "Celebrates Tunisia's independence from France in 1956.",
+        "date": {
+          "fixed_date": "03-20",
+          "date_description": "20th of March every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates the country's independence and national pride.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Public offices and some businesses may be closed."
+          ]
+        }
+      },
+      {
+        "name": "Revolution and Youth Day",
+        "local_name": "عيد الثورة والشباب",
+        "description": "Marks the anniversary of the Tunisian Revolution in 2011.",
+        "date": {
+          "fixed_date": "01-14",
+          "date_description": "14th of January every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the revolution that led to political change and youth empowerment.",
+        "typical_activities": [
+          "Public speeches",
+          "Rallies",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Expect large gatherings and possible traffic disruptions."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Carthage International Festival",
+        "local_name": "مهرجان قرطاج الدولي",
+        "description": "A major cultural festival featuring music, theater, and dance performances from around the world.",
+        "date": {
+          "date_description": "Held annually in July and August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Promotes cultural exchange and showcases international and local talent.",
+        "typical_activities": [
+          "Concerts",
+          "Theater performances",
+          "Dance shows"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Carthage"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tickets may be required for certain events."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Douz Festival",
+        "local_name": "مهرجان دوز",
+        "description": "A celebration of the Sahara culture, featuring traditional music, dance, and camel races.",
+        "date": {
+          "date_description": "Held annually in December"
+        },
+        "is_public_holiday": false,
+        "duration_days": 4,
+        "significance": "Highlights the unique cultural heritage of the Sahara region.",
+        "typical_activities": [
+          "Camel racing",
+          "Folk music",
+          "Traditional dances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Douz"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Accommodation may be limited; booking in advance is recommended."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "Marks the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1 Shawwal",
+          "date_description": "Varies each year based on the Islamic lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "A time of celebration and feasting after a month of fasting.",
+        "typical_activities": [
+          "Family gatherings",
+          "Special prayers",
+          "Charitable giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect local customs and dress modestly during this period."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Regulations",
+        "note": "Public holidays are regulated by the Tunisian government and may affect business operations."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Tunisia's education system is a blend of public and private institutions, with a growing number of international schools catering to expat families. The system is structured to provide comprehensive education from primary through higher education, with various curricula options available.",
+    "structure": {
+      "levels": [
+        "Pre-primary",
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 16",
+      "progression_path": "Students progress from primary to secondary education, followed by optional higher education."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, often with a focus on English or French instruction.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum",
+          "French Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3-18",
+        "fees_range": "5,000-15,000 USD per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "Primarily in major cities like Tunis and Sousse",
+        "notable_examples": [
+          "American Cooperative School of Tunis",
+          "Lycée Gustave Flaubert"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Tunisian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Arabic",
+          "French"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence documentation",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Tunisian National Curriculum emphasizes Arabic and French language instruction, with a focus on mathematics, science, and humanities.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum",
+        "French Curriculum"
+      ],
+      "language_requirements": "Arabic is the primary language of instruction in public schools, while international schools offer English or French.",
+      "examination_systems": [
+        "Baccalauréat",
+        "International Baccalaureate Exams",
+        "IGCSE"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "First Term: September to December",
+        "Second Term: January to March",
+        "Third Term: April to June"
+      ],
+      "major_holidays": [
+        "Winter Break: December",
+        "Spring Break: March",
+        "Summer Break: July to August"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Tunis",
+            "University of Carthage"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions offering specialized programs, often with international affiliations.",
+          "notable_examples": [
+            "Mediterranean School of Business",
+            "Université Centrale"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Fulbright Program"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination",
+        "Language proficiency test"
+      ],
+      "visa_information": "Student visas are required for non-EU nationals, with proof of enrollment and financial means.",
+      "scholarship_opportunities": [
+        "Tunisian Government Scholarships",
+        "Erasmus+ Scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized learning support"
+      ],
+      "schools": [
+        "Centre d'Éducation Spécialisée de Tunis",
+        "Institut National des Sourds"
+      ],
+      "legal_rights": "Children with disabilities have the right to access education and receive necessary accommodations."
+    },
+    "language_considerations": [
+      "Arabic is the primary language of instruction in public schools.",
+      "French is widely used, especially in higher education.",
+      "English is commonly used in international schools."
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide necessary documentation (e.g., birth certificate, previous school records)",
+      "Attend interview or assessment if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "International schools: 5,000-15,000 USD per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and materials",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international students",
+        "Financial assistance for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as the Council of International Schools (CIS) or the International Baccalaureate Organization (IBO).",
+      "Public universities are accredited by the Tunisian Ministry of Higher Education."
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education Law",
+        "note": "Education is compulsory for children aged 6 to 16, as mandated by Tunisian law."
+      }
+    ]
+  },
+  "employment": {
+    "country": "Tunisia",
+    "summary": "Tunisia offers a range of employment opportunities for expats, particularly in sectors like tourism, education, and IT. However, navigating the job market requires understanding local regulations, work permits, and tax implications.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Tunisian employer",
+        "Submit application through the employer to the Ministry of Employment",
+        "Provide necessary documentation"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Tunisian company",
+        "Proof of qualifications"
+      ],
+      "processing_time": "4-8 weeks",
+      "cost": "200 TND",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Regulations",
+          "note": "Work permits are employer-specific and must be renewed annually."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Non-Tunisian nationals with a job offer"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Allowed to work for the sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Work Visa Conditions",
+            "note": "Work visas are contingent on having a valid work permit."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Business professionals attending meetings or conferences"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Not allowed to engage in employment",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Business Visa Limitations",
+            "note": "Holders cannot engage in paid employment."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Tunisia for more than 183 days in a calendar year"
+      ],
+      "income_tax_rates": "Progressive rates from 0% to 35%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 30th",
+      "tax_treaties": [
+        "France",
+        "Germany",
+        "Italy"
+      ],
+      "special_expat_provisions": [
+        "Certain allowances may be tax-exempt"
+      ],
+      "double_taxation_agreements": [
+        "United Kingdom",
+        "United States"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Compliance",
+          "note": "All residents must file annual tax returns."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "Employer: 16.57%, Employee: 9.18%",
+      "exemptions": [
+        "Short-term assignments under 6 months"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Contributions",
+          "note": "Mandatory for all employees, including foreigners."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Freelancer Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Tunisian Trade Register",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Subject to personal income tax rates",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "note": "Freelancers must comply with local business registration and tax laws."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "note": "No specific visa exists for digital nomads; entry is typically on a tourist visa."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "429 TND per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime paid at 125% of normal rate",
+      "paid_leave_entitlement": "30 days per year",
+      "maternity_paternity_leave": "Maternity: 30 days paid, Paternity: 1 day paid",
+      "termination_rules": "Notice period of 1 month required",
+      "legal_notes": [
+        {
+          "title": "Labor Law",
+          "note": "Employment contracts must comply with Tunisian labor laws."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors require local partnership"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Limited Liability Company",
+        "Public Limited Company"
+      ],
+      "minimum_capital_requirements": "1,000 TND for LLC",
+      "foreign_ownership_limits": "Up to 100% in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Ownership",
+          "note": "Foreigners can own businesses but must comply with sector-specific regulations."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "General Employment Laws",
+        "note": "Employment in Tunisia is governed by the Labor Code, which outlines rights and responsibilities for both employers and employees."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Tunisia",
+    "summary": "Tunisia is a country with a rich cultural heritage and diverse social customs. Understanding local etiquette is essential for expats to integrate smoothly into Tunisian society. Respect for traditions, religious practices, and social norms is highly valued.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes are common, often accompanied by a slight nod.",
+          "Use of the right hand for greetings and giving items is preferred."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Guests are often offered tea or coffee; it is polite to accept.",
+          "It is customary to bring a small gift when visiting someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Social interactions",
+        "recommendation": "Avoid public displays of affection as they may be considered inappropriate."
+      },
+      {
+        "description": "Criticizing religion",
+        "severity": "Severe",
+        "context": "Conversations",
+        "recommendation": "Avoid discussing or criticizing religious beliefs."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may not start on time.",
+        "Business cards are exchanged after introductions."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings, but small tokens are appreciated."
+      ],
+      "negotiation_style": [
+        "Negotiations can be lengthy; patience is important.",
+        "Building personal relationships is crucial for successful business dealings."
+      ],
+      "business_card_etiquette": [
+        "Present and receive business cards with the right hand.",
+        "Take a moment to look at the card before putting it away."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Eat with the right hand."
+      ],
+      "common_dishes": [
+        "Couscous",
+        "Brik",
+        "Harissa"
+      ],
+      "dining_customs": [
+        "Meals are often shared.",
+        "Bread is a staple at every meal."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is customary."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "As-salamu alaykum",
+          "pronunciation": "ah-sah-lahm ah-lay-koom",
+          "meaning": "Peace be upon you",
+          "context": "Greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "shoo-kran",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Sidi (Mr.)",
+        "Lalla (Ms.)"
+      ],
+      "tone_and_volume": "Polite and moderate; avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Positive approval",
+          "appropriate_use": "Use to show agreement or approval"
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude or impolite",
+          "appropriate_use": "Avoid using; gesture with the whole hand instead",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Tunisians stand closer than Westerners; a small step back is acceptable if uncomfortable.",
+      "touching": "Handshakes are common; avoid touching the opposite gender unless initiated.",
+      "eye_contact": "Direct eye contact is common but should be moderate."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting mosques.",
+        "Remove shoes before entering prayer areas."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "Varies based on the lunar calendar",
+          "significance": "Marks the end of Ramadan",
+          "public_observances": "Family gatherings, special prayers"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "Varies based on the lunar calendar",
+          "significance": "Commemorates the willingness of Ibrahim to sacrifice his son",
+          "public_observances": "Animal sacrifices, charitable giving"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest; avoid revealing clothing.",
+      "business": "Formal, with suits for men and conservative dresses or suits for women.",
+      "religious_sites": "Modest clothing; women may need to cover their heads.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable on beaches, but cover up when leaving the beach."
+    },
+    "tipping_culture": "Tipping is appreciated in restaurants, taxis, and for services, typically around 5-10%.",
+    "gift_giving": [
+      "When invited to a home, bring sweets or pastries.",
+      "Avoid giving alcohol unless you are certain the recipient drinks."
+    ],
+    "public_behavior": [
+      "Avoid loud or boisterous behavior in public.",
+      "Respect local customs and traditions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes if requested.",
+      "Compliment the host on their home."
+    ],
+    "regional_differences": [
+      {
+        "region": "South",
+        "notable_differences": [
+          "More conservative dress and social norms."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Conduct Regulations",
+        "note": "Public behavior is subject to local laws and cultural expectations."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Tunisia",
+    "summary": "Tunisia's internet infrastructure is steadily improving, with growing access to high-speed internet and widespread mobile coverage. Expats and digital nomads will find a conducive environment for remote work, though some challenges remain in rural areas.",
+    "introduction": "Tunisia offers a developing digital landscape with increasing internet penetration and mobile connectivity. The country is focused on expanding its digital services to support both residents and expats.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Tunisia offering various internet packages.",
+        "apps_websites": [
+          {
+            "name": "Tunisie Telecom",
+            "type": "both",
+            "description": "The largest ISP in Tunisia, providing a range of internet services including fiber and ADSL.",
+            "languages": [
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various packages starting from 30 TND per month.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by both locals and expats for reliable internet access.",
+            "international_alternatives": [
+              {
+                "name": "Orange",
+                "type": "both",
+                "description": "International telecom company offering internet services in Tunisia.",
+                "languages": [
+                  {
+                    "name": "Arabic",
+                    "code": "ar",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "Web",
+                  "iOS",
+                  "Android"
+                ],
+                "pricing_model": "subscription",
+                "popularity_score": 7,
+                "user_base_description": "Popular among expats for its international brand recognition.",
+                "links": {
+                  "website": "https://www.orange.tn"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.tunisietelecom.tn",
+              "app_store": "https://apps.apple.com/tn/app/tunisie-telecom/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.tunisietelecom"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Key mobile network providers in Tunisia offering extensive coverage.",
+        "apps_websites": [
+          {
+            "name": "Ooredoo Tunisia",
+            "type": "both",
+            "description": "A leading mobile network operator providing extensive 4G coverage across Tunisia.",
+            "languages": [
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Prepaid and postpaid plans available.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used for its reliable mobile coverage and competitive pricing.",
+            "links": {
+              "website": "https://www.ooredoo.tn",
+              "app_store": "https://apps.apple.com/tn/app/ooredoo-tunisia/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.ooredoo.tunisia"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 66% of the population has access to the internet.",
+      "mobile_usage": "Mobile penetration is high, with over 120% mobile subscription rate.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Urban areas have better internet speeds compared to rural regions.",
+        "Public Wi-Fi is available in cafes and public spaces, though security can be a concern."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "note": "Internet usage is subject to Tunisian laws, including content restrictions and data privacy regulations."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used, with Facebook being the most popular platform.",
+      "There is a growing interest in e-commerce and online services."
+    ],
+    "recent_trends": [
+      "Expansion of fiber optic networks in major cities.",
+      "Increased adoption of mobile payment solutions."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure internet access.",
+      "Choose a mobile plan with ample data if relying on mobile internet."
+    ]
+  },
+  "language": {
+    "summary": "In Tunisia, Arabic is the official language, with French widely used in business and education. Expats may find it beneficial to learn basic Arabic or French to navigate daily life and enhance their experience.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية",
+      "nativeScript": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Arabic",
+    "writingDirection": "RTL",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Arabic script is different from Latin alphabets.",
+      "Pronunciation can be challenging for non-native speakers.",
+      "Grammar and vocabulary are distinct from Indo-European languages."
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "French is predominantly used in business settings, especially in larger companies and international dealings.",
+    "useInTourism": "English and French are commonly used in tourist areas, with Arabic being essential for deeper cultural interactions.",
+    "keyPhrases": [
+      {
+        "phrase": "As-salamu alaykum",
+        "pronunciation": "ah-sah-lahm ah-lay-koom",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "shoo-kran",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Marhaban",
+        "pronunciation": "mar-ha-ban",
+        "meaning": "Hello"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Tunisian Arabic",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "11 million",
+        "description": "A dialect of Arabic with influences from Berber, French, and Italian, commonly spoken in everyday interactions."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 63,
+        "regions": [
+          "Urban areas, business sectors"
+        ],
+        "usefulnessForExpats": "Highly useful for business, education, and government interactions."
+      },
+      {
+        "name": "English",
+        "percentage": 7,
+        "regions": [
+          "Tourist areas, international schools"
+        ],
+        "usefulnessForExpats": "Useful for tourism and in some business contexts."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Arabic courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Tunisia Language Center",
+        "description": "Offers in-person and online courses in Arabic and French.",
+        "link": {
+          "url": "https://www.tunisia-language-center.com",
+          "title": "Tunisia Language Center"
+        },
+        "cost": "Varies by course",
+        "bestFor": [
+          "Serious learners",
+          "Expats living in Tunisia"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Arabic for Dummies",
+        "description": "A comprehensive guide to learning Arabic, suitable for beginners.",
+        "link": {
+          "url": "https://www.dummies.com",
+          "title": "Arabic for Dummies"
+        },
+        "cost": "Approximately $20",
+        "bestFor": [
+          "Self-study",
+          "Reference"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Use in Official Documents",
+        "note": "Arabic is required for all official documents, though French may be used in some business contexts."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Tunisia is governed by civil law, and both civil and religious ceremonies are recognized. Foreigners can marry in Tunisia, but specific documentation is required. Marriages conducted abroad are generally recognized if they comply with Tunisian legal standards.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "note": "Marriage in Tunisia is regulated by the Code of Personal Status, which outlines the legal requirements and implications of marriage."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Tunisia",
+      "Proficiency in Arabic",
+      "Good moral character"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Tunisia are recognized abroad if they meet the legal requirements of the foreign country.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "An official copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Passport",
+        "description": "A valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Required Documents",
+          "description": "Gather all necessary documents, including birth certificates and certificates of no impediment.",
+          "estimated_time": "1-2 weeks",
+          "location": "Home country and Tunisia",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Submit Documents to Municipality",
+          "description": "Submit all documents to the local municipality where the marriage will take place.",
+          "estimated_time": "1 day",
+          "location": "Local Municipality",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Civil Marriage Ceremony",
+          "description": "Attend the civil marriage ceremony at the municipality.",
+          "estimated_time": "1 day",
+          "location": "Municipality Office",
+          "documents_needed": [
+            "Passport"
+          ]
+        }
+      ],
+      "total_estimated_time": "2-4 weeks",
+      "total_estimated_cost": "200-500 TND"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic",
+        "Christian"
+      ],
+      "notes": "While religious ceremonies are recognized, a civil marriage is required for legal recognition."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be notarized",
+        "Both parties must agree"
+      ],
+      "notes": "Prenuptial agreements are recognized but must comply with Tunisian law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate.",
+      "inheritance": "Inheritance laws are governed by Islamic law, with specific shares allocated to heirs."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Financial means to support spouse"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party and is processed through the courts.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Property is divided according to the marriage contract and Tunisian law.",
+      "child_custody": "Custody decisions are made in the best interest of the child, often favoring the mother for young children."
+    }
+  },
+  "media": {
+    "summary": "Tunisia's media landscape is diverse, with a mix of state-owned, private, and international outlets. The country has made strides in press freedom since the 2011 revolution, but challenges remain. Expats can access a variety of English-language and expat-focused media sources, though most content is in Arabic and French.",
+    "media_landscape_overview": "Tunisia's media landscape includes a range of newspapers, television channels, radio stations, and online platforms. The state has historically controlled media, but the sector has become more liberalized post-2011. Despite improvements, issues like censorship and political influence persist.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Tunisia has seen improvements in press freedom since the 2011 revolution, but journalists still face legal and political pressures.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "La Presse",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "http://www.lapresse.tn",
+        "description": "One of the oldest and most respected newspapers in Tunisia, offering comprehensive national and international news coverage.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Tunis Afrique Presse (TAP)",
+        "type": "online",
+        "language": [
+          "Arabic",
+          "French",
+          "English"
+        ],
+        "website": "http://www.tap.info.tn",
+        "description": "The official Tunisian press agency providing news in multiple languages.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Tunisia Live",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.tunisia-live.net",
+        "description": "An online news platform providing news and analysis about Tunisia in English.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Tunis",
+        "description": "The capital city hosts a variety of media outlets, including newspapers, radio, and television stations.",
+        "local_outlets": [
+          {
+            "name": "Radio Tunis",
+            "type": "radio",
+            "language": [
+              "Arabic",
+              "French"
+            ],
+            "website": "http://www.radiotunis.tn",
+            "description": "A popular radio station in Tunis offering a mix of news, music, and talk shows.",
+            "coverage": "local",
+            "ownership": "State-owned",
+            "political_leaning": "neutral",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "FM",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.com Tunisia",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat.com/en/destination/africa/tunisia/",
+        "description": "An online platform providing resources and community forums for expats living in Tunisia.",
+        "coverage": "international",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Tunisia News",
+          "type": "online",
+          "language": [
+            "Arabic",
+            "French",
+            "English"
+          ],
+          "website": "https://www.facebook.com/TunisiaNews",
+          "description": "A Facebook page providing news updates about Tunisia.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Facebook"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Tunisia",
+          "type": "online",
+          "language": [
+            "Arabic",
+            "French",
+            "English"
+          ],
+          "website": "https://news.google.com/topics/CAAqBwgKMJmAmwsw5M2FAw",
+          "description": "A news aggregator providing a comprehensive view of news from various sources in Tunisia.",
+          "coverage": "national",
+          "ownership": "Google",
+          "political_leaning": "neutral",
+          "expat_relevance": 9,
+          "available_platforms": [
+            "Online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=425",
+          "title": "Tunisia Expat Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider using a VPN to access a wider range of international media.",
+      "Follow multiple sources to get a balanced view of news in Tunisia.",
+      "Engage with local expat communities online for firsthand insights and recommendations."
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "note": "Media in Tunisia is subject to regulations that aim to balance freedom of expression with national security and public order."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Tunisia offers a variety of meetups and social groups that cater to expats, language enthusiasts, and those looking to integrate into the local community. From language exchanges to cultural events, there are numerous opportunities to build a network and immerse oneself in Tunisian culture.",
+    "legal_notes": [
+      {
+        "title": "Public Gathering Regulations",
+        "note": "Meetups and public gatherings are subject to local laws and regulations, including permits for large events."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, including expat groups and language exchanges.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats, locals interested in cultural exchange",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Numerous groups focused on expat life, language exchange, and social events in Tunisia.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "French",
+          "Arabic"
+        ],
+        "typical_demographics": "Expats, locals, language learners",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Café Culturel Liber'Thé",
+        "type": "offline",
+        "description": "A popular venue for cultural events, language exchanges, and social gatherings in Tunis.",
+        "url": "https://www.facebook.com/CafeCulturelLiberThe",
+        "popularity_score": 7,
+        "language_requirements": [
+          "French",
+          "Arabic"
+        ],
+        "typical_demographics": "Young professionals, students, expats",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Institut Français de Tunisie",
+        "type": "offline",
+        "description": "A cultural center offering events, language courses, and a space for social gatherings.",
+        "url": "https://www.institutfrancais-tunisie.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "French"
+        ],
+        "typical_demographics": "French speakers, cultural enthusiasts",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Tunis Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for practicing languages, including Arabic, French, and English.",
+        "typical_attendance": "20-30 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Tunis-Language-Exchange",
+            "title": "Tunis Language Exchange Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Lac 1, Tunis"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Expat Social Night",
+        "frequency": "Monthly",
+        "description": "A social event for expats to meet, network, and share experiences.",
+        "typical_attendance": "50-70 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/TunisiaExpats",
+            "title": "Tunisia Expats Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Gammarth, Tunis"
+        ],
+        "entry_requirements": "Open to expats",
+        "cost_range": "10-20 TND"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Tunisia Expats Network",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "A community for expats living in Tunisia to connect, share resources, and participate in events.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/TunisiaExpats",
+            "title": "Tunisia Expats Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Tunisian Cultural Society",
+        "focus": [
+          "Cultural Events",
+          "Language Exchange"
+        ],
+        "size": "300+ members",
+        "established": "2010",
+        "description": "A group dedicated to promoting Tunisian culture and facilitating language exchange.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural festivals",
+          "Language workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/TunisianCulturalSociety",
+            "title": "Tunisian Cultural Society Facebook Page"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "French",
+          "Arabic"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tunis Tech Network",
+        "industry": "Technology",
+        "description": "A network for professionals in the tech industry to connect, share knowledge, and explore opportunities.",
+        "key_organizations": [
+          {
+            "name": "Tunisian Startups",
+            "type": "Non-profit",
+            "description": "An organization supporting the startup ecosystem in Tunisia.",
+            "links": [
+              {
+                "url": "https://www.tunisianstartups.com",
+                "title": "Tunisian Startups"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks Tunis",
+            "frequency": "Bi-monthly",
+            "description": "A series of talks and networking events for tech enthusiasts.",
+            "typical_attendance": "100-150 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/Tech-Talks-Tunis",
+                "title": "Tech Talks Tunis Meetup"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Berges du Lac, Tunis"
+            ],
+            "entry_requirements": "Open to tech professionals",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social gatherings often revolve around meals and tea.",
+        "Networking is more personal and relationship-driven."
+      ],
+      "etiquette_tips": [
+        "Be punctual but flexible with time.",
+        "Dress modestly for social events."
+      ],
+      "common_misconceptions": [
+        "Tunisians are not open to foreigners; in reality, they are very hospitable."
+      ],
+      "friendship_formation": "Friendships are often formed through family connections and social events.",
+      "business_networking": "Building trust and personal relationships is crucial for successful business networking."
+    },
+    "city_specific_info": [
+      {
+        "city": "Tunis",
+        "description": "The capital city offers a vibrant mix of cultural events, social groups, and networking opportunities.",
+        "popular_areas": [
+          "Lac 1",
+          "Gammarth",
+          "La Marsa"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Public transport is available, but taxis and ride-sharing apps are more convenient."
+      },
+      {
+        "city": "Sousse",
+        "description": "A coastal city known for its beaches and historical sites, offering a relaxed lifestyle for expats.",
+        "popular_areas": [
+          "Medina",
+          "Kantaoui"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Safe, but be mindful of tourist scams.",
+        "transportation_tips": "Walking and cycling are popular; taxis are readily available."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer events often take place in the evenings due to high temperatures.",
+      "Winter gatherings may be indoors due to cooler weather."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange opportunities abound in Tunisia, with many groups and events focused on practicing Arabic, French, and English.",
+      "options": [
+        "Language exchange meetups",
+        "Cultural events",
+        "Online language platforms"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Tunisia",
+          "focus": [
+            "Social Events",
+            "Support"
+          ],
+          "size": "200+ members",
+          "established": "2018",
+          "description": "A community for retirees living in Tunisia to connect and support each other.",
+          "membership_requirements": "Retirees only",
+          "typical_activities": [
+            "Coffee mornings",
+            "Day trips"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/RetireesInTunisia",
+              "title": "Retirees in Tunisia Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural outings",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Tunisia",
+          "focus": [
+            "Family Activities",
+            "Support"
+          ],
+          "size": "300+ members",
+          "established": "2016",
+          "description": "A group for families living in Tunisia to share experiences and organize family-friendly events.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/FamiliesInTunisia",
+              "title": "Families in Tunisia Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Outdoor activities",
+        "Educational workshops",
+        "Cultural events"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Childcare availability"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Tunisia",
+    "summary": "The real estate market in Tunisia offers a range of opportunities for expats, with options to buy or rent properties in various regions. While foreign ownership of land is restricted, foreigners can purchase property with certain conditions. Popular expat areas include Tunis, Sousse, and Hammamet, known for their amenities and proximity to services.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "1-3 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable"
+      ],
+      "notes": [
+        "Lease agreements must be notarized."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "note": "Foreigners can buy property but cannot own agricultural land. Approval from the Governor is required for property purchases."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "100,000-300,000 TND",
+        "notes": [
+          "Popular in urban areas",
+          "Often come with shared amenities"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "300,000-1,000,000 TND",
+        "notes": [
+          "Ideal for larger families",
+          "Often located in suburban areas"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-250 sqm",
+        "average_price_range": "150,000-500,000 TND",
+        "notes": [
+          "Common in both urban and rural settings"
+        ],
+        "suitable_for": [
+          "Families",
+          "Expats seeking local experience"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Tunis",
+        "description": "The capital city with a mix of modern and traditional neighborhoods.",
+        "average_price_per_sqm": 2500,
+        "currency": "TND",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Sousse",
+        "description": "A coastal city known for its beaches and historical sites.",
+        "average_price_per_sqm": 1800,
+        "currency": "TND",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Resorts",
+          "Golf courses"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Hammamet",
+        "description": "A popular tourist destination with a relaxed atmosphere.",
+        "average_price_per_sqm": 2000,
+        "currency": "TND",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Spas",
+          "Nightlife"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer",
+        "Obtain approval from the Governor",
+        "Sign a preliminary contract",
+        "Complete due diligence and finalize the sale"
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Mortgages are available from local banks with specific conditions for foreigners."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of property ownership",
+          "Financial means"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Renewable annually with proof of continued ownership."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 15,
+      "stamp_duty": 5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are relatively low compared to other countries."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Tunisia Real Estate Agency",
+        "website": "https://www.tunisiarealestate.com",
+        "contact": "info@tunisiarealestate.com",
+        "email": "info@tunisiarealestate.com",
+        "phone": "+216 71 123 456",
+        "legal_notes": [
+          {
+            "title": "Agency Regulations",
+            "note": "All transactions are subject to Tunisian real estate laws."
+          }
+        ],
+        "image_url": "https://www.tunisiarealestate.com/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "Arabic",
+          "French",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "TND",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in French or Arabic",
+        "Limited English in rural areas"
+      ],
+      "tips": [
+        "Hire a translator for legal processes",
+        "Learn basic French or Arabic"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.globalpropertyguide.com/Africa/Tunisia",
+        "title": "Global Property Guide - Tunisia"
+      },
+      {
+        "url": "https://www.expat.com/en/guide/africa/tunisia/8-accommodation.html",
+        "title": "Expat.com - Accommodation in Tunisia"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Tunisia",
+    "summary": "Tunisia offers a variety of transportation options for expats, including a developing public transport system, ride-hailing services, and road networks. While public transport is affordable, it may not be as reliable as in other countries. Driving is common, but expats should be aware of local driving customs and road conditions.",
+    "majorCities": [
+      {
+        "name": "Tunis",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Extensive bus network",
+          "Tram system"
+        ]
+      },
+      {
+        "name": "Sfax",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Well-connected bus routes"
+        ]
+      },
+      {
+        "name": "Sousse",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Tourist-friendly transport options"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Société des Transports de Tunis (Transtu)",
+        "type": "bus",
+        "coverage": [
+          "Tunis",
+          "Ariana",
+          "Ben Arous"
+        ],
+        "operatingHours": "5:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Rechargeable cards"
+        ],
+        "fareEstimates": {
+          "basic": "0.5 TND",
+          "monthly": "30 TND"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://www.transtu.tn",
+            "title": "Transtu App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.transtu.tn",
+            "title": "Transtu Official Website"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Keep an eye on your belongings."
+        ]
+      },
+      {
+        "name": "Tunis Light Rail",
+        "type": "tram",
+        "coverage": [
+          "Tunis"
+        ],
+        "operatingHours": "5:30 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Rechargeable cards"
+        ],
+        "fareEstimates": {
+          "basic": "0.5 TND",
+          "monthly": "25 TND"
+        },
+        "accessibility": "Moderate accessibility with some low-floor trams",
+        "apps": [
+          {
+            "url": "https://www.transtu.tn",
+            "title": "Transtu App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.transtu.tn",
+            "title": "Transtu Official Website"
+          }
+        ],
+        "tips": [
+          "Trams are generally more reliable than buses.",
+          "Check the schedule in advance."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Bolt",
+        "availability": [
+          "Tunis",
+          "Sousse",
+          "Sfax"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card"
+        ],
+        "averageCost": "5-10 TND for short trips",
+        "apps": [
+          {
+            "url": "https://bolt.eu/en/cities/tunis/",
+            "title": "Bolt App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with internet access",
+          "Valid payment method"
+        ],
+        "tips": [
+          "Check the driver's rating before booking.",
+          "Confirm your destination with the driver."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)",
+          "Home country license"
+        ],
+        "residents": [
+          "Tunisian driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies; generally good in urban areas, poorer in rural regions",
+      "trafficLevels": "High in major cities, moderate in smaller towns",
+      "parkingAvailability": "Limited in city centers, better in suburban areas",
+      "fuelCost": "1.8 TND per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Sixt"
+        ],
+        "averageCosts": "100-200 TND per day",
+        "insuranceRequirements": "Basic insurance required, additional coverage recommended"
+      },
+      "tips": [
+        "Be cautious of aggressive driving behavior.",
+        "Watch out for pedestrians and cyclists."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "train",
+          "routes": [
+            "Tunis to Sousse",
+            "Tunis to Sfax"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.sncft.com.tn",
+              "title": "SNCFT Booking"
+            }
+          ],
+          "averageCost": "15-30 TND",
+          "comfort": "Moderate",
+          "duration": "2-4 hours"
+        },
+        {
+          "type": "bus",
+          "routes": [
+            "Tunis to Hammamet",
+            "Sousse to Monastir"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.tunisianbus.com",
+              "title": "Tunisian Bus Booking"
+            }
+          ],
+          "averageCost": "10-20 TND",
+          "comfort": "Basic",
+          "duration": "1-3 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance during peak travel seasons.",
+        "Check the schedule as delays can occur."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option.",
+      "safetyTips": [
+        "Avoid public transport late at night.",
+        "Use reputable ride-hailing services."
+      ],
+      "accessibilityNotes": "Public transport has limited accessibility for disabled individuals."
+    },
+    "seasonalConsiderations": [
+      "Traffic can be heavier during summer tourist season.",
+      "Public transport may be less frequent during Ramadan."
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Regulations",
+        "note": "Driving in Tunisia requires adherence to local traffic laws and possession of a valid driving license."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Tunisia has a Mediterranean climate in the north with hot, dry summers and mild, wet winters, while the south experiences a desert climate. The best time for expats to visit is during the spring and fall when temperatures are moderate and the weather is pleasant.",
+    "climate_classification": "Mediterranean and Desert",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 23,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 73,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 75,
+          "evening_percent": 55
+        },
+        "description": "Spring in Tunisia is mild and pleasant, with blooming flowers and moderate rainfall.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and sightseeing.",
+          "Comfortable weather for settling in and exploring the country."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 33,
+          "average_low_celsius": 21,
+          "average_high_fahrenheit": 91,
+          "average_low_fahrenheit": 70
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Summers are hot and dry, especially in the southern desert regions.",
+        "expat_considerations": [
+          "Stay hydrated and avoid outdoor activities during peak heat.",
+          "Air conditioning is recommended for comfort."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 17,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 63
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 6
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Autumn is characterized by cooler temperatures and occasional rain, making it a comfortable season.",
+        "expat_considerations": [
+          "Great time for cultural events and festivals.",
+          "Prepare for sudden weather changes and occasional rain."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 16,
+          "average_low_celsius": 8,
+          "average_high_fahrenheit": 61,
+          "average_low_fahrenheit": 46
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "Winters are mild and wet, especially in the northern regions.",
+        "expat_considerations": [
+          "Heating may be necessary in the evenings.",
+          "Ideal time for indoor cultural activities."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 50,
+      "seasonal_variations": [
+        {
+          "season": "Spring",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "Pollen",
+            "Dust"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "Ozone",
+            "Dust"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Dust",
+            "Particulate Matter"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Particulate Matter",
+            "Nitrogen Dioxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality, but sensitive groups should take precautions during high pollution days.",
+        "Use air purifiers indoors if sensitive to dust or pollen."
+      ],
+      "best_regions": [
+        "Northern Coastal Areas",
+        "Central Tunisia"
+      ],
+      "worst_regions": [
+        "Southern Desert Regions"
+      ]
+    },
+    "humidity_overview": "Humidity levels vary across the country, with coastal areas experiencing higher humidity compared to the arid south. Morning humidity is generally higher than in the evening.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Northern Tunisia",
+          "Coastal Areas"
+        ],
+        "typical_season": [
+          "Autumn",
+          "Winter"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.protectioncivile.tn",
+            "title": "Civil Protection Tunisia"
+          }
+        ]
+      },
+      {
+        "type": "Drought",
+        "frequency": "Frequent",
+        "risk_level": "High",
+        "affected_regions": [
+          "Southern Tunisia",
+          "Central Tunisia"
+        ],
+        "typical_season": [
+          "Summer"
+        ],
+        "preparation_tips": [
+          "Conserve water during dry periods.",
+          "Plan for water storage solutions."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.agriculture.tn",
+            "title": "Ministry of Agriculture Tunisia"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Northern Tunisia",
+        "cities": [
+          "Tunis",
+          "Bizerte"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Characterized by mild, wet winters and hot, dry summers.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher humidity levels",
+          "More rainfall compared to the south"
+        ]
+      },
+      {
+        "region": "Central Tunisia",
+        "cities": [
+          "Kairouan",
+          "Sousse"
+        ],
+        "climate_type": "Semi-arid",
+        "description": "Experiences hot summers and mild winters with less rainfall.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Less humidity than the north",
+          "More extreme temperature variations"
+        ]
+      },
+      {
+        "region": "Southern Tunisia",
+        "cities": [
+          "Tozeur",
+          "Gabes"
+        ],
+        "climate_type": "Desert",
+        "description": "Hot desert climate with very little rainfall and high temperatures.",
+        "expat_popularity": 5,
+        "notable_differences": [
+          "Very low humidity",
+          "Extreme heat during summer"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "March to May",
+      "September to November"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Northern Tunisia"
+        ],
+        "why": "Offers a comfortable climate year-round with access to urban amenities."
+      },
+      {
+        "preference": "Cultural Experience",
+        "regions": [
+          "Central Tunisia"
+        ],
+        "why": "Rich in historical sites and traditional Tunisian culture."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Umbrella for occasional rain"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Light sweater",
+          "Raincoat"
+        ],
+        "optional": [
+          "Scarf"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm clothing",
+          "Rain boots"
+        ],
+        "optional": [
+          "Gloves"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially during the summer months.",
+      "Use sunscreen to protect against strong UV rays.",
+      "Be mindful of air quality if you have respiratory issues."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Safety Regulations",
+        "note": "Follow local guidelines during extreme weather conditions such as floods or heatwaves."
+      }
+    ]
+  }
+}

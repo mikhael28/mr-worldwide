@@ -1,0 +1,2401 @@
+{
+  "country_code": "CU",
+  "country": "Cuba",
+  "banking": {
+    "country_code": "CU",
+    "country": "Cuba",
+    "summary": "Cuba's banking system is largely state-controlled, with limited services for foreigners. Expats may face challenges due to language barriers and restrictions on foreign currency accounts.",
+    "foreign_banks_allowed": false,
+    "foreign_currency_accounts_allowed": false,
+    "typical_opening_timeframe": "2-4 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [],
+        "additional_documents": []
+      },
+      {
+        "visa_type": "Temporary Residence Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of Address",
+          "Employment Contract"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Cuban ID Card",
+      "Proof of Address",
+      "Employment Contract"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Spain",
+        "Russia",
+        "China"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration",
+        "Foreign asset reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Me gustaría abrir una cuenta bancaria.",
+          "pronunciation": "Meh goo-sta-ree-a ah-breer oo-na kwen-ta ban-ka-ree-a."
+        },
+        {
+          "phrase": "Do you have an English-speaking representative?",
+          "translation": "¿Tiene un representante que hable inglés?",
+          "pronunciation": "Tee-eh-neh oon reh-preh-sen-tan-teh keh ah-bleh een-glehs?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours are typically from 8:30 AM to 3:00 PM, Monday to Friday.",
+      "Expect long queues and limited customer service in English.",
+      "Cash is still widely used, and ATMs may not always be reliable."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners are not allowed to hold CUP accounts, only CUC accounts, which are being phased out."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banco Metropolitano",
+        "international": false,
+        "english_support": false,
+        "website": "http://www.banco-metropolitano.com.cu",
+        "expat_friendly_score": 4,
+        "mobile_app_available": false,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 200,
+          "currency": "CUP"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Cuban ID Card"
+        ],
+        "branches_in_expat_areas": [
+          "Havana",
+          "Varadero"
+        ],
+        "services": {
+          "online_banking": false,
+          "international_transfers": false,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 50,
+          "international_transfer_incoming": 25,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 5,
+          "currency": "CUP"
+        },
+        "locations": {
+          "headquarters": "Havana",
+          "branch_locator_url": "http://www.banco-metropolitano.com.cu/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Accounts can only be opened in CUP or MLC (Moneda Libremente Convertible)."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Cuban cuisine is a fusion of Spanish, African, and Caribbean influences, characterized by its use of fresh ingredients and bold flavors. Staples include rice, beans, plantains, and pork, often seasoned with garlic, cumin, and citrus. Dining in Cuba is a social affair, with meals often shared among family and friends.",
+    "cost_of_living": {
+      "budget_meal": "3-5 USD",
+      "mid_range_meal": "10-15 USD",
+      "high_end_meal": "25-50 USD",
+      "grocery_comparison": "Groceries are generally affordable, but imported goods can be expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Havana",
+        "description": "Havana offers a mix of traditional Cuban dishes and modern culinary innovations.",
+        "signature_dishes": [
+          {
+            "name": "Ropa Vieja",
+            "description": "Shredded beef cooked with tomatoes, onions, and peppers.",
+            "typical_price_range": "8-12 USD",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          },
+          {
+            "name": "Arroz con Pollo",
+            "description": "Chicken and rice cooked with spices and vegetables.",
+            "typical_price_range": "6-10 USD",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains poultry"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Santiago de Cuba",
+        "description": "Known for its African influence, Santiago de Cuba offers spicy and flavorful dishes.",
+        "signature_dishes": [
+          {
+            "name": "Ajiaco",
+            "description": "A hearty stew made with root vegetables and meats.",
+            "typical_price_range": "5-9 USD",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Beans",
+      "Plantains",
+      "Pork",
+      "Citrus"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are limited but available in larger cities.",
+        "common_options": [
+          "Rice and beans",
+          "Vegetable stews"
+        ],
+        "challenges": [
+          "Limited variety",
+          "Cross-contamination"
+        ],
+        "tips": [
+          "Ask for dishes without meat",
+          "Visit vegetarian-friendly restaurants"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Gluten-free diets are not widely recognized, but naturally gluten-free foods are available.",
+        "common_options": [
+          "Rice dishes",
+          "Grilled meats"
+        ],
+        "challenges": [
+          "Limited labeling",
+          "Cross-contamination"
+        ],
+        "tips": [
+          "Stick to naturally gluten-free foods",
+          "Communicate dietary needs clearly"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Avoid undercooked meats"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Avoid raw foods"
+      ],
+      "water_safety": "Tap water is not recommended for drinking; use bottled water.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Cira Garcia Hospital",
+          "Hermanos Ameijeiras Hospital"
+        ],
+        "poison_control": "Dial 104 for emergencies"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Moderate",
+        "price_comparison": "Similar to local mid-range meals",
+        "notable_restaurants": [
+          {
+            "name": "La Piazza",
+            "location": "Havana",
+            "price_range": "15-25 USD",
+            "description": "Offers a variety of Italian dishes including pasta and pizza."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Limited",
+        "price_comparison": "Slightly higher than local meals",
+        "notable_restaurants": [
+          {
+            "name": "Tien-Tan",
+            "location": "Havana",
+            "price_range": "10-20 USD",
+            "description": "Traditional Chinese cuisine with a Cuban twist."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "TRD Caribe",
+        "Cimex"
+      ],
+      "local_markets": [
+        {
+          "name": "Agromercado 19 y B",
+          "location": "Havana",
+          "specialty": "Fresh produce",
+          "operating_hours": "6 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Limited and expensive",
+      "cost_comparison": "Local products are affordable, imported goods are costly",
+      "online_options": [
+        "None available"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared",
+        "Lunch is the main meal of the day"
+      ],
+      "tipping_practices": "10% is customary in restaurants",
+      "table_manners": [
+        "Wait to be seated",
+        "Keep hands visible"
+      ],
+      "cultural_notes": [
+        "Dining is a social event",
+        "Expect lively conversations"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Winter",
+        "foods": [
+          "Tamal en cazuela",
+          "Caldo gallego"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Mango",
+          "Guava"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Cuban Cooking Experience",
+        "location": "Havana",
+        "focus": "Traditional Cuban dishes",
+        "price_range": "30-50 USD",
+        "languages_offered": [
+          "Spanish",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Mandao"
+    ]
+  },
+  "cultural": {
+    "country": "Cuba",
+    "summary": "Cuba is a vibrant country with a rich cultural heritage, known for its music, dance, and festivals. Expats can immerse themselves in the local culture by participating in various events and understanding social customs.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Revolution Day",
+        "local_name": "Día de la Revolución",
+        "description": "Commemorates the beginning of the Cuban Revolution on July 26, 1953.",
+        "date": {
+          "fixed_date": "07-26",
+          "date_description": "July 26th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the start of the Cuban Revolution.",
+        "typical_activities": [
+          "Parades",
+          "Speeches",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Be respectful of the political significance."
+          ]
+        }
+      },
+      {
+        "name": "Liberation Day",
+        "local_name": "Día de la Liberación",
+        "description": "Celebrates the triumph of the Cuban Revolution on January 1, 1959.",
+        "date": {
+          "fixed_date": "01-01",
+          "date_description": "January 1st"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the victory of the Cuban Revolution.",
+        "typical_activities": [
+          "Fireworks",
+          "Public celebrations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Join public celebrations and enjoy the festive atmosphere."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Havana Carnival",
+        "local_name": "Carnaval de La Habana",
+        "description": "A vibrant festival featuring parades, music, and dance.",
+        "date": {
+          "date_description": "July, exact dates vary"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Celebrates Cuban culture and heritage.",
+        "typical_activities": [
+          "Parades",
+          "Live music",
+          "Dance performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Havana"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in parades and enjoy local music and dance."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Parrandas de Remedios",
+        "local_name": "Parrandas de Remedios",
+        "description": "A traditional festival with fireworks and parades in Remedios.",
+        "date": {
+          "fixed_date": "12-24",
+          "date_description": "December 24th"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "One of the oldest festivals in Cuba, known for its vibrant celebrations.",
+        "typical_activities": [
+          "Fireworks",
+          "Parades",
+          "Music"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Remedios"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Engage with locals and enjoy the festive atmosphere."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "local_name": "Navidad",
+        "description": "Celebration of the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "12-25",
+          "date_description": "December 25th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "A Christian holiday celebrating the birth of Jesus.",
+        "typical_activities": [
+          "Family gatherings",
+          "Church services",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local church services and family celebrations."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Participation in political events and demonstrations is restricted for foreigners."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Cuba's education system is highly centralized and state-funded, with a strong emphasis on universal access and literacy. While public education is free, options for international schooling are limited, and expat families may face challenges in finding suitable educational opportunities.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Primary Education",
+        "Secondary Education",
+        "Pre-University Education",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 15",
+      "progression_path": "Students progress from primary to secondary education, followed by pre-university or technical education, and then higher education."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools that offer international curricula, often catering to expatriate communities.",
+        "curriculum": [
+          "International Baccalaureate",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Spanish"
+        ],
+        "age_range": "3-18",
+        "fees_range": "5,000-15,000 USD per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Limited, primarily in Havana",
+        "notable_examples": [
+          "International School of Havana"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "State-funded schools offering the national curriculum.",
+        "curriculum": [
+          "Cuban National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residency",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Cuban National Curriculum focuses on a broad range of subjects including mathematics, science, literature, and history, with a strong emphasis on socialist values.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American Curriculum"
+      ],
+      "language_requirements": "Spanish is the primary language of instruction in public schools, while international schools may offer bilingual programs.",
+      "examination_systems": [
+        "National exams for secondary and pre-university levels"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to July",
+      "terms": [
+        "First Term: September to January",
+        "Second Term: February to July"
+      ],
+      "major_holidays": [
+        "Summer Break: July to August",
+        "Winter Break: December to January"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Havana",
+            "Universidad de Oriente"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with foreign universities",
+        "Joint degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination"
+      ],
+      "visa_information": "International students require a student visa, which can be obtained through the Cuban consulate with proof of enrollment."
+    },
+    "special_education": {
+      "services_available": [
+        "Specialized schools for children with disabilities",
+        "Inclusive education programs"
+      ],
+      "schools": [
+        "Escuela Solidaridad con Panamá"
+      ],
+      "legal_rights": "Cuban law mandates the right to education for all children, including those with disabilities."
+    },
+    "language_considerations": [
+      "Spanish is the primary language of instruction in public schools.",
+      "International schools may offer bilingual programs in English and Spanish."
+    ],
+    "registration_process": [
+      "Submit application to the chosen school",
+      "Provide necessary documentation such as birth certificate and proof of residency",
+      "Attend an interview or assessment if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "International schools: 5,000-15,000 USD per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and supplies"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international students at universities"
+      ]
+    },
+    "accreditation_information": [
+      "International schools may be accredited by organizations such as the International Baccalaureate Organization."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners can enroll their children in public schools, but language barriers may exist."
+      }
+    ]
+  },
+  "employment": {
+    "country": "Cuba",
+    "summary": "Cuba's job market is largely state-controlled, with limited opportunities for foreigners. Work permits are required for foreign nationals, and business opportunities are primarily available through joint ventures with the government.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application through employer",
+        "Provide proof of qualifications",
+        "Undergo background check"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Cuban employer",
+        "Proof of qualifications"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "Varies depending on employer",
+      "renewal_process": [
+        "Submit renewal application",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are tied to a specific employer and position."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Cuban employer"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Allows employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work visas are contingent on maintaining employment with the sponsoring employer."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Residency is based on physical presence for more than 183 days in a calendar year."
+      ],
+      "income_tax_rates": "Progressive rates up to 50%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "Spain",
+        "Russia",
+        "China"
+      ],
+      "special_expat_provisions": [
+        "Foreigners may be eligible for certain deductions and exemptions."
+      ],
+      "double_taxation_agreements": [
+        "Spain",
+        "Russia",
+        "China"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreigners are subject to Cuban income tax on income earned in Cuba."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension"
+      ],
+      "contribution_rates": "Employer: 14%, Employee: 5%",
+      "exemptions": [
+        "Diplomats and certain international organization employees"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreign employees must contribute to the Cuban social security system unless exempt."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": false,
+      "visa_requirements": [],
+      "business_registration_required": false,
+      "taxation": "Not applicable",
+      "legal_notes": [
+        {
+          "note": "Freelance work is not officially recognized for foreigners."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Cuba does not offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "400 CUP per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime is compensated at 150% of the regular rate",
+      "paid_leave_entitlement": "30 days per year",
+      "maternity_paternity_leave": "18 weeks maternity leave, 12 weeks paternity leave",
+      "termination_rules": "Termination requires just cause and notice period",
+      "legal_notes": [
+        {
+          "note": "Employment laws are heavily regulated by the state."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreigners must partner with the government for most business activities."
+      ],
+      "company_types": [
+        "Joint Venture",
+        "Economic Association Contract"
+      ],
+      "minimum_capital_requirements": "Varies by industry",
+      "foreign_ownership_limits": "Up to 49% in joint ventures",
+      "legal_notes": [
+        {
+          "note": "Foreign investment is primarily through joint ventures with state entities."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Cuba's employment and business environment is highly regulated and state-controlled."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Cuba",
+    "summary": "Cuban etiquette is deeply rooted in its rich cultural heritage, with a strong emphasis on social interactions, respect, and hospitality. Understanding local customs and communication styles is essential for expats to integrate smoothly.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Greet with a handshake and a smile.",
+          "Use formal titles like 'Señor' or 'Señora' until invited to use first names.",
+          "Kissing on the cheek is common among friends and family."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family gatherings",
+        "practices": [
+          "Family is central to Cuban life; expect to be invited to family events.",
+          "Bring a small gift or food item when invited to someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Criticizing the government or political system.",
+        "severity": "Severe",
+        "context": "Public discussions",
+        "recommendation": "Avoid political discussions unless you know the views of those present."
+      },
+      {
+        "description": "Refusing food or drink when offered.",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Politely accept or try a small amount."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but not strictly adhered to.",
+        "Begin meetings with small talk to build rapport."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but are appreciated.",
+        "If giving a gift, choose something small and thoughtful."
+      ],
+      "negotiation_style": [
+        "Expect lengthy discussions; decisions are made collectively.",
+        "Building personal relationships is key to successful negotiations."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Present your card with both hands as a sign of respect."
+      ],
+      "dress_code": "Business attire is formal; suits for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait to be seated by the host.",
+        "Keep hands visible above the table."
+      ],
+      "common_dishes": [
+        "Ropa Vieja",
+        "Arroz con Pollo",
+        "Tostones"
+      ],
+      "dining_customs": [
+        "Meals are social events; expect lively conversation.",
+        "It's common to share food among the group."
+      ],
+      "tipping_practices": "A 10% tip is customary in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Hola",
+          "pronunciation": "OH-lah",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Gracias",
+          "pronunciation": "GRAH-see-as",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Señor",
+        "Señora",
+        "Señorita"
+      ],
+      "tone_and_volume": "Cubans often speak loudly and with enthusiasm; this is a sign of engagement, not anger.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal income"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Casual settings"
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid in formal settings",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Cubans are comfortable with close personal space during conversations.",
+      "touching": "Touching is common; a pat on the back or shoulder is friendly.",
+      "eye_contact": "Direct eye contact is important and shows sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Catholicism",
+        "Santería"
+      ],
+      "common_practices": [
+        "Attending church services",
+        "Participating in religious festivals"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Be respectful and quiet during services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebration of the birth of Jesus Christ.",
+          "public_observances": "Family gatherings and church services."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual and comfortable, but neat.",
+      "business": "Formal; suits for men and conservative dresses or suits for women.",
+      "religious_sites": "Modest clothing; avoid shorts and sleeveless tops.",
+      "beaches_and_tourist_areas": "Swimwear is appropriate at the beach, but cover up when leaving the area."
+    },
+    "tipping_culture": "Tipping is appreciated in service industries, with 10% being standard in restaurants.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected; consider bringing small items from your home country."
+    ],
+    "public_behavior": [
+      "Public displays of affection are common and accepted.",
+      "Loud conversations and laughter are typical in social settings."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as flowers or sweets, when visiting a home.",
+      "Compliment the host on their home and hospitality."
+    ],
+    "regional_differences": [
+      {
+        "region": "Havana",
+        "notable_differences": [
+          "More cosmopolitan and diverse, with a mix of traditional and modern customs."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners should avoid participating in political demonstrations or activities."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Cuba",
+    "summary": "Cuba's internet infrastructure is limited, with restricted access and slow speeds. Mobile coverage is improving, but digital nomads may face challenges due to connectivity issues and censorship.",
+    "introduction": "Cuba's internet landscape is unique due to its state-controlled infrastructure and limited access. While improvements have been made in recent years, connectivity remains a challenge for residents and expats alike.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering internet services in Cuba, primarily state-owned.",
+        "apps_websites": [
+          {
+            "name": "ETECSA",
+            "type": "both",
+            "description": "The state-owned telecommunications company providing internet and mobile services.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "paid",
+            "pricing_details": "Internet access is available through prepaid cards or monthly plans.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across Cuba, as it is the primary provider.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.etecsa.cu"
+            },
+            "media": [
+              {
+                "url": "https://www.etecsa.cu/images/logo.png",
+                "type": "image",
+                "caption": "ETECSA Logo",
+                "alt": "ETECSA Logo"
+              }
+            ],
+            "legal_considerations": [
+              "Internet access is subject to government monitoring and censorship."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Networks",
+        "description": "Mobile network services available in Cuba.",
+        "apps_websites": [
+          {
+            "name": "Cubacel",
+            "type": "both",
+            "description": "The mobile division of ETECSA, providing cellular services.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "paid",
+            "pricing_details": "Prepaid and postpaid plans are available.",
+            "popularity_score": 8,
+            "user_base_description": "Most widely used mobile network in Cuba.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.etecsa.cu/telefonia_movil/"
+            },
+            "media": [
+              {
+                "url": "https://www.etecsa.cu/images/cubacel_logo.png",
+                "type": "image",
+                "caption": "Cubacel Logo",
+                "alt": "Cubacel Logo"
+              }
+            ],
+            "legal_considerations": [
+              "Mobile data is limited and expensive compared to global standards."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 40% of the population has internet access.",
+      "mobile_usage": "Mobile usage is widespread, with increasing smartphone adoption.",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Internet speeds are generally slow, averaging around 2-3 Mbps.",
+        "Public Wi-Fi hotspots are available but often crowded.",
+        "Home internet connections are limited and expensive."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet access is heavily regulated and monitored by the government."
+      }
+    ],
+    "cultural_notes": [
+      "Internet access is often seen as a luxury, with many relying on public Wi-Fi hotspots."
+    ],
+    "recent_trends": [
+      "Increased availability of mobile data packages.",
+      "Expansion of public Wi-Fi zones across the country."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN to access restricted content.",
+      "Be prepared for limited connectivity and plan work accordingly."
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language of Cuba, spoken by the majority of the population. While English is not widely spoken, especially outside tourist areas, learning basic Spanish is essential for expats to navigate daily life and integrate into the community.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español",
+      "nativeScript": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Spanish grammar and pronunciation can be challenging for English speakers.",
+      "The use of verb conjugations and gendered nouns requires practice."
+    ],
+    "percentageOfSpeakers": 99.8,
+    "useInBusiness": "Spanish is the primary language used in business settings. English may be used in international business contexts, but proficiency in Spanish is highly beneficial.",
+    "useInTourism": "Spanish is predominantly used in tourism, although English is more common in major tourist areas and hotels.",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "OH-lah",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "GRAH-see-as",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "¿Cuánto cuesta?",
+        "pronunciation": "KWAN-toh KWES-tah",
+        "meaning": "How much does it cost?"
+      },
+      {
+        "phrase": "Por favor",
+        "pronunciation": "POR fah-VOR",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Lo siento",
+        "pronunciation": "loh SYEN-toh",
+        "meaning": "I'm sorry"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Cuban Spanish",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "11 million",
+        "description": "Cuban Spanish features unique vocabulary and pronunciation influenced by African, Indigenous, and Caribbean languages."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Haitian Creole",
+        "percentage": 1.1,
+        "regions": [
+          "Guantánamo",
+          "Santiago de Cuba"
+        ],
+        "usefulnessForExpats": "Limited usefulness unless interacting with Haitian communities."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Spanish courses for beginners.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo Website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers free resources for learning Spanish, including audio, video, games, and vocabulary.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages/spanish/",
+          "description": "BBC Languages Spanish"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-learners",
+          "Intermediate learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Spanish with Paul",
+        "description": "An online course focusing on conversational Spanish.",
+        "link": {
+          "url": "https://spanishwithpaul.com",
+          "description": "Spanish with Paul Website"
+        },
+        "cost": "Paid",
+        "bestFor": [
+          "Conversational skills",
+          "Intermediate learners"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "ConversationExchange",
+        "description": "A platform to find language exchange partners for practicing Spanish.",
+        "link": {
+          "url": "https://www.conversationexchange.com",
+          "description": "ConversationExchange Website"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Speaking practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "While Spanish is the official language, there are no legal requirements for expats to learn it, but it is highly recommended for integration."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Cuba involves a civil ceremony conducted by a notary public. Foreign marriages are recognized, but specific documentation is required. Marrying a Cuban national can have implications for residency and property rights.",
+    "legal_notes": [
+      {
+        "note": "Foreigners must provide authenticated and translated documents to marry in Cuba."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in Cuba",
+      "Proof of marriage to a Cuban citizen"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Cuban marriages are generally recognized abroad, but verification with the foreign country is recommended.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of the foreigner",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of the birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Single Status Affidavit",
+        "description": "Document proving the foreigner's single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, provide divorce decree or spouse's death certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents.",
+          "estimated_time": "2-4 weeks",
+          "location": "Home country and Cuban consulate",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Single Status Affidavit",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Submit Documents",
+          "description": "Submit documents to a Cuban notary for review.",
+          "estimated_time": "1 day",
+          "location": "Cuban notary office",
+          "documents_needed": [
+            "Authenticated and translated documents"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Attend the civil marriage ceremony conducted by a notary.",
+          "estimated_time": "1 day",
+          "estimated_cost": "100-200 USD",
+          "location": "Cuban notary office",
+          "documents_needed": [
+            "All previously submitted documents"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-6 weeks",
+      "total_estimated_cost": "100-200 USD"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant"
+      ],
+      "notes": "Religious ceremonies are not legally binding without a civil marriage."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be notarized",
+        "Signed by both parties"
+      ],
+      "notes": "Prenuptial agreements are recognized but must comply with Cuban law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property.",
+      "separate_property": "Property owned before marriage remains separate.",
+      "inheritance": "Spouses have inheritance rights under Cuban law."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Residence application"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce is obtained through a legal process in Cuban courts.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equitable distribution based on contribution and needs.",
+      "child_custody": "Decided based on the best interest of the child."
+    }
+  },
+  "media": {
+    "summary": "Cuba's media landscape is heavily state-controlled, with limited freedom of the press. Most media outlets are owned by the government, and independent journalism is restricted. Access to international news is available but often limited by internet connectivity and censorship.",
+    "media_landscape_overview": "The Cuban media is predominantly state-owned, with the government controlling most newspapers, radio, and television stations. Independent media is scarce, and journalists often face restrictions. The internet has provided some space for alternative voices, but access is limited and monitored.",
+    "press_freedom_info": {
+      "rating": "Not Free",
+      "description": "Cuba ranks low in global press freedom indices due to government control over media and restrictions on independent journalism.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Granma",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "http://www.granma.cu",
+        "description": "The official newspaper of the Cuban Communist Party, offering national and international news.",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 3,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Cubavisión",
+        "type": "television",
+        "language": [
+          "Spanish"
+        ],
+        "website": "http://www.cubavision.cu",
+        "description": "A major state-owned television channel providing news, entertainment, and cultural programming.",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "television",
+          "online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Havana Times",
+        "type": "online",
+        "language": [
+          "English",
+          "Spanish"
+        ],
+        "website": "https://havanatimes.org",
+        "description": "An independent online publication offering news and commentary about Cuba in English.",
+        "coverage": "national",
+        "ownership": "independent",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Havana",
+        "description": "Havana, as the capital, hosts the majority of Cuba's media outlets, including national newspapers and television stations.",
+        "local_outlets": [
+          {
+            "name": "Radio Habana Cuba",
+            "type": "radio",
+            "language": [
+              "Spanish",
+              "English"
+            ],
+            "website": "http://www.radiohc.cu",
+            "description": "A state-run international broadcaster providing news and cultural programs.",
+            "coverage": "international",
+            "ownership": "state-owned",
+            "political_leaning": "state-owned",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "radio",
+              "online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "OnCuba News",
+        "type": "online",
+        "language": [
+          "English",
+          "Spanish"
+        ],
+        "website": "https://oncubanews.com",
+        "description": "An online platform offering news and features about Cuba, aimed at both locals and expats.",
+        "coverage": "national",
+        "ownership": "independent",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "CubaDebate",
+          "type": "online",
+          "language": [
+            "Spanish"
+          ],
+          "website": "http://www.cubadebate.cu",
+          "description": "A government-run news website and social media platform providing news and commentary.",
+          "coverage": "national",
+          "ownership": "state-owned",
+          "political_leaning": "state-owned",
+          "expat_relevance": 4,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/network/central-america/cuba/",
+          "description": "Expat.com Cuba Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Use a VPN to access a wider range of international news websites.",
+      "Be aware of government monitoring when accessing sensitive content.",
+      "Consider subscribing to international news services for more comprehensive coverage."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Cuba is subject to strict government regulations and censorship."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Cuba offers a variety of meetups and social groups for expats looking to integrate into the local community. While internet access can be limited, there are numerous opportunities for language exchange, cultural immersion, and networking.",
+    "legal_notes": [
+      {
+        "note": "Participation in political events is restricted for foreigners."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A popular platform for expats to connect, share experiences, and organize meetups.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp",
+        "type": "online",
+        "description": "Used for organizing small group meetups and staying in touch with local contacts.",
+        "popularity_score": 9,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Fábrica de Arte Cubano",
+        "type": "offline",
+        "description": "A cultural venue in Havana offering art exhibitions, live music, and social events.",
+        "popularity_score": 9,
+        "language_requirements": [
+          "Spanish"
+        ],
+        "typical_demographics": "Artists, musicians, expats, and tourists",
+        "cost": "5-10 USD entry fee"
+      },
+      {
+        "name": "Café Fortuna Joe",
+        "type": "offline",
+        "description": "A popular café in Havana known for its vibrant atmosphere and live music.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish"
+        ],
+        "typical_demographics": "Locals and expats",
+        "cost": "Moderate"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Havana Language Exchange",
+        "frequency": "Weekly",
+        "description": "A meetup for language enthusiasts to practice Spanish and English.",
+        "typical_attendance": "20-30 people",
+        "platforms": [
+          "Facebook Groups",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Vedado",
+          "Old Havana"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Cuban Salsa Night",
+        "frequency": "Monthly",
+        "description": "A social event for learning and dancing salsa with locals and expats.",
+        "typical_attendance": "50-100 people",
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Miramar"
+        ],
+        "entry_requirements": "Open to all, no dance experience required",
+        "cost_range": "5-10 USD"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Havana Expat Community",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A community for expats living in Havana to connect and share experiences.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/havanaexpats",
+            "description": "Havana Expat Community Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Cuban Cultural Enthusiasts",
+        "focus": [
+          "Cultural Events",
+          "History",
+          "Art"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A group for locals and expats interested in exploring Cuban culture.",
+        "membership_requirements": "Interest in Cuban culture",
+        "typical_activities": [
+          "Museum visits",
+          "Art exhibitions"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/cubanculture",
+            "description": "Cuban Cultural Enthusiasts Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "Spanish"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Cuba Business Network",
+        "industry": "Business",
+        "description": "A network for professionals and entrepreneurs to connect and explore business opportunities in Cuba.",
+        "key_organizations": [
+          {
+            "name": "Cuban Chamber of Commerce",
+            "type": "Government",
+            "description": "Facilitates business connections and opportunities in Cuba.",
+            "links": [
+              {
+                "url": "http://www.camaracuba.cu",
+                "description": "Cuban Chamber of Commerce Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Mixer",
+            "frequency": "Monthly",
+            "description": "A networking event for professionals to discuss business trends and opportunities.",
+            "typical_attendance": "30-50 people",
+            "platforms": [
+              "Facebook Groups"
+            ],
+            "neighborhoods": [
+              "Vedado"
+            ],
+            "entry_requirements": "Open to professionals",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Cuban social life is vibrant and community-oriented.",
+        "Expect a slower pace of life compared to Western countries."
+      ],
+      "etiquette_tips": [
+        "Greet people with a handshake and a smile.",
+        "Be open to spontaneous social gatherings."
+      ],
+      "common_misconceptions": [
+        "Cuba is often perceived as isolated, but it has a rich cultural exchange."
+      ],
+      "friendship_formation": "Friendships are formed through shared experiences and social gatherings.",
+      "business_networking": "Building personal relationships is key to successful business networking in Cuba."
+    },
+    "city_specific_info": [
+      {
+        "city": "Havana",
+        "description": "The capital city of Cuba, known for its vibrant culture and historical sites.",
+        "popular_areas": [
+          "Old Havana",
+          "Vedado",
+          "Miramar"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Public transportation is limited; taxis and shared rides are common."
+      }
+    ],
+    "seasonal_considerations": [
+      "The best time for outdoor meetups is during the dry season from November to April."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Cuba offers various language exchange opportunities for those looking to improve their Spanish or English.",
+      "options": [
+        "Language meetups",
+        "Tandem partners"
+      ],
+      "platforms": [
+        "ConversationExchange",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Cuba",
+          "focus": [
+            "Retirement Planning",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees living in Cuba to connect and share resources.",
+          "membership_requirements": "Retirees or those planning retirement",
+          "typical_activities": [
+            "Monthly luncheons",
+            "Cultural outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/retireesincuba",
+              "description": "Retirees in Cuba Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural tours",
+        "Social gatherings"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Havana",
+          "focus": [
+            "Family Activities",
+            "Childcare"
+          ],
+          "size": "Medium",
+          "established": "2016",
+          "description": "A group for families living in Havana to share experiences and organize activities.",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/familiesinhavana",
+              "description": "Families in Havana Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ],
+      "activities": [
+        "Park visits",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child-friendly venues"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Cuba",
+    "summary": "Cuba's real estate market is unique due to its socialist system, where most property is state-owned. Foreigners face significant restrictions on property ownership, but rental options are available in expat-friendly areas.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": false,
+    "foreigners_can_rent_out_property": false,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": false,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-10 years"
+      ],
+      "renewal_options": [
+        "Renewable upon government approval"
+      ],
+      "notes": [
+        "Leasehold agreements are subject to government regulations."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can only own property through inheritance or if they are permanent residents."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "50,000-150,000 USD",
+        "notes": [
+          "Prices vary significantly based on location and condition."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "Ownership is generally not allowed unless inherited."
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "100,000-300,000 USD",
+        "notes": [
+          "Houses are often passed down through families."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "Ownership is generally not allowed unless inherited."
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Havana",
+        "description": "The capital city, known for its vibrant culture and historic architecture.",
+        "average_price_per_sqm": 1500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Restaurants",
+          "Museums",
+          "Nightlife"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Varadero",
+        "description": "A popular beach resort town known for its beautiful beaches.",
+        "average_price_per_sqm": 1200,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Beaches",
+          "Resorts",
+          "Golf Courses"
+        ],
+        "proximity_to_services": {
+          "hospitals": false,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Identify a property through a local agent.",
+        "Negotiate terms with the property owner.",
+        "Sign a preliminary agreement.",
+        "Complete due diligence and legal checks.",
+        "Finalize the purchase with a notary."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Legal residency documents"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "100%",
+      "interest_rates": "Not applicable",
+      "term_lengths": [],
+      "notes": [
+        "Foreigners typically need to pay in full as mortgages are not available."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Permanent Residency",
+        "duration": "Indefinite",
+        "requirements": [
+          "Marriage to a Cuban citizen",
+          "Long-term employment in Cuba"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Permanent residency is required for property ownership."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0,
+      "capital_gains_tax": 4,
+      "rental_income_tax": 10,
+      "stamp_duty": 1,
+      "inheritance_tax": 0,
+      "notes": [
+        "Tax rates are subject to change based on government policies."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Havana Homes",
+        "website": "http://www.havanahomes.cu",
+        "contact": "info@havanahomes.cu",
+        "email": "info@havanahomes.cu",
+        "phone": "+53 7 1234567",
+        "legal_notes": [
+          {
+            "note": "All transactions must comply with Cuban real estate laws."
+          }
+        ],
+        "image_url": "http://www.havanahomes.cu/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Luxury homes"
+        ],
+        "languages_spoken": [
+          "Spanish",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "CUP",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in Spanish",
+        "Limited English-speaking agents"
+      ],
+      "tips": [
+        "Hire a bilingual lawyer",
+        "Use translation apps for communication"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.cubarealestate.com",
+        "description": "Cuba Real Estate Guide"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Cuba",
+    "summary": "Cuba's transportation system is a mix of public and private options, with unique challenges for expats. Public transportation is affordable but often crowded and unreliable, while driving presents its own set of challenges due to road conditions and vehicle availability.",
+    "majorCities": [
+      {
+        "name": "Havana",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Classic American cars used as taxis",
+          "Limited metrobus service"
+        ]
+      },
+      {
+        "name": "Santiago de Cuba",
+        "transportationQuality": "Limited",
+        "uniqueFeatures": [
+          "Horse-drawn carriages in some areas"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Metrobus",
+        "type": "bus",
+        "coverage": [
+          "Havana"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Prepaid cards"
+        ],
+        "fareEstimates": {
+          "basic": "0.10 USD",
+          "monthly": "5 USD"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "url": "http://www.metrobus.cu",
+            "description": "Metrobus Havana"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Keep small change handy for fare payment."
+        ]
+      },
+      {
+        "name": "Viazul",
+        "type": "bus",
+        "coverage": [
+          "Nationwide"
+        ],
+        "operatingHours": "Varies by route",
+        "paymentOptions": [
+          "Cash",
+          "Credit card"
+        ],
+        "fareEstimates": {
+          "basic": "10-30 USD depending on distance"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "url": "https://www.viazul.com",
+            "description": "Viazul Official Website"
+          }
+        ],
+        "tips": [
+          "Book tickets in advance, especially during peak travel seasons.",
+          "Arrive early to secure a good seat."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Taxi Colectivo",
+        "availability": [
+          "Havana",
+          "Varadero",
+          "Santiago de Cuba"
+        ],
+        "paymentOptions": [
+          "Cash"
+        ],
+        "averageCost": "5-15 USD depending on distance",
+        "apps": [],
+        "requirementsForUse": [
+          "Basic Spanish for communication"
+        ],
+        "tips": [
+          "Negotiate the fare before starting the journey.",
+          "Shared taxis may take longer due to multiple stops."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP) recommended"
+        ],
+        "residents": [
+          "Cuban driver's license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable, with many roads in poor condition",
+      "trafficLevels": "Moderate to heavy in urban areas",
+      "parkingAvailability": "Limited in city centers",
+      "fuelCost": "1.20 USD per liter",
+      "rentalOptions": {
+        "companies": [
+          "Rex",
+          "CubaCar",
+          "Havanautos"
+        ],
+        "averageCosts": "50-100 USD per day",
+        "insuranceRequirements": "Mandatory, often included in rental cost"
+      },
+      "tips": [
+        "Drive cautiously, especially at night due to poor lighting.",
+        "Be aware of cyclists and pedestrians on the road."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Havana to Santiago de Cuba",
+            "Havana to Varadero"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.viazul.com",
+              "description": "Viazul Booking"
+            }
+          ],
+          "averageCost": "25-50 USD",
+          "comfort": "Basic, with air conditioning on most buses",
+          "duration": "8-12 hours depending on route"
+        },
+        {
+          "type": "Train",
+          "routes": [
+            "Havana to Santiago de Cuba"
+          ],
+          "bookingOptions": [],
+          "averageCost": "15-30 USD",
+          "comfort": "Basic, often delayed",
+          "duration": "15-18 hours"
+        }
+      ],
+      "tips": [
+        "Consider taking an overnight bus to save on accommodation costs.",
+        "Train travel can be an adventure but expect delays."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Metrobus for short distances",
+        "Viazul for intercity travel"
+      ],
+      "costEfficiency": "Public transportation is very cost-effective.",
+      "safetyTips": [
+        "Keep personal belongings secure in crowded areas.",
+        "Avoid traveling alone late at night."
+      ],
+      "accessibilityNotes": "Public transportation has limited accessibility for disabled individuals."
+    },
+    "seasonalConsiderations": [
+      "Expect increased travel demand during the dry season (November to April).",
+      "Hurricane season (June to November) may disrupt travel plans."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners are advised to carry their passport and visa when using public transportation."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Cuba has a tropical climate characterized by warm temperatures year-round, with distinct wet and dry seasons. The best time for expats to visit or relocate is during the dry season from November to April, when the weather is cooler and less humid.",
+    "climate_classification": "Tropical",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 27,
+          "average_low_celsius": 19,
+          "average_high_fahrenheit": 81,
+          "average_low_fahrenheit": 66
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "The dry season is characterized by cooler temperatures and lower humidity, making it the most comfortable time for outdoor activities.",
+        "expat_considerations": [
+          "Ideal time for relocation due to pleasant weather.",
+          "Lower risk of hurricanes compared to the wet season.",
+          "Tourist areas may be busier during this peak season."
+        ]
+      },
+      {
+        "name": "Wet Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 88,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 180,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The wet season is marked by high humidity and frequent afternoon showers, with a higher risk of hurricanes.",
+        "expat_considerations": [
+          "Prepare for high humidity and potential flooding.",
+          "Hurricane season peaks from August to October.",
+          "Consider indoor activities and flexible travel plans."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive individuals should monitor air quality during higher pollution days."
+      ],
+      "best_regions": [
+        "Varadero",
+        "Cayo Coco"
+      ],
+      "worst_regions": [
+        "Havana"
+      ]
+    },
+    "humidity_overview": "Cuba experiences high humidity levels year-round, particularly during the wet season, which can be uncomfortable for some expats.",
+    "natural_disasters": [
+      {
+        "type": "Hurricanes",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Coastal areas",
+          "Havana"
+        ],
+        "typical_season": [
+          "August",
+          "September",
+          "October"
+        ],
+        "preparation_tips": [
+          "Have an emergency kit ready.",
+          "Stay informed about weather updates.",
+          "Know evacuation routes."
+        ],
+        "emergency_resources": [
+          {
+            "url": "http://www.met.inf.cu",
+            "description": "Cuban Meteorological Institute"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Havana",
+        "cities": [
+          "Havana"
+        ],
+        "climate_type": "Tropical",
+        "description": "Havana experiences warm temperatures with high humidity, especially during the wet season.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher pollution levels compared to rural areas.",
+          "More urban heat due to city infrastructure."
+        ]
+      },
+      {
+        "region": "Santiago de Cuba",
+        "cities": [
+          "Santiago de Cuba"
+        ],
+        "climate_type": "Tropical",
+        "description": "Santiago de Cuba is generally warmer and drier than Havana, with less rainfall.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Less rainfall compared to northern regions.",
+          "Higher temperatures year-round."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March",
+      "April"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Cultural Experience",
+        "regions": [
+          "Havana"
+        ],
+        "why": "Havana offers a rich cultural scene with historical sites and vibrant nightlife."
+      },
+      {
+        "preference": "Beach Lifestyle",
+        "regions": [
+          "Varadero",
+          "Cayo Coco"
+        ],
+        "why": "These regions provide beautiful beaches and a relaxed atmosphere."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes",
+          "Sunglasses"
+        ],
+        "optional": [
+          "Hat",
+          "Light scarf"
+        ]
+      },
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Raincoat",
+          "Umbrella",
+          "Breathable clothing"
+        ],
+        "optional": [
+          "Waterproof shoes",
+          "Insect repellent"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially during the wet season.",
+      "Use sunscreen to protect against strong UV rays.",
+      "Be aware of mosquito-borne diseases like dengue fever."
+    ],
+    "legal_notes": [
+      {
+        "note": "Expats should be aware of hurricane warnings and follow local guidance during emergencies."
+      }
+    ]
+  }
+}

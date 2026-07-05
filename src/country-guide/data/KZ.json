@@ -1,0 +1,2794 @@
+{
+  "country_code": "KZ",
+  "country": "Kazakhstan",
+  "banking": {
+    "country_code": "KZ",
+    "country": "Kazakhstan",
+    "summary": "Kazakhstan's banking system is modern and offers a range of services suitable for expatriates. Foreign banks operate in the country, and foreign currency accounts are available. The banking culture is generally formal, with a focus on security and compliance.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "additional_documents": [
+          "Work permit",
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Enrollment confirmation",
+          "Student ID"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Tax identification number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Russia",
+        "China",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration",
+        "Foreign asset reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Мен банк шотын ашқым келеді.",
+          "pronunciation": "Men bank shotyn ashqym keledi."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Төлемдер қандай?",
+          "pronunciation": "Tolemder qandai?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banks in Kazakhstan are generally open from 9 AM to 6 PM, Monday to Friday.",
+      "It is common to make appointments for complex banking services.",
+      "Cash is still widely used, although card payments are becoming more popular."
+    ],
+    "legal_notes": [
+      {
+        "note": "All financial transactions are subject to local anti-money laundering regulations.",
+        "source": "Kazakhstan Financial Supervisory Authority"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Halyk Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://halykbank.kz",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 100,
+          "currency": "KZT"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Almaty",
+          "Astana"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Almaty",
+          "branch_locator_url": "https://halykbank.kz/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Account holders must comply with local tax laws.",
+            "source": "Halyk Bank Terms and Conditions"
+          }
+        ]
+      },
+      {
+        "name": "Kaspi Bank",
+        "international": false,
+        "english_support": false,
+        "website": "https://kaspi.kz",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "account_types": [
+          "Checking",
+          "Savings"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Almaty",
+          "Astana"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": false,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "KZT"
+        },
+        "locations": {
+          "headquarters": "Almaty",
+          "branch_locator_url": "https://kaspi.kz/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Kaspi Bank does not offer multi-currency accounts.",
+            "source": "Kaspi Bank Customer Service"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Kazakhstan's cuisine is a rich blend of traditional nomadic dishes and influences from neighboring countries, offering a diverse culinary experience. The food culture is centered around meat, dairy, and bread, with a strong emphasis on hospitality and communal dining.",
+    "cost_of_living": {
+      "budget_meal": "500-1000 KZT",
+      "mid_range_meal": "2000-5000 KZT",
+      "high_end_meal": "10000-20000 KZT",
+      "grocery_comparison": "Groceries are generally affordable, with local products being cheaper than imported goods."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Almaty",
+        "description": "Almaty offers a mix of traditional Kazakh dishes and modern international cuisine, reflecting its status as a cultural hub.",
+        "signature_dishes": [
+          {
+            "name": "Beshbarmak",
+            "description": "A traditional dish made with boiled meat, typically lamb or beef, served over flat noodles.",
+            "typical_price_range": "1500-2500 KZT",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains gluten"
+            ]
+          },
+          {
+            "name": "Kazy",
+            "description": "A sausage made from horse meat, a delicacy in Kazakh cuisine.",
+            "typical_price_range": "2000-3000 KZT",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Astana",
+        "description": "Astana, the capital, features a variety of dining options, from traditional Kazakh to international cuisines.",
+        "signature_dishes": [
+          {
+            "name": "Kuurdak",
+            "description": "A dish of fried meat, usually lamb or beef, with onions and potatoes.",
+            "typical_price_range": "1000-2000 KZT",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Meat (lamb, beef, horse)",
+      "Dairy products",
+      "Wheat flour",
+      "Potatoes",
+      "Onions"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Frying",
+      "Grilling",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are limited as traditional Kazakh cuisine is meat-heavy.",
+        "common_options": [
+          "Salads",
+          "Vegetable soups"
+        ],
+        "challenges": [
+          "Limited variety in traditional restaurants"
+        ],
+        "tips": [
+          "Look for international restaurants or cook at home using local produce."
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Halal food is widely available due to the predominantly Muslim population.",
+        "common_options": [
+          "Most traditional dishes"
+        ],
+        "challenges": [
+          "Ensuring cross-contamination is avoided in mixed-cuisine restaurants"
+        ],
+        "tips": [
+          "Ask for halal certification in restaurants."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure meat is cooked properly."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Avoid raw or undercooked items."
+      ],
+      "water_safety": "Tap water is generally safe in major cities, but bottled water is recommended.",
+      "common_issues": [
+        "Foodborne illnesses from improperly stored food"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Central Clinical Hospital, Almaty",
+          "Astana Medical Center"
+        ],
+        "poison_control": "150"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Common in major cities",
+        "price_comparison": "Slightly more expensive than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Del Papa",
+            "location": "Almaty",
+            "price_range": "5000-10000 KZT",
+            "description": "Popular for its authentic Italian pizzas and pastas."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in urban areas",
+        "price_comparison": "Comparable to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Peking Palace",
+            "location": "Astana",
+            "price_range": "4000-8000 KZT"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Magnum",
+        "Ramstore",
+        "Small"
+      ],
+      "local_markets": [
+        {
+          "name": "Green Bazaar",
+          "location": "Almaty",
+          "specialty": "Fresh produce and meats",
+          "operating_hours": "9 AM - 7 PM"
+        },
+        {
+          "name": "Astana Market",
+          "location": "Astana",
+          "specialty": "Local and imported goods"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are widely available but more expensive.",
+      "cost_comparison": "Local products are cheaper than imported ones.",
+      "online_options": [
+        "Chocolife.me",
+        "Glovo"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Guests are often served first.",
+        "It's customary to offer a toast before drinking."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is common.",
+      "table_manners": [
+        "Use your right hand to eat.",
+        "Wait for the host to start the meal."
+      ],
+      "cultural_notes": [
+        "Hospitality is a key part of Kazakh culture, and guests are treated with great respect."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Nauryz Kozhe",
+          "Fresh herbs"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Kazy",
+          "Beshbarmak"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Kazakh Cooking Workshop",
+        "location": "Almaty",
+        "focus": "Traditional Kazakh dishes",
+        "price_range": "5000-8000 KZT",
+        "languages_offered": [
+          "Kazakh",
+          "Russian",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Chocolife.me",
+      "Glovo",
+      "Wolt"
+    ]
+  },
+  "cultural": {
+    "country": "Kazakhstan",
+    "summary": "Kazakhstan is a culturally rich country with a blend of traditional nomadic customs and modern influences. The country celebrates a variety of cultural events and holidays that offer expatriates opportunities to engage with local traditions and communities.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Nauryz",
+        "local_name": "Наурыз",
+        "description": "Nauryz is the Kazakh New Year, celebrated as a spring festival marking the beginning of a new year according to the Persian calendar.",
+        "date": {
+          "fixed_date": "March 21",
+          "date_description": "Fixed date on the Gregorian calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Symbolizes renewal and the coming of spring.",
+        "typical_activities": [
+          "Traditional music and dance performances",
+          "Preparation of Nauryz Kozhe, a special festive dish",
+          "Community gatherings and celebrations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local community events",
+            "Try traditional foods and learn about customs"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Тәуелсіздік күні",
+        "description": "Celebrates Kazakhstan's independence from the Soviet Union in 1991.",
+        "date": {
+          "fixed_date": "December 16",
+          "date_description": "Fixed date on the Gregorian calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the country's independence and national pride.",
+        "typical_activities": [
+          "Parades and fireworks",
+          "Cultural exhibitions",
+          "Official speeches and ceremonies"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Attend public events and parades",
+            "Be mindful of national pride and significance"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Almaty Apple Festival",
+        "description": "A festival celebrating the famous Almaty apples, featuring food stalls, music, and cultural performances.",
+        "date": {
+          "date_description": "Held annually in September"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Celebrates local produce and cultural heritage.",
+        "typical_activities": [
+          "Apple tasting and cooking competitions",
+          "Live music and cultural performances",
+          "Family-friendly activities"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Almaty"
+          ],
+          "main_celebration_locations": [
+            "Central Park, Almaty"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Engage with local vendors and try different apple varieties",
+            "Participate in cultural activities"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Astana Day",
+        "description": "Celebrates the founding of the capital city, Astana, with various events and activities.",
+        "date": {
+          "fixed_date": "July 6",
+          "date_description": "Fixed date on the Gregorian calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Honors the capital city and its development.",
+        "typical_activities": [
+          "Concerts and public performances",
+          "Fireworks displays",
+          "Exhibitions showcasing the city's history"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Astana"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Attend public celebrations and events",
+            "Explore the city's landmarks and history"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Kurban Ait",
+        "local_name": "Құрбан айт",
+        "description": "An important Islamic holiday commemorating the willingness of Ibrahim to sacrifice his son as an act of obedience to God.",
+        "date": {
+          "lunar_date": "10th day of Dhu al-Hijjah",
+          "date_description": "Varies according to the Islamic lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "A time for prayer, charity, and community gatherings.",
+        "typical_activities": [
+          "Special prayers at mosques",
+          "Sacrifice of animals and distribution of meat to the needy",
+          "Family gatherings and feasts"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious practices and customs",
+            "Participate in community events if invited"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays are regulated by the Labor Code of Kazakhstan.",
+        "source": "Kazakhstan Ministry of Labor and Social Protection"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Kazakhstan offers a diverse education system with options for both local and international curricula. The education system is structured to accommodate expatriate families, with several international schools available in major cities.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 17",
+      "progression_path": "Students typically progress from primary to secondary school, followed by higher education or vocational training."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3 to 18 years",
+        "fees_range": "USD 5,000 to USD 25,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "Common in major cities like Almaty and Astana",
+        "notable_examples": [
+          "Haileybury Almaty",
+          "Miras International School"
+        ]
+      },
+      {
+        "name": "Local Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Kazakh National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Kazakh",
+          "Russian"
+        ],
+        "age_range": "6 to 17 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Widely available across the country"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Kazakh National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "Kazakh and Russian are the primary languages in public schools; English is common in international schools.",
+      "examination_systems": [
+        "Unified National Testing",
+        "International Baccalaureate Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Autumn Term",
+        "Spring Term",
+        "Summer Term"
+      ],
+      "major_holidays": [
+        "Winter Break",
+        "Spring Break",
+        "Summer Break"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Al-Farabi Kazakh National University",
+            "Nazarbayev University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions often offering specialized programs.",
+          "notable_examples": [
+            "KIMEP University",
+            "Kazakh-British Technical University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Fulbright Program"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exams",
+        "Language proficiency tests"
+      ],
+      "visa_information": "Student visa required for international students, typically sponsored by the educational institution.",
+      "scholarship_opportunities": [
+        "Bolashak Scholarship",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized teaching staff"
+      ],
+      "schools": [
+        "Almaty Special School",
+        "Astana Special Education Center"
+      ],
+      "legal_rights": "Children with disabilities have the right to free education and appropriate accommodations under Kazakh law."
+    },
+    "language_considerations": [
+      "Kazakh and Russian are the primary languages of instruction in public schools.",
+      "English is widely used in international schools."
+    ],
+    "registration_process": [
+      "Submit application forms",
+      "Provide necessary documentation (e.g., birth certificate, proof of residence)",
+      "Attend interviews or assessments if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "USD 5,000 to USD 25,000 for international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and supplies",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as the Council of International Schools (CIS) or the International Baccalaureate Organization (IBO).",
+      "Local universities may be accredited by the Ministry of Education and Science of Kazakhstan."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education in Kazakhstan is governed by the Law on Education, which ensures access to education for all children.",
+        "source": "Ministry of Education and Science of Kazakhstan"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Kazakhstan's job market is growing, with opportunities in sectors such as oil and gas, mining, finance, and technology. Foreigners can work in Kazakhstan, but they typically require a work permit and appropriate visa. The country offers a favorable tax regime for expatriates, and there are opportunities for business startups, although certain restrictions apply.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Kazakh employer",
+        "Employer applies for a work permit on behalf of the employee",
+        "Submit required documents to the Ministry of Labor"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Kazakh company",
+        "Proof of qualifications",
+        "Medical certificate"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "Approximately 200 USD",
+      "renewal_process": [
+        "Submit renewal application before expiration",
+        "Provide updated employment contract",
+        "Medical check-up"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are typically tied to a specific employer and position.",
+          "source": "Kazakhstan Ministry of Labor"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Foreign nationals with a job offer in Kazakhstan"
+        ],
+        "duration": "Up to 1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Allowed with a valid work permit",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Work visas require a valid work permit.",
+            "source": "Kazakhstan Ministry of Foreign Affairs"
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Business travelers",
+          "Entrepreneurs"
+        ],
+        "duration": "Up to 90 days",
+        "extendable": false,
+        "work_rights": "Not permitted",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not allow employment.",
+            "source": "Kazakhstan Ministry of Foreign Affairs"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals spending 183 days or more in Kazakhstan are considered tax residents."
+      ],
+      "income_tax_rates": "10% flat rate for residents",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 1 of the following year",
+      "tax_treaties": [
+        "Russia",
+        "China",
+        "Germany",
+        "United States"
+      ],
+      "special_expat_provisions": [
+        "Non-residents are taxed only on Kazakhstan-sourced income."
+      ],
+      "double_taxation_agreements": [
+        "United Kingdom",
+        "France",
+        "Italy"
+      ],
+      "legal_notes": [
+        {
+          "note": "Kazakhstan has a network of double taxation treaties to prevent double taxation.",
+          "source": "Kazakhstan Tax Code"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension",
+        "Healthcare",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "10% of gross salary",
+      "exemptions": [
+        "Diplomats",
+        "International organization employees"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreign employees are required to contribute to the social security system unless exempted.",
+          "source": "Kazakhstan Social Security Law"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Work Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register as a sole proprietor",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Subject to individual income tax",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax laws.",
+          "source": "Kazakhstan Tax Code"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Kazakhstan does not currently offer a specific visa for digital nomads.",
+          "source": "Kazakhstan Ministry of Foreign Affairs"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "60,000 KZT per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime is paid at 1.5 times the regular rate",
+      "paid_leave_entitlement": "24 days per year",
+      "maternity_paternity_leave": "126 days for maternity leave",
+      "termination_rules": "Notice period of 1 month is required",
+      "legal_notes": [
+        {
+          "note": "Employment rights are protected under the Labor Code of Kazakhstan.",
+          "source": "Kazakhstan Labor Code"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors may require local partnership"
+      ],
+      "company_types": [
+        "Limited Liability Partnership",
+        "Joint Stock Company"
+      ],
+      "minimum_capital_requirements": "100,000 KZT for LLP",
+      "foreign_ownership_limits": "No limits in most sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investors are encouraged, with few restrictions on ownership.",
+          "source": "Kazakhstan Investment Law"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment and business activities in Kazakhstan are subject to local laws and regulations.",
+        "source": "Kazakhstan Ministry of Labor"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Kazakhstan",
+    "summary": "Kazakhstan is a culturally diverse country with a rich blend of traditional customs and modern influences. Understanding local etiquette is essential for expats to integrate smoothly into society. Respect for elders, hospitality, and a strong sense of community are key elements of Kazakh culture.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet with a firm handshake and a smile.",
+          "Respect elders by addressing them with appropriate titles.",
+          "Offer and accept items with your right hand."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Always accept food or drink when offered as a sign of respect.",
+          "Remove shoes when entering a home unless told otherwise.",
+          "Bring a small gift, such as sweets or flowers, when visiting someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with the index finger",
+        "severity": "Mild",
+        "context": "General Social Interactions",
+        "recommendation": "Use the whole hand to gesture instead."
+      },
+      {
+        "description": "Discussing sensitive topics like politics or religion",
+        "severity": "Moderate",
+        "context": "Social Gatherings",
+        "recommendation": "Avoid such topics unless you know the person well."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for meetings.",
+        "Exchange business cards at the beginning of a meeting.",
+        "Use formal titles and last names unless invited to use first names."
+      ],
+      "gift_giving": [
+        "Gifts are not expected but appreciated.",
+        "Avoid overly expensive gifts that may cause embarrassment."
+      ],
+      "negotiation_style": [
+        "Be patient and prepared for lengthy negotiations.",
+        "Focus on building relationships and trust."
+      ],
+      "business_card_etiquette": [
+        "Present your business card with both hands.",
+        "Take a moment to read the card before putting it away."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Use your right hand to eat.",
+        "Compliment the food as a sign of appreciation."
+      ],
+      "common_dishes": [
+        "Beshbarmak",
+        "Kazy",
+        "Kuurdak"
+      ],
+      "dining_customs": [
+        "Toasts are common and often elaborate.",
+        "Guests are usually served first."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is common."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Salemetsiz be",
+          "pronunciation": "Sah-leh-met-siz beh",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Rakhmet",
+          "pronunciation": "Rahk-met",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Agha (for older men)",
+        "Apa (for older women)"
+      ],
+      "tone_and_volume": "Maintain a moderate tone and volume; avoid speaking too loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Ethnic issues"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Use when agreeing with someone."
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or good job",
+          "appropriate_use": "Use in informal settings.",
+          "avoid": false
+        }
+      ],
+      "personal_space": "An arm's length is generally maintained in social interactions.",
+      "touching": "Handshakes are common; avoid hugging unless you know the person well.",
+      "eye_contact": "Maintain eye contact to show attentiveness, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Christianity"
+      ],
+      "common_practices": [
+        "Daily prayers for Muslims",
+        "Observance of religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting mosques.",
+        "Remove shoes before entering."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Kurban Ait",
+          "date_or_period": "10th day of Dhu al-Hijjah",
+          "significance": "Commemorates Ibrahim's willingness to sacrifice his son.",
+          "public_observances": "Special prayers and animal sacrifices."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest clothing is recommended.",
+      "business": "Formal business attire is expected.",
+      "religious_sites": "Modest clothing covering arms and legs.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches but cover up when leaving the area."
+    },
+    "tipping_culture": "Tipping is appreciated but not mandatory; 5-10% is common in restaurants and for services.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected.",
+      "Avoid giving alcohol unless you are certain the recipient drinks."
+    ],
+    "public_behavior": [
+      "Respect public spaces and avoid loud behavior.",
+      "Queue patiently and avoid cutting in line."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift for the host.",
+      "Compliment the home and food."
+    ],
+    "regional_differences": [
+      {
+        "region": "Almaty",
+        "notable_differences": [
+          "More cosmopolitan and diverse in cultural practices."
+        ]
+      },
+      {
+        "region": "Astana",
+        "notable_differences": [
+          "More formal and business-oriented atmosphere."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public behavior is subject to local laws and regulations.",
+        "source": "Kazakhstan Ministry of Culture"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Kazakhstan",
+    "summary": "Kazakhstan has a rapidly developing internet infrastructure, with increasing internet penetration and mobile coverage across the country. While major cities like Almaty and Astana offer high-speed internet, rural areas may experience slower connectivity. Digital nomads can find suitable conditions in urban centers, but should be aware of potential challenges in remote regions.",
+    "introduction": "Kazakhstan's internet landscape is evolving, with significant investments in infrastructure to improve connectivity. The country is focusing on expanding broadband access and enhancing mobile networks to support its growing digital economy.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Kazakhstan offers a range of internet service providers (ISPs) with various plans suitable for different needs.",
+        "apps_websites": [
+          {
+            "name": "Kazakhtelecom",
+            "type": "both",
+            "description": "The largest telecommunications company in Kazakhstan, offering broadband and mobile services.",
+            "languages": [
+              {
+                "name": "Kazakh",
+                "code": "kk",
+                "support_level": "full"
+              },
+              {
+                "name": "Russian",
+                "code": "ru",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available starting from 3000 KZT per month.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across Kazakhstan, especially in urban areas.",
+            "local_alternatives": [
+              {
+                "name": "Beeline Kazakhstan",
+                "type": "both",
+                "description": "A major telecom operator offering internet and mobile services.",
+                "languages": [
+                  {
+                    "name": "Kazakh",
+                    "code": "kk",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "Russian",
+                    "code": "ru",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "popularity_score": 8,
+                "user_base_description": "Popular among urban residents.",
+                "links": {
+                  "website": "https://www.kazakhtelecom.kz"
+                }
+              }
+            ],
+            "international_alternatives": [
+              {
+                "name": "Yota",
+                "type": "both",
+                "description": "International mobile broadband provider.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "popularity_score": 7,
+                "user_base_description": "Used by expatriates and travelers.",
+                "links": {
+                  "website": "https://www.yota.kz"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://telecom.kz",
+              "app_store": "https://apps.apple.com/kz/app/kazakhtelecom/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=kz.telecom"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 80% of the population has access to the internet.",
+      "mobile_usage": "Mobile phone usage is widespread, with a penetration rate of over 100%.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "High-speed internet is available in major cities.",
+        "Rural areas may experience slower internet speeds.",
+        "4G coverage is expanding, with 5G trials underway in select areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet usage is subject to government regulations, including content monitoring.",
+        "source": "Kazakhstan Ministry of Information and Communications"
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for communication and business.",
+      "Online shopping and digital payments are becoming increasingly popular."
+    ],
+    "recent_trends": [
+      "Increased investment in fiber-optic networks.",
+      "Growing interest in smart city technologies."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for unrestricted internet access.",
+      "Choose an ISP with good customer support and reliable service."
+    ]
+  },
+  "language": {
+    "summary": "Kazakhstan is a multilingual country with Kazakh and Russian as the official languages. While Kazakh is the state language, Russian is widely used in business and daily communication. English is increasingly popular, especially among younger generations and in urban areas.",
+    "official": true,
+    "name": {
+      "english": "Kazakh",
+      "native": "Қазақ тілі",
+      "nativeScript": "Қазақ тілі"
+    },
+    "iso639Code": "kaz",
+    "scriptType": "Cyrillic",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Kazakh uses the Cyrillic script, which may be unfamiliar to those used to Latin alphabets.",
+      "Pronunciation and grammar can be challenging for English speakers."
+    ],
+    "percentageOfSpeakers": 83.1,
+    "useInBusiness": "Russian is predominantly used in business settings, while Kazakh is increasingly used in government and official communications.",
+    "useInTourism": "English is commonly used in tourism, especially in major cities and tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "Сәлеметсіз бе",
+        "pronunciation": "Salemetsiz be",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Рақмет",
+        "pronunciation": "Rakhmet",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Қалайсыз?",
+        "pronunciation": "Kalaisyz?",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Southern Kazakh",
+        "regions": [
+          "Almaty",
+          "Shymkent"
+        ],
+        "speakers": "Approximately 2 million",
+        "description": "This dialect is influenced by Uzbek and is spoken in the southern regions of Kazakhstan."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Russian",
+        "percentage": 20.7,
+        "regions": [
+          "Nationwide"
+        ],
+        "usefulnessForExpats": "Very useful for communication in urban areas and business."
+      },
+      {
+        "name": "English",
+        "percentage": 15,
+        "regions": [
+          "Major cities"
+        ],
+        "usefulnessForExpats": "Useful in business, tourism, and among younger populations."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Kazakh courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo Website"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Kazakh Language Resources",
+        "description": "A comprehensive website offering resources for learning Kazakh.",
+        "link": {
+          "url": "https://kazakh-language.com",
+          "description": "Kazakh Language Resources"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Intermediate learners",
+          "Self-study"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Kazakh Language Course at Nazarbayev University",
+        "description": "An intensive course designed for expatriates and students.",
+        "link": {
+          "url": "https://nu.edu.kz",
+          "description": "Nazarbayev University"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "Serious learners",
+          "Academic purposes"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Kazakh is the state language, and its use is encouraged in all official and governmental communications.",
+        "source": "Constitution of the Republic of Kazakhstan"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Kazakhstan is a legally recognized union that requires registration with the civil registry. Foreign marriages are recognized if properly documented. The process involves several legal steps and documentation, with implications for property rights and visa status.",
+    "legal_notes": [
+      {
+        "note": "Marriage laws in Kazakhstan are governed by the Family Code of the Republic of Kazakhstan.",
+        "source": "Family Code of the Republic of Kazakhstan"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in Kazakhstan",
+      "Basic knowledge of Kazakh language",
+      "Proof of marriage to a Kazakh citizen"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages registered in Kazakhstan are generally recognized abroad, provided they meet the legal requirements of the foreign country.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of the foreign national.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving that the individual is free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Application",
+          "description": "Submit a marriage application at the local civil registry office.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Attend Interview",
+          "description": "Both parties must attend an interview at the registry office.",
+          "estimated_time": "1 hour",
+          "location": "Civil Registry Office",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Attend the marriage ceremony at the registry office.",
+          "estimated_time": "1 hour",
+          "location": "Civil Registry Office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "1-2 weeks",
+      "total_estimated_cost": "Approximately 20,000 KZT"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic Nikah",
+        "Christian Orthodox"
+      ],
+      "notes": "Religious ceremonies are recognized but must be accompanied by a civil registration to be legally valid."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Notarized"
+      ],
+      "notes": "Prenuptial agreements are recognized and enforceable under Kazakh law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property.",
+      "separate_property": "Property owned before marriage or received as a gift or inheritance is considered separate.",
+      "inheritance": "Spouses have inheritance rights under Kazakh law, subject to any prenuptial agreements."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "1 year",
+        "2 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial support",
+        "Valid passport"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either spouse and is processed through the civil court.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody as an option."
+    }
+  },
+  "media": {
+    "summary": "Kazakhstan's media landscape is diverse, with a mix of state-owned and private outlets. The country has a growing number of digital platforms, and while traditional media is still prevalent, online news consumption is on the rise. Press freedom is a concern, with restrictions and government influence affecting media operations.",
+    "media_landscape_overview": "Kazakhstan's media environment includes television, radio, newspapers, and online platforms. The government maintains significant control over major media outlets, and self-censorship is common. However, the digital space offers more diverse perspectives, albeit with some restrictions.",
+    "press_freedom_info": {
+      "rating": "Not Free",
+      "description": "Kazakhstan's media is subject to government influence and censorship, with limited freedom for independent journalism.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Kazakhstan Today",
+        "type": "online",
+        "language": [
+          "Kazakh",
+          "Russian"
+        ],
+        "website": "https://www.kazakhstan-today.kz",
+        "description": "A leading news agency providing coverage on national and international events.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "web",
+          "mobile app"
+        ]
+      },
+      {
+        "name": "Khabar Agency",
+        "type": "television",
+        "language": [
+          "Kazakh",
+          "Russian"
+        ],
+        "website": "https://www.khabar.kz",
+        "description": "One of the largest state-owned television networks in Kazakhstan.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "TV",
+          "web"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Astana Times",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://astanatimes.com",
+        "description": "An English-language news source covering Kazakhstan and Central Asia.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "web",
+          "mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Almaty",
+        "description": "Almaty has a vibrant media scene with several local outlets providing news and entertainment.",
+        "local_outlets": [
+          {
+            "name": "Almaty TV",
+            "type": "television",
+            "language": [
+              "Kazakh",
+              "Russian"
+            ],
+            "website": "http://www.almaty.tv",
+            "description": "Local TV channel offering news, entertainment, and cultural programming.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 7,
+            "available_platforms": [
+              "TV",
+              "web"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.kz",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://expat.kz",
+        "description": "An online platform providing resources and news for expatriates living in Kazakhstan.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "web",
+          "mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Tengrinews",
+          "type": "online",
+          "language": [
+            "Kazakh",
+            "Russian"
+          ],
+          "website": "https://tengrinews.kz",
+          "description": "A popular online news portal with active social media presence.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "web",
+            "mobile app"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Yandex News",
+          "type": "online",
+          "language": [
+            "Russian"
+          ],
+          "website": "https://news.yandex.kz",
+          "description": "An aggregator providing news from various sources in Kazakhstan.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "web",
+            "mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=439",
+          "description": "Expat.com Kazakhstan Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Use a VPN for unrestricted access to international news websites.",
+      "Follow multiple sources to get a balanced view of news events.",
+      "Be aware of potential biases in state-owned media outlets."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media operations in Kazakhstan are regulated by the Law on Mass Media.",
+        "source": "Kazakhstan Ministry of Information and Communications"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Kazakhstan offers a variety of meetups and community events that cater to expatriates, language enthusiasts, and those looking to integrate socially. The major cities like Almaty and Astana host a range of activities from cultural events to professional networking opportunities.",
+    "legal_notes": [
+      {
+        "note": "Public gatherings and events must comply with local regulations, including obtaining necessary permits.",
+        "source": "Kazakhstan Ministry of Culture and Sports"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A global platform for finding and building local communities. Users can organize and join groups based on interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Russian"
+        ],
+        "typical_demographics": "Expats and locals interested in various activities",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Many expat and interest-based groups use Facebook to organize events and meetups.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Russian"
+        ],
+        "typical_demographics": "Expats, locals, and language learners",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "American Corner Almaty",
+        "type": "offline",
+        "description": "A cultural center offering events, language exchanges, and networking opportunities.",
+        "url": "https://kz.usembassy.gov/education-culture/american-spaces/american-corner-almaty/",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, students, and professionals",
+        "cost": "Free"
+      },
+      {
+        "name": "The Shakespeare Pub",
+        "type": "offline",
+        "description": "A popular venue for expats in Almaty, hosting regular social events and gatherings.",
+        "url": "https://www.shakespearepub.kz",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and English-speaking locals",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Almaty Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A casual gathering for expatriates living in Almaty to socialize and network.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Almaty-Expat-Meetup/",
+            "description": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Almaty"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to low-cost"
+      },
+      {
+        "name": "Astana Language Exchange",
+        "frequency": "Weekly",
+        "description": "A language exchange event for those interested in practicing English, Kazakh, and Russian.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/AstanaLanguageExchange/",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "neighborhoods": [
+          "Astana"
+        ],
+        "entry_requirements": "Open to all language enthusiasts",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "InterNations Almaty",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expatriates in Almaty offering networking events and social activities.",
+        "membership_requirements": "Registration on InterNations platform",
+        "typical_activities": [
+          "Networking events",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org/almaty-expats",
+            "description": "InterNations Almaty"
+          }
+        ],
+        "platforms": [
+          "InterNations"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Astana Expats",
+        "focus": [
+          "Social Integration",
+          "Cultural Exchange"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group for expatriates in Astana to meet, share experiences, and integrate into local culture.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Meetups",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/AstanaExpats/",
+            "description": "Astana Expats Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English",
+          "Russian"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Kazakh Language Learners",
+        "focus": [
+          "Language Learning",
+          "Cultural Exchange"
+        ],
+        "size": "Small",
+        "established": "2018",
+        "description": "A community for those interested in learning Kazakh and exploring Kazakh culture.",
+        "membership_requirements": "Interest in learning Kazakh",
+        "typical_activities": [
+          "Language classes",
+          "Cultural discussions"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Kazakh-Language-Learners/",
+            "description": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "Kazakh",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Kazakhstan Business Network",
+        "industry": "Business",
+        "description": "A network for professionals in Kazakhstan to connect and explore business opportunities.",
+        "key_organizations": [
+          {
+            "name": "Kazakhstan Chamber of Commerce",
+            "type": "Business Association",
+            "description": "Supports business development and networking in Kazakhstan.",
+            "links": [
+              {
+                "url": "https://www.kazchamber.kz",
+                "description": "Official Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Breakfast",
+            "frequency": "Monthly",
+            "description": "A networking event for business professionals to discuss industry trends.",
+            "typical_attendance": "30-50 people",
+            "links": [
+              {
+                "url": "https://www.kazchamber.kz/events",
+                "description": "Event Page"
+              }
+            ],
+            "platforms": [
+              "Kazakhstan Chamber of Commerce"
+            ],
+            "neighborhoods": [
+              "Almaty",
+              "Astana"
+            ],
+            "entry_requirements": "Registration required",
+            "cost_range": "Moderate"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Kazakhstan has a strong tradition of hospitality and community gatherings.",
+        "Social interactions often involve sharing meals and cultural experiences."
+      ],
+      "etiquette_tips": [
+        "Always greet with a handshake and a smile.",
+        "Be punctual for social gatherings and events."
+      ],
+      "common_misconceptions": [
+        "Kazakhstan is often perceived as a rural country, but it has vibrant urban centers with diverse cultural activities."
+      ],
+      "friendship_formation": "Friendships are often formed through shared activities and mutual interests, with a strong emphasis on hospitality.",
+      "business_networking": "Networking is essential in Kazakhstan, with a focus on building trust and long-term relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Almaty",
+        "description": "Almaty is Kazakhstan's largest city and cultural hub, offering a wide range of social and cultural activities.",
+        "popular_areas": [
+          "Medeu",
+          "Shymbulak",
+          "Panfilov Park"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Public transport is efficient, but taxis are also widely used."
+      },
+      {
+        "city": "Astana",
+        "description": "Astana, the capital, is known for its modern architecture and vibrant expat community.",
+        "popular_areas": [
+          "Bayterek Tower",
+          "Khan Shatyr",
+          "Astana Opera"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Safe with a visible police presence.",
+        "transportation_tips": "Buses and taxis are the main modes of transport."
+      }
+    ],
+    "seasonal_considerations": [
+      "Winter events may be affected by harsh weather conditions; dress warmly.",
+      "Summer is a popular time for outdoor activities and festivals."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange opportunities are abundant in Kazakhstan, with many groups focusing on English, Kazakh, and Russian.",
+      "options": [
+        "Language cafes",
+        "Exchange meetups",
+        "Online language partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook",
+        "Tandem"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Kazakhstan Retiree Network",
+          "focus": [
+            "Retirement",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2019",
+          "description": "A community for retirees in Kazakhstan to connect and engage in social activities.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Social gatherings",
+            "Cultural outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/KazakhstanRetirees/",
+              "description": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "Russian"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural events",
+        "Travel excursions",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Access to healthcare facilities",
+        "Cost of living adjustments"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Kazakhstan Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting"
+          ],
+          "size": "Medium",
+          "established": "2017",
+          "description": "A network for families in Kazakhstan to share experiences and participate in family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Family outings",
+            "Parenting workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.meetup.com/Kazakhstan-Family-Network/",
+              "description": "Meetup Page"
+            }
+          ],
+          "platforms": [
+            "Meetup"
+          ],
+          "language_requirements": [
+            "English",
+            "Russian"
+          ]
+        }
+      ],
+      "activities": [
+        "Picnics",
+        "Educational workshops",
+        "Sports events"
+      ],
+      "considerations": [
+        "Availability of international schools",
+        "Child-friendly facilities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Kazakhstan",
+    "summary": "Kazakhstan's real estate market offers diverse opportunities for expatriates, with options ranging from modern apartments in urban centers to traditional houses in rural areas. The market is growing, with increasing interest from foreign investors. While foreigners can buy property, there are specific legal requirements and restrictions on land ownership.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-10 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable terms",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Leasehold agreements are common in commercial real estate."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can own property but are restricted from owning agricultural land.",
+        "source": "Kazakhstan Land Code"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "USD 1,000 - USD 3,000 per sqm",
+        "notes": [
+          "High demand in urban areas",
+          "Modern amenities available"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "USD 800 - USD 2,500 per sqm",
+        "notes": [
+          "More space and privacy",
+          "Often located in suburban areas"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "USD 2,000 - USD 5,000 per sqm",
+        "notes": [
+          "Luxury living",
+          "Gated communities"
+        ],
+        "suitable_for": [
+          "High-net-worth individuals",
+          "Executives"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Almaty",
+        "description": "Kazakhstan's largest city, known for its vibrant culture and business opportunities.",
+        "average_price_per_sqm": 2500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Astana",
+        "description": "The capital city, known for its modern architecture and government institutions.",
+        "average_price_per_sqm": 2000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Cultural centers",
+          "Government offices",
+          "Museums"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer",
+        "Sign a preliminary sales agreement",
+        "Conduct due diligence and property inspection",
+        "Sign the final sales contract",
+        "Register the property with the local authorities"
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Sales agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "5-8%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "30 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners with stable income."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of investment",
+          "Valid passport"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Renewable upon maintaining investment."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 10,
+      "stamp_duty": 1,
+      "inheritance_tax": 0,
+      "notes": [
+        "Tax rates are subject to change based on government policies."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Kazakhstan Real Estate Group",
+        "website": "https://kazrealestate.kz",
+        "contact": "info@kazrealestate.kz",
+        "email": "info@kazrealestate.kz",
+        "phone": "+7 727 123 4567",
+        "legal_notes": [
+          {
+            "note": "All transactions are subject to local real estate laws.",
+            "source": "Kazakhstan Real Estate Group Terms"
+          }
+        ],
+        "image_url": "https://kazrealestate.kz/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Luxury"
+        ],
+        "languages_spoken": [
+          "Kazakh",
+          "Russian",
+          "English"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "KZT",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Kazakh/Russian",
+        "Limited English proficiency"
+      ],
+      "tips": [
+        "Hire a translator for legal transactions",
+        "Learn basic Russian phrases"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.globalpropertyguide.com/Asia/Kazakhstan",
+        "description": "Global Property Guide - Kazakhstan"
+      },
+      {
+        "url": "https://www.invest.gov.kz",
+        "description": "Kazakhstan Investment Promotion Agency"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Kazakhstan",
+    "summary": "Kazakhstan offers a variety of transportation options for expats, including a developing public transport system, ride-hailing services, and a growing road network. Major cities like Almaty and Astana have more advanced infrastructure, while rural areas may have limited options.",
+    "majorCities": [
+      {
+        "name": "Almaty",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Extensive bus network",
+          "Developing metro system"
+        ]
+      },
+      {
+        "name": "Astana",
+        "transportationQuality": "Very Good",
+        "uniqueFeatures": [
+          "Modern bus system",
+          "Bike-sharing services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Almaty Metro",
+        "type": "metro",
+        "coverage": [
+          "Almaty"
+        ],
+        "operatingHours": "6:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Contactless card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "80 KZT",
+          "monthly": "4000 KZT"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://almatymetro.kz",
+            "description": "Almaty Metro Official App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://almatymetro.kz",
+            "description": "Almaty Metro Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride.",
+          "Purchase a transport card for convenience."
+        ]
+      },
+      {
+        "name": "Astana Bus",
+        "type": "bus",
+        "coverage": [
+          "Astana"
+        ],
+        "operatingHours": "5:30 AM - 12:00 AM",
+        "paymentOptions": [
+          "Transport card",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "90 KZT",
+          "monthly": "4500 KZT"
+        },
+        "accessibility": "Most buses are wheelchair accessible",
+        "apps": [
+          {
+            "url": "https://citybus.kz",
+            "description": "Astana Bus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://citybus.kz",
+            "description": "Astana Bus Website"
+          }
+        ],
+        "tips": [
+          "Use the mobile app to track bus arrivals.",
+          "Buses can be crowded during rush hours."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yandex.Taxi",
+        "availability": [
+          "Almaty",
+          "Astana",
+          "Shymkent"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card"
+        ],
+        "averageCost": "500 KZT for short trips",
+        "apps": [
+          {
+            "url": "https://taxi.yandex.com",
+            "description": "Yandex.Taxi App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check the app for fare estimates before booking.",
+          "Avoid peak hours to reduce wait times."
+        ]
+      },
+      {
+        "name": "Uber",
+        "availability": [
+          "Almaty"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "PayPal"
+        ],
+        "averageCost": "600 KZT for short trips",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "description": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use promo codes for discounts on rides.",
+          "Check driver ratings for a better experience."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Home country license"
+        ],
+        "residents": [
+          "Kazakh driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies; good in cities, poor in rural areas",
+      "trafficLevels": "High in major cities during rush hours",
+      "parkingAvailability": "Limited in city centers, more available in suburbs",
+      "fuelCost": "180 KZT per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Local companies"
+        ],
+        "averageCosts": "5000 KZT per day",
+        "insuranceRequirements": "Basic insurance required"
+      },
+      "tips": [
+        "Always carry your driving license and insurance documents.",
+        "Be cautious of pedestrians and cyclists."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "train",
+          "routes": [
+            "Almaty-Astana",
+            "Astana-Shymkent"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://tickets.kz",
+              "description": "Train Tickets Booking"
+            }
+          ],
+          "averageCost": "6000 KZT",
+          "comfort": "Comfortable with sleeper options",
+          "duration": "12-14 hours"
+        },
+        {
+          "type": "bus",
+          "routes": [
+            "Almaty-Karaganda",
+            "Astana-Pavlodar"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://bus.kz",
+              "description": "Bus Tickets Booking"
+            }
+          ],
+          "averageCost": "3000 KZT",
+          "comfort": "Basic seating",
+          "duration": "6-8 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for popular routes.",
+        "Check for discounts on online bookings."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport in cities",
+        "Ride-hailing services"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option.",
+      "safetyTips": [
+        "Keep personal belongings secure in crowded areas.",
+        "Use reputable taxi services or ride-hailing apps."
+      ],
+      "accessibilityNotes": "Public transport is improving in accessibility, but not all areas are fully equipped."
+    },
+    "seasonalConsiderations": [
+      "Winter can affect road conditions; consider using public transport.",
+      "Air conditioning in public transport may be limited during summer."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving without a valid license is illegal and subject to fines.",
+        "source": "Kazakhstan Traffic Police"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Kazakhstan experiences a continental climate with significant temperature variations between seasons. Summers are generally warm to hot, while winters can be extremely cold, especially in the northern regions. The country is known for its dry conditions, with most precipitation occurring in spring and autumn.",
+    "climate_classification": "Continental",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": -5,
+          "average_low_celsius": -20,
+          "average_high_fahrenheit": 23,
+          "average_low_fahrenheit": -4
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Winters in Kazakhstan are cold and dry, with heavy snowfall in the northern regions.",
+        "expat_considerations": [
+          "Ensure proper heating in your accommodation.",
+          "Dress in layers and use thermal wear."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 0,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 32
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Spring is mild with increasing temperatures and occasional rain showers.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and exploring nature.",
+          "Be prepared for sudden weather changes."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 55,
+          "evening_percent": 45
+        },
+        "description": "Summers are hot and dry, with occasional thunderstorms.",
+        "expat_considerations": [
+          "Stay hydrated and use sunscreen.",
+          "Air conditioning is recommended for comfort."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 35,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Autumn is cool and pleasant, with colorful foliage and moderate rainfall.",
+        "expat_considerations": [
+          "Great time for cultural festivals and events.",
+          "Dress in layers to adjust to changing temperatures."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 70,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 80,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Spring",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "PM10",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 65,
+          "primary_pollutants": [
+            "Ozone",
+            "PM2.5"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 70,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups should limit outdoor activities during high pollution days.",
+        "Consider using air purifiers indoors."
+      ],
+      "best_regions": [
+        "Almaty",
+        "Astana"
+      ],
+      "worst_regions": [
+        "Karaganda",
+        "Shymkent"
+      ]
+    },
+    "humidity_overview": "Kazakhstan generally experiences low to moderate humidity levels, with higher humidity in winter and lower in summer.",
+    "natural_disasters": [
+      {
+        "type": "Earthquake",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Almaty",
+          "East Kazakhstan"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Secure heavy furniture and appliances.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://emergency.kz",
+            "description": "Kazakhstan Emergency Services"
+          }
+        ]
+      },
+      {
+        "type": "Flood",
+        "frequency": "Rare",
+        "risk_level": "Low",
+        "affected_regions": [
+          "South Kazakhstan"
+        ],
+        "typical_season": [
+          "Spring"
+        ],
+        "preparation_tips": [
+          "Avoid building in flood-prone areas.",
+          "Keep important documents in waterproof containers."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://flood.kz",
+            "description": "Flood Preparedness Resources"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Almaty",
+        "cities": [
+          "Almaty"
+        ],
+        "climate_type": "Continental",
+        "description": "Almaty experiences a milder climate with more precipitation compared to other regions.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Milder winters and cooler summers compared to northern regions."
+        ]
+      },
+      {
+        "region": "Astana",
+        "cities": [
+          "Astana"
+        ],
+        "climate_type": "Continental",
+        "description": "Astana is known for its harsh winters and hot summers, with less precipitation.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Extreme temperature variations between seasons."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring",
+      "Autumn"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Almaty"
+        ],
+        "why": "Almaty offers a milder climate with more moderate temperatures and precipitation."
+      },
+      {
+        "preference": "Modern Infrastructure",
+        "regions": [
+          "Astana"
+        ],
+        "why": "Astana has modern infrastructure and amenities, making it comfortable for expats."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Thermal wear",
+          "Heavy coat",
+          "Gloves",
+          "Scarf"
+        ],
+        "optional": [
+          "Snow boots",
+          "Wool hat"
+        ]
+      },
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Raincoat",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Umbrella",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Hat",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Sandals",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Jacket",
+          "Sweater",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Scarf",
+          "Raincoat"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Be aware of air quality levels, especially during winter.",
+      "Stay hydrated and protect against sun exposure in summer."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies are managed by the Ministry of Emergency Situations.",
+        "source": "Kazakhstan Ministry of Emergency Situations"
+      }
+    ]
+  }
+}

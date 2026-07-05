@@ -1,0 +1,3756 @@
+{
+  "country_code": "AR",
+  "country": "Argentina",
+  "banking": {
+    "country_code": "AR",
+    "country": "Argentina",
+    "summary": "Modern banking system with a mix of local and international banks. Spanish is the primary language in banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Residency Visa",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Residency Visa",
+          "DNI"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings account"
+        ],
+        "additional_documents": [
+          "Proof of temporary address",
+          "Tourist visa"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Residency Visa",
+      "Proof of address",
+      "Proof of income"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "US tax treaty",
+        "EU tax agreements"
+      ],
+      "reporting_requirements": [
+        "FATCA for US citizens",
+        "CRS reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Me gustaría abrir una cuenta bancaria",
+          "pronunciation": "meh goos-tah-REE-ah ah-BREER oo-nah KWEN-tah ban-KAH-ree-ah"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "¿Habla inglés?",
+          "pronunciation": "AH-blah een-GLEYS"
+        },
+        {
+          "phrase": "I need help with international transfers",
+          "translation": "Necesito ayuda con transferencias internacionales",
+          "pronunciation": "neh-seh-SEE-toh ah-YOO-dah kon trans-feh-REN-see-ahs een-ter-nah-see-oh-NAH-les"
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "¿Cuáles son las tarifas?",
+          "pronunciation": "KWAH-les son lahs tah-REE-fahs"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 10:00 AM - 3:00 PM, Monday-Friday",
+      "Digital banking is becoming more popular",
+      "Spanish is the primary language used in banks",
+      "Bring multiple forms of ID when opening accounts",
+      "Expect longer processing times for foreign documentation"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Exchange Controls",
+        "content": [
+          "Argentina has strict foreign exchange controls",
+          "Limits on USD purchases for residents",
+          "Blue dollar market exists but is not recommended for banking"
+        ],
+        "links": [
+          {
+            "title": "Central Bank of Argentina",
+            "url": "https://www.bcra.gob.ar/",
+            "description": "Official banking regulations"
+          }
+        ]
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banco Santander Argentina",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.santander.com.ar/",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 10000,
+          "checking": 15000,
+          "currency": "ARS"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "USD Account",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "DNI or residency visa",
+          "Proof of address",
+          "Proof of income"
+        ],
+        "branches_in_expat_areas": [
+          "Palermo",
+          "Recoleta",
+          "Puerto Madero"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 500,
+          "international_transfer_outgoing": 2000,
+          "international_transfer_incoming": 1000,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 300,
+          "currency": "ARS"
+        },
+        "locations": {
+          "headquarters": "Buenos Aires",
+          "branch_locator_url": "https://www.santander.com.ar/sucursales"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Banco Galicia",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.galicia.com.ar/",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 5000,
+          "checking": 10000,
+          "currency": "ARS"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "DNI",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Centro",
+          "Belgrano",
+          "San Telmo"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 300,
+          "international_transfer_outgoing": 1500,
+          "international_transfer_incoming": 800,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 250,
+          "currency": "ARS"
+        },
+        "locations": {
+          "headquarters": "Buenos Aires",
+          "branch_locator_url": "https://www.galicia.com.ar/sucursales"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "HSBC Argentina",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.com.ar/",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 20000,
+          "checking": 25000,
+          "currency": "ARS"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Premier",
+          "USD Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residency visa",
+          "Proof of address",
+          "Income verification",
+          "Reference letter"
+        ],
+        "branches_in_expat_areas": [
+          "Microcentro",
+          "Palermo",
+          "Belgrano"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 800,
+          "international_transfer_outgoing": 2500,
+          "international_transfer_incoming": 1200,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 400,
+          "currency": "ARS"
+        },
+        "locations": {
+          "headquarters": "Buenos Aires",
+          "branch_locator_url": "https://www.hsbc.com.ar/sucursales"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Rich and diverse cuisine influenced by Italian, Spanish, and Indigenous flavors.",
+    "cost_of_living": {
+      "budget_meal": "ARS 500-800",
+      "mid_range_meal": "ARS 1,500-3,000",
+      "high_end_meal": "ARS 5,000+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Buenos Aires",
+        "description": "Cosmopolitan cuisine with strong Italian and Spanish influences",
+        "signature_dishes": [
+          {
+            "name": "Asado",
+            "description": "Traditional Argentine barbecue with various cuts of beef",
+            "typical_price_range": "ARS 2,000-4,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Not suitable for vegetarians"
+            ]
+          },
+          {
+            "name": "Empanadas",
+            "description": "Baked or fried pastries filled with meat, cheese, or vegetables",
+            "typical_price_range": "ARS 150-300 each",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian options available"
+            ]
+          },
+          {
+            "name": "Milanesa",
+            "description": "Breaded and fried cutlet, usually beef or chicken",
+            "typical_price_range": "ARS 1,200-2,500",
+            "spice_level": "Mild"
+          }
+        ]
+      },
+      {
+        "region": "Northwest (Salta, Jujuy)",
+        "description": "Indigenous and Andean influences with spicier flavors",
+        "signature_dishes": [
+          {
+            "name": "Locro",
+            "description": "Hearty stew with corn, beans, meat, and vegetables",
+            "typical_price_range": "ARS 800-1,500",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Can be made vegetarian"
+            ]
+          },
+          {
+            "name": "Humita",
+            "description": "Corn-based dish wrapped in corn husks",
+            "typical_price_range": "ARS 400-800",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Naturally vegetarian"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Patagonia",
+        "description": "Lamb, seafood, and game meats with European influences",
+        "signature_dishes": [
+          {
+            "name": "Cordero Patagónico",
+            "description": "Patagonian lamb cooked over open fire",
+            "typical_price_range": "ARS 3,000-5,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Not suitable for vegetarians"
+            ]
+          },
+          {
+            "name": "Centolla",
+            "description": "King crab from the southern waters",
+            "typical_price_range": "ARS 4,000-8,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Seafood"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Beef",
+      "Pasta",
+      "Rice",
+      "Vegetables",
+      "Spices"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Baking",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian scene, especially in Buenos Aires",
+        "common_options": [
+          "Pasta dishes",
+          "Empanadas de verdura",
+          "Pizza",
+          "Salads"
+        ],
+        "challenges": [
+          "Limited options in traditional parrillas",
+          "Meat-heavy culture"
+        ],
+        "tips": [
+          "Look for 'vegetariano' restaurants",
+          "Ask about ingredients in empanadas"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Emerging vegan movement with dedicated restaurants",
+        "common_options": [
+          "Quinoa dishes",
+          "Vegetable empanadas",
+          "Fresh juices"
+        ],
+        "challenges": [
+          "Very limited in smaller cities",
+          "Dairy used frequently"
+        ],
+        "tips": [
+          "Use apps like HappyCow",
+          "Learn key phrases in Spanish"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Increasing awareness with some dedicated options",
+        "common_options": [
+          "Grilled meats",
+          "Rice dishes",
+          "Corn-based foods"
+        ],
+        "challenges": [
+          "Wheat-heavy cuisine",
+          "Cross-contamination risks"
+        ],
+        "tips": [
+          "Look for 'sin gluten' labels",
+          "Communicate clearly with restaurants"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water not always safe to drink",
+        "High food safety standards in restaurants",
+        "Wash fruits and vegetables thoroughly"
+      ],
+      "street_food_guidance": [
+        "Generally safe",
+        "Popular in cities",
+        "Choose busy vendors"
+      ],
+      "water_safety": "Bottled water recommended",
+      "common_issues": [
+        "Traveler's stomach from water",
+        "Rich food adjustment period"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Hospital Italiano",
+          "Hospital Alemán",
+          "Hospital Británico"
+        ],
+        "poison_control": "107"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Excellent",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Banchero",
+            "location": "La Boca",
+            "price_range": "ARS 1,500-3,000",
+            "description": "Famous for fugazzeta pizza"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Japanese",
+        "availability": "Good in Buenos Aires",
+        "price_comparison": "Higher than local prices",
+        "notable_restaurants": [
+          {
+            "name": "Osaka",
+            "location": "Las Cañitas",
+            "price_range": "ARS 3,000-6,000",
+            "description": "High-end sushi and Japanese cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Good in major cities",
+        "price_comparison": "Similar to local prices"
+      },
+      {
+        "cuisine_type": "Middle Eastern",
+        "availability": "Good, especially Lebanese",
+        "price_comparison": "Similar to local prices"
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Coto",
+        "Disco",
+        "Jumbo"
+      ],
+      "local_markets": [
+        {
+          "name": "Mercado San Telmo",
+          "location": "San Telmo, Buenos Aires",
+          "specialty": "Antiques and local foods",
+          "operating_hours": "Sunday 10am-5pm"
+        },
+        {
+          "name": "Feria de Mataderos",
+          "location": "Mataderos, Buenos Aires",
+          "specialty": "Traditional foods and crafts",
+          "operating_hours": "Sunday 11am-8pm"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Rappi",
+        "PedidosYa",
+        "Mercado Libre"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing dishes is common",
+        "Tipping is appreciated (10-15%)"
+      ],
+      "tipping_practices": "Expected in restaurants",
+      "table_manners": [
+        "Use of hands is common in traditional settings"
+      ],
+      "cultural_notes": [
+        "Dinner is typically late (9-11 PM)",
+        "Lunch is the main meal of the day",
+        "Wine is commonly consumed with meals"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Summer",
+        "foods": [
+          "Fresh fruits",
+          "Helado (ice cream)",
+          "Cold cuts"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Locro",
+          "Hot chocolate",
+          "Hearty stews"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Casa SaltShaker",
+        "location": "Buenos Aires",
+        "focus": "Traditional Argentine cuisine",
+        "price_range": "USD 80-120",
+        "languages_offered": [
+          "English",
+          "Spanish"
+        ]
+      },
+      {
+        "name": "Parrilla Tour Buenos Aires",
+        "location": "Buenos Aires",
+        "focus": "Asado and grilling techniques",
+        "price_range": "USD 60-100",
+        "languages_offered": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Rappi",
+      "PedidosYa",
+      "Glovo",
+      "Uber Eats"
+    ]
+  },
+  "cultural": {
+    "country": "Argentina",
+    "summary": "A vibrant culture known for its tango, music, and festivals, reflecting a mix of European and Indigenous influences.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Año Nuevo",
+        "description": "Celebration of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Similar to international celebrations"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Día de la Independencia",
+        "description": "Commemoration of Argentina's independence from Spain",
+        "date": {
+          "fixed_date": "July 9",
+          "date_description": "July 9th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday celebrating independence declared in 1816",
+        "typical_activities": [
+          "Parades",
+          "Flag ceremonies",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Tucumán",
+            "Buenos Aires"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation recommended",
+            "Good cultural learning opportunity"
+          ]
+        }
+      },
+      {
+        "name": "Labor Day",
+        "local_name": "Día del Trabajador",
+        "description": "International workers' day",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration of workers' rights",
+        "typical_activities": [
+          "Labor union marches",
+          "Political rallies",
+          "Family time"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Political demonstrations common",
+            "Avoid downtown areas during marches"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Tango Festival",
+        "local_name": "Festival de Tango",
+        "description": "World's largest tango festival celebrating Argentina's most famous dance",
+        "date": {
+          "date_description": "August annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 14,
+        "significance": "Celebration of tango culture and heritage",
+        "typical_activities": [
+          "Tango performances",
+          "Dance competitions",
+          "Milongas",
+          "Workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Buenos Aires"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Excellent opportunity to learn tango",
+            "Book accommodations early"
+          ]
+        }
+      },
+      {
+        "name": "Carnival",
+        "local_name": "Carnaval",
+        "description": "Pre-Lenten celebration with parades and festivities",
+        "date": {
+          "date_description": "February/March (varies by lunar calendar)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 4,
+        "significance": "Traditional Catholic celebration before Lent",
+        "typical_activities": [
+          "Parades",
+          "Costumes",
+          "Street parties",
+          "Music"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Gualeguaychú",
+            "Corrientes",
+            "Buenos Aires"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Family-friendly event",
+            "Book early for popular locations"
+          ]
+        }
+      },
+      {
+        "name": "Wine Harvest Festival",
+        "local_name": "Fiesta Nacional de la Vendimia",
+        "description": "Celebration of the wine harvest in Mendoza",
+        "date": {
+          "date_description": "March annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Celebration of Argentina's wine culture and harvest",
+        "typical_activities": [
+          "Wine tastings",
+          "Parades",
+          "Queen selection",
+          "Concerts"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Mendoza"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Wine enthusiasts welcome",
+            "Book wine tours in advance"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "National Folklore Festival",
+        "local_name": "Festival Nacional de Folklore",
+        "description": "Celebration of Argentine folk music and dance",
+        "date": {
+          "date_description": "January annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 9,
+        "significance": "Showcase of traditional Argentine culture",
+        "typical_activities": [
+          "Folk music performances",
+          "Traditional dances",
+          "Craft exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Cosquín, Córdoba"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great cultural immersion",
+            "Learn about regional traditions"
+          ]
+        }
+      },
+      {
+        "name": "Oktoberfest",
+        "local_name": "Fiesta de la Cerveza",
+        "description": "German-style beer festival in Villa General Belgrano",
+        "date": {
+          "date_description": "October annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Celebration of German heritage in Argentina",
+        "typical_activities": [
+          "Beer tasting",
+          "German music",
+          "Traditional food",
+          "Dancing"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Villa General Belgrano, Córdoba"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Family-friendly",
+            "German cultural experience"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Easter",
+        "local_name": "Pascua",
+        "description": "Christian celebration of the resurrection of Jesus",
+        "date": {
+          "lunar_date": "First Sunday after the first full moon following the spring equinox",
+          "date_description": "March/April (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 4,
+        "significance": "Most important Christian holiday",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Easter eggs",
+          "Processions"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respectful observation welcome",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "local_name": "Navidad",
+        "description": "Christian celebration of the birth of Jesus",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Major Christian holiday and family celebration",
+        "typical_activities": [
+          "Family dinners",
+          "Gift giving",
+          "Church services",
+          "Nativity scenes"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Summer season in Argentina",
+            "Family-oriented celebration"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Regulations",
+        "content": [
+          "Most businesses and government offices closed on public holidays",
+          "Public transportation may have reduced schedules",
+          "Tourist attractions may have special hours"
+        ],
+        "links": [
+          {
+            "title": "Official Holiday Calendar",
+            "url": "https://www.argentina.gob.ar/",
+            "description": "Government calendar of official holidays"
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "summary": "Public education is free and compulsory until age 18.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-18",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Free government-funded schools following national curriculum",
+        "curriculum": [
+          "Argentine national curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate",
+          "Vaccination records"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Escuela Nacional de Buenos Aires",
+          "Colegio Nacional de Monserrat"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Fee-paying schools with varied curricula and often better facilities",
+        "curriculum": [
+          "Argentine national curriculum",
+          "International curricula"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "English",
+          "Bilingual"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "ARS 50,000-300,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Entrance exam",
+          "Interview",
+          "Previous school records"
+        ],
+        "availability": "Good in urban areas",
+        "notable_examples": [
+          "St. Andrew's Scots School",
+          "Northlands School",
+          "Lincoln American School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula for expat families",
+        "curriculum": [
+          "IB",
+          "British",
+          "American",
+          "German"
+        ],
+        "language_of_instruction": [
+          "English",
+          "German",
+          "French"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "USD 8,000-25,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Language assessment",
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "Buenos Aires International Christian Academy",
+          "Goethe-Schule",
+          "Lycée Franco-Argentin"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Argentinian national curriculum",
+      "international_curricula": [
+        "IB",
+        "British",
+        "American"
+      ],
+      "language_requirements": "Spanish required",
+      "examination_systems": [
+        "Bachillerato for university admission"
+      ]
+    },
+    "calendar": {
+      "academic_year": "March-December",
+      "terms": [
+        "First",
+        "Second"
+      ],
+      "major_holidays": [
+        "Independence Day",
+        "Christmas"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Free higher education institutions funded by the government",
+          "notable_examples": [
+            "Universidad de Buenos Aires (UBA)",
+            "Universidad Nacional de Córdoba",
+            "Universidad Nacional de La Plata"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Fee-paying institutions often with specialized programs",
+          "notable_examples": [
+            "Universidad Católica Argentina",
+            "Universidad de San Andrés",
+            "Universidad Torcuato Di Tella"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with European universities",
+        "Erasmus+ partnerships",
+        "US university partnerships"
+      ],
+      "admission_requirements": [
+        "Secondary school completion",
+        "University entrance exam (CBC for UBA)",
+        "Language proficiency"
+      ],
+      "visa_information": "Student visa required for non-Argentinian residents",
+      "scholarship_opportunities": [
+        "Government scholarships for Latin Americans",
+        "Merit-based scholarships",
+        "Need-based aid"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support",
+        "Learning disability assistance",
+        "Physical disability accommodations"
+      ],
+      "schools": [
+        "Specialized institutions",
+        "Integrated programs in regular schools"
+      ],
+      "legal_rights": "Equal access guaranteed"
+    },
+    "language_considerations": [
+      "Spanish required for public schools"
+    ],
+    "registration_process": [
+      "Obtain necessary documentation",
+      "Contact school directly",
+      "Submit application with required documents",
+      "Attend interview if required",
+      "Complete enrollment procedures"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools"
+      ],
+      "additional_costs": [
+        "Books",
+        "Uniforms"
+      ],
+      "financial_aid_options": [
+        "Government assistance programs",
+        "School-based scholarships",
+        "Private foundation grants"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education oversees accreditation",
+      "International schools may have additional accreditation",
+      "University degrees recognized internationally"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Requirements",
+        "content": [
+          "Education is compulsory from ages 6-18",
+          "Foreign students need proper visa documentation",
+          "Homeschooling is not legally recognized"
+        ],
+        "links": [
+          {
+            "title": "Ministry of Education Argentina",
+            "url": "https://www.argentina.gob.ar/educacion",
+            "description": "Official education information"
+          }
+        ]
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Foreigners need a work permit. Job market is competitive.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain job offer from Argentine employer",
+        "Employer applies for work authorization",
+        "Submit required documentation",
+        "Attend immigration interview",
+        "Receive work permit approval"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer letter",
+        "Educational credentials (apostilled)",
+        "Criminal background check",
+        "Medical certificate",
+        "Proof of professional qualifications"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "ARS 10,000-20,000",
+      "renewal_process": [
+        "Apply 30 days before expiration",
+        "Provide updated employment contract",
+        "Submit renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Restrictions",
+          "content": [
+            "Work permit tied to specific employer",
+            "Cannot change jobs without new permit",
+            "Must maintain continuous employment"
+          ],
+          "links": [
+            {
+              "title": "National Immigration Office",
+              "url": "https://www.argentina.gob.ar/interior/migraciones",
+              "description": "Official immigration information"
+            }
+          ]
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Temporary Resident Visa",
+        "purpose": "Work and residence for employed individuals",
+        "eligibility": [
+          "Job offer from Argentine employer",
+          "Professional qualifications"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Mercosur Visa",
+        "purpose": "Work visa for Mercosur country citizens",
+        "eligibility": [
+          "Citizenship of Mercosur member country"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Investment Visa",
+        "purpose": "For investors and entrepreneurs",
+        "eligibility": [
+          "Significant investment in Argentine business",
+          "Business plan"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Can work in own business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days per year",
+        "Permanent home in Argentina"
+      ],
+      "income_tax_rates": "Progressive 5-35%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 30th",
+      "tax_treaties": [
+        "US",
+        "Spain",
+        "Italy",
+        "Germany",
+        "France"
+      ],
+      "special_expat_provisions": [
+        "Foreign income exemption for first 5 years (certain conditions)"
+      ],
+      "double_taxation_agreements": [
+        "Most European countries",
+        "United States",
+        "Brazil"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Obligations",
+          "content": [
+            "Tax residents must declare worldwide income",
+            "Non-residents taxed only on Argentine income",
+            "Wealth tax applies to high net worth individuals"
+          ],
+          "links": [
+            {
+              "title": "AFIP - Tax Authority",
+              "url": "https://www.afip.gob.ar/",
+              "description": "Official tax information"
+            }
+          ]
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Retirement pension",
+        "Unemployment benefits",
+        "Family allowances",
+        "Disability benefits"
+      ],
+      "contribution_rates": "17% employee, 23% employer",
+      "legal_notes": [
+        {
+          "title": "Social Security Benefits",
+          "content": [
+            "Contributions required from first day of work",
+            "Benefits available after minimum contribution period",
+            "Healthcare coverage immediate"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Temporary resident visa",
+        "Tax registration"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with AFIP (tax authority)",
+        "Obtain CUIT number",
+        "Choose tax category",
+        "Register professional activity"
+      ],
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Must register as monotributista or responsable inscripto",
+            "Monthly tax payments required",
+            "Invoice requirements for all services"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available",
+            "Tourist visa allows 90 days",
+            "Must obtain work visa for longer stays"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "ARS 50,000/month (2024)",
+      "working_hours": "48 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "14 days/year",
+      "maternity_paternity_leave": "90 days maternity, 2 weeks paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": [
+        {
+          "title": "Worker Rights",
+          "content": [
+            "Strong labor protections",
+            "Severance pay required for termination",
+            "13th month salary (aguinaldo) mandatory"
+          ],
+          "links": [
+            {
+              "title": "Ministry of Labor",
+              "url": "https://www.argentina.gob.ar/trabajo",
+              "description": "Official labor information"
+            }
+          ]
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors restricted to Argentine citizens"
+      ],
+      "company_types": [
+        "SAS",
+        "Limited Liability",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "ARS 100,000 for SAS",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Formation",
+          "content": [
+            "Legal assistance recommended",
+            "Notarization required for company formation",
+            "Tax registration mandatory"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law Overview",
+        "content": [
+          "Labor laws favor employees",
+          "Collective bargaining agreements common",
+          "Union membership significant in many sectors"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Argentina",
+    "summary": "Friendly and warm culture with strong family values.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Kiss on the cheek (one kiss) for friends and family",
+          "Handshake for business and formal meetings",
+          "Maintain eye contact during greetings"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Personal relationships",
+        "practices": [
+          "Family is extremely important",
+          "Close friendships are valued",
+          "Personal space is smaller than in North America"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Time and punctuality",
+        "practices": [
+          "Social events often start later than scheduled",
+          "Business meetings should be on time",
+          "Dinner is typically late (9-11 PM)"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Comparing Argentina unfavorably to other countries",
+        "severity": "Moderate",
+        "context": "Social and business conversations",
+        "recommendation": "Avoid negative comparisons, especially with Brazil or Chile"
+      },
+      {
+        "description": "Discussing the Falklands/Malvinas conflict insensitively",
+        "severity": "Severe",
+        "context": "Political discussions",
+        "recommendation": "Avoid the topic unless specifically asked, and be respectful"
+      },
+      {
+        "description": "Refusing food or drink when offered",
+        "severity": "Mild",
+        "context": "Social gatherings",
+        "recommendation": "Accept graciously, even if just a small amount"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for business meetings",
+        "Dress formally and conservatively",
+        "Begin with small talk and relationship building",
+        "Business cards exchanged at beginning of meeting"
+      ],
+      "gift_giving": [
+        "Not expected in business settings",
+        "If giving gifts, choose quality items from your home country",
+        "Avoid expensive gifts which may be seen as bribes"
+      ],
+      "negotiation_style": [
+        "Relationship-based approach",
+        "Expect multiple meetings before decisions",
+        "Personal connections are crucial",
+        "Patience is essential"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Include Spanish translation on reverse",
+        "Study the card when received",
+        "Never write on someone's business card in their presence"
+      ],
+      "dress_code": "Business formal"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Keep hands visible on the table",
+        "Wait for host to begin eating",
+        "Finish everything on your plate",
+        "Use utensils for most foods, including pizza"
+      ],
+      "common_dishes": [
+        "Asado (barbecue)",
+        "Empanadas",
+        "Milanesa",
+        "Pasta dishes",
+        "Dulce de leche desserts"
+      ],
+      "dining_customs": [
+        "Meals are social events",
+        "Lunch is the main meal",
+        "Dinner starts late (9-11 PM)",
+        "Wine is commonly served with meals"
+      ],
+      "tipping_practices": "Expected (10-15%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "¿Cómo estás?",
+          "pronunciation": "KOH-moh ehs-TAHS",
+          "meaning": "How are you?",
+          "context": "Informal greeting"
+        },
+        {
+          "phrase": "Mucho gusto",
+          "pronunciation": "MOO-choh GOOS-toh",
+          "meaning": "Nice to meet you",
+          "context": "First meetings"
+        },
+        {
+          "phrase": "Disculpe",
+          "pronunciation": "dees-KOOL-peh",
+          "meaning": "Excuse me",
+          "context": "Getting attention or apologizing"
+        },
+        {
+          "phrase": "Che",
+          "pronunciation": "cheh",
+          "meaning": "Hey/buddy",
+          "context": "Informal address, very Argentine"
+        }
+      ],
+      "honorifics": [
+        "Señor/Señora",
+        "Doctor/Doctora",
+        "Profesor/Profesora"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Falklands/Malvinas conflict",
+        "Military dictatorship period",
+        "Personal finances",
+        "Negative comparisons with other countries"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/OK",
+          "appropriate_use": "General approval"
+        },
+        {
+          "description": "Hand under chin flicking forward",
+          "meaning": "I don't know/I don't care",
+          "appropriate_use": "Casual conversations"
+        },
+        {
+          "description": "Pointing with lips",
+          "meaning": "Indicating direction",
+          "appropriate_use": "Informal situations"
+        },
+        {
+          "description": "OK sign (thumb and forefinger circle)",
+          "meaning": "Offensive gesture",
+          "appropriate_use": "Never use",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Close",
+      "touching": "Common",
+      "eye_contact": "Direct"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Catholicism",
+        "Protestantism"
+      ],
+      "common_practices": [
+        "Sunday mass attendance",
+        "Religious holidays observed",
+        "Blessing before meals in religious families"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly in churches",
+        "Remove hats when entering",
+        "Speak quietly",
+        "Turn off mobile phones"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Jesus Christ",
+          "public_observances": "Family gatherings, midnight mass"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "March/April (varies)",
+          "significance": "Resurrection of Jesus Christ",
+          "public_observances": "Church services, family meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Smart casual",
+      "business": "Formal",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual",
+      "regional_variations": [
+        {
+          "region": "Buenos Aires",
+          "specific_guidance": "More fashion-conscious, European style"
+        },
+        {
+          "region": "Northern provinces",
+          "specific_guidance": "More conservative, traditional dress"
+        }
+      ]
+    },
+    "tipping_culture": "Expected (10-15%)",
+    "gift_giving": [
+      "Bring wine or flowers when invited to dinner",
+      "Avoid chrysanthemums (associated with funerals)",
+      "Quality over quantity",
+      "Gifts from your home country are appreciated"
+    ],
+    "public_behavior": [
+      "Public displays of affection are common",
+      "Queuing is expected",
+      "Smoking restrictions in public places",
+      "Loud conversations are normal"
+    ],
+    "home_visit_customs": [
+      "Always bring a gift",
+      "Arrive 15-30 minutes late for social events",
+      "Compliment the home and food",
+      "Stay for coffee after dinner"
+    ],
+    "regional_differences": [
+      {
+        "region": "Buenos Aires",
+        "notable_differences": [
+          "More cosmopolitan and European-influenced",
+          "Faster pace of life",
+          "More formal business culture"
+        ]
+      },
+      {
+        "region": "Northern provinces",
+        "notable_differences": [
+          "More traditional and conservative",
+          "Stronger indigenous influences",
+          "More relaxed pace"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for national symbols is important",
+          "Political discussions can be sensitive",
+          "Regional pride is strong"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Argentina",
+    "summary": "Improving digital infrastructure with increasing internet access.",
+    "introduction": "Growing digital landscape",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms in Argentina",
+        "apps_websites": [
+          {
+            "name": "WhatsApp",
+            "type": "app",
+            "description": "Most popular messaging app for personal and business communication",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Nearly universal adoption",
+            "links": {
+              "website": "https://www.whatsapp.com/",
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger/id310633997",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          },
+          {
+            "name": "Instagram",
+            "type": "app",
+            "description": "Very popular for photo sharing and business marketing",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "High adoption among younger demographics",
+            "links": {
+              "website": "https://www.instagram.com/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E-commerce",
+        "description": "Online shopping and marketplace platforms",
+        "apps_websites": [
+          {
+            "name": "Mercado Libre",
+            "type": "both",
+            "description": "Argentina's largest e-commerce platform and marketplace",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "pricing_details": "Free to browse, fees for selling",
+            "popularity_score": 10,
+            "user_base_description": "Dominant marketplace in Argentina",
+            "links": {
+              "website": "https://www.mercadolibre.com.ar/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Food Delivery",
+        "description": "Popular food delivery and restaurant apps",
+        "apps_websites": [
+          {
+            "name": "Rappi",
+            "type": "app",
+            "description": "Popular delivery app for food, groceries, and other items",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "pricing_details": "Free app, delivery fees apply",
+            "popularity_score": 9,
+            "user_base_description": "Widely used in major cities",
+            "links": {
+              "website": "https://www.rappi.com.ar/"
+            }
+          },
+          {
+            "name": "PedidosYa",
+            "type": "app",
+            "description": "Leading food delivery platform",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "pricing_details": "Free app, delivery fees apply",
+            "popularity_score": 9,
+            "user_base_description": "Very popular for food delivery",
+            "links": {
+              "website": "https://www.pedidosya.com.ar/"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Fiber internet available in major cities",
+        "Mobile data widely available",
+        "WiFi common in cafes and public spaces",
+        "Internet speeds vary by region"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Net neutrality laws in place",
+          "Data protection regulations apply",
+          "Some content restrictions may apply"
+        ],
+        "links": [
+          {
+            "title": "ENACOM",
+            "url": "https://www.enacom.gob.ar/",
+            "description": "National communications authority"
+          }
+        ]
+      }
+    ],
+    "cultural_notes": [
+      "WhatsApp is essential for daily communication",
+      "Social media very popular among all age groups",
+      "Online shopping growing rapidly",
+      "Digital payments becoming more common"
+    ],
+    "recent_trends": [
+      "Increased adoption of digital banking",
+      "Growth in e-commerce platforms",
+      "Rise of food delivery services",
+      "Expansion of fiber internet infrastructure"
+    ],
+    "expert_recommendations": [
+      "Download WhatsApp immediately upon arrival",
+      "Set up Mercado Libre account for shopping",
+      "Use food delivery apps in major cities",
+      "Consider local mobile data plans for better connectivity"
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language. English is spoken in tourist areas.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Regular grammar",
+      "Latin alphabet"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Spanish required for most jobs",
+    "useInTourism": "English widely spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "OH-lah",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "GRAH-see-ahs",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Por favor",
+        "pronunciation": "por fah-VOR",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Disculpe",
+        "pronunciation": "dees-KOOL-peh",
+        "meaning": "Excuse me"
+      },
+      {
+        "phrase": "¿Habla inglés?",
+        "pronunciation": "AH-blah een-GLEYS",
+        "meaning": "Do you speak English?"
+      },
+      {
+        "phrase": "No hablo español muy bien",
+        "pronunciation": "noh AH-bloh ehs-pah-NYOL mwee bee-EN",
+        "meaning": "I don't speak Spanish very well"
+      },
+      {
+        "phrase": "¿Cuánto cuesta?",
+        "pronunciation": "KWAN-toh KWES-tah",
+        "meaning": "How much does it cost?"
+      },
+      {
+        "phrase": "Che",
+        "pronunciation": "cheh",
+        "meaning": "Hey/buddy (very Argentine)"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Rioplatense Spanish",
+        "regions": [
+          "Buenos Aires",
+          "Montevideo region"
+        ],
+        "speakers": "15 million",
+        "description": "Distinctive accent with Italian influences, uses 'vos' instead of 'tú'"
+      },
+      {
+        "name": "Northwestern Argentine Spanish",
+        "regions": [
+          "Salta",
+          "Jujuy",
+          "Tucumán"
+        ],
+        "speakers": "3 million",
+        "description": "More conservative dialect with indigenous influences"
+      },
+      {
+        "name": "Cuyo Spanish",
+        "regions": [
+          "Mendoza",
+          "San Juan",
+          "San Luis"
+        ],
+        "speakers": "2 million",
+        "description": "Chilean influences due to proximity to Chile"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 15,
+        "regions": [
+          "Buenos Aires",
+          "Tourist areas"
+        ],
+        "usefulnessForExpats": "Very useful in business and tourism"
+      },
+      {
+        "name": "Italian",
+        "percentage": 5,
+        "regions": [
+          "Buenos Aires",
+          "Central provinces"
+        ],
+        "usefulnessForExpats": "Helpful due to large Italian heritage population"
+      },
+      {
+        "name": "German",
+        "percentage": 2,
+        "regions": [
+          "Patagonia",
+          "Some rural areas"
+        ],
+        "usefulnessForExpats": "Limited usefulness"
+      },
+      {
+        "name": "Quechua",
+        "percentage": 1,
+        "regions": [
+          "Northwestern provinces"
+        ],
+        "usefulnessForExpats": "Limited usefulness for most expats"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free language learning app with Spanish course",
+        "link": {
+          "title": "Duolingo Spanish",
+          "url": "https://www.duolingo.com/course/es/en/Learn-Spanish",
+          "description": "Free Spanish course"
+        },
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "App",
+        "name": "Babbel",
+        "description": "Comprehensive Spanish learning with focus on conversation",
+        "cost": "Subscription required",
+        "bestFor": [
+          "Intermediate learners",
+          "Conversation skills"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "SpanishPod101",
+        "description": "Audio and video lessons for all levels",
+        "cost": "Free and premium tiers",
+        "bestFor": [
+          "Audio learners",
+          "All levels"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Local language schools in Buenos Aires",
+        "description": "In-person Spanish classes with cultural immersion",
+        "cost": "USD 200-500 per month",
+        "bestFor": [
+          "Immersive learning",
+          "Cultural context"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language exchange meetups",
+        "description": "Practice Spanish with native speakers",
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Making friends"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Requirements",
+        "content": [
+          "Spanish required for most official documents",
+          "Translation services available for legal documents",
+          "Some government services available in English in tourist areas"
+        ],
+        "links": [
+          {
+            "title": "Official Translator Registry",
+            "url": "https://www.argentina.gob.ar/",
+            "description": "Find certified translators"
+          }
+        ]
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized. Foreign marriages valid if legal in country of origin.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "content": [
+          "Same-sex marriage legal since 2010",
+          "Minimum age 18 (16 with parental consent)",
+          "No residency requirement for marriage"
+        ],
+        "links": [
+          {
+            "title": "Civil Registry",
+            "url": "https://www.argentina.gob.ar/interior/registro-civil",
+            "description": "Official marriage registration information"
+          }
+        ]
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "2 years",
+    "naturalization_requirements": [
+      "Continuous residence for 2 years",
+      "Basic Spanish proficiency",
+      "Clean criminal record",
+      "Proof of marriage to Argentine citizen"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate from country of origin",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Certificate proving single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Divorce Decree",
+        "description": "If previously married, official divorce decree",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "ARS 50,000-100,000",
+          "location": "Home country and Argentine consulate",
+          "documents_needed": [
+            "Birth certificate",
+            "Single status certificate",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Civil Registry Application",
+          "description": "Submit application at local civil registry",
+          "estimated_time": "1 day",
+          "estimated_cost": "ARS 5,000-10,000",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "All authenticated documents",
+            "Application form"
+          ]
+        },
+        {
+          "name": "Waiting Period",
+          "description": "Legal waiting period before ceremony",
+          "estimated_time": "15 days",
+          "estimated_cost": "Free",
+          "location": "N/A",
+          "documents_needed": []
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Official marriage ceremony",
+          "estimated_time": "1 hour",
+          "estimated_cost": "ARS 10,000-20,000",
+          "location": "Civil registry or approved venue",
+          "documents_needed": [
+            "IDs",
+            "Witnesses"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "ARS 500,000-1,000,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Jewish"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Notarization",
+        "Legal representation",
+        "Full disclosure of assets"
+      ],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Argentinian inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually",
+        "Path to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Marriage certificate",
+        "Sponsor's income proof",
+        "Medical examination",
+        "Criminal background check"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "Diverse media landscape with a mix of state and private outlets.",
+    "media_landscape_overview": "Mix of state and private media",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Clarín",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.clarin.com/",
+        "description": "Argentina's largest circulation newspaper",
+        "coverage": "national",
+        "ownership": "Grupo Clarín",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "ARS 2,000/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Website",
+          "Mobile app",
+          "Print"
+        ]
+      },
+      {
+        "name": "La Nación",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.lanacion.com.ar/",
+        "description": "Conservative daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "ARS 1,800/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Website",
+          "Mobile app",
+          "Print"
+        ]
+      },
+      {
+        "name": "Página/12",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.pagina12.com.ar/",
+        "description": "Left-leaning daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "left",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Website",
+          "Print"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Buenos Aires Herald",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.buenosairesherald.com/",
+        "description": "English-language newspaper for expats and international community",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Website",
+          "Print"
+        ]
+      },
+      {
+        "name": "Argentina Reports",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://argentinareports.com/",
+        "description": "English-language news and analysis about Argentina",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Website"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Buenos Aires",
+        "description": "Capital region with numerous local outlets",
+        "local_outlets": [
+          {
+            "name": "Perfil",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.perfil.com/",
+            "description": "Buenos Aires-focused news and politics",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "center",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Website",
+              "Print"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Bubble",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thebubble.com/",
+        "description": "English-language news and culture for expats in Argentina",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Website",
+          "Social media"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "TN (Todo Noticias)",
+          "type": "television",
+          "language": [
+            "Spanish"
+          ],
+          "website": "https://tn.com.ar/",
+          "description": "24-hour news channel with strong social media presence",
+          "coverage": "national",
+          "ownership": "Grupo Clarín",
+          "political_leaning": "center-right",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Website",
+            "YouTube",
+            "Social media"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Argentina",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://news.google.com/topstories?hl=es-AR&gl=AR&ceid=AR:es-419",
+          "description": "Aggregated news from multiple Argentine sources",
+          "coverage": "national",
+          "ownership": "Google",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Website",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "title": "Expat.com Argentina Forum",
+          "url": "https://www.expat.com/forum/viewforum.php?id=46",
+          "description": "Discussion forum for expats in Argentina"
+        },
+        {
+          "title": "Buenos Aires Expat Community",
+          "url": "https://www.facebook.com/groups/buenosairesexpats/",
+          "description": "Facebook group for expats in Buenos Aires"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Learn basic Spanish to access more news sources",
+      "Follow multiple sources for balanced perspective",
+      "Use translation tools for Spanish-language content",
+      "Join expat social media groups for local insights",
+      "Subscribe to English-language newsletters"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Media ownership laws limit concentration",
+          "Government advertising influences some outlets",
+          "Press freedom generally respected but with some restrictions"
+        ],
+        "links": [
+          {
+            "title": "ENACOM",
+            "url": "https://www.enacom.gob.ar/",
+            "description": "National communications authority"
+          }
+        ]
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [
+      {
+        "title": "Social Gathering Regulations",
+        "content": [
+          "No special permits required for informal meetups",
+          "Large events may require permits",
+          "Respect noise ordinances in residential areas"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "International platform with active Buenos Aires groups",
+        "url": "https://www.meetup.com/cities/ar/buenos_aires/",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "Expats and English-speaking locals",
+        "cost": "Free to join, events may have costs"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Numerous expat and interest-based groups",
+        "url": "https://www.facebook.com/",
+        "popularity_score": 10,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "All demographics",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Private messaging groups for specific communities",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "Close-knit communities",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Palermo Bars and Cafes",
+        "type": "offline",
+        "description": "Popular neighborhood for expat gatherings",
+        "popularity_score": 9,
+        "typical_demographics": "Young professionals and expats",
+        "cost": "Varies by venue"
+      },
+      {
+        "name": "Puerto Madero Restaurants",
+        "type": "offline",
+        "description": "Upscale dining area for business networking",
+        "popularity_score": 7,
+        "typical_demographics": "Business professionals",
+        "cost": "Higher-end"
+      },
+      {
+        "name": "San Telmo Cultural Centers",
+        "type": "offline",
+        "description": "Cultural venues for arts and language events",
+        "popularity_score": 8,
+        "typical_demographics": "Cultural enthusiasts",
+        "cost": "Low to moderate"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Buenos Aires Expat Meetup",
+        "frequency": "Weekly",
+        "description": "Regular social gatherings for English-speaking expats",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "title": "Meetup Group",
+            "url": "https://www.meetup.com/buenos-aires-expats/",
+            "description": "Official meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup.com"
+        ],
+        "neighborhoods": [
+          "Palermo",
+          "Recoleta"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free to ARS 1,000"
+      },
+      {
+        "name": "Language Exchange Nights",
+        "frequency": "Bi-weekly",
+        "description": "Spanish-English language exchange events",
+        "typical_attendance": "30-80 people",
+        "platforms": [
+          "Facebook",
+          "Meetup.com"
+        ],
+        "neighborhoods": [
+          "Palermo",
+          "San Telmo",
+          "Villa Crick"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free to ARS 500"
+      },
+      {
+        "name": "Professional Networking Events",
+        "frequency": "Monthly",
+        "description": "Business networking for international professionals",
+        "typical_attendance": "40-100 people",
+        "platforms": [
+          "LinkedIn",
+          "Eventbrite"
+        ],
+        "neighborhoods": [
+          "Puerto Madero",
+          "Microcentro"
+        ],
+        "entry_requirements": "Professional background",
+        "cost_range": "ARS 2,000-5,000"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Buenos Aires Expat Community",
+        "focus": [
+          "Social networking",
+          "Cultural exchange",
+          "Support"
+        ],
+        "size": "5,000+ members",
+        "established": "2010",
+        "description": "Largest English-speaking expat community in Buenos Aires",
+        "membership_requirements": "Living in Buenos Aires",
+        "typical_activities": [
+          "Social meetups",
+          "Cultural events",
+          "Support groups"
+        ],
+        "links": [
+          {
+            "title": "Facebook Group",
+            "url": "https://www.facebook.com/groups/buenosairesexpats/",
+            "description": "Main community page"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Americans in Buenos Aires",
+        "focus": [
+          "US expat support",
+          "Cultural events"
+        ],
+        "size": "2,000+ members",
+        "established": "2008",
+        "description": "Community specifically for American expats",
+        "typical_activities": [
+          "Holiday celebrations",
+          "Networking",
+          "Support"
+        ],
+        "links": [
+          {
+            "title": "Facebook Group",
+            "url": "https://www.facebook.com/groups/americansinbuenosaires/",
+            "description": "Community page"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Digital Nomads Buenos Aires",
+        "focus": [
+          "Remote work",
+          "Coworking",
+          "Networking"
+        ],
+        "size": "1,500+ members",
+        "established": "2015",
+        "description": "Community for digital nomads and remote workers",
+        "typical_activities": [
+          "Coworking sessions",
+          "Skill sharing",
+          "Social events"
+        ],
+        "links": [
+          {
+            "title": "Slack Community",
+            "url": "https://digitalnomadsbuenosaires.slack.com/",
+            "description": "Slack workspace"
+          }
+        ],
+        "platforms": [
+          "Slack",
+          "Telegram"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Intercambio de Idiomas Buenos Aires",
+        "focus": [
+          "Language exchange",
+          "Cultural exchange"
+        ],
+        "size": "3,000+ members",
+        "established": "2012",
+        "description": "Spanish-English language exchange community",
+        "typical_activities": [
+          "Language practice",
+          "Cultural events",
+          "Friendship"
+        ],
+        "links": [
+          {
+            "title": "Facebook Group",
+            "url": "https://www.facebook.com/groups/intercambioidiomasba/",
+            "description": "Language exchange group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tech Meetup Buenos Aires",
+        "industry": "Technology",
+        "description": "Technology professionals and entrepreneurs network",
+        "key_organizations": [
+          {
+            "name": "Buenos Aires Tech Meetup",
+            "type": "Professional group",
+            "description": "Monthly tech talks and networking",
+            "links": [
+              {
+                "title": "Meetup Page",
+                "url": "https://www.meetup.com/Buenos-Aires-Tech-Meetup/",
+                "description": "Official meetup page"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Tech Talks",
+            "frequency": "Monthly",
+            "description": "Technical presentations and networking",
+            "typical_attendance": "50-150 people",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Open to all"
+      },
+      {
+        "name": "Finance Professionals Argentina",
+        "industry": "Finance",
+        "description": "Banking and finance professionals network",
+        "key_organizations": [
+          {
+            "name": "CFA Institute Argentina",
+            "type": "Professional association",
+            "description": "Chartered Financial Analyst community"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Professional background required"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social events often start later than scheduled",
+        "Personal relationships are very important",
+        "Business cards exchanged frequently"
+      ],
+      "etiquette_tips": [
+        "Arrive 15-30 minutes late to social events",
+        "Greet with a kiss on the cheek",
+        "Maintain eye contact during conversations",
+        "Show interest in Argentine culture"
+      ],
+      "common_misconceptions": [
+        "All Argentines speak English (many don't)",
+        "Business culture is the same as North America",
+        "Tango is practiced by everyone (it's more niche)"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Buenos Aires",
+        "description": "Capital with largest expat community",
+        "popular_areas": [
+          "Palermo",
+          "Recoleta",
+          "San Telmo",
+          "Puerto Madero"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe in expat areas, avoid certain neighborhoods at night",
+        "transportation_tips": "Use Uber or public transport, avoid walking alone late at night"
+      },
+      {
+        "city": "Córdoba",
+        "description": "University city with growing expat presence",
+        "popular_areas": [
+          "Nueva Córdoba",
+          "Centro"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Generally safe, student-friendly environment",
+        "transportation_tips": "Walkable city center, good public transport"
+      },
+      {
+        "city": "Mendoza",
+        "description": "Wine region popular with expats",
+        "popular_areas": [
+          "City Center",
+          "Chacras de Coria"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe, small city feel",
+        "transportation_tips": "Car recommended for wine tours, walkable city center"
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer (Dec-Feb): More outdoor events and festivals",
+      "Winter (Jun-Aug): Indoor venues more popular",
+      "Spring (Sep-Nov): Peak season for cultural events",
+      "Autumn (Mar-May): Good weather for outdoor meetups"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Formal language exchange programs",
+        "Informal conversation groups",
+        "Tandem partnerships",
+        "University programs"
+      ],
+      "platforms": [
+        "Intercambio de Idiomas",
+        "HelloTalk",
+        "Tandem",
+        "ConversationExchange"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Argentina",
+    "summary": "Foreigners can buy property with some restrictions. Prices vary by location.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leases",
+        "Renewable terms"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiated renewal"
+      ],
+      "notes": [
+        "Less common than freehold",
+        "Mainly in commercial properties"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "content": [
+          "Foreigners can own up to 1,000 hectares of rural land",
+          "Border area restrictions apply",
+          "Some provinces have additional limitations"
+        ],
+        "links": [
+          {
+            "title": "National Registry of Rural Land",
+            "url": "https://www.argentina.gob.ar/",
+            "description": "Official land ownership information"
+          }
+        ]
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "40-120 sqm",
+        "average_price_range": "USD 80,000-300,000",
+        "notes": [
+          "Most common property type",
+          "Good for city living"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "USD 150,000-500,000",
+        "notes": [
+          "Popular in suburbs",
+          "Often with gardens"
+        ],
+        "suitable_for": [
+          "Families",
+          "Those wanting more space"
+        ],
+        "restrictions_for_foreigners": [
+          "None in urban areas"
+        ]
+      },
+      {
+        "type": "Estancia",
+        "typical_size_range": "100-1000 hectares",
+        "average_price_range": "USD 500,000-5,000,000",
+        "notes": [
+          "Rural properties",
+          "Agricultural or recreational use"
+        ],
+        "suitable_for": [
+          "Investors",
+          "Agricultural businesses"
+        ],
+        "restrictions_for_foreigners": [
+          "Size limitations apply",
+          "Government approval required"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Palermo, Buenos Aires",
+        "description": "Trendy neighborhood popular with expats",
+        "average_price_per_sqm": 2500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Restaurants",
+          "Parks",
+          "Nightlife",
+          "Shopping"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Recoleta, Buenos Aires",
+        "description": "Upscale area with European architecture",
+        "average_price_per_sqm": 3000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Museums",
+          "Cafes",
+          "Cultural sites",
+          "Shopping"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find property and negotiate price",
+        "Sign preliminary agreement (boleto de compraventa)",
+        "Pay deposit (typically 30%)",
+        "Conduct due diligence and property inspection",
+        "Obtain financing if needed",
+        "Sign final deed (escritura) before notary",
+        "Register property with local registry",
+        "Pay remaining balance and closing costs"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport and visa",
+        "Tax identification number (CUIT/CUIL)",
+        "Proof of income",
+        "Bank statements",
+        "Property title search",
+        "Property survey"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Real estate commission",
+          "approximate_percentage": 3
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30-40%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Limited financing options for foreigners",
+        "Most purchases are cash transactions",
+        "Local banks prefer residents"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "90 days",
+        "requirements": [
+          "Valid passport",
+          "Return ticket"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Can purchase property as tourist",
+          "No residency required"
+        ]
+      },
+      {
+        "visa_type": "Temporary Resident Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of income",
+          "Criminal background check"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Easier financing access",
+          "Can establish business"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 20,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax varies by province",
+        "Capital gains tax for non-residents",
+        "Rental income subject to income tax",
+        "Wealth tax may apply to high-value properties"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Buenos Aires Real Estate",
+        "website": "https://www.buenosairesrealestate.com/",
+        "contact": "info@buenosairesrealestate.com",
+        "email": "info@buenosairesrealestate.com",
+        "phone": "+54 11 4000-0000",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Luxury properties",
+          "Expat services",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Spanish"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 150
+        }
+      }
+    ],
+    "currency": "ARS",
+    "language_barriers": {
+      "level": "moderate",
+      "common_challenges": [
+        "Legal documents in Spanish only",
+        "Complex property law terminology",
+        "Notary procedures conducted in Spanish"
+      ],
+      "tips": [
+        "Hire bilingual lawyer",
+        "Use certified translator for documents",
+        "Learn basic real estate Spanish terms",
+        "Work with expat-friendly agents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "title": "Colegio de Escribanos",
+        "url": "https://www.colegio-escribanos.org.ar/",
+        "description": "Notary public association"
+      },
+      {
+        "title": "Registro de la Propiedad",
+        "url": "https://www.argentina.gob.ar/",
+        "description": "Property registry information"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Argentina",
+    "summary": "Developing public transport system with increasing options.",
+    "majorCities": [
+      {
+        "name": "Buenos Aires",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Extensive subway system",
+          "Bus rapid transit",
+          "Bike sharing"
+        ]
+      },
+      {
+        "name": "Córdoba",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Trolleybus system",
+          "University shuttle services"
+        ]
+      },
+      {
+        "name": "Rosario",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Riverfront transport",
+          "Bike-friendly infrastructure"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Subte (Buenos Aires Metro)",
+        "type": "metro",
+        "coverage": [
+          "Buenos Aires City"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "SUBE card",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "ARS 70",
+          "monthly": "ARS 2,000"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [
+          {
+            "title": "BA Cómo Llego",
+            "url": "https://comollego.ba.gob.ar/",
+            "description": "Official Buenos Aires transport app"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "title": "Subte Official Site",
+            "url": "https://www.buenosaires.gob.ar/subte",
+            "description": "Official subway information"
+          }
+        ],
+        "tips": [
+          "Avoid rush hours",
+          "Keep SUBE card topped up",
+          "Watch for pickpockets"
+        ]
+      },
+      {
+        "name": "Colectivos (City Buses)",
+        "type": "bus",
+        "coverage": [
+          "Buenos Aires",
+          "Major cities nationwide"
+        ],
+        "operatingHours": "24 hours (reduced service at night)",
+        "paymentOptions": [
+          "SUBE card",
+          "Exact change"
+        ],
+        "fareEstimates": {
+          "basic": "ARS 50-80",
+          "daily": "ARS 400"
+        },
+        "accessibility": "Some wheelchair accessible buses",
+        "apps": [
+          {
+            "title": "Moovit",
+            "url": "https://moovitapp.com/",
+            "description": "Public transport navigation"
+          }
+        ],
+        "websiteLinks": [],
+        "tips": [
+          "Learn bus numbers for your routes",
+          "Have exact change ready",
+          "Signal clearly to stop"
+        ]
+      },
+      {
+        "name": "Metrobus",
+        "type": "bus",
+        "coverage": [
+          "Buenos Aires main corridors"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "SUBE card"
+        ],
+        "fareEstimates": {
+          "basic": "ARS 70"
+        },
+        "accessibility": "Wheelchair accessible",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Faster than regular buses",
+          "Dedicated lanes",
+          "Modern stations"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Buenos Aires",
+          "Córdoba",
+          "Rosario",
+          "Mendoza"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash",
+          "Digital wallet"
+        ],
+        "averageCost": "ARS 500-1,500 per trip",
+        "apps": [
+          {
+            "title": "Uber",
+            "url": "https://www.uber.com/",
+            "description": "Ride-hailing app"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Payment method"
+        ],
+        "tips": [
+          "Check driver rating",
+          "Confirm license plate",
+          "Share trip details"
+        ]
+      },
+      {
+        "name": "Cabify",
+        "availability": [
+          "Buenos Aires",
+          "Córdoba"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "ARS 600-1,800 per trip",
+        "apps": [
+          {
+            "title": "Cabify",
+            "url": "https://cabify.com/",
+            "description": "Premium ride service"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Payment method"
+        ],
+        "tips": [
+          "Higher quality vehicles",
+          "Professional drivers",
+          "Fixed pricing"
+        ]
+      },
+      {
+        "name": "DiDi",
+        "availability": [
+          "Buenos Aires",
+          "Córdoba",
+          "Mendoza"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "ARS 450-1,200 per trip",
+        "apps": [
+          {
+            "title": "DiDi",
+            "url": "https://web.didiglobal.com/",
+            "description": "Chinese ride-hailing service"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Payment method"
+        ],
+        "tips": [
+          "Often cheaper than competitors",
+          "Good coverage",
+          "Reliable service"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable",
+      "trafficLevels": "Heavy in cities",
+      "parkingAvailability": "Limited",
+      "fuelCost": "ARS 100-150/liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Budget",
+          "Localiza"
+        ],
+        "averageCosts": "ARS 1,500-3,000/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Avoid driving in Buenos Aires city center",
+        "Highway tolls are common",
+        "Keep documents always with you",
+        "Be cautious of aggressive drivers"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Long-distance bus",
+          "routes": [
+            "Buenos Aires to all major cities"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Plataforma 10",
+              "url": "https://www.plataforma10.com/",
+              "description": "Bus ticket booking platform"
+            }
+          ],
+          "averageCost": "ARS 3,000-8,000",
+          "comfort": "Good to excellent",
+          "duration": "4-20 hours depending on destination"
+        },
+        {
+          "type": "Domestic flights",
+          "routes": [
+            "Buenos Aires to major cities"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Aerolíneas Argentinas",
+              "url": "https://www.aerolineas.com.ar/",
+              "description": "National airline"
+            }
+          ],
+          "averageCost": "ARS 15,000-40,000",
+          "comfort": "Standard to premium",
+          "duration": "1-3 hours"
+        },
+        {
+          "type": "Train",
+          "routes": [
+            "Limited routes from Buenos Aires"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Trenes Argentinos",
+              "url": "https://www.argentina.gob.ar/transporte/trenes-argentinos",
+              "description": "National railway service"
+            }
+          ],
+          "averageCost": "ARS 1,000-3,000",
+          "comfort": "Basic to good",
+          "duration": "6-15 hours"
+        }
+      ],
+      "tips": [
+        "Book bus tickets in advance for holidays",
+        "Flights are faster but more expensive",
+        "Train service is limited but scenic",
+        "Bring entertainment for long journeys"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Avoid displaying expensive items",
+        "Stay alert in crowded transport",
+        "Use official taxi services",
+        "Keep emergency contacts handy"
+      ],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [
+      "Summer: Air conditioning important in vehicles",
+      "Winter: Some mountain passes may be closed",
+      "Rainy season: Flooding can affect transport",
+      "Holiday periods: Book transport early"
+    ],
+    "legal_notes": [
+      {
+        "title": "Transportation Regulations",
+        "content": [
+          "International driving permit required for tourists",
+          "Seat belts mandatory",
+          "Drinking and driving strictly prohibited"
+        ],
+        "links": [
+          {
+            "title": "National Road Safety Agency",
+            "url": "https://www.argentina.gob.ar/ansv",
+            "description": "Official road safety information"
+          }
+        ]
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Diverse climate with regional variations. Generally warm and humid.",
+    "climate_classification": "Varies by region",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists",
+          "Pleasant temperatures"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 150,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Hot and humid with frequent rain.",
+        "expat_considerations": [
+          "Carry umbrella",
+          "Plan indoor activities",
+          "Higher humidity"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 120,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Mild temperatures with increasing rainfall.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Fewer tourists",
+          "Pleasant temperatures"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Cooler temperatures with occasional rain.",
+        "expat_considerations": [
+          "Light heating needed in some areas",
+          "Holiday festivities",
+          "Cultural events"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM10",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Can be poor in major cities",
+        "Dust levels can be high in summer"
+      ],
+      "best_regions": [
+        "Andean region",
+        "Coastal areas"
+      ],
+      "worst_regions": [
+        "Buenos Aires",
+        "Córdoba",
+        "Rosario"
+      ]
+    },
+    "humidity_overview": "Moderate humidity year-round, higher in coastal areas.",
+    "natural_disasters": [
+      {
+        "type": "Floods",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Low-lying areas"
+        ],
+        "typical_season": [
+          "Rainy season"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "National Emergency Management System",
+            "url": "https://www.argentina.gob.ar/",
+            "description": "Official emergency information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Patagonia",
+        "cities": [
+          "Ushuaia",
+          "El Calafate"
+        ],
+        "climate_type": "Cold",
+        "description": "Cold temperatures with beautiful landscapes",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Lower temperatures",
+          "Less humidity",
+          "Tourist-friendly"
+        ]
+      },
+      {
+        "region": "Northeast",
+        "cities": [
+          "Posadas",
+          "Corrientes"
+        ],
+        "climate_type": "Tropical",
+        "description": "Hot and humid with lush vegetation",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Higher temperatures",
+          "More rainfall",
+          "Rich biodiversity"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "December to March for summer activities",
+      "April to June for mild weather",
+      "September to November for spring festivals"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Buenos Aires",
+          "Córdoba",
+          "Mendoza"
+        ],
+        "why": "Major cities with international communities"
+      },
+      {
+        "preference": "Cultural Experiences",
+        "regions": [
+          "Salta",
+          "Tucumán"
+        ],
+        "why": "Rich history and cultural heritage"
+      },
+      {
+        "preference": "Natural Beauty",
+        "regions": [
+          "Patagonia",
+          "Iguazú Falls"
+        ],
+        "why": "Stunning landscapes and outdoor activities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing"
+        ],
+        "optional": [
+          "Scarf",
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Sweaters",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Gloves",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure",
+      "Be aware of altitude sickness in high regions",
+      "Consider air quality when exercising in cities"
+    ],
+    "legal_notes": [
+      {
+        "title": "Climate Change Impact",
+        "content": [
+          "Rising temperatures",
+          "More frequent heavy rainfall",
+          "Deforestation concerns"
+        ],
+        "links": [
+          {
+            "title": "Argentinian Meteorological Service",
+            "url": "https://www.smn.gob.ar/",
+            "description": "Official climate change information"
+          }
+        ]
+      }
+    ]
+  }
+}

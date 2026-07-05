@@ -1,0 +1,3873 @@
+{
+  "country_code": "BO",
+  "country": "Bolivia",
+  "banking": {
+    "country_code": "BO",
+    "country": "Bolivia",
+    "summary": "Bolivia's banking system is developing with a mix of local and international banks. Most banks offer Spanish-language services with limited English support. Foreigners can open accounts but may face language barriers and complex documentation requirements.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "2-4 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of temporary address",
+          "Return ticket"
+        ]
+      },
+      {
+        "visa_type": "Temporary Residence",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Credit"
+        ],
+        "additional_documents": [
+          "Residence card",
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Permanent Residence",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Permanent residence card",
+          "Income proof"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Valid passport with minimum 6 months validity",
+      "Visa or residence permit",
+      "Proof of address in Bolivia",
+      "Employment letter or income proof",
+      "Tax identification number (NIT)",
+      "Initial deposit (varies by account type)",
+      "Reference letter from employer or bank"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Argentina",
+        "Brazil",
+        "Chile",
+        "Peru"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration",
+        "Foreign account reporting if applicable"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Me gustaría abrir una cuenta bancaria",
+          "pronunciation": "Meh goos-teh-ree-ah ah-breer oo-nah kwen-tah ban-kah-ree-ah"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "¿Habla inglés?",
+          "pronunciation": "Ah-blah een-glehs"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "¿Qué documentos necesito?",
+          "pronunciation": "Keh doh-koo-men-tohs neh-seh-see-toh"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 5:00 PM, Monday-Friday",
+      "Spanish is the primary language used in banks",
+      "Personal relationships important for business banking",
+      "Cash transactions still common despite digital growth",
+      "Banks may close during national holidays and festivals"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Account Reporting",
+        "content": [
+          "Foreign nationals must report foreign accounts",
+          "Tax implications for international transfers",
+          "Compliance with local banking regulations"
+        ],
+        "links": []
+      },
+      {
+        "title": "Currency Controls",
+        "content": [
+          "Boliviano (BOB) is the official currency",
+          "Foreign currency accounts available",
+          "Exchange rate fluctuations may affect account values"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banco de Crédito de Bolivia (BCP)",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.bcp.com.bo",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 500,
+          "currency": "BOB"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Credit",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "La Paz",
+          "Santa Cruz",
+          "Cochabamba"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15,
+          "international_transfer_outgoing": 50,
+          "international_transfer_incoming": 25,
+          "atm_withdrawal_domestic": 2,
+          "atm_withdrawal_international": 5,
+          "currency": "BOB"
+        },
+        "locations": {
+          "headquarters": "La Paz",
+          "branch_locator_url": "https://www.bcp.com.bo/sucursales"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Banco Mercantil Santa Cruz",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.mercantilsantacruz.com",
+        "expat_friendly_score": 5,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 1000,
+          "currency": "BOB"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Santa Cruz",
+          "La Paz",
+          "Cochabamba"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 20,
+          "international_transfer_outgoing": 60,
+          "international_transfer_incoming": 30,
+          "atm_withdrawal_domestic": 3,
+          "atm_withdrawal_international": 8,
+          "currency": "BOB"
+        },
+        "locations": {
+          "headquarters": "Santa Cruz"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Banco Ganadero",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.bancoganadero.com.bo",
+        "expat_friendly_score": 4,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 150,
+          "checking": 800,
+          "currency": "BOB"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Agricultural loans"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Santa Cruz",
+          "La Paz"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 18,
+          "international_transfer_outgoing": 55,
+          "international_transfer_incoming": 28,
+          "atm_withdrawal_domestic": 2,
+          "atm_withdrawal_international": 6,
+          "currency": "BOB"
+        },
+        "locations": {
+          "headquarters": "Santa Cruz"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Bolivian cuisine is a rich blend of indigenous Andean traditions, Spanish colonial influences, and regional specialties. The food is hearty, flavorful, and often features potatoes, quinoa, corn, and meat as staples. Street food is popular and generally safe in urban areas.",
+    "cost_of_living": {
+      "budget_meal": "BOB 20-40",
+      "mid_range_meal": "BOB 50-100",
+      "high_end_meal": "BOB 150+",
+      "grocery_comparison": "Low to moderate compared to Western countries"
+    },
+    "regional_cuisines": [
+      {
+        "region": "La Paz",
+        "description": "Highland cuisine with hearty soups and meat dishes",
+        "signature_dishes": [
+          {
+            "name": "Chairo",
+            "description": "Traditional soup with lamb, potatoes, and vegetables",
+            "typical_price_range": "BOB 25-40"
+          },
+          {
+            "name": "Anticuchos",
+            "description": "Grilled beef heart skewers with spicy sauce",
+            "typical_price_range": "BOB 15-25"
+          }
+        ]
+      },
+      {
+        "region": "Santa Cruz",
+        "description": "Lowland cuisine with tropical fruits and Amazonian influences",
+        "signature_dishes": [
+          {
+            "name": "Majadito",
+            "description": "Rice dish with dried meat, plantains, and eggs",
+            "typical_price_range": "BOB 30-45"
+          },
+          {
+            "name": "Locro",
+            "description": "Creamy corn soup with cheese and vegetables",
+            "typical_price_range": "BOB 20-35"
+          }
+        ]
+      },
+      {
+        "region": "Cochabamba",
+        "description": "Known as the gastronomic capital with diverse dishes",
+        "signature_dishes": [
+          {
+            "name": "Pique Macho",
+            "description": "Large plate with beef, sausage, potatoes, and vegetables",
+            "typical_price_range": "BOB 40-60"
+          },
+          {
+            "name": "Silpancho",
+            "description": "Breaded beef cutlet with rice, potatoes, and egg",
+            "typical_price_range": "BOB 25-40"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Potatoes",
+      "Quinoa",
+      "Corn",
+      "Beef",
+      "Lamb",
+      "Chicken",
+      "Rice",
+      "Beans",
+      "Plantains",
+      "Chili peppers"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Frying",
+      "Grilling",
+      "Stewing",
+      "Roasting"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited but growing vegetarian options available",
+        "common_options": [
+          "Quinoa dishes",
+          "Vegetable soups",
+          "Rice and beans",
+          "Fresh fruits"
+        ],
+        "challenges": [
+          "Many dishes contain meat",
+          "Limited protein alternatives",
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Learn key phrases in Spanish",
+          "Ask about ingredients",
+          "Visit vegetarian-friendly restaurants"
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Many traditional dishes are naturally gluten-free",
+        "common_options": [
+          "Quinoa",
+          "Rice",
+          "Corn",
+          "Potatoes",
+          "Fresh meats"
+        ],
+        "challenges": [
+          "Sauces may contain wheat",
+          "Limited awareness of celiac disease",
+          "Cross-contamination"
+        ],
+        "tips": [
+          "Stick to simple grilled meats",
+          "Ask about sauce ingredients",
+          "Choose rice-based dishes"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is not safe to drink; bottled water is recommended",
+        "High food safety standards in established restaurants",
+        "Avoid raw vegetables that may have been washed in tap water",
+        "Choose busy restaurants with high turnover"
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas",
+        "Choose vendors with high customer traffic",
+        "Ensure food is served hot",
+        "Avoid food that has been sitting out"
+      ],
+      "water_safety": "Bottled water recommended in rural areas, boiled water acceptable in urban areas",
+      "common_issues": [
+        "Mild stomach upset from spicy food",
+        "Dehydration from altitude in highland areas",
+        "Food poisoning from improperly stored food"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Similar to home country prices",
+        "notable_restaurants": [
+          {
+            "name": "La Bella Italia",
+            "location": "La Paz",
+            "price_range": "$$"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Common in urban areas",
+        "price_comparison": "Slightly cheaper than home country",
+        "notable_restaurants": [
+          {
+            "name": "Restaurante Chino",
+            "location": "Santa Cruz",
+            "price_range": "$"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "American",
+        "availability": "Limited but growing",
+        "price_comparison": "Similar to home country prices",
+        "notable_restaurants": [
+          {
+            "name": "Burger House",
+            "location": "La Paz",
+            "price_range": "$$"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Hipermaxi",
+        "Fidalga",
+        "Ketal",
+        "Supermercado 24 de Septiembre"
+      ],
+      "local_markets": [
+        {
+          "name": "Mercado Lanza",
+          "location": "La Paz",
+          "specialty": "Fresh produce and local foods"
+        },
+        {
+          "name": "Mercado Central",
+          "location": "Santa Cruz",
+          "specialty": "Regional products and street food"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities, limited in rural areas",
+      "cost_comparison": "Local products very affordable, imported goods 2-3x more expensive"
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common and appreciated",
+        "Wait for the host to begin eating",
+        "Use utensils for most dishes",
+        "Finish your plate to show appreciation"
+      ],
+      "tipping_practices": "Expected in restaurants (10-15%), not expected in street food",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Keep hands visible on the table",
+        "Accept food offerings graciously",
+        "Compliment the food"
+      ],
+      "cultural_notes": [
+        "Meals are social events",
+        "Lunch is the main meal of the day",
+        "Dinner is typically lighter",
+        "Respect for elders and hosts is important"
+      ]
+    }
+  },
+  "cultural": {
+    "country": "Bolivia",
+    "summary": "Bolivia's culture is a vibrant blend of indigenous Andean traditions, Spanish colonial heritage, and modern influences. The country is known for its colorful festivals, traditional music, and strong community values. Cultural events often revolve around agricultural cycles, religious celebrations, and indigenous customs.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Andean agricultural calendar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Año Nuevo",
+        "description": "Celebration of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1 annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Parties",
+          "Traditional meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations",
+            "Respect local customs",
+            "Participate in family events"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Día de la Independencia",
+        "description": "Celebration of Bolivia's independence from Spain",
+        "date": {
+          "fixed_date": "August 6",
+          "date_description": "August 6 annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Most important national holiday celebrating independence in 1825",
+        "typical_activities": [
+          "Parades",
+          "Flag ceremonies",
+          "Cultural performances",
+          "Military displays"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "La Paz",
+            "Sucre",
+            "Santa Cruz"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Show respect for national pride",
+            "Participate in celebrations",
+            "Learn about Bolivian history"
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "local_name": "Navidad",
+        "description": "Christian celebration of the birth of Jesus Christ",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25 annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Major Christian holiday celebrated by the majority Catholic population",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving",
+          "Traditional meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect religious significance",
+            "Join family celebrations",
+            "Learn about local traditions"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Carnaval de Oruro",
+        "local_name": "Carnaval de Oruro",
+        "description": "UNESCO-recognized carnival featuring traditional dances and costumes",
+        "date": {
+          "date_description": "February/March (varies by year)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 4,
+        "significance": "One of Bolivia's most important cultural events, showcasing indigenous traditions",
+        "typical_activities": [
+          "Traditional dances",
+          "Parades",
+          "Costume competitions",
+          "Street parties"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Oruro"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Book accommodations early",
+            "Respect cultural significance",
+            "Participate in celebrations"
+          ]
+        }
+      },
+      {
+        "name": "Fiesta de la Virgen de Urkupiña",
+        "local_name": "Fiesta de la Virgen de Urkupiña",
+        "description": "Religious festival honoring the Virgin of Urkupiña",
+        "date": {
+          "date_description": "August 14-16 annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Major religious and cultural celebration in Cochabamba",
+        "typical_activities": [
+          "Religious processions",
+          "Traditional dances",
+          "Pilgrimages",
+          "Street fairs"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Cochabamba",
+            "Quillacollo"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect religious significance",
+            "Dress modestly",
+            "Ask before taking photos"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Gran Poder",
+        "local_name": "Gran Poder",
+        "description": "Traditional dance festival in La Paz",
+        "date": {
+          "date_description": "May/June (varies by year)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Celebration of indigenous culture and Catholic traditions",
+        "typical_activities": [
+          "Traditional dances",
+          "Parades",
+          "Street celebrations",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "La Paz"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Learn about the festival's history",
+            "Respect cultural traditions",
+            "Join in celebrations"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Good Friday",
+        "local_name": "Viernes Santo",
+        "description": "Christian observance of the crucifixion of Jesus",
+        "date": {
+          "date_description": "Varies (Christian calendar)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Important Christian holy day",
+        "typical_activities": [
+          "Church services",
+          "Processions",
+          "Fasting",
+          "Reflection"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious significance",
+            "Dress modestly",
+            "Maintain quiet during services"
+          ]
+        }
+      },
+      {
+        "name": "All Saints' Day",
+        "local_name": "Día de Todos los Santos",
+        "description": "Christian holiday honoring all saints",
+        "date": {
+          "date_description": "November 1 annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Day to remember and honor deceased loved ones",
+        "typical_activities": [
+          "Cemetery visits",
+          "Flower offerings",
+          "Family gatherings",
+          "Traditional foods"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect cemetery etiquette",
+            "Learn about local customs",
+            "Join family celebrations if invited"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Observance",
+        "content": [
+          "Most businesses close on public holidays",
+          "Transportation may be limited",
+          "Plan activities accordingly"
+        ],
+        "links": []
+      },
+      {
+        "title": "Cultural Respect",
+        "content": [
+          "Respect local customs and traditions",
+          "Ask permission before taking photos",
+          "Dress appropriately for religious events"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Bolivia's education system follows a traditional Latin American model with public and private options. The system is structured around primary, secondary, and higher education levels. While public education is free, many expats choose private or international schools for better quality and language options.",
+    "structure": {
+      "levels": [
+        "Initial (Pre-school)",
+        "Primary (6 years)",
+        "Secondary (6 years)",
+        "Higher Education"
+      ],
+      "compulsory_education": "Primary and secondary education (ages 6-18)",
+      "progression_path": "Students progress through levels based on age and academic performance"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum",
+        "curriculum": [
+          "National Bolivian Curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "Indigenous languages in some regions"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free (some minimal fees for materials)",
+        "admission_requirements": [
+          "Birth certificate",
+          "Vaccination records",
+          "Residence proof"
+        ],
+        "availability": "Widely available throughout the country",
+        "notable_examples": [
+          "Unidad Educativa Bolivar",
+          "Colegio Nacional"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Fee-paying schools often with enhanced facilities and smaller class sizes",
+        "curriculum": [
+          "National Curriculum",
+          "Enhanced programs"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "Some English instruction"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BOB 500-2000 per month",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Mainly in urban areas",
+        "notable_examples": [
+          "Colegio San Ignacio",
+          "Colegio Alemán"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula with multiple language options",
+        "curriculum": [
+          "International Baccalaureate",
+          "American Curriculum",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Spanish",
+          "Other languages"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BOB 2000-5000 per month",
+        "admission_requirements": [
+          "Application",
+          "Previous records",
+          "Language assessment",
+          "Family interview"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "American Cooperative School",
+          "Escuela Internacional"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Bolivian national curriculum emphasizing local history, culture, and Spanish language",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American High School Diploma",
+        "British A-Levels"
+      ],
+      "language_requirements": "Spanish proficiency required for national curriculum, English for international programs",
+      "examination_systems": [
+        "National standardized tests",
+        "International examinations (IB, SAT, etc.)"
+      ]
+    },
+    "calendar": {
+      "academic_year": "February to December",
+      "terms": [
+        "First Term (February-June)",
+        "Second Term (July-December)"
+      ],
+      "major_holidays": [
+        "Winter Break (July)",
+        "Summer Break (December-January)",
+        "National holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering affordable higher education",
+          "notable_examples": [
+            "Universidad Mayor de San Andrés",
+            "Universidad Autónoma Gabriel René Moreno"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Fee-paying institutions often with modern facilities and international partnerships",
+          "notable_examples": [
+            "Universidad Católica Boliviana",
+            "Universidad Privada de Santa Cruz"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Joint degree programs",
+        "Study abroad opportunities"
+      ],
+      "admission_requirements": [
+        "Secondary school completion",
+        "Entrance exam",
+        "Application documents"
+      ],
+      "visa_information": "Student visas available for international students",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "University merit scholarships",
+        "International scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support",
+        "Learning disability assistance",
+        "Physical disability accommodations"
+      ],
+      "schools": [
+        "Specialized institutions",
+        "Integrated programs in regular schools"
+      ],
+      "legal_rights": "Right to education regardless of disability, reasonable accommodations required"
+    },
+    "language_considerations": [
+      "Spanish is the primary language of instruction",
+      "Indigenous languages used in some regions",
+      "English instruction limited in public schools",
+      "International schools offer bilingual education"
+    ],
+    "registration_process": [
+      "Contact school directly",
+      "Submit required documents",
+      "Complete application forms",
+      "Attend interviews if required",
+      "Pay registration fees",
+      "Obtain school supplies"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free (public schools)",
+        "BOB 500-2000/month (private)",
+        "BOB 2000-5000/month (international)"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and materials",
+        "Transportation",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Government assistance for low-income families",
+        "School-based scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education oversees all schools",
+      "International schools maintain international accreditation",
+      "University degrees recognized internationally"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education",
+        "content": [
+          "Education is mandatory from ages 6-18",
+          "Parents can be fined for non-attendance",
+          "Homeschooling is not legally recognized"
+        ],
+        "links": []
+      },
+      {
+        "title": "International Student Requirements",
+        "content": [
+          "Valid student visa required",
+          "Health insurance mandatory",
+          "Proof of financial support needed"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Bolivia offers employment opportunities for foreigners, particularly in mining, tourism, and international organizations. Work permits are required for most foreign workers, and the process can be complex. The country has a developing economy with opportunities in both urban and rural areas.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years, renewable",
+      "application_process": [
+        "Obtain job offer from Bolivian employer",
+        "Submit application to Ministry of Labor",
+        "Provide required documentation",
+        "Pay application fees",
+        "Wait for approval"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer letter",
+        "Educational credentials",
+        "Criminal background check",
+        "Medical certificate",
+        "Proof of financial support"
+      ],
+      "processing_time": "2-4 months",
+      "cost": "BOB 500-1000",
+      "renewal_process": [
+        "Apply 30 days before expiration",
+        "Submit updated documentation",
+        "Pay renewal fees"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Restrictions",
+          "content": [
+            "Work permit is tied to specific employer",
+            "Cannot change jobs without new permit",
+            "Must maintain valid employment"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Bolivia",
+        "eligibility": [
+          "Job offer from Bolivian employer",
+          "Required qualifications",
+          "Clean criminal record"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Visa Requirements",
+            "content": [
+              "Must maintain employment",
+              "Cannot work for other employers",
+              "Regular reporting required"
+            ],
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities and investment",
+        "eligibility": [
+          "Business plan",
+          "Investment capital",
+          "Clean criminal record"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Limited to business activities",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Business Restrictions",
+            "content": [
+              "Must maintain business operations",
+              "Regular reporting required",
+              "Investment must be maintained"
+            ],
+            "links": []
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Taxed on worldwide income as resident"
+      ],
+      "income_tax_rates": "Progressive rates from 13% to 25%",
+      "tax_year": "Calendar year (January 1 - December 31)",
+      "filing_deadlines": "March 31 of following year",
+      "tax_treaties": [
+        "Limited tax treaties",
+        "Mainly with neighboring countries"
+      ],
+      "special_expat_provisions": [
+        "Foreign income exclusion for first 2 years",
+        "Reduced rates for certain professionals"
+      ],
+      "double_taxation_agreements": [
+        "Argentina",
+        "Brazil",
+        "Chile",
+        "Peru"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Compliance",
+          "content": [
+            "Annual tax filing required",
+            "Penalties for late filing",
+            "Professional tax advice recommended"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Disability",
+        "Unemployment"
+      ],
+      "contribution_rates": "10% of salary (employee contribution)",
+      "exemptions": [
+        "Diplomatic personnel",
+        "International organization staff"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Benefits",
+          "content": [
+            "Contributions required for benefits",
+            "International agreements may apply",
+            "Benefits portable to some countries"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business visa or work permit",
+        "Business registration"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with tax authority",
+        "Obtain business license",
+        "Register with local municipality",
+        "Open business bank account"
+      ],
+      "taxation": "Business income tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Requirements",
+          "content": [
+            "Proper business registration required",
+            "Regular tax filings",
+            "Maintain business records"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "N/A",
+      "requirements": [
+        "Standard tourist or business visa"
+      ],
+      "duration": "Up to 90 days (tourist) or 1 year (business)",
+      "tax_implications": "Tax resident if present 183+ days",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Considerations",
+          "content": [
+            "No specific digital nomad visa",
+            "Tourist visa limits work activities",
+            "Business visa required for income-generating activities"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "BOB 2,122 per month (2024)",
+      "working_hours": "8 hours per day, 48 hours per week maximum",
+      "overtime_regulations": "Overtime pay at 150% of regular rate",
+      "paid_leave_entitlement": "15 working days per year minimum",
+      "maternity_paternity_leave": "90 days maternity, 3 days paternity",
+      "termination_rules": "Notice period required, severance pay for unjustified dismissal",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "Equal rights for foreign workers",
+            "Written contracts required",
+            "Dispute resolution available"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors restricted to nationals",
+        "Investment minimums may apply"
+      ],
+      "company_types": [
+        "Sociedad Anónima (SA)",
+        "Sociedad de Responsabilidad Limitada (SRL)",
+        "Empresa Individual"
+      ],
+      "minimum_capital_requirements": "BOB 20,000 for SA, BOB 5,000 for SRL",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Local legal representation may be required",
+            "Business plan must be approved",
+            "Regular reporting required"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Work Authorization",
+        "content": [
+          "Work without proper authorization is illegal",
+          "Penalties include fines and deportation",
+          "Employer must sponsor work permit"
+        ],
+        "links": []
+      },
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Spanish proficiency often required",
+          "English may be sufficient in international companies",
+          "Language skills affect job opportunities"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Bolivia",
+    "summary": "Bolivian etiquette emphasizes respect, politeness, and traditional values. The culture is formal in business settings but warm and hospitable in social situations. Understanding local customs helps build positive relationships and avoid cultural misunderstandings.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes for men",
+          "Kiss on cheek for women",
+          "Use titles and surnames initially"
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Highland areas",
+            "variation": "More formal greetings, traditional titles used"
+          },
+          {
+            "region": "Lowland areas",
+            "variation": "Slightly more relaxed, but still respectful"
+          }
+        ]
+      },
+      {
+        "context": "Social interactions",
+        "practices": [
+          "Show respect for elders",
+          "Maintain eye contact when speaking",
+          "Use formal language initially"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Family values",
+        "practices": [
+          "Family is central to social life",
+          "Respect for parents and grandparents",
+          "Include family in social plans"
+        ],
+        "importance_level": "Essential"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with index finger",
+        "severity": "Mild",
+        "context": "General social interaction",
+        "recommendation": "Use open hand or thumb to point"
+      },
+      {
+        "description": "Showing soles of feet",
+        "severity": "Moderate",
+        "context": "Sitting or relaxing",
+        "recommendation": "Keep feet flat on ground or crossed"
+      },
+      {
+        "description": "Discussing politics without invitation",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Wait for others to bring up political topics"
+      },
+      {
+        "description": "Refusing food or drink when offered",
+        "severity": "Moderate",
+        "context": "Home visits or social events",
+        "recommendation": "Accept graciously, even if just a small amount"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Dress formally and conservatively",
+        "Bring business cards with Spanish translation",
+        "Wait to be seated",
+        "Maintain formal tone initially"
+      ],
+      "gift_giving": [
+        "Small gifts from your home country",
+        "Avoid expensive gifts initially",
+        "Present gifts with both hands",
+        "Flowers are always appropriate"
+      ],
+      "negotiation_style": [
+        "Build personal relationships first",
+        "Be patient with decision-making",
+        "Avoid high-pressure tactics",
+        "Respect hierarchy in organizations"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Include Spanish translation",
+        "Study the card when received",
+        "Never write on business cards"
+      ],
+      "dress_code": "Formal business attire, conservative colors, well-groomed appearance"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Keep hands visible on table",
+        "Use utensils properly",
+        "Finish everything on your plate",
+        "Thank the host after the meal"
+      ],
+      "common_dishes": [
+        "Salteñas (meat pastries)",
+        "Silpancho (breaded meat with rice)",
+        "Pique macho (mixed meat dish)",
+        "Chuño (freeze-dried potatoes)"
+      ],
+      "dining_customs": [
+        "Lunch is the main meal",
+        "Dinner is lighter and later",
+        "Sharing food is common",
+        "Toasting with drinks is expected"
+      ],
+      "tipping_practices": "10-15% in restaurants, round up for small services"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Buenos días",
+          "pronunciation": "BWEH-nohs DEE-ahs",
+          "meaning": "Good morning",
+          "context": "Morning greetings"
+        },
+        {
+          "phrase": "Por favor",
+          "pronunciation": "pohr fah-VOHR",
+          "meaning": "Please",
+          "context": "Making requests"
+        },
+        {
+          "phrase": "Gracias",
+          "pronunciation": "GRAH-see-ahs",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "Con permiso",
+          "pronunciation": "kohn pehr-MEE-soh",
+          "meaning": "Excuse me",
+          "context": "Getting attention or passing by"
+        }
+      ],
+      "honorifics": [
+        "Señor/Señora",
+        "Don/Doña",
+        "Doctor/Doctora",
+        "Profesor/Profesora"
+      ],
+      "tone_and_volume": "Respectful and moderate volume, avoid loud speaking",
+      "taboo_topics": [
+        "Personal finances",
+        "Political opinions",
+        "Criticism of local customs",
+        "Personal relationships"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/OK",
+          "appropriate_use": "General approval",
+          "avoid": false
+        },
+        {
+          "description": "Open palm gesture",
+          "meaning": "Stop/Wait",
+          "appropriate_use": "Requesting pause",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude gesture",
+          "appropriate_use": "Never",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Closer than North American standards, about arm's length",
+      "touching": "Handshakes and cheek kisses common, avoid other touching",
+      "eye_contact": "Maintain eye contact when speaking, shows respect and attention"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Roman Catholicism",
+        "Protestantism",
+        "Indigenous beliefs"
+      ],
+      "common_practices": [
+        "Sunday mass attendance",
+        "Religious processions",
+        "Prayer before meals",
+        "Respect for religious symbols"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Remove hats",
+        "Maintain quiet",
+        "Ask before taking photos",
+        "Follow local customs"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Easter",
+          "date_or_period": "March/April (varies)",
+          "significance": "Most important Christian holiday",
+          "public_observances": "Processions, church services, family gatherings"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Jesus Christ",
+          "public_observances": "Midnight mass, nativity scenes, gift giving"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest, comfortable clothing, avoid revealing attire",
+      "business": "Formal business wear, conservative colors, well-groomed",
+      "religious_sites": "Modest clothing, covered shoulders and knees",
+      "beaches_and_tourist_areas": "Respectful beachwear, cover up when leaving beach",
+      "regional_variations": [
+        {
+          "region": "Highland areas",
+          "specific_guidance": "Warmer clothing due to altitude, traditional dress respected"
+        },
+        {
+          "region": "Lowland areas",
+          "specific_guidance": "Lighter clothing appropriate, but still modest"
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is expected in restaurants (10-15%), hotels, and for services. Round up for small services and tip taxi drivers for good service.",
+    "gift_giving": [
+      "Bring small gifts when visiting homes",
+      "Flowers are always appropriate",
+      "Gifts from your home country are appreciated",
+      "Avoid expensive gifts initially",
+      "Present gifts with both hands"
+    ],
+    "public_behavior": [
+      "Maintain respectful demeanor",
+      "Avoid public displays of affection",
+      "Dress appropriately for the setting",
+      "Be patient and polite in queues",
+      "Respect local customs and traditions"
+    ],
+    "home_visit_customs": [
+      "Remove shoes if others do",
+      "Bring a small gift for the host",
+      "Greet everyone present",
+      "Accept food and drink offered",
+      "Thank the host before leaving",
+      "Send thank you message afterward"
+    ],
+    "regional_differences": [
+      {
+        "region": "La Paz (Highland)",
+        "notable_differences": [
+          "More formal interactions",
+          "Traditional customs strongly observed",
+          "Altitude affects social pace"
+        ]
+      },
+      {
+        "region": "Santa Cruz (Lowland)",
+        "notable_differences": [
+          "Slightly more relaxed atmosphere",
+          "Modern influences more apparent",
+          "Warmer climate affects social activities"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Respect",
+        "content": [
+          "Respect for local customs is legally protected",
+          "Offensive behavior may result in legal consequences",
+          "Religious practices are protected by law"
+        ],
+        "links": []
+      },
+      {
+        "title": "Public Decency",
+        "content": [
+          "Public indecency laws exist",
+          "Dress codes may be enforced in certain areas",
+          "Respect for public spaces required"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Bolivia",
+    "summary": "Bolivia's internet infrastructure is developing rapidly, with good coverage in urban areas and expanding access in rural regions. Mobile internet is widely used, and popular international platforms are available alongside local alternatives.",
+    "introduction": "Internet access in Bolivia has improved significantly in recent years, with 4G coverage in most cities and fiber optic networks expanding. While speeds may vary, most expats can maintain their digital lifestyle with some adjustments.",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms used by Bolivians",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform in Bolivia",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 95,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            }
+          },
+          {
+            "name": "WhatsApp",
+            "type": "app",
+            "description": "Primary messaging app for personal and business communication",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 98,
+            "user_base_description": "Essential for daily communication",
+            "links": {
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger/id310633997",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Apps for getting around Bolivia's cities and countryside",
+        "apps_websites": [
+          {
+            "name": "Uber",
+            "type": "app",
+            "description": "Ride-hailing service available in major cities",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "paid",
+            "popularity_score": 70,
+            "user_base_description": "Popular among tourists and business travelers",
+            "local_alternatives": [
+              {
+                "name": "Taxi Fácil",
+                "type": "app",
+                "description": "Local taxi booking app",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android"
+                ],
+                "pricing_model": "free",
+                "popularity_score": 60,
+                "user_base_description": "Local alternative to international services",
+                "links": {}
+              }
+            ],
+            "links": {
+              "app_store": "https://apps.apple.com/app/uber/id368677368",
+              "play_store": "https://play.google.com/store/apps/details?id=com.ubercab"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Food Delivery",
+        "description": "Food ordering and delivery services",
+        "apps_websites": [
+          {
+            "name": "Rappi",
+            "type": "app",
+            "description": "Food delivery and errand service",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Free app, delivery fees apply",
+            "popularity_score": 75,
+            "user_base_description": "Growing user base in urban areas",
+            "links": {
+              "app_store": "https://apps.apple.com/app/rappi/id1003166087",
+              "play_store": "https://play.google.com/store/apps/details?id=com.grability.rappi"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 70% of population has internet access",
+      "mobile_usage": "High mobile internet usage, 4G coverage in urban areas",
+      "popular_devices": [
+        "Android smartphones",
+        "iPhone",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Fiber optic networks expanding in major cities",
+        "Mobile data plans are affordable",
+        "WiFi available in most hotels and cafes",
+        "Rural areas may have limited connectivity"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Internet content is generally unrestricted",
+          "Social media monitoring may occur",
+          "VPN usage is legal"
+        ],
+        "links": []
+      },
+      {
+        "title": "Data Privacy",
+        "content": [
+          "Data protection laws exist but enforcement varies",
+          "Be cautious with personal information online",
+          "Use secure connections when possible"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "WhatsApp is essential for business and personal communication",
+      "Social media is widely used for staying connected with family",
+      "Online shopping is growing but cash is still preferred",
+      "Digital banking adoption is increasing"
+    ],
+    "recent_trends": [
+      "Increased adoption of digital payment methods",
+      "Growth in e-commerce platforms",
+      "Expansion of fiber optic networks",
+      "Rising mobile banking usage"
+    ],
+    "expert_recommendations": [
+      "Download offline maps for rural areas",
+      "Use local SIM card for better connectivity",
+      "Install multiple messaging apps for redundancy",
+      "Consider portable WiFi devices for travel",
+      "Backup important data locally"
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language of Bolivia, but the country is linguistically diverse with 36 recognized indigenous languages. While Spanish is essential for daily life, learning some indigenous phrases can help build cultural connections.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español",
+      "nativeScript": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "Similar alphabet to English",
+      "Regular verb conjugations",
+      "Many cognates with English",
+      "Phonetic pronunciation"
+    ],
+    "percentageOfSpeakers": 88,
+    "useInBusiness": "Essential for most business interactions, though some international companies may use English",
+    "useInTourism": "Very useful, especially outside major tourist areas where English may not be spoken",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "OH-lah",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "¿Cómo estás?",
+        "pronunciation": "KOH-moh ehs-TAHS",
+        "meaning": "How are you?"
+      },
+      {
+        "phrase": "Por favor",
+        "pronunciation": "pohr fah-VOHR",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "GRAH-see-ahs",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "¿Dónde está...?",
+        "pronunciation": "DOHN-deh ehs-TAH",
+        "meaning": "Where is...?"
+      },
+      {
+        "phrase": "No entiendo",
+        "pronunciation": "noh ehn-tee-EHN-doh",
+        "meaning": "I don't understand"
+      },
+      {
+        "phrase": "¿Puede ayudarme?",
+        "pronunciation": "PWEH-deh ah-yoo-DAHR-meh",
+        "meaning": "Can you help me?"
+      },
+      {
+        "phrase": "¿Cuánto cuesta?",
+        "pronunciation": "KWAHN-toh KWEHS-tah",
+        "meaning": "How much does it cost?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Bolivian Spanish",
+        "regions": [
+          "Throughout Bolivia"
+        ],
+        "speakers": "Majority of population",
+        "description": "Standard Spanish with some local vocabulary and pronunciation variations"
+      },
+      {
+        "name": "Andean Spanish",
+        "regions": [
+          "Highland areas",
+          "La Paz",
+          "Oruro",
+          "Potosí"
+        ],
+        "speakers": "Highland population",
+        "description": "Spanish influenced by Quechua and Aymara languages"
+      },
+      {
+        "name": "Lowland Spanish",
+        "regions": [
+          "Santa Cruz",
+          "Beni",
+          "Pando"
+        ],
+        "speakers": "Lowland population",
+        "description": "Spanish with Brazilian Portuguese influences"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Quechua",
+        "percentage": 28,
+        "regions": [
+          "Highland areas",
+          "Cochabamba",
+          "Potosí"
+        ],
+        "usefulnessForExpats": "Helpful for cultural understanding and rural areas"
+      },
+      {
+        "name": "Aymara",
+        "percentage": 18,
+        "regions": [
+          "La Paz",
+          "Oruro",
+          "Potosí"
+        ],
+        "usefulnessForExpats": "Useful for highland cultural immersion"
+      },
+      {
+        "name": "Guaraní",
+        "percentage": 1,
+        "regions": [
+          "Eastern lowlands"
+        ],
+        "usefulnessForExpats": "Limited usefulness for most expats"
+      },
+      {
+        "name": "English",
+        "percentage": 5,
+        "regions": [
+          "Major cities",
+          "Tourist areas"
+        ],
+        "usefulnessForExpats": "Helpful in international business and tourism"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free language learning app with Spanish courses",
+        "cost": "Free (with premium options)",
+        "bestFor": [
+          "Beginners",
+          "Daily practice",
+          "Vocabulary building"
+        ]
+      },
+      {
+        "type": "App",
+        "name": "Babbel",
+        "description": "Comprehensive Spanish learning app",
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Structured learning",
+          "Conversation practice",
+          "Grammar focus"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "SpanishDict",
+        "description": "Online Spanish dictionary and learning resources",
+        "cost": "Free",
+        "bestFor": [
+          "Vocabulary lookup",
+          "Grammar reference",
+          "Pronunciation guides"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Local Language Schools",
+        "description": "In-person Spanish classes in major cities",
+        "cost": "BOB 500-1500 per month",
+        "bestFor": [
+          "Immersive learning",
+          "Cultural context",
+          "Speaking practice"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language Exchange Groups",
+        "description": "Local groups for practicing Spanish with native speakers",
+        "cost": "Free or minimal cost",
+        "bestFor": [
+          "Conversation practice",
+          "Cultural exchange",
+          "Making friends"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Requirements",
+        "content": [
+          "Spanish is required for most official documents",
+          "Legal proceedings conducted in Spanish",
+          "Translation services available for important documents"
+        ],
+        "links": []
+      },
+      {
+        "title": "Indigenous Language Rights",
+        "content": [
+          "Indigenous languages are officially recognized",
+          "Bilingual education available in some areas",
+          "Respect for linguistic diversity is protected"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Bolivia is legally recognized and follows civil law procedures. Both civil and religious ceremonies are available, with civil registration being mandatory for legal recognition. Foreign nationals can marry in Bolivia with proper documentation.",
+    "legal_notes": [
+      {
+        "title": "Marriage Recognition",
+        "content": [
+          "Marriages performed in Bolivia are legally recognized",
+          "International marriage certificates are generally accepted",
+          "Same-sex marriage is not legally recognized"
+        ],
+        "links": []
+      },
+      {
+        "title": "Legal Requirements",
+        "content": [
+          "Both parties must be of legal age (18+)",
+          "Civil registration is mandatory for legal recognition",
+          "Foreign documents must be properly authenticated"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years of marriage to a Bolivian citizen",
+    "naturalization_requirements": [
+      "Continuous residence in Bolivia",
+      "Basic Spanish language proficiency",
+      "Clean criminal record",
+      "Proof of marriage validity",
+      "Integration into Bolivian society"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Generally recognized internationally, but check specific country requirements",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate from home country",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months from issue date"
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Certificate proving single status or divorce decree",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months from issue date"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport with entry stamp",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate from authorized doctor",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": false,
+        "translation_needed": false,
+        "expiration_period": "30 days from issue date"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "BOB 200-500",
+          "location": "Home country and Bolivian consulate",
+          "documents_needed": [
+            "Birth certificate",
+            "Single status certificate",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Document Translation",
+          "description": "Translate documents to Spanish by certified translator",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "BOB 100-300",
+          "location": "Bolivia",
+          "documents_needed": [
+            "All foreign language documents"
+          ]
+        },
+        {
+          "name": "Civil Registry Application",
+          "description": "Submit marriage application to civil registry",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "BOB 50-100",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "All authenticated and translated documents"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Attend civil marriage ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "BOB 100-200",
+          "location": "Civil registry office or approved venue",
+          "documents_needed": [
+            "Marriage application approval",
+            "Witnesses"
+          ]
+        }
+      ],
+      "total_estimated_time": "4-8 weeks",
+      "total_estimated_cost": "BOB 450-1100"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Other Christian denominations"
+      ],
+      "notes": "Religious ceremonies are recognized but civil registration is mandatory for legal purposes"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Notarization",
+        "Legal review by both parties",
+        "Registration with civil registry"
+      ],
+      "notes": "Prenuptial agreements are legally binding but must comply with Bolivian law"
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is generally considered joint property",
+      "separate_property": "Property owned before marriage or received as inheritance remains separate",
+      "inheritance": "Spouse has inheritance rights under Bolivian law"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "1 year, renewable",
+      "extension_options": [
+        "Annual renewals",
+        "Permanent residency after 3 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of financial support",
+        "Clean criminal record",
+        "Health insurance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party through civil court proceedings",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery",
+        "Abandonment",
+        "Domestic violence"
+      ],
+      "property_division": "Property division follows Bolivian family law, generally favoring equitable distribution",
+      "child_custody": "Child custody decisions are based on the best interests of the child"
+    }
+  },
+  "media": {
+    "summary": "Bolivia has a diverse media landscape with both state-owned and private outlets. While Spanish is the primary language, some international media and English-language sources are available. Press freedom has faced challenges in recent years, but independent media continues to operate.",
+    "media_landscape_overview": "The Bolivian media landscape includes traditional outlets like newspapers, radio, and television, alongside growing digital platforms. State-owned media exists alongside private outlets, with varying degrees of editorial independence.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Press freedom in Bolivia faces challenges including government pressure, legal restrictions, and economic constraints on independent media",
+      "source": "Freedom House 2024"
+    },
+    "major_national_outlets": [
+      {
+        "name": "El Deber",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://eldeber.com.bo",
+        "description": "Leading daily newspaper based in Santa Cruz, known for independent reporting",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Digital subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Website",
+          "Mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "La Razón",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.la-razon.com",
+        "description": "Major daily newspaper with national circulation",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": false
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Website"
+        ]
+      },
+      {
+        "name": "Bolivia TV",
+        "type": "television",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.boliviatv.bo",
+        "description": "State-owned national television network",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Terrestrial TV",
+          "Cable",
+          "Online streaming"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Bolivia Reports",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://boliviareports.com",
+        "description": "English-language news and analysis about Bolivia",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Website",
+          "Newsletter"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "La Paz",
+        "description": "Highland region with strong media presence",
+        "local_outlets": [
+          {
+            "name": "Página Siete",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.paginasiete.bo",
+            "description": "Local newspaper covering La Paz and surrounding areas",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "center",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Print",
+              "Website"
+            ]
+          }
+        ]
+      },
+      {
+        "region_name": "Santa Cruz",
+        "description": "Lowland region with growing media influence",
+        "local_outlets": [
+          {
+            "name": "El Mundo",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://elmundo.com.bo",
+            "description": "Regional newspaper covering Santa Cruz department",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "center-right",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Print",
+              "Website"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.com Bolivia",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat.com/forum/viewforum.php?id=6",
+        "description": "Online forum for expats living in Bolivia",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Website",
+          "Forum"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Bolivia News on Facebook",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://facebook.com",
+          "description": "Social media aggregator of Bolivian news",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook",
+            "Mobile app"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Bolivia",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "Automated news aggregation service",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false,
+            "foreign_subscription_available": true
+          },
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Website",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "title": "Bolivia Expat Forum",
+          "url": "https://www.expat.com/forum/viewforum.php?id=6",
+          "description": "Community forum for expats in Bolivia"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Learn basic Spanish to access local news sources",
+      "Use multiple sources to get balanced perspectives",
+      "Follow international news outlets for broader context",
+      "Join expat social media groups for local insights",
+      "Consider subscribing to English-language newsletters",
+      "Use translation apps for Spanish-language content"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Media outlets must register with authorities",
+          "Content restrictions may apply to certain topics",
+          "Foreign media access is generally unrestricted"
+        ],
+        "links": []
+      },
+      {
+        "title": "Press Freedom",
+        "content": [
+          "Journalists may face legal challenges",
+          "Independent media operates under various constraints",
+          "International media access is protected"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Bolivia offers various opportunities for expats to connect with locals and other foreigners. While formal meetup groups may be limited compared to larger countries, there are active communities focused on language exchange, business networking, and cultural activities.",
+    "legal_notes": [
+      {
+        "title": "Assembly Rights",
+        "content": [
+          "Freedom of assembly is protected by law",
+          "Large gatherings may require permits",
+          "Political activities should be approached with caution"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Participation",
+        "content": [
+          "Foreigners can participate in most community activities",
+          "Some groups may have membership restrictions",
+          "Respect local customs and regulations"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Most popular platform for organizing events and communities",
+        "url": "https://facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "All age groups, mixed nationalities",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp",
+        "type": "online",
+        "description": "Used for coordinating small group activities and communication",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "All age groups",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Limited presence but some groups available",
+        "url": "https://meetup.com",
+        "popularity_score": 4,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "Young professionals, expats",
+        "cost": "Free to join, some events may have fees"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Cafés and Restaurants",
+        "type": "offline",
+        "description": "Popular meeting spots for informal gatherings",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish helpful"
+        ],
+        "typical_demographics": "All groups",
+        "cost": "Cost of food/drinks"
+      },
+      {
+        "name": "Cultural Centers",
+        "type": "offline",
+        "description": "Host cultural events and language exchanges",
+        "popularity_score": 7,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Cultural enthusiasts, language learners",
+        "cost": "Free to low cost"
+      },
+      {
+        "name": "Universities",
+        "type": "offline",
+        "description": "Offer cultural events and language programs",
+        "popularity_score": 6,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Students, academics, language learners",
+        "cost": "Varies by program"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Language Exchange Meetups",
+        "frequency": "Weekly",
+        "description": "Spanish-English language exchange sessions",
+        "typical_attendance": "10-20 people",
+        "platforms": [
+          "Facebook Groups",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "La Paz Centro",
+          "Santa Cruz Centro",
+          "Cochabamba Centro"
+        ],
+        "entry_requirements": "Open to all levels",
+        "cost_range": "Free to BOB 20"
+      },
+      {
+        "name": "Expat Coffee Mornings",
+        "frequency": "Monthly",
+        "description": "Informal gatherings for expats to network and share experiences",
+        "typical_attendance": "15-30 people",
+        "platforms": [
+          "Facebook Groups",
+          "Email lists"
+        ],
+        "neighborhoods": [
+          "Zona Sur (La Paz)",
+          "Las Palmas (Santa Cruz)"
+        ],
+        "entry_requirements": "Open to expats and locals",
+        "cost_range": "Cost of coffee/breakfast"
+      },
+      {
+        "name": "Cultural Festivals",
+        "frequency": "Seasonal",
+        "description": "Traditional Bolivian festivals and celebrations",
+        "typical_attendance": "100+ people",
+        "platforms": [
+          "Local media",
+          "Community boards"
+        ],
+        "neighborhoods": [
+          "Various locations nationwide"
+        ],
+        "entry_requirements": "Open to public",
+        "cost_range": "Free to BOB 100"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Bolivia Expat Network",
+        "focus": [
+          "Networking",
+          "Support",
+          "Information sharing"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "Main online community for expats in Bolivia",
+        "membership_requirements": "Living or planning to live in Bolivia",
+        "typical_activities": [
+          "Online discussions",
+          "Meetups",
+          "Information sharing"
+        ],
+        "links": [
+          {
+            "title": "Facebook Group",
+            "url": "https://facebook.com/groups/boliviaexpats",
+            "description": "Main community group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ]
+      },
+      {
+        "name": "La Paz International Community",
+        "focus": [
+          "Cultural exchange",
+          "Language learning",
+          "Social activities"
+        ],
+        "size": "200+ members",
+        "established": "2018",
+        "description": "Active community for international residents in La Paz",
+        "membership_requirements": "International background or interest",
+        "typical_activities": [
+          "Language exchanges",
+          "Cultural events",
+          "Social gatherings"
+        ],
+        "links": [
+          {
+            "title": "Community Website",
+            "url": "https://lapazinternational.com",
+            "description": "Community information and events"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Website"
+        ],
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Bolivian Cultural Enthusiasts",
+        "focus": [
+          "Cultural preservation",
+          "Traditional arts",
+          "Community building"
+        ],
+        "size": "100+ members",
+        "established": "2010",
+        "description": "Group dedicated to preserving and sharing Bolivian culture",
+        "membership_requirements": "Interest in Bolivian culture",
+        "typical_activities": [
+          "Traditional dance classes",
+          "Cultural workshops",
+          "Festival participation"
+        ],
+        "links": [
+          {
+            "title": "Cultural Center",
+            "url": "https://centroculturalbolivia.bo",
+            "description": "Main cultural center location"
+          }
+        ],
+        "platforms": [
+          "In-person",
+          "Social media"
+        ],
+        "language_requirements": [
+          "Spanish",
+          "Indigenous languages"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Bolivian Business Network",
+        "industry": "General Business",
+        "description": "Network for business professionals and entrepreneurs",
+        "key_organizations": [
+          {
+            "name": "Cámara de Comercio de Bolivia",
+            "type": "Chamber of Commerce",
+            "description": "National business organization",
+            "links": [
+              {
+                "title": "Website",
+                "url": "https://camarabolivia.bo",
+                "description": "Official chamber website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Lunches",
+            "frequency": "Monthly",
+            "description": "Professional networking events",
+            "typical_attendance": "50-100 people",
+            "cost_range": "BOB 100-200"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate - requires business background"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More emphasis on personal relationships than formal networking",
+        "Business and social relationships often overlap",
+        "Family connections are important in business",
+        "Formal events may be less common than informal gatherings"
+      ],
+      "etiquette_tips": [
+        "Arrive on time or slightly late (Bolivian time)",
+        "Dress appropriately for the occasion",
+        "Show respect for local customs and traditions",
+        "Be patient with relationship building"
+      ],
+      "common_misconceptions": [
+        "All expats speak Spanish fluently",
+        "Local communities are not welcoming to foreigners",
+        "Business networking follows Western patterns"
+      ],
+      "friendship_formation": "Friendships develop slowly through repeated interactions and shared experiences",
+      "business_networking": "Business relationships are built on personal trust and long-term connections"
+    },
+    "city_specific_info": [
+      {
+        "city": "La Paz",
+        "description": "Highland capital with active expat community",
+        "popular_areas": [
+          "Zona Sur",
+          "Centro",
+          "Miraflores"
+        ],
+        "expat_density": "High in Zona Sur, moderate in other areas",
+        "safety_considerations": "Generally safe, use common sense",
+        "transportation_tips": "Cable cars and buses connect most areas"
+      },
+      {
+        "city": "Santa Cruz",
+        "description": "Lowland commercial center with growing international presence",
+        "popular_areas": [
+          "Las Palmas",
+          "Centro",
+          "Equipetrol"
+        ],
+        "expat_density": "Moderate, growing",
+        "safety_considerations": "Generally safe, avoid isolated areas at night",
+        "transportation_tips": "Taxis and ride-sharing apps are convenient"
+      },
+      {
+        "city": "Cochabamba",
+        "description": "Valley city known for pleasant climate and cultural activities",
+        "popular_areas": [
+          "Centro",
+          "Zona Norte",
+          "Calacoto"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Generally safe, standard precautions apply",
+        "transportation_tips": "Walkable city center, taxis available"
+      }
+    ],
+    "seasonal_considerations": [
+      "Rainy season (November-March) may affect outdoor events",
+      "Festival season (February-March) offers many cultural events",
+      "Dry season (April-October) is ideal for outdoor activities",
+      "Altitude in La Paz may affect event planning and attendance"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Regular language exchange sessions available in major cities",
+      "options": [
+        "Weekly meetups in cafés",
+        "University language programs",
+        "Online language exchange platforms",
+        "Private tutoring arrangements"
+      ],
+      "platforms": [
+        "Facebook Groups",
+        "WhatsApp",
+        "Local universities",
+        "Cultural centers"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retired Expats Bolivia",
+          "focus": [
+            "Retirement lifestyle",
+            "Healthcare information",
+            "Social activities"
+          ],
+          "size": "50+ members",
+          "established": "2020",
+          "description": "Community for retired expats in Bolivia",
+          "membership_requirements": "Retired or planning retirement",
+          "typical_activities": [
+            "Social gatherings",
+            "Healthcare discussions",
+            "Travel planning"
+          ],
+          "links": [
+            {
+              "title": "Facebook Group",
+              "url": "https://facebook.com/groups/retiredexpatsbolivia",
+              "description": "Retirement community group"
+            }
+          ],
+          "platforms": [
+            "Facebook",
+            "WhatsApp"
+          ]
+        }
+      ],
+      "activities": [
+        "Healthcare information sharing",
+        "Social gatherings",
+        "Travel coordination",
+        "Legal advice"
+      ],
+      "considerations": [
+        "Healthcare access varies by location",
+        "Cost of living is generally lower",
+        "Climate varies significantly by region"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Expat Families Bolivia",
+          "focus": [
+            "Family activities",
+            "Education information",
+            "Childcare support"
+          ],
+          "size": "100+ members",
+          "established": "2017",
+          "description": "Community for expat families with children",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdates",
+            "Educational workshops",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "title": "Facebook Group",
+              "url": "https://facebook.com/groups/expatfamiliesbolivia",
+              "description": "Family community group"
+            }
+          ],
+          "platforms": [
+            "Facebook",
+            "WhatsApp"
+          ]
+        }
+      ],
+      "activities": [
+        "Children's playgroups",
+        "Educational workshops",
+        "Family-friendly outings",
+        "School information sharing"
+      ],
+      "considerations": [
+        "International schools available in major cities",
+        "Healthcare for children varies by location",
+        "Safety standards may differ from home country"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Bolivia",
+    "summary": "Bolivia offers real estate opportunities for foreigners with some restrictions. The market is developing with affordable prices compared to many Western countries, though legal processes can be complex and language barriers exist.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "50 years",
+        "30 years"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiable terms",
+        "Purchase option"
+      ],
+      "notes": [
+        "Leasehold is common in urban areas",
+        "Terms vary by location and property type",
+        "Renewal fees may apply"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "content": [
+          "No major restrictions on foreign property ownership",
+          "Some agricultural land may have restrictions",
+          "Border areas may have additional requirements"
+        ],
+        "links": []
+      },
+      {
+        "title": "Property Registration",
+        "content": [
+          "All property transactions must be registered",
+          "Title searches are mandatory",
+          "Legal representation recommended for foreigners"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "40-120 sqm",
+        "average_price_range": "BOB 150,000-800,000",
+        "notes": [
+          "Most common in urban areas",
+          "Good investment potential",
+          "Amenities vary by building"
+        ],
+        "suitable_for": [
+          "Single professionals",
+          "Small families",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "80-300 sqm",
+        "average_price_range": "BOB 300,000-1,500,000",
+        "notes": [
+          "Available in suburban areas",
+          "Garden space common",
+          "Higher maintenance costs"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents",
+          "Those seeking privacy"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Commercial Property",
+        "typical_size_range": "50-500 sqm",
+        "average_price_range": "BOB 500,000-3,000,000",
+        "notes": [
+          "Good rental yields",
+          "Location critical for success",
+          "Higher initial investment"
+        ],
+        "suitable_for": [
+          "Business owners",
+          "Investors",
+          "Entrepreneurs"
+        ],
+        "restrictions_for_foreigners": [
+          "Business registration required for commercial use"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Zona Sur (La Paz)",
+        "description": "Upscale residential area with modern amenities",
+        "average_price_per_sqm": 2500,
+        "currency": "BOB",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Shopping centers",
+          "Restaurants",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Las Palmas (Santa Cruz)",
+        "description": "Affluent neighborhood with tropical climate",
+        "average_price_per_sqm": 2000,
+        "currency": "BOB",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Recreational facilities",
+          "Good schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Centro (Cochabamba)",
+        "description": "Historic city center with cultural attractions",
+        "average_price_per_sqm": 1800,
+        "currency": "BOB",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Cultural centers",
+          "Markets",
+          "Universities",
+          "Public transportation"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Title verification and legal due diligence",
+        "Negotiation and price agreement",
+        "Contract preparation and signing",
+        "Payment and property transfer",
+        "Registration with property registry"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Valid passport",
+        "Visa or residence permit",
+        "Proof of funds",
+        "Tax identification number (NIT)",
+        "Legal representation documents"
+      ],
+      "closing_costs": [
+        {
+          "description": "Property transfer tax",
+          "approximate_percentage": 2.5
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to residents",
+        "International banks may have stricter requirements",
+        "Interest rates vary by bank and credit history"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "90 days",
+        "requirements": [
+          "Valid passport",
+          "Return ticket",
+          "Proof of funds"
+        ],
+        "allows_property_purchase": false,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Cannot purchase property on tourist visa"
+        ]
+      },
+      {
+        "visa_type": "Temporary Residence",
+        "duration": "1-2 years",
+        "requirements": [
+          "Job offer or business plan",
+          "Clean criminal record",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Full property rights with temporary residence"
+        ]
+      },
+      {
+        "visa_type": "Permanent Residence",
+        "duration": "Indefinite",
+        "requirements": [
+          "3+ years in Bolivia",
+          "Integration into society",
+          "Clean record"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Full property rights, can apply for citizenship"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 10,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are relatively low",
+        "Capital gains tax applies to property sales",
+        "Rental income is taxable"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Bolivia Real Estate Group",
+        "website": "https://www.boliviarealestate.bo",
+        "contact": "Lic. Maria Rodriguez",
+        "email": "info@boliviarealestate.bo",
+        "phone": "+591 2 123 4567",
+        "legal_notes": [],
+        "image_url": "/images/partners/bolivia-real-estate.jpg",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "Spanish",
+          "English"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 127
+        }
+      },
+      {
+        "name": "La Paz Properties",
+        "website": "https://www.lapazproperties.bo",
+        "contact": "Lic. Carlos Mendoza",
+        "email": "carlos@lapazproperties.bo",
+        "phone": "+591 2 234 5678",
+        "legal_notes": [],
+        "image_url": "/images/partners/la-paz-properties.jpg",
+        "specializes_in": [
+          "Highland properties",
+          "Luxury homes",
+          "Expat services"
+        ],
+        "languages_spoken": [
+          "Spanish",
+          "English",
+          "French"
+        ],
+        "years_in_business": 12,
+        "client_reviews": {
+          "rating": 4.8,
+          "count": 89
+        }
+      }
+    ],
+    "currency": "BOB",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Spanish",
+        "Complex legal terminology",
+        "Limited English-speaking professionals"
+      ],
+      "tips": [
+        "Hire bilingual legal representation",
+        "Use certified translators",
+        "Learn basic Spanish for property terms"
+      ]
+    },
+    "additional_resources": [
+      {
+        "title": "Bolivian Property Registry",
+        "url": "https://www.sereci.gob.bo",
+        "description": "Official property registration information"
+      },
+      {
+        "title": "Ministry of Housing",
+        "url": "https://www.vivienda.gob.bo",
+        "description": "Government housing policies and programs"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Bolivia",
+    "summary": "Bolivia's transportation system includes modern urban infrastructure in major cities, developing intercity connections, and challenging rural access. The country offers various options from cable cars in La Paz to traditional buses and modern ride-hailing services.",
+    "majorCities": [
+      {
+        "name": "La Paz",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Cable car system (Mi Teleférico)",
+          "High-altitude considerations",
+          "Steep terrain challenges"
+        ]
+      },
+      {
+        "name": "Santa Cruz",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Flat terrain",
+          "Grid street layout",
+          "Modern bus system"
+        ]
+      },
+      {
+        "name": "Cochabamba",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Valley location",
+          "Walkable city center",
+          "Mixed transportation options"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Mi Teleférico (La Paz)",
+        "type": "cable car",
+        "coverage": [
+          "La Paz",
+          "El Alto"
+        ],
+        "operatingHours": "6:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Rechargeable card"
+        ],
+        "fareEstimates": {
+          "basic": "BOB 3-5 per trip",
+          "daily": "BOB 15",
+          "monthly": "BOB 120"
+        },
+        "accessibility": "Wheelchair accessible stations",
+        "apps": [
+          {
+            "title": "Mi Teleférico",
+            "url": "https://apps.apple.com/app/mi-teleferico/id123456789",
+            "description": "Official app for cable car system"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "title": "Mi Teleférico Official",
+            "url": "https://www.miteleferico.bo",
+            "description": "Official website with routes and schedules"
+          }
+        ],
+        "tips": [
+          "Avoid rush hours (7-9 AM, 6-8 PM)",
+          "Purchase rechargeable card for discounts",
+          "Check weather conditions"
+        ]
+      },
+      {
+        "name": "PumaKatari (La Paz)",
+        "type": "bus",
+        "coverage": [
+          "La Paz city center",
+          "Zona Sur",
+          "El Alto"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Cash",
+          "Rechargeable card"
+        ],
+        "fareEstimates": {
+          "basic": "BOB 2.50 per trip"
+        },
+        "accessibility": "Some wheelchair accessible buses",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Use during off-peak hours",
+          "Have exact change ready",
+          "Follow safety guidelines"
+        ]
+      },
+      {
+        "name": "Santa Cruz Bus System",
+        "type": "bus",
+        "coverage": [
+          "Santa Cruz city",
+          "Suburban areas"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Bus cards"
+        ],
+        "fareEstimates": {
+          "basic": "BOB 2 per trip"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Routes are well-marked",
+          "Frequent service on main routes",
+          "Air-conditioned buses available"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "La Paz",
+          "Santa Cruz",
+          "Cochabamba"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "BOB 15-40 per trip",
+        "apps": [
+          {
+            "title": "Uber",
+            "url": "https://apps.apple.com/app/uber/id368677368",
+            "description": "Ride-hailing service app"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection",
+          "Valid payment method"
+        ],
+        "tips": [
+          "Confirm destination with driver",
+          "Check license plate",
+          "Use during daylight when possible"
+        ]
+      },
+      {
+        "name": "Taxi Fácil",
+        "availability": [
+          "La Paz",
+          "Santa Cruz"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Mobile payment"
+        ],
+        "averageCost": "BOB 10-30 per trip",
+        "apps": [
+          {
+            "title": "Taxi Fácil",
+            "url": "https://play.google.com/store/apps/details?id=com.taxifacil",
+            "description": "Local taxi booking app"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Local alternative to Uber",
+          "Often cheaper than international services",
+          "Spanish helpful for communication"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Local license required after 90 days",
+          "International permit accepted initially"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable - good in cities, challenging in rural areas",
+      "trafficLevels": "Moderate in cities, light in rural areas",
+      "parkingAvailability": "Limited in city centers, available in suburbs",
+      "fuelCost": "BOB 5-7/liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Local rental companies"
+        ],
+        "averageCosts": "BOB 100-200/day",
+        "insuranceRequirements": "Required - comprehensive coverage recommended"
+      },
+      "tips": [
+        "Drive defensively",
+        "Avoid driving at night in rural areas",
+        "Carry spare tire and tools",
+        "Learn basic Spanish road signs"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "La Paz to Santa Cruz",
+            "La Paz to Cochabamba",
+            "Santa Cruz to Cochabamba"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Terminal de Buses La Paz",
+              "url": "https://www.terminalbuseslapaz.bo",
+              "description": "Main bus terminal in La Paz"
+            }
+          ],
+          "averageCost": "BOB 50-150",
+          "comfort": "Basic to comfortable depending on service class",
+          "duration": "4-12 hours depending on route"
+        },
+        {
+          "type": "Domestic Flight",
+          "routes": [
+            "La Paz to Santa Cruz",
+            "La Paz to Cochabamba",
+            "Santa Cruz to Cochabamba"
+          ],
+          "bookingOptions": [
+            {
+              "title": "BOA Airlines",
+              "url": "https://www.boa.bo",
+              "description": "National airline"
+            }
+          ],
+          "averageCost": "BOB 300-800",
+          "comfort": "Standard commercial airline",
+          "duration": "45 minutes to 1.5 hours"
+        },
+        {
+          "type": "Train",
+          "routes": [
+            "Limited passenger service"
+          ],
+          "bookingOptions": [],
+          "averageCost": "BOB 30-80",
+          "comfort": "Basic",
+          "duration": "6-12 hours"
+        }
+      ],
+      "tips": [
+        "Book bus tickets in advance for popular routes",
+        "Check weather conditions for mountain roads",
+        "Bring snacks and water for long journeys",
+        "Consider altitude effects when traveling to highland areas"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport in cities",
+        "Car rental for rural exploration",
+        "Domestic flights for long distances"
+      ],
+      "costEfficiency": "Good - public transport is affordable, private options reasonable",
+      "safetyTips": [
+        "Use registered taxis",
+        "Avoid isolated areas at night",
+        "Keep valuables secure",
+        "Learn emergency numbers"
+      ],
+      "accessibilityNotes": "Good in urban areas, challenging in rural regions"
+    },
+    "seasonalConsiderations": [
+      "Rainy season (November-March) affects road conditions",
+      "Altitude sickness considerations when traveling to highland areas",
+      "Festival periods may increase transportation demand",
+      "Dry season (April-October) offers best road conditions"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Requirements",
+        "content": [
+          "International driving permit required for tourists",
+          "Local license required for residents",
+          "Vehicle insurance mandatory"
+        ],
+        "links": []
+      },
+      {
+        "title": "Transportation Regulations",
+        "content": [
+          "Seat belts mandatory",
+          "Speed limits enforced",
+          "Drinking and driving strictly prohibited"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Bolivia's climate varies dramatically by region, from the cold, dry highlands of the Altiplano to the hot, humid lowlands of the Amazon basin. The country experiences distinct wet and dry seasons, with altitude being the primary factor affecting local weather patterns.",
+    "climate_classification": "Tropical and subtropical with highland variations",
+    "seasons": [
+      {
+        "name": "Wet Season (Summer)",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 18
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Hot and humid with frequent afternoon thunderstorms and occasional flooding in lowland areas.",
+        "expat_considerations": [
+          "Prepare for daily rain showers",
+          "Use waterproof gear and umbrellas",
+          "Avoid outdoor activities during peak rain hours",
+          "Be aware of potential flooding in lowland areas",
+          "Stay hydrated due to high humidity"
+        ]
+      },
+      {
+        "name": "Dry Season (Winter)",
+        "months": [
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 22,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 72,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 25,
+          "rainy_days": 3
+        },
+        "humidity": {
+          "average_percent": 55,
+          "morning_percent": 60,
+          "evening_percent": 50
+        },
+        "description": "Cooler temperatures with clear skies, minimal rainfall, and excellent visibility for outdoor activities.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and travel",
+          "Bring warm clothing for highland areas",
+          "Protect against strong sun exposure",
+          "Enjoy clear mountain views",
+          "Plan hiking and cultural trips"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 45,
+      "seasonal_variations": [
+        {
+          "season": "Wet Season",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "Dust",
+            "Agricultural burning"
+          ]
+        },
+        {
+          "season": "Dry Season",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "Dust",
+            "Vehicle emissions",
+            "Agricultural burning"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Dust may affect respiratory conditions",
+        "Highland areas have cleaner air"
+      ],
+      "best_regions": [
+        "La Paz highlands",
+        "Rural areas",
+        "National parks"
+      ],
+      "worst_regions": [
+        "Santa Cruz city center",
+        "Industrial areas",
+        "Major traffic corridors"
+      ]
+    },
+    "humidity_overview": "High humidity in lowland areas (70-90%), moderate in valleys (50-70%), and low in highland areas (30-50%). Humidity levels vary significantly by season and elevation.",
+    "natural_disasters": [
+      {
+        "type": "Floods",
+        "frequency": "Annual during wet season",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Lowland areas",
+          "River valleys",
+          "Santa Cruz",
+          "Beni",
+          "Pando"
+        ],
+        "typical_season": [
+          "Wet season (November-March)"
+        ],
+        "preparation_tips": [
+          "Monitor weather forecasts and river levels",
+          "Keep emergency supplies including water and food",
+          "Know evacuation routes and emergency contacts",
+          "Avoid driving through flooded areas",
+          "Keep important documents in waterproof containers"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Bolivian Civil Defense",
+            "url": "https://www.defensacivil.gob.bo/",
+            "description": "Official emergency information and alerts"
+          },
+          {
+            "title": "National Weather Service",
+            "url": "https://www.senamhi.gob.bo/",
+            "description": "Weather forecasts and warnings"
+          }
+        ]
+      },
+      {
+        "type": "Landslides",
+        "frequency": "Occasional during wet season",
+        "risk_level": "Low to Moderate",
+        "affected_regions": [
+          "Highland areas",
+          "Mountainous regions",
+          "La Paz",
+          "Cochabamba"
+        ],
+        "typical_season": [
+          "Wet season (November-March)"
+        ],
+        "preparation_tips": [
+          "Avoid steep slopes during heavy rain",
+          "Monitor local news for landslide warnings",
+          "Know alternative routes in mountainous areas",
+          "Stay informed about road conditions"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Road Safety Authority",
+            "url": "https://www.abc.gob.bo/",
+            "description": "Road conditions and closures"
+          }
+        ]
+      },
+      {
+        "type": "Drought",
+        "frequency": "Occasional during dry season",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Highland areas",
+          "Agricultural regions"
+        ],
+        "typical_season": [
+          "Dry season (April-October)"
+        ],
+        "preparation_tips": [
+          "Conserve water during dry periods",
+          "Monitor local water restrictions",
+          "Store emergency water supplies"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Water Resources Authority",
+            "url": "https://www.aguabolivia.bo/",
+            "description": "Water availability information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Altiplano (Highland)",
+        "cities": [
+          "La Paz",
+          "Oruro",
+          "Potosí"
+        ],
+        "climate_type": "Cold highland",
+        "description": "High-altitude plateau with cold, dry climate and dramatic temperature variations between day and night.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Altitude ranges from 3,500-4,100 meters above sea level",
+          "Temperatures can drop below freezing at night",
+          "Strong sun during the day requires sun protection",
+          "Low humidity and dry air",
+          "Windy conditions common"
+        ]
+      },
+      {
+        "region": "Valleys",
+        "cities": [
+          "Cochabamba",
+          "Sucre",
+          "Tarija"
+        ],
+        "climate_type": "Temperate valley",
+        "description": "Moderate climate with pleasant temperatures year-round, minimal extreme weather.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Mild temperatures with little variation",
+          "Moderate humidity levels",
+          "Pleasant breezes",
+          "Ideal for outdoor activities",
+          "Stable weather patterns"
+        ]
+      },
+      {
+        "region": "Lowlands",
+        "cities": [
+          "Santa Cruz",
+          "Trinidad",
+          "Cobija"
+        ],
+        "climate_type": "Tropical lowland",
+        "description": "Hot and humid tropical climate with distinct wet and dry seasons.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "High temperatures year-round (25-35°C)",
+          "Very high humidity during wet season",
+          "Frequent afternoon thunderstorms",
+          "Tropical vegetation and wildlife",
+          "Mosquito activity during wet season"
+        ]
+      },
+      {
+        "region": "Amazon Basin",
+        "cities": [
+          "Riberalta",
+          "Guayaramerín"
+        ],
+        "climate_type": "Tropical rainforest",
+        "description": "Hot, humid, and wet climate with dense vegetation and abundant rainfall.",
+        "expat_popularity": 5,
+        "notable_differences": [
+          "Extremely high humidity (80-95%)",
+          "Heavy rainfall throughout the year",
+          "High temperatures with little variation",
+          "Dense jungle environment",
+          "Limited accessibility during wet season"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May to October (dry season) for highland areas and cultural tourism",
+      "June to August for the best weather in La Paz and highland regions",
+      "April to May and September to October for pleasant temperatures in valleys",
+      "Avoid November to March (wet season) for outdoor activities in lowland areas",
+      "Festival season (February-March) offers cultural experiences despite weather"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Cochabamba",
+          "Sucre",
+          "Tarija"
+        ],
+        "why": "Pleasant year-round temperatures with minimal extreme weather"
+      },
+      {
+        "preference": "Cultural Experience",
+        "regions": [
+          "La Paz",
+          "Oruro",
+          "Potosí"
+        ],
+        "why": "Rich cultural heritage and festivals, though colder climate"
+      },
+      {
+        "preference": "Tropical Living",
+        "regions": [
+          "Santa Cruz",
+          "Trinidad"
+        ],
+        "why": "Warm climate and growing economic opportunities"
+      },
+      {
+        "preference": "Retirement",
+        "regions": [
+          "Cochabamba",
+          "Sucre"
+        ],
+        "why": "Comfortable climate, good healthcare, and affordable living"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Light, breathable clothing",
+          "Waterproof jacket or poncho",
+          "Quick-dry fabrics",
+          "Waterproof footwear",
+          "Umbrella"
+        ],
+        "optional": [
+          "Rain pants",
+          "Waterproof backpack cover",
+          "Mosquito repellent",
+          "Light sweater for evenings"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Layered clothing for temperature variations",
+          "Warm jacket for highland areas",
+          "Sun protection (hat, sunglasses, sunscreen)",
+          "Comfortable walking shoes",
+          "Light sweater"
+        ],
+        "optional": [
+          "Scarf and gloves for highland areas",
+          "Thermal underwear for cold nights",
+          "Hiking boots for outdoor activities"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Altitude sickness (soroche) in highland areas above 2,500 meters - allow time for acclimatization",
+      "Stay hydrated, especially in highland areas where air is dry",
+      "Use sun protection year-round due to high altitude and strong UV radiation",
+      "Be aware of mosquito-borne diseases in lowland areas during wet season",
+      "Carry altitude sickness medication when traveling to highland areas",
+      "Monitor weather conditions and avoid outdoor activities during severe weather",
+      "Consider seasonal allergies during dry season when dust levels are higher"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Regulations",
+        "content": [
+          "Local authorities may issue weather warnings and travel restrictions",
+          "Emergency procedures may be activated during severe weather",
+          "Follow official guidance during natural disasters"
+        ],
+        "links": []
+      },
+      {
+        "title": "Insurance Considerations",
+        "content": [
+          "Weather-related damage may not be covered by standard insurance",
+          "Consider additional coverage for natural disasters",
+          "Document weather-related damage for insurance claims"
+        ],
+        "links": []
+      }
+    ]
+  }
+}

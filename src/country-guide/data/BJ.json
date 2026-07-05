@@ -1,0 +1,2524 @@
+{
+  "country_code": "BJ",
+  "country": "Benin",
+  "banking": {
+    "country_code": "BJ",
+    "country": "Benin",
+    "summary": "A developing banking system with a mix of local and international banks, primarily French-speaking with limited English support.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-3 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings accounts only"
+        ],
+        "additional_documents": [
+          "Proof of temporary residence"
+        ]
+      },
+      {
+        "visa_type": "Business Visa",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Business registration",
+          "Work permit"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Residence card",
+          "Proof of address"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of residence",
+      "Beninese national identification number (if applicable)",
+      "Proof of income",
+      "Reference letter from employer or bank"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "Germany",
+        "Belgium"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration required"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Je voudrais ouvrir un compte bancaire",
+          "pronunciation": "zhuh voo-dray oo-vreer uhn kohn-tuh bahn-kair"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "Parlez-vous anglais?",
+          "pronunciation": "par-lay voo ahn-glay"
+        },
+        {
+          "phrase": "I need help with my account",
+          "translation": "J'ai besoin d'aide avec mon compte",
+          "pronunciation": "zhay buh-zwan dayd ah-vek mohn kohn-tuh"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 4:00 PM, Monday-Friday",
+      "French is the primary language used in banks.",
+      "Formal dress is expected when visiting banks.",
+      "Appointments are recommended for account opening.",
+      "Cash is still widely used; card acceptance is growing."
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Exchange Regulations",
+        "content": [
+          "Foreign currency accounts are allowed but subject to Central Bank regulations."
+        ],
+        "links": []
+      },
+      {
+        "title": "Anti-Money Laundering",
+        "content": [
+          "Strict KYC procedures apply to all account openings."
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank of Africa Benin",
+        "international": true,
+        "english_support": false,
+        "website": "https://www.boa-benin.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 100000,
+          "currency": "XOF"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of residence",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Cotonou",
+          "Porto-Novo",
+          "Parakou"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5000,
+          "international_transfer_outgoing": 15000,
+          "international_transfer_incoming": 5000,
+          "atm_withdrawal_domestic": 500,
+          "atm_withdrawal_international": 2000,
+          "currency": "XOF"
+        },
+        "locations": {
+          "headquarters": "Cotonou",
+          "branch_locator_url": "https://www.boa-benin.com/agences"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Ecobank Benin",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.ecobank.com/benin",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 25000,
+          "checking": 50000,
+          "currency": "XOF"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "USD/EUR Accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of residence",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Cotonou",
+          "Porto-Novo",
+          "Abomey"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 3000,
+          "international_transfer_outgoing": 12000,
+          "international_transfer_incoming": 3000,
+          "atm_withdrawal_domestic": 300,
+          "atm_withdrawal_international": 1500,
+          "currency": "XOF"
+        },
+        "locations": {
+          "headquarters": "Cotonou",
+          "branch_locator_url": "https://www.ecobank.com/benin/contact"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Société Générale Benin",
+        "international": true,
+        "english_support": false,
+        "website": "https://www.sgci.sgci.com",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 100000,
+          "checking": 200000,
+          "currency": "XOF"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of residence",
+          "Financial statements"
+        ],
+        "branches_in_expat_areas": [
+          "Cotonou",
+          "Porto-Novo"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 8000,
+          "international_transfer_outgoing": 20000,
+          "international_transfer_incoming": 8000,
+          "atm_withdrawal_domestic": 800,
+          "atm_withdrawal_international": 2500,
+          "currency": "XOF"
+        },
+        "locations": {
+          "headquarters": "Cotonou",
+          "branch_locator_url": "https://www.sgci.sgci.com/contact"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A rich culinary tradition influenced by local ingredients and cultures.",
+    "cost_of_living": {
+      "budget_meal": "XOF 1,500-3,000",
+      "mid_range_meal": "XOF 3,000-7,000",
+      "high_end_meal": "XOF 7,000+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Southern Benin",
+        "description": "Coastal cuisine with emphasis on fish and seafood",
+        "signature_dishes": [
+          {
+            "name": "Kuli-kuli",
+            "description": "Spicy peanut-based snack made from ground peanuts",
+            "typical_price_range": "XOF 100-500",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains peanuts"
+            ]
+          },
+          {
+            "name": "Pâte",
+            "description": "Staple cornmeal porridge served with various sauces",
+            "typical_price_range": "XOF 500-1500",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Gluten-free",
+              "Vegan option available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Northern Benin",
+        "description": "Inland cuisine with more meat and grain-based dishes",
+        "signature_dishes": [
+          {
+            "name": "Yovo Doko",
+            "description": "Spicy chicken stew with tomatoes and peppers",
+            "typical_price_range": "XOF 1000-2500",
+            "spice_level": "Hot",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          },
+          {
+            "name": "Amiwo",
+            "description": "Traditional cornmeal dish with fish or meat sauce",
+            "typical_price_range": "XOF 800-2000",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Yams",
+      "Cassava",
+      "Peppers",
+      "Fish"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Grilling",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited vegetarian options in traditional restaurants",
+        "common_options": [
+          "Rice dishes",
+          "Bean stews",
+          "Vegetable sauces"
+        ],
+        "challenges": [
+          "Limited awareness of vegetarianism",
+          "Meat often added to dishes"
+        ],
+        "tips": [
+          "Learn key phrases in French",
+          "Ask for 'sans viande' (without meat)"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Very limited vegan options in most restaurants",
+        "common_options": [
+          "Fruits",
+          "Some vegetable dishes",
+          "Rice"
+        ],
+        "challenges": [
+          "Dairy and eggs commonly used",
+          "Limited understanding of veganism"
+        ],
+        "tips": [
+          "Cook at home",
+          "Shop at local markets",
+          "Bring supplements"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Halal food widely available due to Muslim population",
+        "common_options": [
+          "Halal meat",
+          "Rice dishes",
+          "Vegetable stews"
+        ],
+        "challenges": [
+          "Not all restaurants are halal-certified"
+        ],
+        "tips": [
+          "Look for halal signs",
+          "Ask about meat sources"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is not safe to drink; bottled water is recommended.",
+        "High food safety standards in restaurants."
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": []
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "French",
+        "availability": "Widely available",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Le Bénin",
+            "location": "Cotonou",
+            "price_range": "XOF 5000-15000",
+            "description": "French-Beninese fusion cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in major cities",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Restaurant Chinois",
+            "location": "Cotonou",
+            "price_range": "XOF 3000-8000",
+            "description": "Authentic Chinese cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Lebanese",
+        "availability": "Available in Cotonou",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Al Zahra",
+            "location": "Cotonou",
+            "price_range": "XOF 4000-12000",
+            "description": "Middle Eastern cuisine"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "E.Leclerc",
+        "Super U"
+      ],
+      "local_markets": [
+        {
+          "name": "Dantokpa Market",
+          "location": "Cotonou",
+          "specialty": "Largest market in West Africa",
+          "operating_hours": "6:00 AM - 6:00 PM daily"
+        },
+        {
+          "name": "Grand Marché",
+          "location": "Porto-Novo",
+          "specialty": "Traditional crafts and food",
+          "operating_hours": "7:00 AM - 5:00 PM daily"
+        },
+        {
+          "name": "Marché Central",
+          "location": "Parakou",
+          "specialty": "Local produce and spices",
+          "operating_hours": "6:00 AM - 6:00 PM daily"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities",
+      "cost_comparison": "Moderate"
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is not customary but appreciated."
+      ],
+      "tipping_practices": "Not expected in restaurants",
+      "table_manners": [
+        "Use of utensils is standard"
+      ],
+      "cultural_notes": [
+        "Social media used for business networking",
+        "WhatsApp groups for community organization",
+        "Digital payments growing slowly",
+        "Traditional communication still important"
+      ]
+    }
+  },
+  "cultural": {
+    "country": "Benin",
+    "summary": "A vibrant culture known for its music, art, and festivals.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "description": "International celebration",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "No restrictions"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "description": "Commemorates independence from France in 1960",
+        "date": {
+          "fixed_date": "August 1",
+          "date_description": "August 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National celebration of independence",
+        "typical_activities": [
+          "Parades",
+          "Flag ceremonies",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Cotonou",
+            "Porto-Novo"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation recommended",
+            "Government offices closed"
+          ]
+        }
+      },
+      {
+        "name": "Armed Forces Day",
+        "description": "Honors the military",
+        "date": {
+          "fixed_date": "October 26",
+          "date_description": "October 26th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Military appreciation and national defense",
+        "typical_activities": [
+          "Military parades",
+          "Ceremonies",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Cotonou"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Military-focused event",
+            "Government offices closed"
+          ]
+        }
+      },
+      {
+        "name": "National Day",
+        "description": "Celebrates the Republic",
+        "date": {
+          "fixed_date": "December 1",
+          "date_description": "December 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of the Republic of Benin",
+        "typical_activities": [
+          "Cultural performances",
+          "Parades",
+          "Public celebrations"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Porto-Novo",
+            "Cotonou"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "National celebration",
+            "Cultural events open to all"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Voodoo Festival",
+        "local_name": "Fête du Vodoun",
+        "description": "Annual celebration of voodoo culture and traditions",
+        "date": {
+          "fixed_date": "January 10",
+          "date_description": "January 10th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of voodoo heritage and cultural identity",
+        "typical_activities": [
+          "Traditional ceremonies",
+          "Dance performances",
+          "Cultural displays"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Ouidah",
+            "Porto-Novo"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation",
+            "Cultural sensitivity required"
+          ]
+        }
+      },
+      {
+        "name": "Ganvié Festival",
+        "local_name": "Fête de Ganvié",
+        "description": "Celebration of the floating village culture",
+        "date": {
+          "date_description": "Varies annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebration of lake culture and fishing traditions",
+        "typical_activities": [
+          "Boat races",
+          "Fishing competitions",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Ganvié"
+          ],
+          "main_celebration_locations": [
+            "Ganvié"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Unique cultural experience",
+            "Boat transportation required"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Abomey Royal Festival",
+        "description": "Celebration of the historical kingdom of Abomey",
+        "date": {
+          "date_description": "Varies by year"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Historical celebration of the Fon kingdom",
+        "typical_activities": [
+          "Royal ceremonies",
+          "Traditional dances",
+          "Historical reenactments"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Abomey"
+          ],
+          "main_celebration_locations": [
+            "Abomey"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Historical significance",
+            "Cultural education opportunity"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "description": "End of Ramadan celebration",
+        "date": {
+          "lunar_date": "1st Shawwal",
+          "date_description": "Varies by Islamic calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Islamic celebration marking the end of fasting",
+        "typical_activities": [
+          "Prayers",
+          "Family gatherings",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Adha",
+        "description": "Feast of Sacrifice",
+        "date": {
+          "lunar_date": "10th Dhu al-Hijjah",
+          "date_description": "Varies by Islamic calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Islamic celebration of sacrifice and pilgrimage",
+        "typical_activities": [
+          "Prayers",
+          "Sacrifice ceremonies",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation",
+            "Religious significance"
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "description": "Christian celebration of the birth of Jesus",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian religious celebration",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Commercial aspects available"
+          ]
+        }
+      }
+    ],
+    "legal_notes": []
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 15.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-15",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following national curriculum",
+        "curriculum": [
+          "Beninese national curriculum"
+        ],
+        "language_of_instruction": [
+          "French"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free tuition, minimal fees for materials",
+        "admission_requirements": [
+          "Birth certificate",
+          "Vaccination records",
+          "Residence proof"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Lycée Béhanzin",
+          "Collège Père Aupiais"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Fee-paying schools with various curricula",
+        "curriculum": [
+          "Beninese national curriculum",
+          "French curriculum",
+          "International"
+        ],
+        "language_of_instruction": [
+          "French",
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "XOF 200,000-800,000/year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Available in major cities",
+        "notable_examples": [
+          "École Saint-Michel",
+          "Lycée Français"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "French curriculum",
+          "American curriculum"
+        ],
+        "language_of_instruction": [
+          "French",
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "XOF 1,000,000-3,000,000/year",
+        "admission_requirements": [
+          "Application",
+          "Previous records",
+          "Language assessment"
+        ],
+        "availability": "Limited to Cotonou",
+        "notable_examples": [
+          "École Internationale de Cotonou"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Beninese national curriculum",
+      "international_curricula": [
+        "French curriculum",
+        "International Baccalaureate",
+        "American curriculum"
+      ],
+      "language_requirements": "French required",
+      "examination_systems": [
+        "Baccalauréat",
+        "Brevet d'Études du Premier Cycle",
+        "Certificat d'Études Primaires"
+      ]
+    },
+    "calendar": {
+      "academic_year": "October-July",
+      "terms": [
+        "First",
+        "Second"
+      ],
+      "major_holidays": [
+        "Christmas break (2 weeks)",
+        "Easter break (1 week)",
+        "Summer vacation (2 months)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded higher education institutions",
+          "notable_examples": [
+            "Université d'Abomey-Calavi",
+            "Université de Parakou"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private higher education institutions",
+          "notable_examples": [
+            "Université Catholique de l'Afrique de l'Ouest"
+          ]
+        }
+      ],
+      "international_programs": [
+        "French university partnerships",
+        "Erasmus+ programs",
+        "African Union programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "French language proficiency",
+        "Application form",
+        "Medical certificate"
+      ],
+      "visa_information": "Student visa required for non-Beninese residents"
+    },
+    "special_education": {
+      "services_available": [
+        "Limited special education services",
+        "Some private schools offer support"
+      ],
+      "schools": [
+        "Limited specialized schools",
+        "Mainstream integration preferred"
+      ],
+      "legal_rights": "Limited access"
+    },
+    "language_considerations": [
+      "French required for public schools"
+    ],
+    "registration_process": [
+      "Contact school directly",
+      "Submit required documents",
+      "Pay registration fees",
+      "Attend orientation",
+      "Complete enrollment forms"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools"
+      ],
+      "additional_costs": [
+        "Books",
+        "Uniforms",
+        "Transportation",
+        "School supplies",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Government scholarships",
+        "Private scholarships",
+        "International aid programs"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education accreditation required",
+      "International schools may have additional accreditation",
+      "French curriculum schools follow French standards"
+    ],
+    "legal_notes": []
+  },
+  "employment": {
+    "summary": "A growing job market with opportunities in agriculture, services, and tourism.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Employer submits application to Ministry of Labor",
+        "Medical examination required",
+        "Police clearance certificate",
+        "Proof of qualifications",
+        "Employment contract"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Medical certificate",
+        "Police clearance",
+        "Educational certificates",
+        "Proof of professional experience"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "XOF 10,000-20,000",
+      "linked_to_employer": true,
+      "legal_notes": []
+    },
+    "visa_types": [
+      {
+        "name": "Business Visa",
+        "purpose": "Short-term business activities",
+        "eligibility": [
+          "Business invitation",
+          "Valid passport",
+          "Financial means"
+        ],
+        "duration": "30-90 days",
+        "extendable": true,
+        "extension_duration": "30 days",
+        "work_rights": "No work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Benin",
+        "eligibility": [
+          "Employment contract",
+          "Work permit",
+          "Valid passport"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Tax on worldwide income for residents",
+        "Non-residents taxed on Benin-source income only"
+      ],
+      "income_tax_rates": "Progressive 0-30%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "March 31 for individuals",
+        "April 30 for companies"
+      ],
+      "tax_treaties": [
+        "France",
+        "Germany",
+        "Belgium",
+        "Canada"
+      ],
+      "double_taxation_agreements": [
+        "France",
+        "Germany",
+        "Belgium",
+        "Canada"
+      ],
+      "legal_notes": []
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Retirement pension",
+        "Disability benefits",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "5% employee, 10% employer",
+      "legal_notes": []
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business visa or work permit required",
+        "Business registration mandatory"
+      ],
+      "business_registration_required": true,
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": []
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [
+        "Marriage certificate",
+        "Valid passport",
+        "Proof of financial support",
+        "Medical certificate",
+        "Police clearance"
+      ],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": []
+    },
+    "employment_rights": {
+      "minimum_wage": "XOF 40,000/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "15 days/year",
+      "maternity_paternity_leave": "14 weeks maternity, 5 days paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": []
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors restricted to nationals",
+        "Foreign ownership limits in certain industries",
+        "Local partner may be required"
+      ],
+      "company_types": [
+        "Limited Liability",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "XOF 100,000 for Limited Liability",
+      "legal_notes": []
+    },
+    "legal_notes": []
+  },
+  "etiquette": {
+    "country": "Benin",
+    "summary": "A culture that values respect, hospitality, and community.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes are common for both men and women",
+          "Elderly people are greeted first",
+          "Use titles and formal language with elders",
+          "Ask about family and health"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Respect for elders",
+        "practices": [
+          "Always greet elders first",
+          "Use formal language",
+          "Stand when elders enter",
+          "Offer seat to elders"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Community values",
+        "practices": [
+          "Family and community are highly valued",
+          "Sharing is important",
+          "Collective decision-making is common",
+          "Hospitality is expected"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with index finger",
+        "severity": "Moderate",
+        "context": "General interaction",
+        "recommendation": "Use open hand or thumb to point"
+      },
+      {
+        "description": "Showing soles of feet",
+        "severity": "Moderate",
+        "context": "Sitting or relaxing",
+        "recommendation": "Keep feet flat on ground"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Mild",
+        "context": "Public spaces",
+        "recommendation": "Keep affection private"
+      },
+      {
+        "description": "Disrespecting elders",
+        "severity": "Severe",
+        "context": "All social situations",
+        "recommendation": "Always show respect to elders"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Dress formally for business meetings",
+        "Begin with personal greetings",
+        "Allow time for relationship building",
+        "Decisions may take time"
+      ],
+      "gift_giving": [
+        "Small gifts are appreciated",
+        "Avoid expensive gifts initially",
+        "Local crafts make good gifts",
+        "Present gifts with both hands"
+      ],
+      "negotiation_style": [
+        "Relationship building is important",
+        "Patience is valued",
+        "Consensus is preferred",
+        "Avoid aggressive tactics",
+        "Respect hierarchy"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Include French translation",
+        "Study the card before putting away",
+        "Keep cards in a proper holder"
+      ],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Use utensils properly",
+        "Finish everything on your plate",
+        "Compliment the food",
+        "Ask permission before leaving table"
+      ],
+      "common_dishes": [
+        "Pâte (cornmeal porridge)",
+        "Kuli-kuli (peanut snack)",
+        "Yovo Doko (chicken stew)",
+        "Amiwo (cornmeal with sauce)"
+      ],
+      "dining_customs": [
+        "Meals are social events",
+        "Elders are served first",
+        "Sharing is common",
+        "Guests are offered the best portions"
+      ],
+      "tipping_practices": "Not expected but appreciated."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Bonjour",
+          "pronunciation": "bohn-zhoor",
+          "meaning": "Good morning/Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Comment allez-vous?",
+          "pronunciation": "koh-mahn tah-lay voo",
+          "meaning": "How are you?",
+          "context": "Formal greeting"
+        },
+        {
+          "phrase": "Merci",
+          "pronunciation": "mehr-see",
+          "meaning": "Thank you",
+          "context": "General thanks"
+        },
+        {
+          "phrase": "S'il vous plaît",
+          "pronunciation": "seel voo play",
+          "meaning": "Please",
+          "context": "Polite requests"
+        }
+      ],
+      "honorifics": [
+        "Monsieur",
+        "Madame",
+        "Mademoiselle",
+        "Docteur",
+        "Professeur"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Personal finances",
+        "Political criticism",
+        "Religious debates",
+        "Family problems"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/OK",
+          "appropriate_use": "General approval"
+        },
+        {
+          "description": "Open palm pointing",
+          "meaning": "Direction indicator",
+          "appropriate_use": "Polite way to point"
+        },
+        {
+          "description": "Handshake",
+          "meaning": "Greeting/Agreement",
+          "appropriate_use": "Business and social"
+        },
+        {
+          "description": "Index finger pointing",
+          "meaning": "Rude gesture",
+          "appropriate_use": "Avoid this gesture",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Moderate",
+      "touching": "Common among friends",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "Islam"
+      ],
+      "common_practices": [
+        "Friday prayers for Muslims",
+        "Sunday church services for Christians",
+        "Religious holidays observed",
+        "Respect for religious leaders"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Remove shoes when required",
+        "Maintain silence",
+        "Follow local customs"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "End of Ramadan",
+          "significance": "End of fasting month",
+          "public_observances": "Public holiday, prayers, feasting"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "Feast of Sacrifice",
+          "significance": "Sacrifice and pilgrimage",
+          "public_observances": "Public holiday, prayers, charity"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Jesus",
+          "public_observances": "Public holiday, church services"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual",
+      "business": "Smart casual",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Not expected but appreciated.",
+    "gift_giving": [
+      "Small gifts for hosts",
+      "Local crafts appreciated",
+      "Avoid expensive gifts initially",
+      "Present with both hands"
+    ],
+    "public_behavior": [
+      "Dress modestly in public",
+      "Avoid public displays of affection",
+      "Respect local customs",
+      "Be patient and polite"
+    ],
+    "home_visit_customs": [
+      "Bring a small gift",
+      "Remove shoes if others do",
+      "Greet everyone present",
+      "Accept offered refreshments",
+      "Stay for appropriate time"
+    ],
+    "legal_notes": []
+  },
+  "internet": {
+    "country": "Benin",
+    "summary": "A developing digital infrastructure with improving internet access.",
+    "introduction": "Expanding digital landscape",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            }
+          },
+          {
+            "name": "WhatsApp",
+            "type": "both",
+            "description": "Primary messaging app",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Essential for daily communication",
+            "links": {
+              "website": "https://whatsapp.com",
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger/id310633997",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Transport and ride-hailing services",
+        "apps_websites": [
+          {
+            "name": "Local Taxi Services",
+            "type": "app",
+            "description": "Traditional taxi booking",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "paid",
+            "pricing_details": "Negotiated fares",
+            "popularity_score": 7,
+            "user_base_description": "Common for local transport",
+            "links": {}
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Moderate",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "4G coverage in major cities",
+        "Fiber optic expanding",
+        "Mobile data widely used",
+        "Internet cafes available"
+      ]
+    },
+    "legal_notes": [],
+    "cultural_notes": [
+      "Social media used for business networking",
+      "WhatsApp groups for community organization",
+      "Digital payments growing slowly",
+      "Traditional communication still important"
+    ],
+    "recent_trends": [
+      "Increasing mobile internet usage",
+      "Growth in digital banking",
+      "Expansion of 4G networks",
+      "Rise in social media usage"
+    ],
+    "expert_recommendations": [
+      "Get a local SIM card for better connectivity",
+      "Use WhatsApp for local communication",
+      "Download offline maps",
+      "Consider mobile money services"
+    ]
+  },
+  "language": {
+    "summary": "French is the official language, with several local languages spoken.",
+    "official": true,
+    "name": {
+      "english": "French",
+      "native": "Français"
+    },
+    "iso639Code": "fr",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "Widely spoken and taught"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "French required for most jobs",
+    "useInTourism": "French spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Bonjour",
+        "pronunciation": "bohn-zhoor",
+        "meaning": "Good morning/Hello"
+      },
+      {
+        "phrase": "Comment allez-vous?",
+        "pronunciation": "koh-mahn tah-lay voo",
+        "meaning": "How are you?"
+      },
+      {
+        "phrase": "Merci",
+        "pronunciation": "mehr-see",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "S'il vous plaît",
+        "pronunciation": "seel voo play",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Au revoir",
+        "pronunciation": "oh ruh-vwahr",
+        "meaning": "Goodbye"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Beninese French",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "All French speakers",
+        "description": "Standard French with local vocabulary and expressions"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Fon",
+        "percentage": 30,
+        "usefulnessForExpats": "Useful for communication in local areas"
+      },
+      {
+        "name": "Yoruba",
+        "percentage": 20,
+        "usefulnessForExpats": "Useful in certain regions"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free French learning app",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo French Course"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "App",
+        "name": "Babbel",
+        "description": "Comprehensive French learning",
+        "link": {
+          "url": "https://www.babbel.com",
+          "title": "Babbel French Course"
+        },
+        "cost": "Subscription required",
+        "bestFor": [
+          "Intermediate learners",
+          "Conversation practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française",
+        "description": "French cultural and language center",
+        "cost": "Varies by course",
+        "bestFor": [
+          "Structured learning",
+          "Cultural immersion"
+        ]
+      }
+    ],
+    "legal_notes": []
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized.",
+    "legal_notes": [],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "5 years of continuous residence",
+      "Good character and conduct",
+      "Basic French language proficiency",
+      "Knowledge of Beninese culture",
+      "No criminal record"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Proof of single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": false,
+        "translation_needed": false,
+        "expiration_period": "3 months"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "XOF 5,000-15,000",
+          "location": "Home country and Benin",
+          "documents_needed": [
+            "Birth certificate",
+            "Certificate of no impediment",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Register marriage at local civil registry",
+          "estimated_time": "1 day",
+          "estimated_cost": "XOF 5,000",
+          "location": "Local civil registry",
+          "documents_needed": [
+            "All required documents",
+            "Witnesses"
+          ]
+        },
+        {
+          "name": "Religious Ceremony",
+          "description": "Optional religious ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "Varies by religion",
+          "location": "Religious institution",
+          "documents_needed": [
+            "Civil marriage certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "XOF 10,000-20,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Islamic"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Notarized agreement",
+        "Both parties must sign",
+        "Witnesses required",
+        "Legal representation recommended"
+      ],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Beninese inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [
+        "Annual renewal",
+        "Permanent residency after 3 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Marriage certificate",
+        "Valid passport",
+        "Proof of financial support",
+        "Medical certificate",
+        "Police clearance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A diverse media landscape with a mix of local and international outlets.",
+    "media_landscape_overview": "Diverse media landscape",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Some restrictions on press freedom",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "ORTB",
+        "type": "television",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.ortb.bj",
+        "description": "State-owned national broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "TV",
+          "Radio",
+          "Online"
+        ]
+      },
+      {
+        "name": "Le Matinal",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.lematinal.bj",
+        "description": "Major daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "BBC Africa",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bbc.com/africa",
+        "description": "International news coverage",
+        "coverage": "international",
+        "ownership": "International",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online",
+          "Radio"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Cotonou",
+        "description": "Capital region media",
+        "local_outlets": [
+          {
+            "name": "Radio Cotonou",
+            "type": "radio",
+            "language": [
+              "French",
+              "Fon"
+            ],
+            "website": "https://www.radiocotonou.bj",
+            "description": "Local radio station",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "center",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Radio",
+              "Online"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.com Benin",
+        "type": "online",
+        "language": [
+          "English",
+          "French"
+        ],
+        "website": "https://www.expat.com/benin",
+        "description": "Expat community and information",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Online",
+          "Mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Facebook News",
+          "type": "online",
+          "language": [
+            "French",
+            "English"
+          ],
+          "website": "https://www.facebook.com",
+          "description": "Social media news sharing",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Mobile app",
+            "Online"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Benin",
+          "type": "online",
+          "language": [
+            "French",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "Automated news aggregation",
+          "coverage": "national",
+          "ownership": "International",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Online",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/benin",
+          "title": "Expat.com Benin Forum",
+          "description": "Expat community discussions"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Learn basic French for local media",
+      "Use international sources for English news",
+      "Follow social media for real-time updates",
+      "Join expat groups for community news"
+    ],
+    "legal_notes": []
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat communities",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "French",
+          "English"
+        ],
+        "typical_demographics": "All ages, international",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Direct messaging for community organization",
+        "popularity_score": 10,
+        "language_requirements": [
+          "French",
+          "English"
+        ],
+        "typical_demographics": "All ages, local and international",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "International Hotels",
+        "type": "offline",
+        "description": "Venues for expat meetups and events",
+        "popularity_score": 7,
+        "language_requirements": [
+          "French",
+          "English"
+        ],
+        "typical_demographics": "Business professionals, expats",
+        "cost": "Varies"
+      },
+      {
+        "name": "Cultural Centers",
+        "type": "offline",
+        "description": "French cultural centers and libraries",
+        "popularity_score": 6,
+        "language_requirements": [
+          "French"
+        ],
+        "typical_demographics": "Students, professionals",
+        "cost": "Free to low cost"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Expat Coffee Meetup",
+        "frequency": "Monthly",
+        "description": "Informal networking for expats",
+        "typical_attendance": "10-20 people",
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Cotonou center"
+        ],
+        "cost_range": "XOF 2,000-5,000"
+      },
+      {
+        "name": "French Language Exchange",
+        "frequency": "Weekly",
+        "description": "French-English language practice",
+        "typical_attendance": "5-15 people",
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Cotonou",
+          "Porto-Novo"
+        ],
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Cotonou Expats",
+        "focus": [
+          "Networking",
+          "Social events",
+          "Support"
+        ],
+        "size": "100+ members",
+        "established": "2018",
+        "description": "Main expat community in Cotonou",
+        "typical_activities": [
+          "Coffee meetups",
+          "Cultural events",
+          "Support network"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/cotonouexpats",
+            "title": "Cotonou Expats Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Association des Jeunes",
+        "focus": [
+          "Youth activities",
+          "Cultural events",
+          "Community service"
+        ],
+        "size": "50+ members",
+        "established": "2015",
+        "description": "Local youth community organization",
+        "typical_activities": [
+          "Cultural events",
+          "Community projects",
+          "Social gatherings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/associationjeunesbenin",
+            "title": "Association des Jeunes Facebook"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "French",
+          "Fon"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Chamber of Commerce",
+        "industry": "Business",
+        "description": "Business networking and support",
+        "key_organizations": [
+          {
+            "name": "Chambre de Commerce et d'Industrie du Bénin",
+            "type": "Business association",
+            "description": "Official business chamber"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking",
+            "frequency": "Monthly",
+            "description": "Business networking events",
+            "typical_attendance": "20-50 people",
+            "cost_range": "XOF 5,000-10,000"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal social interactions",
+        "Family-oriented community events",
+        "Religious influence on social activities",
+        "Strong emphasis on respect for elders"
+      ],
+      "etiquette_tips": [
+        "Dress appropriately for events",
+        "Show respect to elders",
+        "Learn basic French greetings",
+        "Be patient with cultural differences"
+      ],
+      "common_misconceptions": [
+        "All events are formal",
+        "Language barrier is insurmountable",
+        "Expat communities are exclusive",
+        "Local communities don't welcome foreigners"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Cotonou",
+        "description": "Major city with active expat community",
+        "popular_areas": [
+          "Akpakpa",
+          "Fidjrossè",
+          "Ganhi"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, avoid isolated areas at night",
+        "transportation_tips": "Use taxis or ride-hailing services"
+      },
+      {
+        "city": "Porto-Novo",
+        "description": "Capital city with smaller expat presence",
+        "popular_areas": [
+          "City center",
+          "Administrative district"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Safe during day, exercise caution at night",
+        "transportation_tips": "Limited public transport, use taxis"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Weekly language exchange meetups",
+        "Online language exchange platforms",
+        "Private tutoring",
+        "Cultural immersion programs"
+      ],
+      "platforms": [
+        "Facebook Groups",
+        "WhatsApp Groups",
+        "Tandem",
+        "HelloTalk"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Benin",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leasehold",
+        "Renewable terms",
+        "Government approval required",
+        "Foreign ownership restrictions apply"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiable terms",
+        "Government approval required"
+      ],
+      "notes": [
+        "Foreign ownership limited to certain areas",
+        "Government approval required for large purchases",
+        "Local partner may be required"
+      ]
+    },
+    "legal_notes": [],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "XOF 15,000,000-50,000,000",
+        "notes": [
+          "Most common in urban areas",
+          "Limited availability"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "Some buildings restricted",
+          "Local partner may be required"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "XOF 50,000,000-200,000,000",
+        "notes": [
+          "Popular with expats",
+          "Higher security"
+        ],
+        "suitable_for": [
+          "Families",
+          "Expats",
+          "Business professionals"
+        ],
+        "restrictions_for_foreigners": [
+          "Limited to certain areas",
+          "Government approval required"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "XOF 30,000,000-150,000,000",
+        "notes": [
+          "Traditional housing",
+          "Garden space available"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "Local partner often required",
+          "Limited to certain areas"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Cotonou",
+        "description": "Major city with best infrastructure",
+        "average_price_per_sqm": 150000,
+        "currency": "XOF",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "International schools",
+          "Hospitals",
+          "Shopping centers",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Porto-Novo",
+        "description": "Capital city with administrative focus",
+        "average_price_per_sqm": 120000,
+        "currency": "XOF",
+        "popular_with_expats": false,
+        "safety_rating": 8,
+        "amenities": [
+          "Government offices",
+          "Cultural sites",
+          "Markets"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Negotiation and price agreement",
+        "Legal due diligence",
+        "Government approval (if required)",
+        "Contract signing",
+        "Property transfer and registration"
+      ],
+      "typical_timeframe": "30-60 days",
+      "required_documents": [
+        "Valid passport",
+        "Proof of funds",
+        "Property title deed",
+        "Survey certificate",
+        "Tax clearance certificate"
+      ],
+      "closing_costs": [
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Transfer taxes",
+          "approximate_percentage": 3
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "5-15 years",
+        "Variable based on property type"
+      ],
+      "notes": [
+        "Limited mortgage options for foreigners",
+        "Cash purchases preferred",
+        "Local banks may require local partner"
+      ]
+    },
+    "visa_requirements": [],
+    "tax_information": {
+      "property_tax_rate": 1,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 20,
+      "stamp_duty": 1,
+      "inheritance_tax": 0,
+      "notes": []
+    },
+    "real_estate_partners": [],
+    "currency": "XOF",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [],
+      "tips": []
+    },
+    "additional_resources": []
+  },
+  "transportation": {
+    "country": "Benin",
+    "summary": "A developing transportation infrastructure with various options.",
+    "majorCities": [],
+    "publicTransportation": [],
+    "rideHailingServices": [],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Available in urban areas",
+      "fuelCost": "XOF 500-700/liter",
+      "rentalOptions": {
+        "companies": [],
+        "averageCosts": "XOF 10,000-20,000/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": []
+    },
+    "intercityTravel": {
+      "options": [],
+      "tips": []
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "A tropical climate with distinct wet and dry seasons.",
+    "climate_classification": "Tropical",
+    "seasons": [
+      {
+        "name": "Wet Season",
+        "months": [
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Hot and humid with frequent rain.",
+        "expat_considerations": [
+          "Prepare for heavy rainfall and potential flooding.",
+          "Good time for lush landscapes."
+        ]
+      },
+      {
+        "name": "Dry Season",
+        "months": [
+          "October",
+          "November",
+          "December",
+          "January",
+          "February",
+          "March"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Milder temperatures with less humidity.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and exploring.",
+          "Fewer tourists during this season."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 35,
+      "seasonal_variations": [],
+      "health_impacts": [
+        "Generally good air quality",
+        "Can be poor during wildfires"
+      ],
+      "best_regions": [
+        "Cotonou",
+        "Porto-Novo"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "High humidity year-round.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas"
+        ],
+        "typical_season": [
+          "June to October"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather conditions.",
+          "Have an emergency plan."
+        ],
+        "emergency_resources": []
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Cotonou",
+        "cities": [
+          "Cotonou"
+        ],
+        "climate_type": "Tropical",
+        "description": "Warm temperatures with urban amenities",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher temperatures in summer.",
+          "Cultural diversity."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November to March for pleasant weather",
+      "April for fewer tourists"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Cotonou"
+        ],
+        "why": "Major city with international communities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Light clothing",
+          "Rain gear"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months.",
+      "Protect against sun exposure."
+    ],
+    "legal_notes": []
+  }
+}

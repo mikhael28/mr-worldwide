@@ -1,0 +1,3549 @@
+{
+  "country_code": "AE",
+  "country": "United Arab Emirates",
+  "banking": {
+    "country_code": "AE",
+    "country": "United Arab Emirates",
+    "summary": "A modern banking system with a mix of local and international banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current",
+          "Fixed Deposit"
+        ],
+        "additional_documents": [
+          "Tenancy Contract",
+          "Utility Bill"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current"
+        ],
+        "additional_documents": [
+          "Hotel Booking",
+          "Return Ticket"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Residence visa",
+      "Emirates ID",
+      "Proof of income"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": false,
+      "tax_treaties": [
+        "UK",
+        "USA",
+        "Canada",
+        "Australia",
+        "India"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration if required by home country"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "أريد فتح حساب بنكي",
+          "pronunciation": "Oreed fat-h hisaab banki"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "ما هي المستندات المطلوبة؟",
+          "pronunciation": "Ma hi al-mustanadat al-matluba?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 3:00 PM, Sunday-Thursday",
+      "Arabic is the primary language used in banks.",
+      "Most banks offer Saturday morning service",
+      "Online banking is widely used and encouraged",
+      "Mobile banking apps are sophisticated and user-friendly",
+      "International transfers are typically processed within 1-2 business days"
+    ],
+    "legal_notes": [
+      {
+        "title": "Anti-Money Laundering Regulations",
+        "content": [
+          "Strict AML regulations require detailed documentation for large transactions"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      },
+      {
+        "title": "Foreign Account Tax Compliance Act (FATCA)",
+        "content": [
+          "US citizens must report foreign bank accounts"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024-03-20"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Emirates NBD",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.emiratesnbd.com",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 3000,
+          "checking": 3000,
+          "currency": "AED"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "Multi-Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence Visa",
+          "Emirates ID",
+          "Salary Certificate"
+        ],
+        "branches_in_expat_areas": [
+          "Dubai Marina",
+          "Downtown Dubai",
+          "Abu Dhabi Corniche"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 50,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 20,
+          "currency": "AED"
+        },
+        "locations": {
+          "headquarters": "Dubai",
+          "branch_locator_url": "https://www.emiratesnbd.com/en/branch-locator/"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "HSBC UAE",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.ae",
+        "expat_friendly_score": 10,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 5000,
+          "checking": 5000,
+          "currency": "AED"
+        },
+        "account_types": [
+          "Premier",
+          "Advance",
+          "Basic",
+          "Multi-Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence Visa",
+          "Emirates ID",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Dubai Mall",
+          "Dubai Marina",
+          "Abu Dhabi Mall"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 100,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 25,
+          "currency": "AED"
+        },
+        "locations": {
+          "headquarters": "Dubai",
+          "branch_locator_url": "https://www.hsbc.ae/branch-locator/"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "ADCB (Abu Dhabi Commercial Bank)",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.adcb.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 3000,
+          "checking": 3000,
+          "currency": "AED"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "Multi-Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence Visa",
+          "Emirates ID",
+          "Salary Certificate"
+        ],
+        "branches_in_expat_areas": [
+          "Dubai Marina",
+          "Downtown Dubai",
+          "Abu Dhabi Corniche"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 50,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 20,
+          "currency": "AED"
+        },
+        "locations": {
+          "headquarters": "Abu Dhabi",
+          "branch_locator_url": "https://www.adcb.com/branch-locator/"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse culinary scene influenced by Middle Eastern and international flavors.",
+    "cost_of_living": {
+      "budget_meal": "AED 30-60",
+      "mid_range_meal": "AED 60-150",
+      "high_end_meal": "AED 150+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Dubai",
+        "description": "A melting pot of international and local Emirati cuisine",
+        "signature_dishes": [
+          {
+            "name": "Shawarma",
+            "description": "Thinly sliced marinated meat wrapped in Arabic bread",
+            "typical_price_range": "AED 10-15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains dairy"
+            ]
+          },
+          {
+            "name": "Machboos",
+            "description": "Traditional rice dish with meat and spices",
+            "typical_price_range": "AED 40-60",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains rice"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Abu Dhabi",
+        "description": "Traditional Emirati cuisine with modern influences",
+        "signature_dishes": [
+          {
+            "name": "Harees",
+            "description": "Wheat and meat porridge, often served during Ramadan",
+            "typical_price_range": "AED 35-50",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains wheat"
+            ]
+          },
+          {
+            "name": "Luqaimat",
+            "description": "Sweet dumplings drizzled with date syrup",
+            "typical_price_range": "AED 15-25",
+            "spice_level": "None",
+            "dietary_notes": [
+              "Vegetarian",
+              "Contains dairy"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Meat",
+      "Spices",
+      "Dates"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Baking",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Halal",
+        "description": "All meat must be halal in the UAE",
+        "common_options": [
+          "Halal meat",
+          "Seafood",
+          "Vegetarian dishes"
+        ],
+        "challenges": [
+          "Limited pork options",
+          "Alcohol restrictions"
+        ],
+        "tips": [
+          "Look for halal certification",
+          "Many restaurants are fully halal"
+        ]
+      },
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian and vegan options available",
+        "common_options": [
+          "Falafel",
+          "Hummus",
+          "Vegetable mezze"
+        ],
+        "challenges": [
+          "Limited options in traditional restaurants"
+        ],
+        "tips": [
+          "Check menus in advance",
+          "Many international restaurants offer vegetarian options"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Increasing awareness of gluten-free requirements",
+        "common_options": [
+          "Rice-based dishes",
+          "Grilled meats",
+          "Fresh salads"
+        ],
+        "challenges": [
+          "Cross-contamination in traditional restaurants"
+        ],
+        "tips": [
+          "Inform staff of dietary requirements",
+          "Many upscale restaurants offer gluten-free options"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is safe to drink in most areas",
+        "High food safety standards in restaurants",
+        "Food hygiene ratings are displayed in restaurants",
+        "Most restaurants maintain high cleanliness standards"
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas",
+        "Look for busy stalls with high turnover",
+        "Ensure food is cooked fresh",
+        "Check for proper food handling practices"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Food poisoning from undercooked meat",
+        "Dehydration during hot months",
+        "Cross-contamination in shared cooking spaces"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Dubai Hospital: +971 4 219 5000",
+          "Abu Dhabi Hospital: +971 2 819 0000"
+        ],
+        "poison_control": "+971 4 314 9999"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Western",
+        "availability": "Widely available",
+        "price_comparison": "Moderate to high",
+        "notable_restaurants": [
+          {
+            "name": "Jones the Grocer",
+            "location": "Dubai Mall",
+            "price_range": "High",
+            "description": "International gourmet food and cafe"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Extensive",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Asia Asia",
+            "location": "Dubai Marina",
+            "price_range": "High",
+            "description": "Pan-Asian cuisine with waterfront views"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Carrefour",
+        "Lulu Hypermarket",
+        "Spinneys",
+        "Waitrose"
+      ],
+      "local_markets": [
+        {
+          "name": "Deira Fish Market",
+          "location": "Deira, Dubai",
+          "specialty": "Fresh seafood",
+          "operating_hours": "5:00 AM - 10:00 PM"
+        },
+        {
+          "name": "Abu Dhabi Central Market",
+          "location": "Abu Dhabi",
+          "specialty": "Local produce and spices",
+          "operating_hours": "8:00 AM - 10:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Widely available",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Instashop",
+        "Carrefour Now",
+        "Talabat Mart"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is customary, around 10-15%",
+        "It's common to share dishes",
+        "Remove shoes when dining in traditional settings",
+        "Use right hand for eating"
+      ],
+      "tipping_practices": "10-15% tip is customary in restaurants",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Accept food with right hand",
+        "Leave a small amount of food to show satisfaction",
+        "Wait for host to start eating"
+      ],
+      "cultural_notes": [
+        "Dining is a social event",
+        "Meals often start with dates and Arabic coffee",
+        "Refusing food can be considered impolite",
+        "It's polite to compliment the food"
+      ]
+    }
+  },
+  "cultural": {
+    "country": "United Arab Emirates",
+    "summary": "A rich culture known for its traditions, art, and hospitality.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "رأس السنة الميلادية",
+        "description": "Celebration of the Gregorian New Year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration",
+        "typical_activities": [
+          "Fireworks displays",
+          "Family gatherings",
+          "Public celebrations"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Burj Khalifa",
+            "Dubai Mall",
+            "Abu Dhabi Corniche"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Public transport may be crowded",
+            "Hotels and restaurants may be busy"
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "Celebration marking the end of Ramadan",
+        "date": {
+          "lunar_date": "1 Shawwal",
+          "date_description": "Based on Islamic calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Religious celebration",
+        "typical_activities": [
+          "Family gatherings",
+          "Special prayers",
+          "Gift giving"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Grand Mosque",
+            "Public parks",
+            "Shopping malls"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect religious customs",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "National Day",
+        "local_name": "اليوم الوطني",
+        "description": "Celebration of UAE's formation",
+        "date": {
+          "fixed_date": "December 2",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "National celebration",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Dubai Mall",
+            "Abu Dhabi Corniche",
+            "Public parks"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Public transport may be crowded",
+            "Many cultural events open to all"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Dubai Shopping Festival",
+        "local_name": "مهرجان دبي للتسوق",
+        "description": "Annual shopping and entertainment festival",
+        "date": {
+          "date_description": "December to January"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Major shopping and entertainment event",
+        "typical_activities": [
+          "Shopping",
+          "Entertainment shows",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Dubai"
+          ],
+          "main_celebration_locations": [
+            "Dubai Mall",
+            "Mall of the Emirates",
+            "City Walk"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great shopping deals",
+            "Crowded malls",
+            "Special events for all"
+          ]
+        }
+      },
+      {
+        "name": "Abu Dhabi International Book Fair",
+        "local_name": "معرض أبوظبي الدولي للكتاب",
+        "description": "Major literary and cultural event",
+        "date": {
+          "date_description": "April to May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Cultural and educational event",
+        "typical_activities": [
+          "Book signings",
+          "Author talks",
+          "Cultural workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Abu Dhabi"
+          ],
+          "main_celebration_locations": [
+            "Abu Dhabi National Exhibition Centre"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Multilingual events",
+            "International authors",
+            "Educational programs"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Liwa Date Festival",
+        "local_name": "مهرجان ليوا للتمور",
+        "description": "Celebration of date palm culture",
+        "date": {
+          "date_description": "July"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Cultural heritage celebration",
+        "typical_activities": [
+          "Date competitions",
+          "Traditional crafts",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Liwa Oasis"
+          ],
+          "main_celebration_locations": [
+            "Liwa Date Festival Grounds"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Traditional Emirati culture",
+            "Hot weather",
+            "Remote location"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "local_name": "رمضان",
+        "description": "Islamic holy month of fasting",
+        "date": {
+          "lunar_date": "9th month of Islamic calendar",
+          "date_description": "Based on Islamic calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Religious observance",
+        "typical_activities": [
+          "Fasting",
+          "Iftar gatherings",
+          "Night prayers"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Mosques",
+            "Hotels",
+            "Public spaces"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect fasting customs",
+            "Modified business hours",
+            "Special iftar events"
+          ]
+        }
+      },
+      {
+        "name": "Hajj",
+        "local_name": "الحج",
+        "description": "Annual Islamic pilgrimage",
+        "date": {
+          "lunar_date": "12th month of Islamic calendar",
+          "date_description": "Based on Islamic calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Religious pilgrimage",
+        "typical_activities": [
+          "Pilgrimage",
+          "Religious ceremonies",
+          "Community gatherings"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Mosques",
+            "Community centers"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Religious significance",
+            "Community events",
+            "Cultural understanding"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Behavior During Religious Observances",
+        "content": [
+          "Eating, drinking, and smoking in public during Ramadan is prohibited",
+          "Dress modestly during religious holidays",
+          "Respect prayer times and mosque etiquette"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      },
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Public displays of affection should be avoided",
+          "Photography of government buildings and military installations is prohibited",
+          "Respect local customs and traditions during celebrations"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024-03-20"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 18.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-18",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following UAE curriculum",
+        "curriculum": [
+          "UAE National Curriculum",
+          "Arabic Language",
+          "Islamic Studies"
+        ],
+        "language_of_instruction": [
+          "Arabic"
+        ],
+        "age_range": "4-18 years",
+        "fees_range": "Free for UAE nationals",
+        "admission_requirements": [
+          "UAE national",
+          "Age verification",
+          "Previous school records"
+        ],
+        "availability": "Limited for non-UAE nationals",
+        "notable_examples": [
+          "Al Nahda National School",
+          "Al Shorooq School"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "International curriculum schools",
+        "curriculum": [
+          "British",
+          "American",
+          "IB",
+          "Indian",
+          "French"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French",
+          "Other languages based on curriculum"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "AED 20,000-100,000 per year",
+        "admission_requirements": [
+          "Age verification",
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "Open to all nationalities",
+        "notable_examples": [
+          "Dubai College",
+          "American School of Dubai",
+          "GEMS World Academy"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Premium schools offering international curricula",
+        "curriculum": [
+          "IB",
+          "British",
+          "American"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "AED 50,000-120,000 per year",
+        "admission_requirements": [
+          "Age verification",
+          "Previous school records",
+          "Entrance assessment",
+          "English proficiency"
+        ],
+        "availability": "Open to all nationalities",
+        "notable_examples": [
+          "Nord Anglia International School",
+          "Swiss International Scientific School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "UAE national curriculum",
+      "international_curricula": [
+        "British (IGCSE, A-Levels)",
+        "American (AP, SAT)",
+        "International Baccalaureate (IB)",
+        "Indian (CBSE, ICSE)",
+        "French (French Baccalaureate)"
+      ],
+      "language_requirements": "Arabic required for public schools",
+      "examination_systems": [
+        "EmSAT (Emirates Standardized Test)",
+        "IGCSE/A-Levels",
+        "AP/SAT",
+        "IB Diploma",
+        "CBSE/ICSE"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First",
+        "Second",
+        "Third"
+      ],
+      "major_holidays": [
+        "Summer Break (July-August)",
+        "Winter Break (December)",
+        "Spring Break (March-April)",
+        "Eid al-Fitr",
+        "Eid al-Adha"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions",
+          "notable_examples": [
+            "United Arab Emirates University",
+            "Zayed University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "International branch campuses",
+          "notable_examples": [
+            "New York University Abu Dhabi",
+            "University of Birmingham Dubai"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Business Administration",
+        "Engineering",
+        "Computer Science",
+        "Medicine",
+        "Architecture"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "English proficiency test (IELTS/TOEFL)",
+        "Entrance examination",
+        "Letters of recommendation"
+      ],
+      "visa_information": "Student visa required for non-UAE residents",
+      "scholarship_opportunities": [
+        "Merit-based scholarships",
+        "Sports scholarships",
+        "Need-based financial aid",
+        "Government scholarships for UAE nationals"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support",
+        "Speech therapy",
+        "Occupational therapy",
+        "Behavioral support"
+      ],
+      "schools": [
+        "Al Noor Training Centre",
+        "Dubai Autism Center",
+        "Manzil Center"
+      ],
+      "legal_rights": "Limited access"
+    },
+    "language_considerations": [
+      "Arabic required for public schools",
+      "English proficiency required for international schools",
+      "Language support programs available",
+      "Bilingual education options"
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide required documents",
+      "Pay registration fee",
+      "Complete entrance assessment",
+      "Receive acceptance letter",
+      "Pay tuition fees",
+      "Complete enrollment"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools (UAE nationals)",
+        "AED 20,000-100,000 per year (private schools)",
+        "AED 50,000-120,000 per year (international schools)"
+      ],
+      "additional_costs": [
+        "Books and materials",
+        "Uniforms",
+        "Transportation",
+        "Extracurricular activities",
+        "Technology fees"
+      ],
+      "financial_aid_options": [
+        "Sibling discounts",
+        "Early payment discounts",
+        "Merit scholarships",
+        "Need-based financial aid"
+      ]
+    },
+    "accreditation_information": [
+      "KHDA (Knowledge and Human Development Authority) - Dubai",
+      "ADEK (Abu Dhabi Department of Education and Knowledge) - Abu Dhabi",
+      "International accreditations (CIS, NEASC, IB)"
+    ],
+    "legal_notes": [
+      {
+        "title": "School Registration Requirements",
+        "content": [
+          "Valid residence visa required for non-UAE nationals",
+          "Health insurance mandatory",
+          "Vaccination records must be up to date",
+          "Previous school records must be attested"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      },
+      {
+        "title": "Education Quality Standards",
+        "content": [
+          "Schools must meet KHDA/ADEK standards",
+          "Regular inspections conducted",
+          "Performance ratings published annually",
+          "Parent feedback considered in ratings"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024-03-20"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "A competitive job market with opportunities in various sectors.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "2 years",
+      "application_process": [
+        "Employer submits application",
+        "Ministry of Human Resources and Emiratisation (MOHRE) review",
+        "Medical fitness test",
+        "Security clearance",
+        "Work permit issuance"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Educational certificates (attested)",
+        "Employment contract",
+        "Medical fitness certificate",
+        "Security clearance"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "AED 1,000-3,000",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Regulations",
+          "content": [
+            "Work permit is employer-specific",
+            "Cannot work for multiple employers",
+            "Must be renewed before expiration",
+            "Employer responsible for permit costs"
+          ],
+          "links": [],
+          "importance": "critical",
+          "last_updated": "2024-03-20"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Employment Visa",
+        "purpose": "Long-term employment",
+        "eligibility": [
+          "Job offer from UAE company",
+          "Valid passport",
+          "Educational qualifications",
+          "Medical fitness"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Full-time employment with sponsoring company",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Virtual Work Residence",
+        "purpose": "Remote work",
+        "eligibility": [
+          "Proof of employment",
+          "Minimum salary requirement",
+          "Health insurance",
+          "Valid passport"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Remote work for foreign companies",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Investor Visa",
+        "purpose": "Business investment",
+        "eligibility": [
+          "Investment in UAE business",
+          "Minimum investment amount",
+          "Business plan",
+          "Valid passport"
+        ],
+        "duration": "3 years",
+        "extendable": true,
+        "extension_duration": "3 years",
+        "work_rights": "Business ownership and management",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Physical presence in UAE for 183 days",
+        "Permanent place of residence in UAE",
+        "Center of personal and economic interests in UAE"
+      ],
+      "income_tax_rates": "No personal income tax",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [],
+      "tax_treaties": [
+        "United Kingdom",
+        "United States",
+        "Canada",
+        "Australia",
+        "India"
+      ],
+      "double_taxation_agreements": [
+        "United Kingdom",
+        "United States",
+        "Canada",
+        "Australia",
+        "India"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Residency Requirements",
+          "content": [
+            "No personal income tax in UAE",
+            "Corporate tax applies to certain businesses",
+            "VAT rate of 5% on goods and services",
+            "Tax residency certificate available"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024-03-20"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "End of service benefits",
+        "Work injury compensation",
+        "Maternity benefits"
+      ],
+      "contribution_rates": "5% employee, 12.5% employer",
+      "exemptions": [
+        "UAE nationals",
+        "GCC nationals",
+        "Certain government employees"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Benefits",
+          "content": [
+            "End of service gratuity mandatory",
+            "Work injury insurance required",
+            "Maternity leave benefits",
+            "Sick leave benefits"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024-03-20"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Freelance permit",
+        "Trade license",
+        "Health insurance",
+        "Office space (virtual or physical)"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Apply for freelance permit",
+        "Obtain trade license",
+        "Register with free zone authority",
+        "Open business bank account"
+      ],
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Freelance permit required",
+            "Trade license mandatory",
+            "Health insurance required",
+            "Office space requirements vary by free zone"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024-03-20"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Virtual Work Residence",
+      "requirements": [
+        "Proof of employment",
+        "Minimum salary of AED 5,000 per month",
+        "Health insurance",
+        "Valid passport"
+      ],
+      "duration": "1 year",
+      "tax_implications": "No personal income tax",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Visa Requirements",
+          "content": [
+            "Remote work for foreign companies",
+            "Health insurance mandatory",
+            "Minimum salary requirement",
+            "Valid employment contract"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024-03-20"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "AED 3,000/month (2024)",
+      "working_hours": "48 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "30 days/year",
+      "maternity_paternity_leave": "90 days maternity, 5 days paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": [
+        {
+          "title": "Employment Rights and Regulations",
+          "content": [
+            "Written employment contract required",
+            "Notice period for termination",
+            "End of service benefits",
+            "Working hours and overtime regulations"
+          ],
+          "links": [],
+          "importance": "critical",
+          "last_updated": "2024-03-20"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Local sponsor required for mainland companies",
+        "100% ownership in free zones",
+        "Certain business activities restricted"
+      ],
+      "company_types": [
+        "Limited Liability",
+        "Sole Proprietorship",
+        "Branch Office",
+        "Free Zone Company"
+      ],
+      "minimum_capital_requirements": "AED 10,000 for Limited Liability",
+      "foreign_ownership_limits": "100% in free zones, 49% in mainland",
+      "legal_notes": [
+        {
+          "title": "Business Setup Requirements",
+          "content": [
+            "Trade license required",
+            "Office space mandatory",
+            "Local sponsor for mainland companies",
+            "Free zone options available"
+          ],
+          "links": [],
+          "importance": "critical",
+          "last_updated": "2024-03-20"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law Overview",
+        "content": [
+          "UAE Labor Law governs employment",
+          "Written contracts mandatory",
+          "Dispute resolution through MOHRE",
+          "Work permits employer-specific"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "United Arab Emirates",
+    "summary": "Hospitality, modesty, and respect for tradition shape daily life in the UAE. Expat interactions are warmly received when you greet politely, dress modestly off the beach, avoid public displays of affection, and show sensitivity to Islam—especially during Ramadan and around prayer times. Business is relationship‑driven and courteous, with conservative dress and patient, indirect negotiation styles.",
+    "social_customs": [
+      {
+        "context": "Greetings and introductions",
+        "practices": [
+          "Use As-salamu alaykum/Marhaban; a firm but not forceful handshake with the right hand.",
+          "Wait for Emirati women to extend a hand first; if not, a verbal greeting with a slight nod/hand over heart is appropriate.",
+          "Exchange pleasantries about health, family, and well-being before getting down to business.",
+          "Use titles and honorifics (Sheikh/Sheikha, Doctor, Engineer) with the family name unless invited to use first names."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Majlis and hospitality",
+        "practices": [
+          "Accept Arabic coffee/tea when offered; hold and drink with your right hand.",
+          "If seated on carpets, avoid pointing soles of your feet at people or the coffee pot.",
+          "Compliment the host and say Mashallah when admiring belongings or children.",
+          "A small gift of quality dates, sweets, or coffee is appreciated when visiting."
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Abu Dhabi/Al Ain",
+            "variation": "Traditional majlis culture is prominent; coffee and incense rituals are common and more formal."
+          },
+          {
+            "region": "Dubai",
+            "variation": "More cosmopolitan; hospitality is still strong but settings may be less formal."
+          }
+        ]
+      },
+      {
+        "context": "Ramadan etiquette",
+        "practices": [
+          "Be extra modest in dress and behavior; avoid loud music and public affection.",
+          "Non-Muslims may eat during the day in many venues, but do so discreetly and avoid eating/drinking in front of fasting colleagues.",
+          "Work hours are reduced; expect slower pace and heavier evening traffic around iftar."
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Sharjah and Northern Emirates",
+            "variation": "Public daytime eating is more sensitive; expect stricter observance in public spaces."
+          }
+        ]
+      },
+      {
+        "context": "Modesty and public conduct",
+        "practices": [
+          "Cover shoulders and knees in malls, government buildings, and traditional areas.",
+          "Public displays of affection should be minimal; married couples holding hands is generally fine.",
+          "Avoid profanity and aggressive gestures; these can lead to fines or legal issues."
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Sharjah",
+            "variation": "Strictest decency rules; dress conservatively and avoid any PDA."
+          }
+        ]
+      },
+      {
+        "context": "Alcohol and nightlife",
+        "practices": [
+          "Drink only in licensed venues or private homes; never in public spaces.",
+          "Carry ID; do not drink and drive (zero tolerance).",
+          "Do not offer alcohol to Muslims and avoid bringing alcohol as a gift unless you are certain it is appropriate."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Photography and privacy",
+        "practices": [
+          "Ask permission before photographing people, especially women and families.",
+          "Avoid taking photos of government/military sites, ports, airports, and courts.",
+          "Be discreet with drones—permits are required in many areas."
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Time and appointments",
+        "practices": [
+          "Arrive on time, but allow flexibility; meetings may start late and include extended hospitality.",
+          "Friday is the main prayer day; avoid scheduling important meetings during Jumu’ah prayers."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Insulting Islam, the Prophet, or religion; blasphemy; disrespecting the Quran or call to prayer.",
+        "severity": "Severe",
+        "context": "Public statements, social media, or gestures.",
+        "recommendation": "Avoid religious criticism or jokes. Be respectful in speech and online posts."
+      },
+      {
+        "description": "Public drunkenness or drinking outside licensed venues; drunk driving.",
+        "severity": "Severe",
+        "context": "Streets, beaches, vehicles, or unlicensed spaces.",
+        "recommendation": "Consume alcohol only in licensed venues/private homes; use taxis or ride-hailing if drinking."
+      },
+      {
+        "description": "Indecent acts and public displays of affection; sexual relations outside marriage if reported.",
+        "severity": "Moderate to Severe",
+        "context": "Public spaces, social media posts, accommodation complaints.",
+        "recommendation": "Keep PDA minimal; avoid suggestive behavior and explicit content online."
+      },
+      {
+        "description": "Swearing, offensive gestures, slander/defamation (including online).",
+        "severity": "Severe",
+        "context": "In person, WhatsApp, email, or any social media.",
+        "recommendation": "Use courteous language; never post insults or complaints naming individuals online."
+      },
+      {
+        "description": "Illegal drugs possession/trafficking; certain medications without proper prescription.",
+        "severity": "Severe",
+        "context": "Airports, vehicles, homes; prescription narcotics without documents.",
+        "recommendation": "Do not carry illegal substances. Bring original prescriptions and, when required, prior approval for controlled meds."
+      },
+      {
+        "description": "Photography without consent; images of government buildings, military, or people (especially women) without permission.",
+        "severity": "Moderate to Severe",
+        "context": "Public areas, social media posts.",
+        "recommendation": "Ask permission; avoid sensitive sites; do not post photos of others without consent."
+      },
+      {
+        "description": "Fundraising or promoting charities without a permit.",
+        "severity": "Severe",
+        "context": "Online appeals, events, or collections.",
+        "recommendation": "Only support or promote registered charities with government approval."
+      },
+      {
+        "description": "LGBTQ+ expression and advocacy; cross-dressing; displaying symbols that can be interpreted as promoting homosexuality.",
+        "severity": "Severe",
+        "context": "Public spaces, online, events.",
+        "recommendation": "Exercise discretion; avoid public discussion or displays related to sexual orientation/gender identity."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Schedule meetings in advance; avoid Friday midday due to prayers.",
+        "Greet seniors first; use right hand for handshakes and offering items.",
+        "Expect extended small talk and refreshments before business.",
+        "Be patient with time; decisions may require multiple meetings and senior approvals."
+      ],
+      "gift_giving": [
+        "Not expected at first meetings; if giving, choose high-quality dates, sweets, coffee, or tasteful corporate gifts.",
+        "Avoid alcohol or pork items unless certain of recipient’s preferences and religion.",
+        "Present and receive gifts with the right hand; gifts may not be opened immediately."
+      ],
+      "negotiation_style": [
+        "Relationship-oriented: build trust, avoid hard ultimatums.",
+        "Indirect communication: preserve face; use respectful language and avoid overt confrontation.",
+        "Decisions are hierarchical; final approvals rest with senior leaders.",
+        "Price discussions can be robust, but remain courteous and patient."
+      ],
+      "business_card_etiquette": [
+        "Offer and receive cards with the right hand (or both hands); take a moment to read the card.",
+        "Bilingual cards (English/Arabic) are appreciated; include honorifics where appropriate.",
+        "Do not write on or pocket a card immediately; place it respectfully on the table or a card case."
+      ],
+      "dress_code": "Conservative business formal: dark suit and tie for men; suits/abaya over professional attire for women. In tech/creative sectors, smart business casual is acceptable, but default to formal for first meetings."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Eat, pass, and accept food with your right hand when dining traditionally.",
+        "Wait for the host to invite you to start; seniors are served first.",
+        "If sharing platters, take from the section nearest to you.",
+        "Keep feet flat; do not point soles at people or the table.",
+        "Arabic coffee is served in small cups; a gentle shake of the cup or saying 'shukran' signals you are finished."
+      ],
+      "common_dishes": [
+        "Machboos (spiced rice with meat or fish)",
+        "Harees (wheat and meat porridge)",
+        "Madrooba (salted fish and spiced porridge)",
+        "Jasheed (spiced shark with rice)",
+        "Luqaimat (sweet dumplings)",
+        "Khameer or regag bread",
+        "Mandi (Yemeni-style rice and meat, widely enjoyed)"
+      ],
+      "dining_customs": [
+        "Shoes may be removed in homes; sit where the host indicates.",
+        "Hospitality is generous—decline politely once or twice if full, but accept at least a small portion.",
+        "During Ramadan, invitations to iftar and suhoor are common; arrive promptly and dress modestly.",
+        "Taxis and delivery drivers appreciate small tips during busy iftar hours."
+      ],
+      "tipping_practices": "If no service charge, 10–15% at mid/high-end restaurants is customary; cafes 5–10 AED or small change; delivery 5–10 AED; hotel porters 5–10 AED per bag; housekeeping 10–20 AED per night; taxis—round up to the nearest 5 AED. Check bills for service charges, municipality fees, and VAT."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "As-salāmu ʿalaykum",
+          "pronunciation": "ah-sah-LAH-moo ah-LAY-koom",
+          "meaning": "Peace be upon you (hello)",
+          "context": "Formal and everyday greeting"
+        },
+        {
+          "phrase": "Wa ʿalaykum as-salām",
+          "pronunciation": "wah ah-LAY-koom ah-sah-LAHm",
+          "meaning": "And upon you be peace",
+          "context": "Response to greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "SHOOK-ran",
+          "meaning": "Thank you",
+          "context": "Polite thanks"
+        },
+        {
+          "phrase": "Afwan",
+          "pronunciation": "AFF-wan",
+          "meaning": "You're welcome / excuse me",
+          "context": "Reply to thanks / polite interruption"
+        },
+        {
+          "phrase": "Min faḍlak/Min faḍlik",
+          "pronunciation": "min FAD-lak (m) / min FAD-lik (f)",
+          "meaning": "Please",
+          "context": "Requests"
+        },
+        {
+          "phrase": "Kaif ḥālak/ḥālich?",
+          "pronunciation": "kayf HAH-lak (m) / HAH-lish (f)",
+          "meaning": "How are you?",
+          "context": "Small talk"
+        },
+        {
+          "phrase": "Inshā’ Allāh",
+          "pronunciation": "in-SHAH ah-LAH",
+          "meaning": "God willing",
+          "context": "Future plans/softening commitments"
+        },
+        {
+          "phrase": "Ma shā’ Allāh",
+          "pronunciation": "mah SHAH ah-LAH",
+          "meaning": "What God has willed (used to praise without envy)",
+          "context": "Compliments and blessings"
+        },
+        {
+          "phrase": "Yalla",
+          "pronunciation": "YAL-la",
+          "meaning": "Let’s go / hurry up",
+          "context": "Informal encouragement"
+        },
+        {
+          "phrase": "Maʿa as-salāma",
+          "pronunciation": "MAH-ah ah-sah-LAH-ma",
+          "meaning": "Goodbye",
+          "context": "Farewell"
+        }
+      ],
+      "honorifics": [
+        "Sheikh/Sheikha (respected leader or elder)",
+        "Haj/Hajjah (completed Hajj)",
+        "Doctor (PhD/medical)",
+        "Engineer (common professional honorific)",
+        "Ustadh/Ustadhah (Mr./Ms. teacher/respected person)",
+        "Sayyid/Sayyida (Mr./Mrs.)"
+      ],
+      "tone_and_volume": "Polite, measured, and warm. Indirect phrasing is common—expect softeners like 'inshallah' and avoid public disagreement. Keep volume moderate; animated does not mean angry.",
+      "taboo_topics": [
+        "Criticism of Islam, the ruling families, or UAE institutions",
+        "Sex, LGBTQ+ topics, and intimate relationships",
+        "Regional politics and conflicts",
+        "Comparisons that demean Gulf or local cultures",
+        "Individuals’ income, family status, or tribal background"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Right hand for giving/receiving",
+          "meaning": "Respect and cleanliness",
+          "appropriate_use": "Offer business cards, food, and gifts with the right hand"
+        },
+        {
+          "description": "Hand over heart with a nod",
+          "meaning": "Warmth and respect; alternative to handshake",
+          "appropriate_use": "When greeting someone of the opposite sex who doesn’t extend a hand"
+        },
+        {
+          "description": "Avoid pointing soles of feet",
+          "meaning": "Exposing soles is impolite",
+          "appropriate_use": "Sit with feet flat or crossed at the ankle",
+          "avoid": true
+        },
+        {
+          "description": "Do not beckon with one finger",
+          "meaning": "Seen as rude",
+          "appropriate_use": "Use an open hand to gesture",
+          "avoid": true
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Generally positive in the UAE today",
+          "appropriate_use": "Casual approval; avoid exaggerated gestures with elders"
+        },
+        {
+          "description": "Shaking the small coffee cup",
+          "meaning": "Signals you are finished with Arabic coffee",
+          "appropriate_use": "Gently tilt or shake cup when returning it to the server"
+        }
+      ],
+      "personal_space": "Arm’s length with the opposite sex; closer among same-sex friends and colleagues.",
+      "touching": "Same-sex handshakes are common; avoid initiating touch with the opposite sex unless they do first. Public hugging/kissing is uncommon outside close family.",
+      "eye_contact": "Friendly but not overly prolonged. With the opposite sex, keep eye contact respectful and brief."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam (majority Sunni, minority Shia)",
+        "Christianity (expatriate communities)",
+        "Hinduism, Sikhism, Buddhism (expatriate communities)"
+      ],
+      "common_practices": [
+        "Five daily prayers; Friday Jumu’ah congregational prayer.",
+        "Ramadan fasting, evening iftar, and late-night suhoor.",
+        "Charity (zakat/sadaqah) and community support, especially during Ramadan and Eid."
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly; shoulders, arms, and knees covered; women may need to cover hair.",
+        "Remove shoes before entering prayer halls; keep voices low; avoid visiting during active prayers unless invited.",
+        "Photography only where allowed; follow staff instructions at major mosques (e.g., Sheikh Zayed Grand Mosque)."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Ramadan",
+          "date_or_period": "Ninth month of the Islamic lunar calendar (dates vary annually)",
+          "significance": "Month of fasting, prayer, and reflection",
+          "public_observances": "Reduced work hours; iftar cannons; community iftars; many restaurants alter hours"
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "Immediately after Ramadan (1–3 public holiday days)",
+          "significance": "Celebration to mark the end of fasting",
+          "public_observances": "Family visits, gifts for children, charity, festive meals"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "Dhul Hijjah 10 (3–4 public holiday days)",
+          "significance": "Festival of Sacrifice",
+          "public_observances": "Morning prayers, animal sacrifice by licensed providers, family gatherings"
+        },
+        {
+          "name": "Islamic New Year (Hijri New Year)",
+          "date_or_period": "Muharram 1 (one-day public holiday)",
+          "significance": "Marks the start of the Islamic lunar year",
+          "public_observances": "Official ceremonies; quieter public celebrations"
+        },
+        {
+          "name": "Prophet Muhammad’s Birthday (Mawlid)",
+          "date_or_period": "Rabi’ al-awwal 12 (one-day public holiday; date varies)",
+          "significance": "Commemorates the Prophet’s birth",
+          "public_observances": "Religious lectures and reflections; some events"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest smart-casual in cities; shoulders and knees covered in malls/government offices. Shorts are common for men in Dubai/Abu Dhabi but keep them knee-length; women often wear loose dresses, trousers, or abayas.",
+      "business": "Conservative: suits for men; suits or abaya over professional attire for women. Avoid overly tight or revealing clothing.",
+      "religious_sites": "Women: cover arms, legs, and hair; many sites provide abayas/scarves. Men: long trousers and covered shoulders. No transparent or tight clothing.",
+      "beaches_and_tourist_areas": "Swimwear is fine on beaches, pools, and waterparks; cover up when leaving the beach. No topless sunbathing.",
+      "regional_variations": [
+        {
+          "region": "Sharjah",
+          "specific_guidance": "More conservative dress expected across malls and public spaces; alcohol is banned."
+        },
+        {
+          "region": "Dubai Marina/JBR and resort zones",
+          "specific_guidance": "Resort casual is common, but cover shoulders/legs when moving through public streets and malls."
+        },
+        {
+          "region": "Al Ain and Northern Emirates (RAK, UAQ, Ajman, Fujairah)",
+          "specific_guidance": "Generally more conservative than central Dubai; opt for longer hemlines and sleeves."
+        }
+      ]
+    },
+    "tipping_culture": "Not mandatory but appreciated. Restaurants without service charge: 10–15% is customary. Cafes: small change or 5–10 AED. Taxis: round up to the nearest 5 AED. Delivery riders: 5–10 AED. Hotels: porters 5–10 AED per bag; housekeeping 10–20 AED per night. Salons/spas: 10–15%. Check bills for service charges, municipality fees, and VAT.",
+    "gift_giving": [
+      "Bring quality dates, chocolates, or pastries when visiting a home; avoid alcohol unless you are certain it is welcome.",
+      "Offer and accept gifts with the right hand; gifts may be set aside to open later.",
+      "Avoid overly expensive or personal items at first meetings; logoed corporate gifts are fine.",
+      "Perfume/oud, coffee sets, or books on your country are well-received."
+    ],
+    "public_behavior": [
+      "Keep PDA minimal; no kissing or overt affection in public.",
+      "Do not swear, argue loudly, or make rude gestures; this can lead to fines or police complaints.",
+      "Do not eat or drink on the Dubai Metro and many public transports—fines apply.",
+      "Ask permission before photographing people; avoid government and military sites.",
+      "Dispose of litter properly; smoking/vaping only in designated areas.",
+      "Avoid political gatherings or protests; these generally require permits."
+    ],
+    "home_visit_customs": [
+      "Arrive on time but expect a relaxed schedule; remove shoes if the host does.",
+      "Accept Arabic coffee/tea and at least a small portion of offered food; praise the hospitality and say 'Mashallah'.",
+      "Men and women may be hosted in separate areas in traditional homes—follow the host’s lead.",
+      "Bring a small gift for the host; do not bring pork or alcohol unless sure it is appropriate.",
+      "Compliment politely but avoid excessive interest in specific valuables or children without adding 'Mashallah'."
+    ],
+    "regional_differences": [
+      {
+        "region": "Dubai",
+        "notable_differences": [
+          "Most liberal social norms; wider acceptance of Western dress in tourist areas.",
+          "Restaurants operate openly during Ramadan daytime, though discretion is still appreciated."
+        ]
+      },
+      {
+        "region": "Abu Dhabi",
+        "notable_differences": [
+          "Formal government/business culture; conservative dress in official areas.",
+          "Strong traditional hospitality, especially in Al Ain."
+        ]
+      },
+      {
+        "region": "Sharjah",
+        "notable_differences": [
+          "Strict decency expectations; no alcohol emirate-wide.",
+          "Daytime Ramadan observance in public is stricter than Dubai."
+        ]
+      },
+      {
+        "region": "Northern Emirates (RAK, UAQ, Ajman, Fujairah)",
+        "notable_differences": [
+          "Generally more conservative outside resort zones.",
+          "Outdoor and heritage tourism areas expect modest dress and respectful conduct."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public decency and morality provisions apply to dress, behavior, and online conduct; enforcement varies by emirate but can include fines or detention.",
+        "source": "UAE Government Portal",
+        "title": "Decency and Morality Laws",
+        "content": [
+          "Avoid indecent attire and public displays of affection.",
+          "Profanity, rude gestures, and offensive online posts can be criminal offenses.",
+          "Respect prayer times and religious sensitivities, especially during Ramadan."
+        ],
+        "links": [
+          {
+            "label": "UAE Gov: Decency & Morality",
+            "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/decency-and-morality-laws",
+            "title": "UAE Government – Decency and morality laws",
+            "description": "Guidance on public behavior, attire, and morality regulations."
+          }
+        ],
+        "importance": "High",
+        "last_updated": "2024-10-01"
+      },
+      {
+        "note": "Cybercrime and defamation laws criminalize insults, rumors, and offensive content, including in private messages.",
+        "source": "UAE Government Portal",
+        "title": "Cybercrimes and Online Conduct",
+        "content": [
+          "Insults or defamation online can lead to arrest, fines, and deportation.",
+          "Do not post photos of others without consent.",
+          "Avoid fundraising appeals without permits."
+        ],
+        "links": [
+          {
+            "label": "UAE Gov: Cybercrimes",
+            "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/cybercrimes"
+          }
+        ],
+        "importance": "High",
+        "last_updated": "2024-10-01"
+      },
+      {
+        "note": "Alcohol consumption is regulated by emirate; allowed for non-Muslims in licensed venues and private settings. Sharjah is dry.",
+        "source": "UAE Government Portal",
+        "title": "Alcohol Laws",
+        "content": [
+          "Carry ID; drink only in licensed venues or private homes.",
+          "Public drunkenness and drink-driving carry severe penalties.",
+          "Rules on purchasing alcohol differ by emirate; check local requirements."
+        ],
+        "links": [
+          {
+            "label": "UAE Gov: Alcohol Laws",
+            "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/alcohol-laws"
+          }
+        ],
+        "importance": "High",
+        "last_updated": "2024-10-01"
+      },
+      {
+        "note": "Zero tolerance for illegal narcotics; controlled medicines require documentation and, in some cases, prior approval.",
+        "source": "UAE Government Portal",
+        "title": "Anti-Narcotics and Medicines",
+        "content": [
+          "Possession/trafficking of illegal drugs leads to imprisonment and deportation.",
+          "Carry original prescriptions; check if your medication is controlled.",
+          "Do not transport poppy seeds or cannabis-derived products."
+        ],
+        "links": [
+          {
+            "label": "UAE Gov: Anti-narcotics",
+            "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/anti-narcotics"
+          },
+          {
+            "label": "UAE Customs guidance",
+            "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/customs"
+          }
+        ],
+        "importance": "High",
+        "last_updated": "2024-10-01"
+      },
+      {
+        "note": "Mosque visitation rules require modest attire and respectful behavior; some major mosques welcome non-Muslims during specified hours.",
+        "source": "Sheikh Zayed Grand Mosque Center",
+        "title": "Mosque Visitor Etiquette",
+        "content": [
+          "Dress codes enforced; women may need abayas/headscarves.",
+          "No entry to prayer halls during active prayers on non-guided visits.",
+          "Photography restricted in certain areas; follow staff directions."
+        ],
+        "links": [
+          {
+            "label": "SZGMC Visitor Info",
+            "url": "https://www.szgmc.gov.ae/en/visit"
+          }
+        ],
+        "importance": "Medium",
+        "last_updated": "2024-10-01"
+      },
+      {
+        "note": "Eating and drinking during Ramadan: rules for non-Muslims have relaxed in some emirates, but respectful discretion is still expected in workplaces and public settings.",
+        "source": "UAE Government Portal",
+        "title": "Ramadan Guidance",
+        "content": [
+          "Many restaurants now serve openly during daylight; practices vary by emirate.",
+          "Work hours are reduced by law during Ramadan.",
+          "Avoid eating/drinking in front of fasting colleagues where possible."
+        ],
+        "links": [
+          {
+            "label": "UAE Gov: Ramadan in the UAE",
+            "url": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/ramadan"
+          }
+        ],
+        "importance": "Medium",
+        "last_updated": "2024-10-01"
+      },
+      {
+        "note": "Public transport regulations prohibit eating and drinking on the Dubai Metro and certain buses; fines apply.",
+        "source": "Dubai RTA",
+        "title": "Public Transport Rules",
+        "content": [
+          "No eating/drinking on Metro and in paid areas.",
+          "Priority seating and women/children-only cabins must be respected.",
+          "Fines issued for violations."
+        ],
+        "links": [
+          {
+            "label": "RTA Dubai – Metro Rules",
+            "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/metro"
+          }
+        ],
+        "importance": "Medium",
+        "last_updated": "2024-10-01"
+      }
+    ]
+  },
+  "internet": {
+    "country": "United Arab Emirates",
+    "summary": "A well-developed digital infrastructure with high internet access.",
+    "introduction": "The UAE has one of the most advanced digital infrastructures in the Middle East, with widespread high-speed internet access and modern digital services.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs and their services",
+        "apps_websites": [
+          {
+            "name": "Etisalat",
+            "type": "both",
+            "description": "Leading telecom provider offering home and mobile internet",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Starting from AED 199/month",
+            "popularity_score": 9,
+            "user_base_description": "Wide coverage across UAE",
+            "links": {
+              "website": "https://www.etisalat.ae",
+              "app_store": "https://apps.apple.com/ae/app/etisalat-uae",
+              "play_store": "https://play.google.com/store/apps/details?id=ae.etisalat.mobile"
+            }
+          },
+          {
+            "name": "du",
+            "type": "both",
+            "description": "Alternative telecom provider with competitive packages",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Starting from AED 189/month",
+            "popularity_score": 8,
+            "user_base_description": "Strong presence in Dubai",
+            "links": {
+              "website": "https://www.du.ae",
+              "app_store": "https://apps.apple.com/ae/app/du-uae",
+              "play_store": "https://play.google.com/store/apps/details?id=ae.du.mobile"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Popular Apps and Services",
+        "description": "Essential digital services for expats",
+        "apps_websites": [
+          {
+            "name": "Careem",
+            "type": "app",
+            "description": "Ride-hailing and delivery service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 9,
+            "user_base_description": "Widely used for transportation",
+            "links": {
+              "app_store": "https://apps.apple.com/ae/app/careem",
+              "play_store": "https://play.google.com/store/apps/details?id=com.careem.acma"
+            }
+          },
+          {
+            "name": "Talabat",
+            "type": "app",
+            "description": "Food delivery service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 9,
+            "user_base_description": "Leading food delivery platform",
+            "links": {
+              "app_store": "https://apps.apple.com/ae/app/talabat",
+              "play_store": "https://play.google.com/store/apps/details?id=com.talabat"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "99%",
+      "mobile_usage": "98%",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "5G coverage in major cities",
+        "Free public WiFi in malls and public spaces",
+        "High-speed fiber optic connections available",
+        "Stable mobile networks nationwide"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "VoIP services may be restricted",
+          "VPN usage requires government approval",
+          "Social media content must comply with local laws",
+          "Online banking and e-commerce are well-regulated"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      }
+    ],
+    "cultural_notes": [
+      "High adoption of digital payment methods",
+      "Strong preference for mobile apps over websites",
+      "Active social media usage",
+      "Growing e-commerce market"
+    ],
+    "recent_trends": [
+      "Increased adoption of digital banking",
+      "Growth in e-commerce platforms",
+      "Expansion of smart city initiatives",
+      "Rise in remote work tools"
+    ],
+    "expert_recommendations": [
+      "Get a local SIM card for better connectivity",
+      "Use official apps for government services",
+      "Keep digital payment apps ready",
+      "Consider data packages for frequent travelers"
+    ]
+  },
+  "language": {
+    "summary": "Arabic is the official language, with English widely spoken.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية",
+      "nativeScript": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Arabic",
+    "writingDirection": "RTL",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Complex grammar system",
+      "Different writing system",
+      "Various dialects",
+      "Pronunciation challenges"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Arabic required for most government jobs",
+    "useInTourism": "English widely spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "مرحبا",
+        "pronunciation": "Marhaba",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "شكراً",
+        "pronunciation": "Shukran",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "كيف حالك",
+        "pronunciation": "Kaifa halak",
+        "meaning": "How are you"
+      },
+      {
+        "phrase": "مع السلامة",
+        "pronunciation": "Ma'a as-salamah",
+        "meaning": "Goodbye"
+      },
+      {
+        "phrase": "من فضلك",
+        "pronunciation": "Min fadlak",
+        "meaning": "Please"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Modern Standard Arabic",
+        "regions": [
+          "Official language"
+        ],
+        "speakers": "All educated Arabs",
+        "description": "Used in formal settings, media, and education"
+      },
+      {
+        "name": "Emirati Arabic",
+        "regions": [
+          "UAE"
+        ],
+        "speakers": "Local Emiratis",
+        "description": "Local dialect with unique vocabulary and pronunciation"
+      },
+      {
+        "name": "Gulf Arabic",
+        "regions": [
+          "UAE",
+          "Saudi Arabia",
+          "Qatar",
+          "Kuwait",
+          "Bahrain",
+          "Oman"
+        ],
+        "speakers": "Gulf region residents",
+        "description": "Common dialect in the Gulf region"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 90,
+        "regions": [
+          "All major cities"
+        ],
+        "usefulnessForExpats": "Essential for daily life and business"
+      },
+      {
+        "name": "Hindi/Urdu",
+        "percentage": 40,
+        "regions": [
+          "All major cities"
+        ],
+        "usefulnessForExpats": "Useful for communication with service workers"
+      },
+      {
+        "name": "Tagalog",
+        "percentage": 20,
+        "regions": [
+          "All major cities"
+        ],
+        "usefulnessForExpats": "Limited use in service industry"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free Arabic language learning app",
+        "link": {
+          "url": "https://www.duolingo.com/course/ar/en/Learn-Arabic",
+          "title": "Learn Arabic on Duolingo"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Basic vocabulary",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Arabic Language Center",
+        "description": "Professional Arabic language courses in Dubai",
+        "link": {
+          "url": "https://www.arabiclanguagecenter.com",
+          "title": "Arabic Language Center"
+        },
+        "cost": "AED 1,500-3,000 per course",
+        "bestFor": [
+          "Intensive learning",
+          "Business Arabic",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Dubai Language Exchange",
+        "description": "Language exchange meetups",
+        "link": {
+          "url": "https://www.meetup.com/dubai-language-exchange",
+          "title": "Dubai Language Exchange"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Practice speaking",
+          "Cultural exchange",
+          "Making friends"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Arabic required for government jobs",
+          "English sufficient for private sector",
+          "Official documents in Arabic and English",
+          "Road signs in Arabic and English"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024-03-20"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in the UAE follows Islamic law with specific requirements for both Muslim and non-Muslim couples.",
+    "legal_notes": [
+      {
+        "title": "Marriage Registration",
+        "content": [
+          "All marriages must be registered with UAE authorities",
+          "Foreign marriages must be attested by UAE embassy",
+          "Marriage certificates must be translated to Arabic",
+          "Registration required for visa sponsorship"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      },
+      {
+        "title": "Marriage Laws",
+        "content": [
+          "Muslim marriages follow Sharia law",
+          "Non-Muslim marriages follow civil law",
+          "Polygamy allowed for Muslim men under specific conditions",
+          "Interfaith marriages have additional requirements"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024-03-20"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Valid marriage",
+      "Residence in UAE",
+      "Clean criminal record",
+      "Knowledge of Arabic"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Valid passports",
+        "description": "Original passports of both partners",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Birth certificates",
+        "description": "Original birth certificates",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Single status certificate",
+        "description": "Proof of single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Medical fitness certificate",
+        "description": "Health check-up results",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document preparation",
+          "description": "Gather and authenticate required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "AED 1,000-2,000",
+          "location": "Home country and UAE",
+          "documents_needed": [
+            "Passports",
+            "Birth certificates",
+            "Single status certificate",
+            "Medical certificate"
+          ]
+        },
+        {
+          "name": "Marriage registration",
+          "description": "Register marriage at court or embassy",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "AED 200-500",
+          "location": "UAE court or embassy",
+          "documents_needed": [
+            "Authenticated documents",
+            "Witnesses",
+            "Marriage contract"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "AED 5,000-10,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic"
+      ],
+      "notes": "Civil registration required for legal recognition"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Notarized",
+        "Both parties present",
+        "Legal representation"
+      ],
+      "notes": "Must be signed before marriage"
+    },
+    "property_rights": {
+      "joint_property": "Separate property regime by default",
+      "separate_property": "Default regime",
+      "inheritance": "Follows Islamic inheritance laws for Muslims"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Residence Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Annual renewal",
+        "Permanent residency after 5 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Sponsor's valid residence",
+        "Minimum salary requirement",
+        "Health insurance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Court-supervised",
+      "grounds": [
+        "Mutual consent",
+        "Fault-based",
+        "No-fault (khula)"
+      ],
+      "property_division": "Separate property regime",
+      "child_custody": "Mother for young children, based on best interests"
+    }
+  },
+  "media": {
+    "summary": "A diverse media landscape with a mix of local and international outlets, though with some content restrictions.",
+    "media_landscape_overview": "Modern and technologically advanced media environment",
+    "press_freedom_info": {
+      "rating": "Not Free",
+      "description": "Government maintains significant control over media content",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Gulf News",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "coverage": "national",
+        "website": "https://gulfnews.com",
+        "description": "Leading English-language daily newspaper",
+        "ownership": "Al Nisr Publishing",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile App",
+          "Print"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The National",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "coverage": "national",
+        "website": "https://www.thenationalnews.com",
+        "description": "Abu Dhabi-based English daily",
+        "ownership": "International Media Investments",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Mobile App",
+          "Print"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Al Khaleej",
+        "type": "newspaper",
+        "language": [
+          "Arabic"
+        ],
+        "coverage": "national",
+        "website": "https://www.alkhaleej.ae",
+        "description": "Major Arabic daily newspaper",
+        "ownership": "Dar Al Khaleej",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Web",
+          "Print"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Dubai Eye 103.8",
+        "type": "radio",
+        "language": [
+          "English"
+        ],
+        "coverage": "local",
+        "website": "https://www.dubaieye1038.com",
+        "description": "English-language talk radio station",
+        "ownership": "Dubai Media Incorporated",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Radio",
+          "Web",
+          "Mobile App"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Dubai One",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "coverage": "national",
+        "website": "https://www.dubaione.ae",
+        "description": "English-language entertainment channel",
+        "ownership": "Dubai Media Incorporated",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "TV",
+          "Web",
+          "Mobile App"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Dubai",
+        "description": "Major media hub with diverse outlets",
+        "local_outlets": [
+          {
+            "name": "Dubai Media City",
+            "type": "online",
+            "language": [
+              "English",
+              "Arabic"
+            ],
+            "coverage": "national",
+            "website": "https://www.dubaimediacity.ae",
+            "description": "Major media free zone hosting international outlets",
+            "ownership": "TECOM Group",
+            "expat_relevance": 8,
+            "available_platforms": [
+              "Web"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "Dubai TV",
+            "type": "television",
+            "language": [
+              "Arabic"
+            ],
+            "coverage": "national",
+            "website": "https://www.dubaitv.ae",
+            "description": "Government-owned Arabic channel",
+            "ownership": "Dubai Media Incorporated",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "TV",
+              "Web"
+            ],
+            "english_section": false
+          }
+        ]
+      },
+      {
+        "region_name": "Abu Dhabi",
+        "description": "Capital's media landscape with state and private outlets",
+        "local_outlets": [
+          {
+            "name": "Abu Dhabi Media",
+            "type": "online",
+            "language": [
+              "Arabic",
+              "English"
+            ],
+            "coverage": "national",
+            "website": "https://www.admedia.ae",
+            "description": "State-owned media conglomerate",
+            "ownership": "Abu Dhabi Media Company",
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Mobile App"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "Abu Dhabi TV",
+            "type": "television",
+            "language": [
+              "Arabic"
+            ],
+            "coverage": "national",
+            "website": "https://www.abudhabitv.ae",
+            "description": "Government-owned Arabic channel",
+            "ownership": "Abu Dhabi Media Company",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "TV",
+              "Web"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "ExpatWoman",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "coverage": "national",
+        "website": "https://www.expatwoman.com",
+        "description": "Community platform for expat women",
+        "ownership": "Expat Media",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile App"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Dubai Expat Blog",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "coverage": "local",
+        "website": "https://www.dubaiexpatblog.com",
+        "description": "Personal experiences and tips for expats",
+        "ownership": "Independent",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Dubai Media Office",
+          "type": "online",
+          "language": [
+            "English",
+            "Arabic"
+          ],
+          "coverage": "national",
+          "website": "https://twitter.com/DXBMediaOffice",
+          "description": "Official Dubai government news",
+          "ownership": "Dubai Government",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Twitter",
+            "Web"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "Abu Dhabi Media Office",
+          "type": "online",
+          "language": [
+            "English",
+            "Arabic"
+          ],
+          "coverage": "national",
+          "website": "https://twitter.com/admediaoffice",
+          "description": "Official Abu Dhabi government news",
+          "ownership": "Abu Dhabi Government",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Twitter",
+            "Web"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Emirates 24/7",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "coverage": "national",
+          "website": "https://www.emirates247.com",
+          "description": "Business and general news",
+          "ownership": "Emirates 24/7",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Web",
+            "Mobile App"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "Dubai Forums",
+          "url": "https://www.dubaiforums.com",
+          "title": "Dubai Forums",
+          "description": "Community discussions for expats"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Use VPN for accessing some international content",
+      "Follow official government social media for accurate information",
+      "Subscribe to multiple news sources for balanced coverage",
+      "Be aware of content restrictions and cultural sensitivities"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Strict content regulations apply to all media",
+          "Social media content must comply with local laws",
+          "Defamation laws are strictly enforced",
+          "VPN use is regulated"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities with diverse networking opportunities.",
+    "legal_notes": [
+      {
+        "title": "Public Gatherings",
+        "content": [
+          "Public gatherings require permits in some cases",
+          "Alcohol consumption restricted to licensed venues",
+          "Respect local customs in public spaces",
+          "Mixed-gender gatherings should be mindful of cultural norms"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024-03-20"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Major platform for finding and organizing meetups",
+        "url": "https://www.meetup.com/cities/ae/dubai/",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "International expats",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Internations",
+        "type": "hybrid",
+        "description": "Global expat community with regular events",
+        "url": "https://www.internations.org/dubai-expats",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professional expats",
+        "cost": "Membership required"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Dubai Design District",
+        "type": "offline",
+        "description": "Creative hub with regular networking events",
+        "popularity_score": 8,
+        "typical_demographics": "Creative professionals",
+        "cost": "Free to attend"
+      },
+      {
+        "name": "Abu Dhabi Global Market",
+        "type": "offline",
+        "description": "Financial center with business networking events",
+        "popularity_score": 7,
+        "typical_demographics": "Business professionals",
+        "cost": "Some events require registration"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Dubai Business Breakfast",
+        "frequency": "Weekly",
+        "description": "Networking event for business professionals",
+        "typical_attendance": "50-100 people",
+        "platforms": [
+          "Meetup.com",
+          "Eventbrite"
+        ],
+        "neighborhoods": [
+          "Dubai Marina",
+          "Downtown Dubai"
+        ],
+        "entry_requirements": "Business attire",
+        "cost_range": "AED 100-200"
+      },
+      {
+        "name": "Dubai Language Exchange",
+        "frequency": "Weekly",
+        "description": "Language practice and cultural exchange",
+        "typical_attendance": "30-50 people",
+        "platforms": [
+          "Meetup.com"
+        ],
+        "neighborhoods": [
+          "Dubai Media City"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Dubai Expats Club",
+        "focus": [
+          "Social",
+          "Professional",
+          "Cultural"
+        ],
+        "size": "10,000+ members",
+        "established": "2010",
+        "description": "Largest expat community in Dubai",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Networking events",
+          "Cultural tours",
+          "Sports activities",
+          "Professional development"
+        ],
+        "links": [
+          {
+            "label": "Website",
+            "url": "https://www.dubaiexpatsclub.com",
+            "title": "Dubai Expats Club",
+            "description": "Official website for Dubai Expats Club"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Facebook",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Dubai Cultural Club",
+        "focus": [
+          "Cultural",
+          "Educational"
+        ],
+        "size": "5,000+ members",
+        "established": "2015",
+        "description": "Promotes cultural understanding and exchange",
+        "typical_activities": [
+          "Cultural workshops",
+          "Language classes",
+          "Traditional arts",
+          "Heritage tours"
+        ],
+        "links": [
+          {
+            "label": "Website",
+            "url": "https://www.dubaiculturalclub.ae",
+            "title": "Dubai Cultural Club",
+            "description": "Official website for Dubai Cultural Club"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Instagram"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Dubai Tech Network",
+        "industry": "Technology",
+        "description": "Networking platform for tech professionals",
+        "key_organizations": [
+          {
+            "name": "Dubai Internet City",
+            "type": "Business Hub",
+            "description": "Major tech hub hosting networking events"
+          },
+          {
+            "name": "Dubai Future Foundation",
+            "type": "Government",
+            "description": "Organizes tech innovation events"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talk Dubai",
+            "frequency": "Monthly",
+            "description": "Technology discussion and networking",
+            "typical_attendance": "100-200 people"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal networking style than Western countries",
+        "Business and social networks often overlap",
+        "Strong emphasis on personal relationships",
+        "Hierarchical structure in professional settings"
+      ],
+      "etiquette_tips": [
+        "Dress appropriately for the occasion",
+        "Exchange business cards with both hands",
+        "Respect local customs and traditions",
+        "Be punctual for business meetings"
+      ],
+      "common_misconceptions": [
+        "All social events are formal",
+        "Networking is only for business",
+        "Language barrier is a major obstacle",
+        "Cultural differences prevent meaningful connections"
+      ],
+      "friendship_formation": "Through shared activities and mutual connections",
+      "business_networking": "Formal and relationship-focused"
+    },
+    "city_specific_info": [
+      {
+        "city": "Dubai",
+        "description": "Major hub for international networking",
+        "popular_areas": [
+          "Dubai Marina",
+          "Downtown Dubai",
+          "Dubai Internet City",
+          "Dubai Design District"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Very safe for social gatherings",
+        "transportation_tips": "Metro and taxi services available"
+      },
+      {
+        "city": "Abu Dhabi",
+        "description": "Growing expat community with professional focus",
+        "popular_areas": [
+          "Al Reem Island",
+          "Yas Island",
+          "Abu Dhabi Global Market"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe for social gatherings",
+        "transportation_tips": "Taxis and buses available"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available through various platforms",
+      "options": [
+        "Weekly language exchange meetups",
+        "Online language exchange platforms",
+        "University language programs",
+        "Private language tutors"
+      ],
+      "platforms": [
+        "Meetup.com",
+        "Tandem",
+        "HelloTalk",
+        "Dubai Language Exchange"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "United Arab Emirates",
+    "summary": "Modern real estate market with opportunities for foreign ownership in designated areas.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leasehold",
+        "Renewable lease terms",
+        "Transferable lease rights"
+      ],
+      "renewal_options": [
+        "Automatic renewal in most cases",
+        "Extended terms available",
+        "Transfer to heirs possible"
+      ],
+      "notes": [
+        "Most freehold properties are leasehold",
+        "Lease terms vary by development",
+        "Check specific terms before purchase"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property Ownership Regulations",
+        "content": [
+          "Foreign ownership restricted to designated areas",
+          "Freehold ownership available in specific zones",
+          "Property registration required with RERA",
+          "Title deeds must be registered"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024-03-20"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-300 sqm",
+        "average_price_range": "AED 500,000 - 5,000,000",
+        "notes": [
+          "Most common property type",
+          "Available in various sizes",
+          "Popular in urban areas"
+        ],
+        "suitable_for": [
+          "Single professionals",
+          "Small families",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "Must be in designated areas",
+          "Check building regulations"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-800 sqm",
+        "average_price_range": "AED 2,000,000 - 15,000,000",
+        "notes": [
+          "Popular for families",
+          "Private outdoor space",
+          "Higher maintenance costs"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents",
+          "High-end investors"
+        ],
+        "restrictions_for_foreigners": [
+          "Limited to specific communities",
+          "Higher initial investment"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Dubai Marina",
+        "description": "Waterfront community with luxury apartments",
+        "average_price_per_sqm": 15000,
+        "currency": "AED",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Marina walk",
+          "Shopping centers",
+          "Restaurants",
+          "Beach access"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Palm Jumeirah",
+        "description": "Iconic island development with luxury properties",
+        "average_price_per_sqm": 20000,
+        "currency": "AED",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Private beaches",
+          "Luxury hotels",
+          "Restaurants",
+          "Marina"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Select property and developer",
+        "Sign reservation agreement",
+        "Pay booking deposit",
+        "Sign sales agreement",
+        "Pay remaining amount",
+        "Register with RERA",
+        "Obtain title deed"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport copy",
+        "Residence visa",
+        "Emirates ID",
+        "Proof of income",
+        "Bank statements"
+      ],
+      "closing_costs": [
+        {
+          "description": "Registration fee",
+          "approximate_percentage": 4
+        },
+        {
+          "description": "Agent commission",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "5 years",
+        "10 years",
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Mortgage available for residents",
+        "Higher rates for non-residents",
+        "Property insurance required",
+        "Early repayment options available"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Property Investor Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Property value minimum AED 1,000,000",
+          "Valid passport",
+          "Health insurance",
+          "Clean criminal record"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Can be extended to family",
+          "Requires annual renewal",
+          "Property must be retained"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 0,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": [
+        "No annual property tax",
+        "No capital gains tax",
+        "No rental income tax",
+        "4% transfer fee on purchase"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Dubai Properties",
+        "website": "https://www.dubaiproperties.ae",
+        "contact": "Sales Department",
+        "email": "sales@dubaiproperties.ae",
+        "phone": "+971 4 373 1111",
+        "legal_notes": [],
+        "image_url": "https://www.dubaiproperties.ae/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Master communities"
+        ],
+        "languages_spoken": [
+          "English",
+          "Arabic",
+          "Russian",
+          "Chinese"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 1000
+        }
+      }
+    ],
+    "currency": "AED",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Legal documents in Arabic",
+        "Technical terms",
+        "Contract negotiations"
+      ],
+      "tips": [
+        "Use registered translators",
+        "Work with bilingual agents",
+        "Get legal advice"
+      ]
+    },
+    "additional_resources": [
+      {
+        "label": "RERA",
+        "url": "https://www.rera.ae",
+        "title": "Real Estate Regulatory Agency",
+        "description": "Official real estate regulator in Dubai"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "United Arab Emirates",
+    "summary": "A well-developed transportation infrastructure with various options.",
+    "majorCities": [],
+    "publicTransportation": [],
+    "rideHailingServices": [],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Good",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Available in urban areas",
+      "fuelCost": "AED 2-3/liter",
+      "rentalOptions": {
+        "companies": [],
+        "averageCosts": "AED 100-200/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": []
+    },
+    "intercityTravel": {
+      "options": [],
+      "tips": []
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "A desert climate with extremely hot summers and mild winters.",
+    "climate_classification": "Desert",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 10,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 55,
+          "evening_percent": 45
+        },
+        "description": "Warm temperatures with low humidity.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists",
+          "Comfortable weather for exploring"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 45,
+          "average_low_celsius": 30,
+          "average_high_fahrenheit": 113,
+          "average_low_fahrenheit": 86
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Extremely hot temperatures with very low rainfall.",
+        "expat_considerations": [
+          "Stay hydrated",
+          "Avoid outdoor activities during peak heat",
+          "Use air conditioning",
+          "Plan indoor activities"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 15,
+          "rainy_days": 3
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 55,
+          "evening_percent": 45
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists",
+          "Comfortable weather for exploring"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities",
+          "Tourist season peaks",
+          "Comfortable weather for all activities"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Dust",
+            "Ozone",
+            "Particulate matter"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "Dust",
+            "Vehicle emissions"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Can be poor during sandstorms",
+        "Sensitive individuals may need precautions",
+        "Indoor air quality typically good"
+      ],
+      "best_regions": [
+        "Dubai",
+        "Abu Dhabi",
+        "Northern Emirates"
+      ],
+      "worst_regions": [
+        "Industrial areas",
+        "Heavy traffic zones"
+      ]
+    },
+    "humidity_overview": "Low humidity in summer, moderate in winter.",
+    "natural_disasters": [
+      {
+        "type": "Sandstorms",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "All regions"
+        ],
+        "typical_season": [
+          "Spring and Summer"
+        ],
+        "preparation_tips": [
+          "Stay indoors during sandstorms",
+          "Keep emergency supplies",
+          "Use air purifiers",
+          "Wear protective masks if going outside"
+        ],
+        "emergency_resources": [
+          {
+            "label": "National Emergency Crisis and Disaster Management Authority",
+            "url": "https://www.ncema.gov.ae",
+            "title": "NCEMA",
+            "description": "Official emergency management authority"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Dubai",
+        "cities": [
+          "Dubai"
+        ],
+        "climate_type": "Desert",
+        "description": "Urban amenities with a hot desert climate.",
+        "expat_popularity": 10,
+        "notable_differences": [
+          "Higher temperatures in summer",
+          "More humidity near the coast",
+          "Urban heat island effect",
+          "Better air quality than industrial areas"
+        ]
+      },
+      {
+        "region": "Abu Dhabi",
+        "cities": [
+          "Abu Dhabi"
+        ],
+        "climate_type": "Desert",
+        "description": "Coastal city with desert climate.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Slightly cooler than Dubai",
+          "More humidity near the coast",
+          "Less urban heat effect",
+          "Good air quality"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November to March for pleasant weather",
+      "April for cultural experiences",
+      "December for shopping festivals",
+      "January for outdoor activities"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Dubai",
+          "Abu Dhabi"
+        ],
+        "why": "Major cities with international communities and modern amenities."
+      },
+      {
+        "preference": "Coastal Living",
+        "regions": [
+          "Dubai Marina",
+          "Palm Jumeirah"
+        ],
+        "why": "Waterfront communities with sea breeze and recreational activities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat",
+          "Sunglasses"
+        ],
+        "optional": [
+          "Light jacket",
+          "Swimwear",
+          "Comfortable walking shoes"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light, breathable clothing",
+          "High SPF sunscreen",
+          "Hat",
+          "Sunglasses"
+        ],
+        "optional": [
+          "Swimwear",
+          "Light cover-up",
+          "Indoor activities clothing"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Light clothing",
+          "Comfortable shoes",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Light jacket",
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes",
+          "Long sleeves"
+        ],
+        "optional": [
+          "Sweater",
+          "Scarf",
+          "Light gloves"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure",
+      "Use air conditioning in summer",
+      "Monitor air quality during sandstorms",
+      "Exercise during cooler hours",
+      "Wear appropriate sun protection"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Regulations",
+        "content": [
+          "Outdoor work restrictions during peak summer hours",
+          "Construction site safety regulations",
+          "Public health guidelines during extreme weather",
+          "Emergency response protocols"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024-03-20"
+      }
+    ]
+  }
+}

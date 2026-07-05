@@ -1,0 +1,2320 @@
+{
+  "country_code": "KM",
+  "country": "Comoros",
+  "banking": {
+    "country_code": "KM",
+    "country": "Comoros",
+    "summary": "The banking system in Comoros is relatively underdeveloped, with limited services available for expatriates. However, there are a few banks that cater to foreign nationals and offer basic banking services.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "2-4 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of address",
+          "Reference letter from employer"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Proof of residence"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Employment letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "South Africa"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "zhuh vuh-dray oo-vrir uh kohnt ban-kair"
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Quels sont les frais?",
+          "pronunciation": "kel son lay freh"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours are typically from 8:00 AM to 3:00 PM, Monday to Friday.",
+      "It is common for banks to require multiple visits to complete account opening procedures."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreign exchange regulations may apply to certain transactions.",
+        "title": "Comoros Central Bank regulations"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banque pour l'Industrie et le Commerce - Comores (BIC)",
+        "international": false,
+        "english_support": false,
+        "website": "http://www.bic-comores.com",
+        "expat_friendly_score": 5,
+        "mobile_app_available": false,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 200,
+          "currency": "KMF"
+        },
+        "account_types": [
+          "Savings",
+          "Checking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Moroni"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 5,
+          "currency": "KMF"
+        },
+        "locations": {
+          "headquarters": "Moroni",
+          "branch_locator_url": "http://www.bic-comores.com/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Account holders must comply with local anti-money laundering regulations.",
+            "title": "Comoros Financial Authority"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Comorian cuisine is a blend of African, Arab, and French influences, characterized by the use of fresh seafood, coconut, and spices. The food culture in Comoros is communal, with meals often shared among family and friends. Dining customs are relaxed, and it's common to eat with hands, especially in traditional settings.",
+    "cost_of_living": {
+      "budget_meal": "1000-2000 KMF",
+      "mid_range_meal": "3000-5000 KMF",
+      "high_end_meal": "6000-10000 KMF",
+      "grocery_comparison": "Grocery prices are generally lower than in Western countries, but imported goods can be expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Grande Comore",
+        "description": "Grande Comore's cuisine is known for its use of fresh seafood and coconut milk.",
+        "signature_dishes": [
+          {
+            "name": "Langouste à la vanille",
+            "description": "Lobster cooked with vanilla sauce, a unique blend of flavors.",
+            "typical_price_range": "5000-8000 KMF",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains shellfish"
+            ]
+          },
+          {
+            "name": "M'tsolola",
+            "description": "A stew made with beef or goat, coconut milk, and plantains.",
+            "typical_price_range": "3000-5000 KMF",
+            "spice_level": "Medium"
+          }
+        ]
+      },
+      {
+        "region": "Anjouan",
+        "description": "Anjouan is known for its aromatic rice dishes and use of spices.",
+        "signature_dishes": [
+          {
+            "name": "Pilaou",
+            "description": "Spiced rice cooked with meat, similar to biryani.",
+            "typical_price_range": "2000-4000 KMF",
+            "spice_level": "Medium"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Coconut",
+      "Fish",
+      "Plantains",
+      "Spices"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Boiling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are available but may be limited outside major towns.",
+        "common_options": [
+          "Vegetable stews",
+          "Rice dishes"
+        ],
+        "challenges": [
+          "Limited variety in rural areas"
+        ],
+        "tips": [
+          "Ask for dishes without meat or fish."
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Comoros is predominantly Muslim, so halal food is widely available.",
+        "common_options": [
+          "All local dishes"
+        ],
+        "challenges": [],
+        "tips": [
+          "Feel free to inquire about halal certification if unsure."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Ensure food is thoroughly cooked.",
+        "Wash fruits and vegetables before consumption."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid raw or undercooked seafood."
+      ],
+      "water_safety": "Tap water is not safe to drink. Use bottled or boiled water.",
+      "common_issues": [
+        "Foodborne illnesses",
+        "Stomach upsets"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "El-Maarouf Hospital, Moroni",
+          "Fomboni Hospital, Moheli"
+        ]
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "French",
+        "availability": "Moderate",
+        "price_comparison": "Similar to local high-end dining",
+        "notable_restaurants": [
+          {
+            "name": "Le Relais de Singani",
+            "location": "Moroni",
+            "price_range": "6000-10000 KMF",
+            "description": "Offers a mix of French and local dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Limited",
+        "price_comparison": "Slightly higher than local cuisine"
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Volo Volo Market",
+        "Alimentation Générale"
+      ],
+      "local_markets": [
+        {
+          "name": "Volo Volo Market",
+          "location": "Moroni",
+          "specialty": "Fresh produce and spices",
+          "operating_hours": "6 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Limited, mostly in larger towns",
+      "cost_comparison": "Imported goods are more expensive than local products.",
+      "online_options": [
+        "None"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often communal.",
+        "It's polite to greet everyone before eating."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated for good service.",
+      "table_manners": [
+        "Eating with the right hand is customary.",
+        "Wait for the host to start the meal."
+      ],
+      "cultural_notes": [
+        "Hospitality is an important part of Comorian culture.",
+        "Guests are often offered food and drink."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season",
+        "foods": [
+          "Breadfruit",
+          "Mangoes"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Comorian Cooking Experience",
+        "location": "Moroni",
+        "focus": "Traditional Comorian dishes",
+        "price_range": "2000-4000 KMF",
+        "languages_offered": [
+          "French",
+          "Comorian"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "None"
+    ]
+  },
+  "cultural": {
+    "country": "Comoros",
+    "summary": "Comoros is a culturally rich nation with a blend of African, Arab, and French influences. The cultural landscape is marked by traditional music, dance, and vibrant festivals. Expatriates have opportunities to engage with the local culture through various events and community activities.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Fête de l'Indépendance",
+        "description": "Commemorates the independence of Comoros from France in 1975.",
+        "date": {
+          "fixed_date": "July 6",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates national sovereignty and independence.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations and parades.",
+            "Respect national symbols and customs."
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "Eid al-Fitr",
+        "description": "Marks the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1 Shawwal",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the end of fasting and spiritual renewal.",
+        "typical_activities": [
+          "Special prayers",
+          "Family gatherings",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect fasting practices during Ramadan.",
+            "Participate in community feasts if invited."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Mwali Cultural Festival",
+        "local_name": "Festival Culturel de Mwali",
+        "description": "A celebration of the unique culture and traditions of the island of Mohéli.",
+        "date": {
+          "date_description": "Held annually in August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Showcases the cultural heritage of Mohéli through music, dance, and crafts.",
+        "typical_activities": [
+          "Traditional dances",
+          "Craft exhibitions",
+          "Music performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Mohéli"
+          ],
+          "main_celebration_locations": [
+            "Fomboni"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Engage with local artisans and performers.",
+            "Respect cultural norms and practices."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Ylang-Ylang Festival",
+        "local_name": "Festival de l'Ylang-Ylang",
+        "description": "Celebrates the ylang-ylang flower, a key economic and cultural symbol of Comoros.",
+        "date": {
+          "date_description": "Held annually in November"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Highlights the importance of ylang-ylang in Comorian culture and economy.",
+        "typical_activities": [
+          "Tours of ylang-ylang plantations",
+          "Workshops on essential oil production",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Grande Comore"
+          ],
+          "main_celebration_locations": [
+            "Moroni"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in plantation tours and workshops.",
+            "Learn about the economic impact of ylang-ylang."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Adha",
+        "local_name": "Eid al-Adha",
+        "description": "Islamic festival of sacrifice, commemorating the willingness of Ibrahim to sacrifice his son.",
+        "date": {
+          "lunar_date": "10 Dhu al-Hijjah",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Symbolizes faith and obedience to Allah.",
+        "typical_activities": [
+          "Animal sacrifices",
+          "Charitable giving",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious practices and customs.",
+            "Avoid public eating during fasting hours."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays and religious observances may affect business hours and availability of services.",
+        "title": "Comoros Government Official Calendar"
+      }
+    ]
+  },
+  "education": {
+    "summary": "The education system in Comoros is structured into primary, secondary, and tertiary levels. While the system faces challenges such as limited resources and infrastructure, there are opportunities for expatriate families, particularly in international schools.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "Ages 6 to 14",
+      "progression_path": "Primary to Secondary to Tertiary"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "French Curriculum"
+        ],
+        "language_of_instruction": [
+          "French",
+          "English"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "2,000 to 5,000 USD per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "Limited, primarily in Moroni",
+        "notable_examples": [
+          "École Française Henri Matisse"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Comorian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "French",
+          "Comorian"
+        ],
+        "age_range": "6 to 18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Birth certificate",
+          "Proof of residence"
+        ],
+        "availability": "Widespread across the islands"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Comorian National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "French Curriculum"
+      ],
+      "language_requirements": "Proficiency in French is often required.",
+      "examination_systems": [
+        "Brevet des Collèges",
+        "Baccalauréat"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Term 1: September to December",
+        "Term 2: January to March",
+        "Term 3: April to June"
+      ],
+      "major_holidays": [
+        "Summer Break",
+        "Winter Break",
+        "Spring Break"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Comoros"
+          ]
+        }
+      ],
+      "international_programs": [
+        "French-taught programs",
+        "Exchange programs with French universities"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Proficiency in French"
+      ],
+      "visa_information": "Student visa required for international students.",
+      "scholarship_opportunities": [
+        "French Government Scholarships",
+        "African Union Scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Limited support for learning disabilities",
+        "Basic accommodations"
+      ],
+      "schools": [
+        "Few specialized institutions"
+      ],
+      "legal_rights": "Children with disabilities have the right to education under Comorian law."
+    },
+    "language_considerations": [
+      "French is the primary language of instruction.",
+      "Comorian and Arabic are also spoken."
+    ],
+    "registration_process": [
+      "Submit application to school",
+      "Provide necessary documentation",
+      "Attend interview or assessment"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "2,000 to 5,000 USD per year for international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Limited scholarships available"
+      ]
+    },
+    "accreditation_information": [
+      "International schools may be accredited by bodies such as the French Ministry of Education."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is compulsory for children aged 6 to 14.",
+        "title": "Comorian Education Law"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "The job market in Comoros is limited, with most opportunities in agriculture, fishing, and tourism. Expatriates may find opportunities in NGOs, education, or business consultancy. However, obtaining work permits can be challenging, and the process is often linked to specific employers.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application to the Ministry of Labor",
+        "Provide employment contract",
+        "Submit proof of qualifications",
+        "Pay application fee"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications",
+        "Police clearance certificate"
+      ],
+      "processing_time": "4-8 weeks",
+      "cost": "100-200 USD",
+      "renewal_process": [
+        "Submit renewal application",
+        "Provide updated employment contract",
+        "Pay renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed annually.",
+          "title": "Comoros Ministry of Labor"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Comorian employer",
+          "Valid work permit"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Permitted with a valid work permit",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work visas are contingent on maintaining employment.",
+            "title": "Comoros Immigration Authority"
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Proof of business activities",
+          "Invitation from a Comorian entity"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Not permitted",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not allow for employment.",
+            "title": "Comoros Immigration Authority"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Comoros for more than 183 days in a tax year"
+      ],
+      "income_tax_rates": "Flat rate of 10%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "France",
+        "South Africa"
+      ],
+      "special_expat_provisions": [
+        "No special provisions for expatriates"
+      ],
+      "double_taxation_agreements": [
+        "France",
+        "South Africa"
+      ],
+      "legal_notes": [
+        {
+          "note": "Tax residents are taxed on worldwide income.",
+          "title": "Comoros Tax Authority"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension"
+      ],
+      "contribution_rates": "5% of gross salary",
+      "exemptions": [
+        "Short-term contracts under 6 months"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees.",
+          "title": "Comoros Social Security Fund"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Work Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Chamber of Commerce",
+        "Obtain a business license"
+      ],
+      "taxation": "Subject to income tax at 10%",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business regulations.",
+          "title": "Comoros Chamber of Commerce"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "No specific provisions for digital nomads.",
+          "title": "Comoros Immigration Authority"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "50,000 KMF per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "1.5 times regular pay for overtime",
+      "paid_leave_entitlement": "24 days per year",
+      "maternity_paternity_leave": "14 weeks maternity leave",
+      "termination_rules": "Notice period of 1 month required",
+      "legal_notes": [
+        {
+          "note": "Employment laws are governed by the Labor Code of Comoros.",
+          "title": "Comoros Labor Code"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors restricted to Comorian nationals"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Limited Liability Company"
+      ],
+      "minimum_capital_requirements": "500,000 KMF for LLC",
+      "foreign_ownership_limits": "Up to 100% in most sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investors must comply with local business regulations.",
+          "title": "Comoros Investment Code"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment and business activities are subject to local laws and regulations.",
+        "title": "Comoros Government"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Comoros",
+    "summary": "Comorian etiquette is deeply influenced by its Islamic culture and African traditions. Social interactions are often formal, with a strong emphasis on respect and hospitality. Understanding and respecting local customs is essential for expatriates to integrate smoothly into the community.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Use the right hand for handshakes.",
+          "Greet with 'Salam Alaikum' (Peace be upon you) and respond with 'Wa Alaikum Salam' (And upon you be peace)."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "It is customary to offer food and drink to guests.",
+          "Refusing hospitality can be seen as impolite."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public behavior",
+        "recommendation": "Avoid public displays of affection, especially in rural areas."
+      },
+      {
+        "description": "Criticizing Islam or religious practices",
+        "severity": "Severe",
+        "context": "Religious discussions",
+        "recommendation": "Refrain from making negative comments about Islam."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but meetings may start late.",
+        "Begin meetings with polite conversation before discussing business."
+      ],
+      "gift_giving": [
+        "Gifts are not expected but appreciated.",
+        "Avoid giving alcohol as a gift."
+      ],
+      "negotiation_style": [
+        "Indirect communication is common.",
+        "Building relationships is important before closing deals."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards after initial introductions.",
+        "Use the right hand to give and receive cards."
+      ],
+      "dress_code": "Business attire should be conservative, with men wearing suits and women wearing modest clothing."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Eat with the right hand.",
+        "Wait for the host to start the meal."
+      ],
+      "common_dishes": [
+        "Langouste à la vanille",
+        "M'tsolola"
+      ],
+      "dining_customs": [
+        "Meals are often communal.",
+        "It's polite to greet everyone before eating."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated for good service."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Salam Alaikum",
+          "pronunciation": "sah-lahm ah-lay-koom",
+          "meaning": "Peace be upon you",
+          "context": "Greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "shoo-krahn",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Use 'Mr.' or 'Mrs.' followed by the surname."
+      ],
+      "tone_and_volume": "Maintain a soft and respectful tone.",
+      "taboo_topics": [
+        "Politics",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use to show agreement or approval."
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid using; use the whole hand instead.",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Maintain an arm's length distance during conversations.",
+      "touching": "Handshakes are common; avoid touching the opposite sex.",
+      "eye_contact": "Direct eye contact is acceptable but should not be prolonged."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly.",
+        "Remove shoes before entering mosques."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1 Shawwal",
+          "significance": "Marks the end of Ramadan.",
+          "public_observances": "Special prayers and feasting."
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "10 Dhu al-Hijjah",
+          "significance": "Commemorates Ibrahim's willingness to sacrifice his son.",
+          "public_observances": "Animal sacrifices and charitable giving."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing is recommended, with women wearing long skirts or dresses.",
+      "business": "Conservative business attire is expected.",
+      "religious_sites": "Women should cover their heads and wear long skirts; men should wear long pants.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable on beaches but cover up when leaving the beach."
+    },
+    "tipping_culture": "Tipping is not a common practice but is appreciated for exceptional service.",
+    "gift_giving": [
+      "Avoid giving alcohol or pork products.",
+      "Gifts should be given with the right hand or both hands."
+    ],
+    "public_behavior": [
+      "Avoid loud and boisterous behavior.",
+      "Respect local customs and traditions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering a home.",
+      "Bring a small gift, such as sweets, when visiting."
+    ],
+    "regional_differences": [
+      {
+        "region": "Anjouan",
+        "notable_differences": [
+          "More conservative dress code compared to other islands."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public behavior and dress codes are influenced by Islamic principles.",
+        "title": "Comoros Cultural Guidelines"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Comoros",
+    "summary": "Internet infrastructure in Comoros is developing, with limited broadband options and relatively slow speeds. Mobile coverage is more widespread, offering a practical alternative for connectivity. Digital nomads may face challenges due to inconsistent internet speeds and limited coworking spaces.",
+    "introduction": "Comoros is an island nation with a growing but still limited internet infrastructure. While mobile networks provide broader coverage, fixed broadband services are less common, often resulting in slower internet speeds compared to global averages.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering internet services in Comoros.",
+        "apps_websites": [
+          {
+            "name": "Comores Telecom",
+            "type": "both",
+            "description": "The primary telecommunications provider in Comoros, offering both fixed and mobile internet services.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Monthly plans vary based on speed and data limits.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by locals and expatriates for both mobile and fixed internet services.",
+            "international_alternatives": [],
+            "links": {
+              "website": "http://www.comorestelecom.km"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Companies providing mobile network services in Comoros.",
+        "apps_websites": [
+          {
+            "name": "Telma Comores",
+            "type": "both",
+            "description": "A major mobile network operator in Comoros, offering 3G and 4G services.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various prepaid and postpaid plans available.",
+            "popularity_score": 7,
+            "user_base_description": "Popular among locals for its competitive pricing and coverage.",
+            "international_alternatives": [],
+            "links": {
+              "website": "http://www.telma.km"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 10%",
+      "mobile_usage": "Widespread with over 70% of the population using mobile phones",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Internet speeds are generally slow, averaging around 1-2 Mbps.",
+        "Mobile networks provide better coverage than fixed broadband.",
+        "Limited availability of public Wi-Fi and coworking spaces."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet censorship is minimal, but users should be aware of local regulations regarding online content.",
+        "title": "Comoros Telecommunications Authority"
+      }
+    ],
+    "cultural_notes": [
+      "Internet usage is growing, but traditional communication methods are still prevalent in rural areas."
+    ],
+    "recent_trends": [
+      "Increasing investment in mobile network infrastructure to improve coverage and speeds.",
+      "Growing interest in digital services and e-commerce among the younger population."
+    ],
+    "expert_recommendations": [
+      "Consider using mobile data plans for more reliable internet access.",
+      "Download necessary content for offline use due to potential connectivity issues.",
+      "Explore local SIM card options for cost-effective mobile internet."
+    ]
+  },
+  "language": {
+    "summary": "Comoros has a rich linguistic landscape with three official languages: Comorian, Arabic, and French. While Comorian is the most widely spoken language, French is predominantly used in official and educational settings, making it essential for expatriates to have a basic understanding of French.",
+    "official": true,
+    "name": {
+      "english": "Comorian",
+      "native": "Shikomori",
+      "nativeScript": "شِكُمُر"
+    },
+    "iso639Code": "swb",
+    "scriptType": "Latin and Arabic",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Comorian is a Bantu language with influences from Arabic and French.",
+      "The use of both Latin and Arabic scripts can be challenging for learners unfamiliar with these scripts."
+    ],
+    "percentageOfSpeakers": 96,
+    "useInBusiness": "French is primarily used in business settings.",
+    "useInTourism": "French and Comorian are commonly used in tourism.",
+    "keyPhrases": [
+      {
+        "phrase": "Salam Alaikum",
+        "pronunciation": "sah-lahm ah-lay-koom",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "shoo-krahn",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Habari gani?",
+        "pronunciation": "hah-bah-ree gah-nee",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Shingazidja",
+        "regions": [
+          "Grande Comore"
+        ],
+        "speakers": "300,000",
+        "description": "The dialect spoken on the island of Grande Comore, with slight variations in pronunciation and vocabulary."
+      },
+      {
+        "name": "Shindzuani",
+        "regions": [
+          "Anjouan"
+        ],
+        "speakers": "200,000",
+        "description": "The dialect spoken on the island of Anjouan, known for its unique intonation."
+      },
+      {
+        "name": "Shimwali",
+        "regions": [
+          "Mohéli"
+        ],
+        "speakers": "50,000",
+        "description": "The dialect spoken on the island of Mohéli, with influences from Swahili."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 30,
+        "regions": [
+          "Urban areas"
+        ],
+        "usefulnessForExpats": "Essential for official and educational purposes."
+      },
+      {
+        "name": "Arabic",
+        "percentage": 10,
+        "usefulnessForExpats": "Useful for religious and cultural contexts."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A language learning app offering courses in French, which is widely used in Comoros.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers resources for learning French, including audio and video materials.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages",
+          "title": "BBC Languages"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-study",
+          "Supplementary resources"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française",
+        "description": "Provides French language courses and cultural immersion programs.",
+        "link": {
+          "url": "https://www.alliancefr.org",
+          "title": "Alliance Française"
+        },
+        "cost": "Varies by location",
+        "bestFor": [
+          "In-depth learning",
+          "Cultural immersion"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "French is the language of instruction in schools and is used in official government documents.",
+        "title": "Comoros Ministry of Education"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Comoros is governed by both civil and religious laws, with Islamic principles playing a significant role. Foreigners can marry in Comoros, but must adhere to local legal requirements. Marriages conducted in Comoros are generally recognized abroad, provided they are registered with the appropriate authorities.",
+    "legal_notes": [
+      {
+        "note": "Marriage laws in Comoros are influenced by Islamic law, which may affect the rights and obligations of spouses.",
+        "title": "Comoros Family Code"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Comoros",
+      "Proficiency in French or Comorian",
+      "Understanding of Comorian culture and customs"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages registered in Comoros are generally recognized internationally, subject to the laws of the foreign country.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of the birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving that there are no legal obstacles to the marriage",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Certificate of No Impediment",
+          "description": "Acquire a certificate from the relevant authority in your home country stating there are no legal impediments to the marriage.",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "Varies by country",
+          "location": "Home country",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate"
+          ]
+        },
+        {
+          "name": "Submit Documents to Civil Registry",
+          "description": "Submit all required documents to the local civil registry in Comoros.",
+          "estimated_time": "1-2 days",
+          "location": "Civil Registry Office, Comoros",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Civil Marriage Ceremony",
+          "description": "Attend the civil marriage ceremony at the registry office.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office, Comoros",
+          "documents_needed": [
+            "Passport"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-6 weeks",
+      "total_estimated_cost": "Varies"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic"
+      ],
+      "notes": "While civil registration is mandatory, religious ceremonies are common and culturally significant."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be drafted by a legal professional",
+        "Signed in the presence of a notary"
+      ],
+      "notes": "Prenuptial agreements are recognized but must comply with local laws."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate.",
+      "inheritance": "Inheritance laws are influenced by Islamic principles, with specific shares allocated to heirs."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial support",
+        "Valid passport"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party and is processed through the civil courts.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Property is divided according to Islamic law and any prenuptial agreements.",
+      "child_custody": "Decided based on the best interests of the child, with preference often given to the mother for young children."
+    }
+  },
+  "media": {
+    "summary": "The media landscape in Comoros is relatively limited, with a few national outlets providing news and information. The country has a small number of newspapers, radio stations, and television channels, primarily in French and Comorian. English-language media is scarce, and expats may rely on international news sources for broader coverage.",
+    "media_landscape_overview": "Comoros has a developing media environment with state-owned and private outlets. The media primarily operates in French and Comorian, with limited online presence. Radio is a popular medium due to its accessibility across the islands.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Press freedom in Comoros is limited, with occasional government interference and restrictions on journalists. However, there is some level of independent reporting.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Al-Watwan",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "http://www.alwatwan.net",
+        "description": "The leading national newspaper in Comoros, covering a wide range of topics including politics, economy, and culture.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Radio Comores",
+        "type": "radio",
+        "language": [
+          "Comorian",
+          "French"
+        ],
+        "website": "http://www.radiocomores.km",
+        "description": "A national radio station providing news, music, and cultural programs.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "FM",
+          "online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [],
+    "local_media_by_region": [
+      {
+        "region_name": "Grande Comore",
+        "description": "The largest island with a concentration of media outlets.",
+        "local_outlets": [
+          {
+            "name": "La Gazette des Comores",
+            "type": "newspaper",
+            "language": [
+              "French"
+            ],
+            "website": "http://www.lagazettedescomores.com",
+            "description": "A regional newspaper offering local news and events.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "print",
+              "online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Comores Actualités",
+          "type": "online",
+          "language": [
+            "French"
+          ],
+          "website": "https://www.facebook.com/ComoresActualites",
+          "description": "A popular Facebook page providing news updates and community discussions.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "social media"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/destination/africa/comoros/",
+          "title": "Expat.com - Comoros"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider using international news sources for broader coverage.",
+      "Engage with local social media pages for community news and events.",
+      "Use translation tools to access French-language content if necessary."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media outlets must comply with local regulations and may face restrictions on content.",
+        "title": "Comoros Media Authority"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Comoros offers a variety of meetups and social gatherings that cater to expatriates and locals alike. These events provide opportunities for cultural exchange, language practice, and community building, helping expats integrate into the local society.",
+    "legal_notes": [
+      {
+        "note": "Participation in public gatherings should comply with local laws and cultural norms.",
+        "title": "Comoros Ministry of Culture"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A platform where expats and locals create groups to organize events and share information.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "French",
+          "Comorian"
+        ],
+        "typical_demographics": "Expats and young locals",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp",
+        "type": "online",
+        "description": "Widely used for organizing informal meetups and staying connected with community members.",
+        "popularity_score": 9,
+        "language_requirements": [
+          "French",
+          "Comorian"
+        ],
+        "typical_demographics": "All age groups",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Café de la Paix",
+        "type": "offline",
+        "description": "A popular café in Moroni where expats and locals gather for social events and language exchanges.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "French"
+        ],
+        "typical_demographics": "Expats, students, young professionals",
+        "cost": "Moderate"
+      },
+      {
+        "name": "Alliance Française de Moroni",
+        "type": "offline",
+        "description": "A cultural center offering language classes and hosting cultural events, providing a hub for expat and local interactions.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "French"
+        ],
+        "typical_demographics": "Expats, language learners",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Moroni Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language learners to practice French, Comorian, and English.",
+        "typical_attendance": "15-30 people",
+        "platforms": [
+          "WhatsApp",
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Moroni"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Expat Social Night",
+        "frequency": "Monthly",
+        "description": "A social gathering for expatriates to network and share experiences.",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Moroni"
+        ],
+        "entry_requirements": "Open to expatriates and invited locals",
+        "cost_range": "Free to moderate"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Comoros Expat Network",
+        "focus": [
+          "Networking",
+          "Support"
+        ],
+        "size": "200+ members",
+        "established": "2015",
+        "description": "A community for expatriates living in Comoros to connect, share resources, and support each other.",
+        "membership_requirements": "Open to expatriates",
+        "typical_activities": [
+          "Monthly meetups",
+          "Online discussions"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/comoresexpatnetwork",
+            "title": "Comoros Expat Network Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Moroni Cultural Exchange",
+        "focus": [
+          "Cultural Exchange",
+          "Language Learning"
+        ],
+        "size": "100+ members",
+        "established": "2018",
+        "description": "A group that promotes cultural exchange between locals and expatriates through various activities.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural events",
+          "Language workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/moroniculturalexchange",
+            "title": "Moroni Cultural Exchange Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "French",
+          "Comorian"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Comoros Business Network",
+        "industry": "Business",
+        "description": "A network for professionals and entrepreneurs to connect and explore business opportunities in Comoros.",
+        "key_organizations": [
+          {
+            "name": "Comoros Chamber of Commerce",
+            "type": "Business Organization",
+            "description": "Supports local and international business initiatives in Comoros.",
+            "links": [
+              {
+                "url": "http://www.chamberofcommerce.km",
+                "title": "Comoros Chamber of Commerce"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Breakfast",
+            "frequency": "Quarterly",
+            "description": "A breakfast meeting for business professionals to network and discuss industry trends.",
+            "typical_attendance": "30-50 people",
+            "platforms": [
+              "WhatsApp"
+            ],
+            "neighborhoods": [
+              "Moroni"
+            ],
+            "entry_requirements": "Open to business professionals",
+            "cost_range": "Moderate"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Comoros has a strong community-oriented culture with emphasis on family and social gatherings.",
+        "The pace of life is slower compared to Western countries."
+      ],
+      "etiquette_tips": [
+        "Greet everyone when entering a room.",
+        "Dress modestly, especially in rural areas."
+      ],
+      "common_misconceptions": [
+        "Comoros is often mistaken for a part of the Middle East due to its Islamic culture."
+      ],
+      "friendship_formation": "Friendships are often formed through family connections and community events.",
+      "business_networking": "Building personal relationships is crucial before engaging in business discussions."
+    },
+    "city_specific_info": [
+      {
+        "city": "Moroni",
+        "description": "The capital and largest city of Comoros, known for its vibrant markets and cultural diversity.",
+        "popular_areas": [
+          "Volo Volo Market",
+          "Old Friday Mosque"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Taxis and shared minibuses are common modes of transport."
+      }
+    ],
+    "seasonal_considerations": [
+      "During Ramadan, social activities may be limited during daylight hours."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange programs are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "Informal meetups",
+        "Structured classes"
+      ],
+      "platforms": [
+        "Facebook Groups",
+        "WhatsApp"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Comoros Retiree Group",
+          "focus": [
+            "Retirement",
+            "Leisure"
+          ],
+          "size": "50+ members",
+          "established": "2020",
+          "description": "A group for retirees living in Comoros to connect and share experiences.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Monthly lunches",
+            "Cultural tours"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/comorosretireegroup",
+              "title": "Comoros Retiree Group Facebook Page"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural tours",
+        "Social gatherings"
+      ],
+      "considerations": [
+        "Limited healthcare facilities for retirees"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Comoros Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting"
+          ],
+          "size": "100+ families",
+          "established": "2017",
+          "description": "A network for families to connect and participate in family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Family picnics",
+            "Educational workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/comorosfamilynetwork",
+              "title": "Comoros Family Network Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "French",
+            "Comorian"
+          ]
+        }
+      ],
+      "activities": [
+        "Family picnics",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Limited availability of international schools"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Comoros",
+    "summary": "The real estate market in Comoros is relatively undeveloped, with limited options for expatriates. While foreigners can purchase property, there are restrictions on land ownership. Renting is a more common option for expats, especially in urban areas like Moroni.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5 to 10 years"
+      ],
+      "renewal_options": [
+        "Negotiable"
+      ],
+      "notes": [
+        "Leasehold agreements are common for foreign investors."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners are restricted from owning land but can purchase buildings or apartments.",
+        "title": "Comoros Land Ownership Law"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "30,000-100,000 USD",
+        "notes": [
+          "Houses are available in both urban and rural areas.",
+          "Construction quality may vary significantly."
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "Cannot own the land the house is built on."
+        ]
+      },
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "20,000-70,000 USD",
+        "notes": [
+          "Apartments are more common in urban areas like Moroni.",
+          "Often part of multi-story buildings."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Moroni",
+        "description": "The capital city of Comoros, offering a mix of traditional and modern living.",
+        "average_price_per_sqm": 500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Restaurants",
+          "Shops",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Mutsamudu",
+        "description": "A historic town on the island of Anjouan, known for its vibrant culture.",
+        "average_price_per_sqm": 300,
+        "currency": "USD",
+        "popular_with_expats": false,
+        "safety_rating": 7,
+        "amenities": [
+          "Markets",
+          "Historic sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property through a local real estate agent.",
+        "Negotiate the purchase price and terms.",
+        "Conduct due diligence, including a property inspection.",
+        "Sign a preliminary contract and pay a deposit.",
+        "Complete the purchase with a notary."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "30%",
+      "interest_rates": "N/A",
+      "term_lengths": [],
+      "notes": [
+        "Most purchases are made in cash due to limited mortgage options."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of property ownership",
+          "Proof of financial means"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Residence visa holders can own property but not land."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 10,
+      "stamp_duty": 3,
+      "inheritance_tax": 5,
+      "notes": [
+        "Taxes are subject to change and should be verified with a local tax advisor."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Comoros Realty",
+        "website": "http://www.comorosrealty.km",
+        "contact": "info@comorosrealty.km",
+        "email": "info@comorosrealty.km",
+        "phone": "+269 123 4567",
+        "legal_notes": [
+          {
+            "note": "Comoros Realty complies with all local real estate regulations.",
+            "title": "Comoros Real Estate Authority"
+          }
+        ],
+        "image_url": "http://www.comorosrealty.km/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Expat rentals"
+        ],
+        "languages_spoken": [
+          "French",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 50
+        }
+      }
+    ],
+    "currency": "KMF",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Limited English-speaking real estate agents",
+        "Legal documents primarily in French"
+      ],
+      "tips": [
+        "Hire a translator for important meetings.",
+        "Learn basic French phrases related to real estate."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "http://www.comorosrealestateguide.com",
+        "title": "Comoros Real Estate Guide"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Comoros",
+    "summary": "Transportation in Comoros is limited, with few public transport options and a reliance on private vehicles and shared taxis. The islands' infrastructure is developing, and expats should be prepared for varying road conditions and limited public transport coverage.",
+    "majorCities": [
+      {
+        "name": "Moroni",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Shared taxis are the most common form of transport."
+        ]
+      },
+      {
+        "name": "Mutsamudu",
+        "transportationQuality": "Limited",
+        "uniqueFeatures": [
+          "Historic town with narrow streets."
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Shared Taxis",
+        "type": "other",
+        "coverage": [
+          "Moroni",
+          "Mutsamudu",
+          "Fomboni"
+        ],
+        "operatingHours": "6 AM - 8 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "300-500 KMF per ride"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Negotiate fares before starting the journey.",
+          "Shared taxis follow fixed routes."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Local Taxi Services",
+        "availability": [
+          "Moroni",
+          "Mutsamudu"
+        ],
+        "paymentOptions": [
+          "Cash"
+        ],
+        "averageCost": "500-1000 KMF per ride",
+        "apps": [],
+        "requirementsForUse": [
+          "Phone call to book",
+          "Cash payment"
+        ],
+        "tips": [
+          "Confirm the fare before starting the ride.",
+          "Taxis may not have meters."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Comorian driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varied, with some well-paved roads and others in poor condition",
+      "trafficLevels": "Moderate in cities, light in rural areas",
+      "parkingAvailability": "Limited in city centers, more available in suburban areas",
+      "fuelCost": "Approximately 500 KMF per liter",
+      "rentalOptions": {
+        "companies": [
+          "Comoros Car Rentals",
+          "Island Car Hire"
+        ],
+        "averageCosts": "40-70 USD per day",
+        "insuranceRequirements": "Basic insurance required"
+      },
+      "tips": [
+        "Drive cautiously due to varying road conditions.",
+        "Be aware of pedestrians and livestock on roads."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Ferry",
+          "routes": [
+            "Moroni to Anjouan",
+            "Moroni to Mohéli"
+          ],
+          "bookingOptions": [],
+          "averageCost": "20-30 USD per trip",
+          "comfort": "Basic",
+          "duration": "3-5 hours"
+        }
+      ],
+      "tips": [
+        "Book ferry tickets in advance, especially during peak travel seasons.",
+        "Check weather conditions before traveling by sea."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Shared taxis for local travel",
+        "Car rentals for flexibility"
+      ],
+      "costEfficiency": "Moderate, with shared taxis being the most economical option",
+      "safetyTips": [
+        "Avoid traveling at night in rural areas.",
+        "Keep valuables secure when using public transport."
+      ],
+      "accessibilityNotes": "Limited options for those with mobility issues; consider private transport."
+    },
+    "seasonalConsiderations": [
+      "Heavy rains during the wet season (November to April) can affect road conditions and ferry schedules."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving under the influence of alcohol is illegal and strictly enforced.",
+        "title": "Comoros Traffic Regulations"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Comoros has a tropical marine climate, characterized by a warm and humid environment throughout the year. The islands experience two main seasons: a hot and rainy season from November to April, and a cooler, dry season from May to October. The climate is generally consistent across the islands, with some regional variations due to topography.",
+    "climate_classification": "Tropical marine",
+    "seasons": [
+      {
+        "name": "Rainy Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The rainy season in Comoros is characterized by high humidity and frequent rainfall, often in the form of heavy showers and thunderstorms. Temperatures remain warm, and the islands are lush and green during this period.",
+        "expat_considerations": [
+          "Prepare for high humidity and potential flooding.",
+          "Mosquitoes are more prevalent; use repellents and nets.",
+          "Some roads may become impassable due to heavy rains."
+        ]
+      },
+      {
+        "name": "Dry Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 22,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 72
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "The dry season in Comoros is cooler and less humid, with minimal rainfall. This period is considered the best time for outdoor activities and travel around the islands.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and exploring the islands.",
+          "Lower humidity makes it more comfortable for daily activities.",
+          "Less risk of mosquito-borne diseases."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Rainy Season",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Dry Season",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive individuals may experience minor respiratory issues during the rainy season."
+      ],
+      "best_regions": [
+        "Grande Comore",
+        "Mohéli"
+      ],
+      "worst_regions": [
+        "Anjouan"
+      ]
+    },
+    "humidity_overview": "Comoros experiences high humidity year-round, with levels peaking during the rainy season. The dry season offers slightly lower humidity, making it more comfortable for outdoor activities.",
+    "natural_disasters": [
+      {
+        "type": "Cyclones",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "All islands"
+        ],
+        "typical_season": [
+          "November",
+          "April"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Secure outdoor items and reinforce structures.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "http://www.meteo-comores.km",
+            "title": "Comoros Meteorological Service"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Grande Comore",
+        "cities": [
+          "Moroni"
+        ],
+        "climate_type": "Tropical marine",
+        "description": "Grande Comore has a consistent tropical climate with slight variations in temperature and rainfall due to its volcanic topography.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Slightly cooler temperatures at higher elevations."
+        ]
+      },
+      {
+        "region": "Anjouan",
+        "cities": [
+          "Mutsamudu"
+        ],
+        "climate_type": "Tropical marine",
+        "description": "Anjouan experiences similar climatic conditions to the other islands, with slightly higher humidity and rainfall.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Higher humidity and rainfall compared to other islands."
+        ]
+      },
+      {
+        "region": "Mohéli",
+        "cities": [
+          "Fomboni"
+        ],
+        "climate_type": "Tropical marine",
+        "description": "Mohéli is known for its lush vegetation and biodiversity, supported by its tropical climate.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Rich biodiversity and natural parks."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May",
+      "June",
+      "July",
+      "August",
+      "September"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Comfortable climate",
+        "regions": [
+          "Grande Comore"
+        ],
+        "why": "Offers a balanced climate with less humidity during the dry season."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Light raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Mosquito repellent",
+          "Light sweater for cooler evenings"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light cotton clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Light jacket for evenings"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated due to high humidity.",
+      "Use mosquito repellents to prevent mosquito-borne diseases.",
+      "Be cautious of sun exposure and use sunscreen."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather conditions can affect travel plans, especially during the rainy season.",
+        "title": "Comoros Travel Advisory"
+      }
+    ]
+  }
+}

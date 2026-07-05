@@ -1,0 +1,2760 @@
+{
+  "country_code": "JE",
+  "country": "Jersey",
+  "banking": {
+    "country_code": "JE",
+    "country": "Jersey",
+    "summary": "Jersey offers a robust banking system with a variety of services tailored to both locals and expatriates. The island is home to several international banks, providing comprehensive services including multi-currency accounts and international transfers. English is widely spoken, making banking accessible for expats.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "additional_documents": [
+          "Proof of employment",
+          "Work contract"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student Account",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of enrollment",
+          "Student ID"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Visa or residence permit",
+      "Employment or student status proof"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "UK",
+        "France",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "Zhuh vuh-dray oovrir uh kont ban-kair."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "Quels sont les frais pour les transferts internationaux?",
+          "pronunciation": "Kel sohn lay fray poor lay trahn-sfair in-tair-nah-see-oh-naux?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Appointments are often required for account opening.",
+      "Banks in Jersey are known for their customer service and confidentiality.",
+      "It is common to use online banking for most transactions."
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking services are regulated by the Jersey Financial Services Commission.",
+        "source": "JFSC",
+        "links": [
+          {
+            "url": "https://www.jerseyfsc.org",
+            "label": "JFSC"
+          }
+        ]
+      }
+    ],
+    "banks": [
+      {
+        "name": "HSBC",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.co.je",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 500,
+          "currency": "GBP"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "St Helier"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "GBP"
+        },
+        "locations": {
+          "headquarters": "St Helier",
+          "branch_locator_url": "https://www.hsbc.co.je/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "title": "HSBC is regulated by the Jersey Financial Services Commission.",
+            "source": "JFSC",
+            "links": [
+              {
+                "url": "https://www.jerseyfsc.org",
+                "label": "JFSC"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lloyds Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.lloydsbank.com/jersey",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "St Helier"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 8,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 4,
+          "currency": "GBP"
+        },
+        "locations": {
+          "headquarters": "St Helier",
+          "branch_locator_url": "https://www.lloydsbank.com/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "title": "Lloyds Bank is regulated by the Jersey Financial Services Commission.",
+            "source": "JFSC",
+            "links": [
+              {
+                "url": "https://www.jerseyfsc.org",
+                "label": "JFSC"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Jersey's cuisine is a delightful blend of British and French influences, with a strong emphasis on fresh, local seafood and produce. The island's culinary scene caters to both traditional tastes and modern palates, offering a wide range of dining options for expats.",
+    "cost_of_living": {
+      "budget_meal": "£10-£15",
+      "mid_range_meal": "£20-£35",
+      "high_end_meal": "£50+",
+      "grocery_comparison": "Grocery prices in Jersey are generally higher than in mainland UK due to import costs."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Jersey",
+        "description": "Jersey's cuisine is known for its fresh seafood, dairy products, and locally grown produce.",
+        "signature_dishes": [
+          {
+            "name": "Jersey Royal Potatoes",
+            "description": "A unique variety of potato grown only on the island, known for its distinctive flavor.",
+            "typical_price_range": "£2-£5 per kg",
+            "dietary_notes": [
+              "Vegan",
+              "Gluten-Free"
+            ]
+          },
+          {
+            "name": "Lobster Thermidor",
+            "description": "A classic French dish made with local Jersey lobster, baked with a creamy sauce.",
+            "typical_price_range": "£25-£40",
+            "dietary_notes": [
+              "Contains Dairy",
+              "Contains Shellfish"
+            ]
+          },
+          {
+            "name": "Jersey Milk Ice Cream",
+            "description": "Rich and creamy ice cream made from Jersey cow's milk.",
+            "typical_price_range": "£3-£5 per scoop",
+            "dietary_notes": [
+              "Vegetarian",
+              "Contains Dairy"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Seafood",
+      "Jersey Royal Potatoes",
+      "Dairy Products",
+      "Cabbage",
+      "Apples"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Baking",
+      "Grilling",
+      "Roasting"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are widely available in Jersey, with many restaurants offering dedicated vegetarian dishes.",
+        "common_options": [
+          "Vegetable Tart",
+          "Mushroom Risotto"
+        ],
+        "challenges": [
+          "Limited options in traditional pubs"
+        ],
+        "tips": [
+          "Look for restaurants with a focus on local produce for the best vegetarian meals."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Vegan dining is growing in popularity, though options may be limited compared to larger cities.",
+        "common_options": [
+          "Vegan Burgers",
+          "Salads"
+        ],
+        "challenges": [
+          "Limited vegan-specific restaurants"
+        ],
+        "tips": [
+          "Check menus online or call ahead to confirm vegan options."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Many restaurants in Jersey accommodate gluten-free diets, often marking these options on their menus.",
+        "common_options": [
+          "Grilled Fish",
+          "Salads"
+        ],
+        "challenges": [
+          "Cross-contamination in some kitchens"
+        ],
+        "tips": [
+          "Inform your server of your dietary needs to ensure proper precautions are taken."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure meat and seafood are cooked properly."
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but ensure vendors maintain good hygiene practices."
+      ],
+      "water_safety": "Tap water in Jersey is safe to drink.",
+      "common_issues": [
+        "Occasional food allergies due to unfamiliar ingredients."
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Jersey General Hospital"
+        ],
+        "poison_control": "01534 445445"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Indian",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "The Indian Ocean",
+            "location": "St Helier",
+            "price_range": "£15-£30",
+            "description": "Popular for its authentic Indian flavors and extensive menu."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Common",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "China Red",
+            "location": "St Helier",
+            "price_range": "£10-£25",
+            "description": "Known for its traditional Chinese dishes and friendly service."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Waitrose",
+        "Co-op",
+        "M&S Food"
+      ],
+      "local_markets": [
+        {
+          "name": "Central Market",
+          "location": "St Helier",
+          "specialty": "Fresh produce and local delicacies",
+          "operating_hours": "Mon-Sat: 7:30am - 5:30pm"
+        }
+      ],
+      "imported_goods_availability": "Good selection of imported goods, though prices can be higher.",
+      "cost_comparison": "Grocery costs are higher than in mainland UK due to importation.",
+      "online_options": [
+        "Waitrose Online",
+        "Co-op Online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Reservations are recommended for popular restaurants.",
+        "Dress codes may apply in upscale dining establishments."
+      ],
+      "tipping_practices": "Tipping around 10-15% is customary if service is not included.",
+      "table_manners": [
+        "Wait to be seated by the host.",
+        "Keep elbows off the table."
+      ],
+      "cultural_notes": [
+        "Dining is often a leisurely affair, especially in the evening."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Jersey Royal Potatoes",
+          "Asparagus"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Lobster",
+          "Crab"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Jersey Kitchen",
+        "location": "St Helier",
+        "focus": "Local cuisine and seafood",
+        "price_range": "£50-£100",
+        "languages_offered": [
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Deliveroo",
+      "Jersey Eats"
+    ]
+  },
+  "cultural": {
+    "country": "Jersey",
+    "summary": "Jersey, a unique blend of British and French cultures, offers a rich tapestry of cultural events and traditions. The island's cultural calendar is filled with events that celebrate its heritage, natural beauty, and community spirit. Expatriates are encouraged to participate in these events to fully integrate and enjoy the vibrant local culture.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Liberation Day",
+        "local_name": "Jour de la Libération",
+        "description": "Celebrates the liberation of Jersey from German occupation during World War II.",
+        "date": {
+          "fixed_date": "05-09",
+          "date_description": "9th of May"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates the end of German occupation in 1945.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Historical reenactments"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "St Helier"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local parades and community events.",
+            "Respect the historical significance of the day."
+          ]
+        }
+      },
+      {
+        "name": "Battle of Flowers",
+        "local_name": "Bataille des Fleurs",
+        "description": "A vibrant floral parade that is one of Jersey's most famous festivals.",
+        "date": {
+          "date_description": "Second Thursday in August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Celebrates the beauty of the island's flora and community spirit.",
+        "typical_activities": [
+          "Floral floats parade",
+          "Live music",
+          "Evening moonlight parade"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "St Helier"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in float building and decorating.",
+            "Enjoy the parade and festivities."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Jersey International Air Display",
+        "description": "An annual air show featuring a variety of aircraft displays.",
+        "date": {
+          "date_description": "September"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Showcases aviation history and modern aircraft.",
+        "typical_activities": [
+          "Aircraft displays",
+          "Aviation exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "St Aubin's Bay"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Arrive early for good viewing spots.",
+            "Be prepared for large crowds."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "La Fête dé Noué",
+        "description": "A Christmas festival with markets and festive activities.",
+        "date": {
+          "date_description": "December"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Celebrates the festive season with local traditions.",
+        "typical_activities": [
+          "Christmas markets",
+          "Festive lights",
+          "Carol singing"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "St Helier"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local markets and events.",
+            "Experience traditional Jersey Christmas customs."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Easter",
+        "description": "Christian holiday celebrating the resurrection of Jesus Christ.",
+        "date": {
+          "lunar_date": "First Sunday after the first full moon following the vernal equinox",
+          "date_description": "Varies each year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "A major Christian festival with religious and cultural significance.",
+        "typical_activities": [
+          "Church services",
+          "Easter egg hunts",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Join local church services.",
+            "Participate in community Easter events."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public holidays in Jersey are regulated by the Employment (Jersey) Law 2003.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "summary": "Jersey offers a diverse education system with options for both local and international curricula. The island's education system is well-regarded, providing a range of opportunities for expatriate families.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Further Education"
+      ],
+      "compulsory_education": "Ages 5 to 16",
+      "progression_path": "Students typically progress from primary to secondary education, with options for further education or vocational training."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the Jersey Curriculum.",
+        "curriculum": [
+          "Jersey Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "5-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence in Jersey"
+        ],
+        "availability": "High"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering a variety of curricula.",
+        "curriculum": [
+          "British Curriculum",
+          "International Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "£5,000-£15,000 per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Moderate",
+        "notable_examples": [
+          "St Michael's Preparatory School",
+          "Jersey College for Girls"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula suitable for expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "£10,000-£20,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Interview"
+        ],
+        "availability": "Limited",
+        "notable_examples": [
+          "St George's Preparatory School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Jersey Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum"
+      ],
+      "language_requirements": "English proficiency is required for most schools.",
+      "examination_systems": [
+        "GCSE",
+        "A-Levels",
+        "IB Diploma"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to July",
+      "terms": [
+        "Autumn Term",
+        "Spring Term",
+        "Summer Term"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Break"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Further Education Colleges",
+          "description": "Colleges offering vocational training and A-Level courses.",
+          "notable_examples": [
+            "Highlands College"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Study abroad opportunities",
+        "Exchange programs"
+      ],
+      "admission_requirements": [
+        "Completion of secondary education",
+        "Specific course prerequisites"
+      ],
+      "visa_information": "Students from outside the UK and EU may require a student visa.",
+      "scholarship_opportunities": [
+        "Jersey Bursary Scheme"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Individual Education Plans",
+        "Specialist support staff"
+      ],
+      "schools": [
+        "Mont à l'Abbé School"
+      ],
+      "legal_rights": "Children with special educational needs are entitled to appropriate education under Jersey law."
+    },
+    "language_considerations": [
+      "English is the primary language of instruction.",
+      "French is offered as a second language in many schools."
+    ],
+    "registration_process": [
+      "Contact the school directly for application forms.",
+      "Submit required documents such as proof of residence and previous school records."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools are free.",
+        "Private and international schools range from £5,000 to £20,000 per year."
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "School trips",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Means-tested bursaries",
+        "Scholarships for academic excellence"
+      ]
+    },
+    "accreditation_information": [
+      "Schools in Jersey are accredited by the Jersey Education Department.",
+      "International schools may have additional accreditations such as CIS or IB."
+    ],
+    "legal_notes": [
+      {
+        "title": "Education in Jersey is governed by the Education (Jersey) Law 1999.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Jersey offers a dynamic job market with opportunities in finance, tourism, and agriculture. The island's employment landscape is shaped by its unique status as a Crown Dependency, offering a mix of local and international business opportunities.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application through employer",
+        "Provide proof of job offer",
+        "Submit personal identification documents"
+      ],
+      "requirements": [
+        "Job offer from a Jersey-based employer",
+        "Proof of qualifications",
+        "Valid passport"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "£150",
+      "renewal_process": [
+        "Submit renewal application",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits are issued by the Government of Jersey and are employer-specific.",
+          "source": "Government of Jersey",
+          "links": [
+            {
+              "url": "https://www.gov.je",
+              "label": "Government of Jersey"
+            }
+          ]
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Jersey employer",
+          "Relevant qualifications"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Work visas are subject to immigration control and must be renewed annually.",
+            "source": "Government of Jersey",
+            "links": [
+              {
+                "url": "https://www.gov.je",
+                "label": "Government of Jersey"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days rule",
+        "Permanent home in Jersey"
+      ],
+      "income_tax_rates": "20% flat rate",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "May 31",
+      "tax_treaties": [
+        "United Kingdom",
+        "France"
+      ],
+      "special_expat_provisions": [
+        "Non-resident tax relief"
+      ],
+      "double_taxation_agreements": [
+        "UK",
+        "France",
+        "Germany"
+      ],
+      "legal_notes": [
+        {
+          "title": "Taxation in Jersey is governed by the Income Tax (Jersey) Law 1961.",
+          "source": "Government of Jersey",
+          "links": [
+            {
+              "url": "https://www.gov.je",
+              "label": "Government of Jersey"
+            }
+          ]
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "6% employee, 6.5% employer",
+      "legal_notes": [
+        {
+          "title": "Social security contributions are mandatory for all employed individuals.",
+          "source": "Government of Jersey",
+          "links": [
+            {
+              "url": "https://www.gov.je",
+              "label": "Government of Jersey"
+            }
+          ]
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business license",
+        "Self-employed visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business name",
+        "Obtain necessary licenses"
+      ],
+      "taxation": "Subject to income tax and social security contributions",
+      "legal_notes": [
+        {
+          "title": "Freelancers must comply with local business regulations and tax laws.",
+          "source": "Government of Jersey",
+          "links": [
+            {
+              "url": "https://www.gov.je",
+              "label": "Government of Jersey"
+            }
+          ]
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Jersey does not currently offer a specific digital nomad visa.",
+          "source": "Government of Jersey",
+          "links": [
+            {
+              "url": "https://www.gov.je",
+              "label": "Government of Jersey"
+            }
+          ]
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "£10.50 per hour",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "1.5x pay rate for hours over 40 per week",
+      "paid_leave_entitlement": "20 days per year",
+      "maternity_paternity_leave": "26 weeks maternity, 2 weeks paternity",
+      "termination_rules": "Statutory notice period required",
+      "legal_notes": [
+        {
+          "title": "Employment rights are protected under the Employment (Jersey) Law 2003.",
+          "source": "Government of Jersey",
+          "links": [
+            {
+              "url": "https://www.gov.je",
+              "label": "Government of Jersey"
+            }
+          ]
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Business license required",
+        "Local partner may be needed"
+      ],
+      "company_types": [
+        "Sole trader",
+        "Limited company",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "No minimum for most businesses",
+      "legal_notes": [
+        {
+          "title": "Starting a business in Jersey requires compliance with local business regulations.",
+          "source": "Government of Jersey",
+          "links": [
+            {
+              "url": "https://www.gov.je",
+              "label": "Government of Jersey"
+            }
+          ]
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "All employment and business activities in Jersey are subject to local laws and regulations.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Jersey",
+    "summary": "Jersey, with its blend of British and French influences, has a unique set of social customs and etiquette. Understanding these can help expats integrate smoothly into the local community.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet people with a handshake.",
+          "Use polite language and titles until invited to use first names.",
+          "Punctuality is valued in both social and business settings."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public Behavior",
+        "practices": [
+          "Queueing is important; always wait your turn.",
+          "Maintain a moderate tone of voice in public spaces."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing personal finances or asking about someone's salary.",
+        "severity": "Moderate",
+        "context": "Social and Business",
+        "recommendation": "Avoid discussing money matters unless it's necessary for business."
+      },
+      {
+        "description": "Making jokes about the British monarchy.",
+        "severity": "Severe",
+        "context": "Social",
+        "recommendation": "Refrain from making jokes about the monarchy as it can be seen as disrespectful."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for meetings.",
+        "Begin with a handshake and exchange business cards."
+      ],
+      "gift_giving": [
+        "Gifts are not commonly exchanged in business settings.",
+        "If giving a gift, ensure it is modest and appropriate."
+      ],
+      "negotiation_style": [
+        "Direct but polite communication is preferred.",
+        "Decisions may take time as consensus is often sought."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of a meeting.",
+        "Treat the card with respect and take a moment to read it."
+      ],
+      "dress_code": "Business attire is generally formal, with suits and ties for men and equivalent for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait to be seated by the host.",
+        "Keep elbows off the table and wait for everyone to be served before starting."
+      ],
+      "common_dishes": [
+        "Jersey Royal Potatoes",
+        "Lobster",
+        "Seafood dishes"
+      ],
+      "dining_customs": [
+        "It is polite to offer to pay or split the bill.",
+        "Compliment the host on the meal."
+      ],
+      "tipping_practices": "Tipping is customary at around 10-15% if service is not included."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Hello",
+          "pronunciation": "huh-loh",
+          "meaning": "A common greeting",
+          "context": "General"
+        },
+        {
+          "phrase": "Thank you",
+          "pronunciation": "thangk yoo",
+          "meaning": "Expression of gratitude",
+          "context": "General"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Ms."
+      ],
+      "tone_and_volume": "Maintain a moderate tone and volume; loudness can be seen as rude.",
+      "taboo_topics": [
+        "Personal finances",
+        "Political opinions"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Used to show you are listening or agree with someone."
+        },
+        {
+          "description": "Pointing",
+          "meaning": "Can be considered rude",
+          "appropriate_use": "Avoid pointing directly at people.",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Maintain an arm's length distance during conversations.",
+      "touching": "Handshakes are common; other forms of touch are less common unless you know the person well.",
+      "eye_contact": "Maintain eye contact to show attentiveness and sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays",
+        "Celebration of Christian holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Be respectful and quiet."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Church services, family gatherings, and festive meals."
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies",
+          "significance": "Commemorates the resurrection of Jesus.",
+          "public_observances": "Church services, Easter egg hunts."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat attire is common.",
+      "business": "Formal business attire is expected in professional settings.",
+      "religious_sites": "Modest clothing is recommended.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable on beaches, but cover up when leaving the beach."
+    },
+    "tipping_culture": "Tipping is appreciated but not obligatory, typically around 10-15% in restaurants if service is not included.",
+    "gift_giving": [
+      "Gifts are not expected but appreciated in social settings.",
+      "If invited to a home, consider bringing flowers or a bottle of wine."
+    ],
+    "public_behavior": [
+      "Maintain a moderate tone of voice.",
+      "Respect queueing systems."
+    ],
+    "home_visit_customs": [
+      "Remove shoes if the host does so.",
+      "Bring a small gift as a token of appreciation."
+    ],
+    "regional_differences": [
+      {
+        "region": "St Helier",
+        "notable_differences": [
+          "More cosmopolitan and fast-paced compared to rural areas."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public behavior and etiquette are subject to local laws and social norms.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "internet": {
+    "country": "Jersey",
+    "summary": "Jersey offers robust internet infrastructure with high-speed broadband and extensive mobile coverage, making it an ideal location for digital nomads and expats. The island's connectivity is supported by multiple service providers, ensuring reliable and fast internet access.",
+    "introduction": "Jersey's internet landscape is well-developed, with a focus on providing high-speed connectivity to both residents and businesses. The island's strategic location and advanced infrastructure make it a hub for digital activities.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Jersey is served by several internet service providers offering a range of broadband packages.",
+        "apps_websites": [
+          {
+            "name": "JT Global",
+            "type": "both",
+            "description": "JT Global is the leading telecommunications provider in Jersey, offering high-speed broadband and mobile services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various packages available, starting from £30 per month.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by residents and businesses for reliable internet services.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.jtglobal.com"
+            },
+            "media": [
+              {
+                "url": "https://www.jtglobal.com/media.jpg",
+                "type": "image",
+                "caption": "JT Global headquarters",
+                "alt": "JT Global building"
+              }
+            ],
+            "legal_considerations": [
+              "Subject to local telecommunications regulations."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Mobile coverage in Jersey is extensive, with several operators providing 4G and 5G services.",
+        "apps_websites": [
+          {
+            "name": "Sure",
+            "type": "both",
+            "description": "Sure offers comprehensive mobile services including 4G and 5G coverage across Jersey.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile plans start from £10 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Popular among locals for competitive pricing and reliable service.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.sure.com"
+            },
+            "media": [
+              {
+                "url": "https://www.sure.com/media.jpg",
+                "type": "image",
+                "caption": "Sure mobile network",
+                "alt": "Sure mobile network coverage"
+              }
+            ],
+            "legal_considerations": [
+              "Complies with Jersey's telecommunications laws."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High, with over 95% of households having internet access.",
+      "mobile_usage": "Extensive, with high smartphone penetration and widespread 4G/5G coverage.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Fiber optic broadband is widely available.",
+        "Public Wi-Fi is accessible in many areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet services in Jersey are regulated by the Jersey Competition Regulatory Authority.",
+        "source": "JCRA",
+        "links": [
+          {
+            "url": "https://www.jcra.je",
+            "label": "JCRA"
+          }
+        ]
+      }
+    ],
+    "cultural_notes": [
+      "Digital communication is prevalent, with social media and messaging apps widely used."
+    ],
+    "recent_trends": [
+      "Increasing adoption of 5G technology.",
+      "Growth in remote working and digital nomadism."
+    ],
+    "expert_recommendations": [
+      "Consider JT Global for comprehensive internet and mobile packages.",
+      "Ensure your devices are compatible with local networks for seamless connectivity."
+    ]
+  },
+  "language": {
+    "summary": "Jersey, a Crown Dependency of the United Kingdom, primarily uses English as its official language. French is also recognized officially, reflecting the island's historical ties. The local dialect, Jèrriais, is spoken by a small portion of the population and is considered part of the island's cultural heritage.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English",
+      "nativeScript": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Very Easy",
+    "difficultyReasoning": [
+      "English is a global language with extensive resources available for learning.",
+      "Most expats are already familiar with English, making integration easier."
+    ],
+    "percentageOfSpeakers": 95,
+    "useInBusiness": "English is the primary language used in business, government, and education.",
+    "useInTourism": "English is widely used in the tourism industry, making it easy for visitors to communicate.",
+    "keyPhrases": [
+      {
+        "phrase": "Hello",
+        "pronunciation": "huh-loh",
+        "meaning": "A common greeting"
+      },
+      {
+        "phrase": "Thank you",
+        "pronunciation": "thangk yoo",
+        "meaning": "Expression of gratitude"
+      },
+      {
+        "phrase": "Goodbye",
+        "pronunciation": "guhd-bai",
+        "meaning": "A common farewell"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Jèrriais",
+        "regions": [
+          "Jersey"
+        ],
+        "speakers": "Approximately 2,000",
+        "description": "Jèrriais is a variety of Norman language spoken in Jersey. It is considered a cultural heritage language and is taught in some schools."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 5,
+        "regions": [
+          "Jersey"
+        ],
+        "usefulnessForExpats": "French is useful for understanding local place names and historical documents."
+      },
+      {
+        "name": "Portuguese",
+        "percentage": 3,
+        "usefulnessForExpats": "Portuguese is spoken by the immigrant community, particularly those from Madeira."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering courses in English and French.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française de Jersey",
+        "description": "Offers French language courses and cultural events.",
+        "link": {
+          "url": "https://www.afjersey.com",
+          "title": "Alliance Française de Jersey"
+        },
+        "cost": "Varies by course",
+        "bestFor": [
+          "Intermediate learners",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Jèrriais: Jersey's Native Tongue",
+        "description": "A comprehensive guide to learning Jèrriais.",
+        "cost": "£15",
+        "bestFor": [
+          "Cultural enthusiasts",
+          "Advanced learners"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "English is the primary language of instruction and business in Jersey.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Jersey is governed by local laws, and both civil and religious ceremonies are recognized. Foreign marriages are generally recognized, and marriage can have implications for visa status and property rights.",
+    "legal_notes": [
+      {
+        "title": "Marriage in Jersey is regulated by the Marriage and Civil Status (Jersey) Law 2001.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ],
+    "can_naturalize": false,
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Marriages conducted in Jersey are generally recognized abroad, but it is advisable to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Proof of Address",
+        "description": "Document showing current address in Jersey.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document stating there are no legal barriers to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Notice of Marriage",
+          "description": "Submit a notice of marriage at the Office of the Superintendent Registrar.",
+          "estimated_time": "1 week",
+          "location": "Office of the Superintendent Registrar, St Helier",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Proof of Address",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony at the chosen venue.",
+          "estimated_time": "1 day",
+          "location": "Approved venue or church",
+          "documents_needed": [
+            "Marriage Schedule"
+          ]
+        },
+        {
+          "name": "Registration of Marriage",
+          "description": "Register the marriage with the Superintendent Registrar.",
+          "estimated_time": "1 day",
+          "location": "Office of the Superintendent Registrar, St Helier",
+          "documents_needed": [
+            "Marriage Schedule"
+          ]
+        }
+      ],
+      "total_estimated_time": "2-3 weeks",
+      "total_estimated_cost": "£200-£500"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Church of England",
+        "Catholic",
+        "Methodist"
+      ],
+      "notes": "Religious ceremonies must be conducted by a recognized religious official."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Legal advice recommended"
+      ],
+      "notes": "Prenuptial agreements are recognized but may be subject to judicial review."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint unless specified otherwise.",
+      "separate_property": "Property owned prior to marriage remains separate.",
+      "inheritance": "Spouses have inheritance rights under Jersey law."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "2 years",
+      "extension_options": [
+        "2-year extension",
+        "Indefinite Leave to Remain"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Financial support evidence",
+        "Accommodation details"
+      ]
+    },
+    "divorce_information": {
+      "process": "File a petition for divorce at the Royal Court of Jersey.",
+      "grounds": [
+        "Adultery",
+        "Unreasonable behavior",
+        "Separation for more than 2 years"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "Jersey's media landscape is diverse, with a mix of traditional and digital outlets catering to both local and expatriate audiences. The island's media is predominantly English-language, providing easy access for expats. Press freedom is generally respected, with media outlets operating independently.",
+    "media_landscape_overview": "Jersey has a well-established media environment with a variety of outlets including newspapers, radio, and online platforms. The media serves to inform the public on local and international issues, with a focus on community news and events.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Jersey enjoys a high level of press freedom, with minimal government interference in media operations. Journalists are able to report on a wide range of issues without significant restrictions.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Jersey Evening Post",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.jerseyeveningpost.com",
+        "description": "The leading newspaper in Jersey, providing comprehensive coverage of local news, politics, and events.",
+        "coverage": "regional",
+        "ownership": "Guiton Group",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "£5 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "BBC Radio Jersey",
+        "type": "radio",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bbc.co.uk/radiojersey",
+        "description": "A local branch of the BBC, providing news, talk shows, and music tailored to Jersey's audience.",
+        "coverage": "regional",
+        "ownership": "BBC",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "FM",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Bailiwick Express",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bailiwickexpress.com",
+        "description": "An online news platform offering the latest news and features relevant to Jersey and the Channel Islands.",
+        "coverage": "regional",
+        "ownership": "Bailiwick Publishing",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile App"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "St Helier",
+        "description": "The capital and largest town of Jersey, St Helier is the hub of the island's media activities.",
+        "local_outlets": [
+          {
+            "name": "Channel 103",
+            "type": "radio",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.channel103.com",
+            "description": "A popular local radio station providing music, news, and community updates.",
+            "coverage": "local",
+            "ownership": "Tindle Radio Group",
+            "political_leaning": "neutral",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "FM",
+              "Online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Expat Focus Podcast",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatfocus.com/podcast",
+        "description": "A podcast offering insights and advice for expatriates living in Jersey and other locations.",
+        "coverage": "international",
+        "ownership": "Expat Focus",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Podcast",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Jersey Evening Post on Facebook",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/jerseyeveningpost",
+          "description": "The social media presence of the Jersey Evening Post, providing news updates and community engagement.",
+          "coverage": "regional",
+          "ownership": "Guiton Group",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Jersey",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "A news aggregator providing a collection of news articles from various Jersey sources.",
+          "coverage": "regional",
+          "ownership": "Google",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Web",
+            "Mobile App"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatfocus.com/jersey",
+          "title": "Expat Focus Jersey Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Subscribe to local newspapers online for the most comprehensive news coverage.",
+      "Tune into local radio stations for real-time updates and community news.",
+      "Join expat forums and social media groups to connect with other expatriates and stay informed about local events."
+    ],
+    "legal_notes": [
+      {
+        "title": "Media operations in Jersey are subject to the Broadcasting Act 1990 and other relevant regulations.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Jersey offers a vibrant social scene for expats, with numerous opportunities for networking, language exchange, and community building. The island's expat communities are welcoming, making it easy for newcomers to integrate and form lasting connections.",
+    "legal_notes": [
+      {
+        "title": "Meetups and social gatherings in Jersey must comply with local public health regulations.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, offering a variety of groups and events in Jersey.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in social and professional networking",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various Facebook groups cater to expats in Jersey, providing a space for social interaction and event organization.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, and interest-based communities",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "The Royal Yacht",
+        "type": "offline",
+        "description": "A popular venue for social gatherings and networking events in St Helier.",
+        "url": "https://www.theroyalyacht.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professionals and expats",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "St Helier Town Hall",
+        "type": "offline",
+        "description": "A central location for community events and public meetings.",
+        "url": "https://www.sthelier.je",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Local residents and expats",
+        "cost": "Free to low-cost"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Jersey Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular meetup for expats to network and share experiences.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Jersey-Expat-Meetup",
+            "title": "Jersey Expat Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "St Helier"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Language Exchange Café",
+        "frequency": "Bi-weekly",
+        "description": "A casual event for language learners to practice and improve their skills.",
+        "typical_attendance": "10-30 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Language-Exchange-Cafe-Jersey",
+            "title": "Language Exchange Café"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "St Helier"
+        ],
+        "entry_requirements": "Open to all language levels",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Jersey Expats Network",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Community Support"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "A community for expatriates living in Jersey to connect, share experiences, and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Social events",
+          "Workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/JerseyExpatsNetwork",
+            "title": "Jersey Expats Network"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Jersey Language Exchange",
+        "focus": [
+          "Language Learning",
+          "Cultural Exchange"
+        ],
+        "size": "200+ members",
+        "established": "2018",
+        "description": "A group dedicated to language learning and cultural exchange among locals and expats.",
+        "membership_requirements": "Open to all interested in language exchange",
+        "typical_activities": [
+          "Language meetups",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Jersey-Language-Exchange",
+            "title": "Jersey Language Exchange"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Jersey Finance Network",
+        "industry": "Finance",
+        "description": "A network for professionals in the finance industry to connect and share insights.",
+        "key_organizations": [
+          {
+            "name": "Jersey Finance",
+            "type": "Industry Body",
+            "description": "Promotes and represents Jersey's finance industry.",
+            "links": [
+              {
+                "url": "https://www.jerseyfinance.je",
+                "title": "Jersey Finance"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Finance Networking Evening",
+            "frequency": "Quarterly",
+            "description": "An event for finance professionals to network and discuss industry trends.",
+            "typical_attendance": "50-100 people",
+            "links": [
+              {
+                "url": "https://www.jerseyfinance.je/events",
+                "title": "Jersey Finance Events"
+              }
+            ],
+            "platforms": [
+              "Jersey Finance"
+            ],
+            "neighborhoods": [
+              "St Helier"
+            ],
+            "entry_requirements": "Finance industry professionals",
+            "cost_range": "Free to £20"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Jersey has a unique blend of British and French cultural influences.",
+        "The island's social scene is more intimate compared to larger cities."
+      ],
+      "etiquette_tips": [
+        "Punctuality is valued in social settings.",
+        "It's common to greet with a handshake."
+      ],
+      "common_misconceptions": [
+        "Jersey is often mistaken as part of the UK, but it is a Crown Dependency."
+      ],
+      "friendship_formation": "Friendships are often formed through shared activities and community events.",
+      "business_networking": "Networking is important, with many opportunities through industry events and meetups."
+    },
+    "city_specific_info": [
+      {
+        "city": "St Helier",
+        "description": "The capital and largest town of Jersey, offering a vibrant social and cultural scene.",
+        "popular_areas": [
+          "Royal Square",
+          "The Waterfront",
+          "King Street"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but exercise usual precautions in crowded areas.",
+        "transportation_tips": "Public transport is reliable, and cycling is popular."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer months are popular for outdoor events and festivals.",
+      "Winter may have fewer events due to weather conditions."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Jersey offers various language exchange options for those looking to improve their language skills.",
+      "options": [
+        "Language Exchange Café",
+        "Jersey Language Exchange"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Jersey Retirees Club",
+          "focus": [
+            "Social Activities",
+            "Community Support"
+          ],
+          "size": "100+ members",
+          "established": "2010",
+          "description": "A community for retirees in Jersey to socialize and engage in activities.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Monthly lunches",
+            "Day trips",
+            "Workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/JerseyRetireesClub",
+              "title": "Jersey Retirees Club"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural outings",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Check for accessibility options at venues."
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Jersey Family Network",
+          "focus": [
+            "Family Activities",
+            "Parent Support"
+          ],
+          "size": "300+ members",
+          "established": "2012",
+          "description": "A network for families in Jersey to connect and participate in family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings",
+            "Parenting workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/JerseyFamilyNetwork",
+              "title": "Jersey Family Network"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Family picnics",
+        "Educational workshops",
+        "Community events"
+      ],
+      "considerations": [
+        "Ensure venues are child-friendly and safe."
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Jersey",
+    "summary": "Jersey offers a unique real estate market characterized by its limited land area and high demand. The island's property market is competitive, with a range of options for both buyers and renters. Expats will find that certain areas are more welcoming and accessible, with legal requirements to consider when purchasing property.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "125 years"
+      ],
+      "renewal_options": [
+        "Negotiable at end of lease term"
+      ],
+      "notes": [
+        "Leasehold properties are common, especially in apartment complexes."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property transactions in Jersey are governed by the Property (Jersey) Law 1991.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "£300,000-£800,000",
+        "notes": [
+          "Condominiums are popular among expats due to their amenities and locations."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "£500,000-£2,000,000",
+        "notes": [
+          "Houses offer more space and privacy, often with gardens."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "£1,500,000-£5,000,000",
+        "notes": [
+          "Villas are luxurious and often located in prime areas."
+        ],
+        "suitable_for": [
+          "High-net-worth individuals",
+          "Large families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "St Helier",
+        "description": "The capital and largest town of Jersey, offering a vibrant urban lifestyle.",
+        "average_price_per_sqm": 7000,
+        "currency": "GBP",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shops",
+          "Restaurants",
+          "Cultural venues"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "St Brelade",
+        "description": "Known for its beautiful beaches and relaxed atmosphere.",
+        "average_price_per_sqm": 6000,
+        "currency": "GBP",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beaches",
+          "Parks",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": false,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Hire a local lawyer to handle the transaction.",
+        "Conduct property surveys and checks.",
+        "Exchange contracts and pay a deposit.",
+        "Complete the sale and register the property."
+      ],
+      "typical_timeframe": "6-12 weeks",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Legal residency status"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "30 years"
+      ],
+      "notes": [
+        "Mortgage availability depends on residency status and financial standing."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "3 years",
+        "requirements": [
+          "Investment of at least £1 million",
+          "Proof of funds"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Provides a pathway to permanent residency."
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Job offer from a Jersey employer",
+          "Proof of qualifications"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Tied to employment with the sponsoring employer."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 20,
+      "stamp_duty": 0.5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Jersey has a favorable tax regime with no capital gains or inheritance tax."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Broadlands Estates",
+        "website": "https://www.broadlandsjersey.com",
+        "contact": "info@broadlandsjersey.com",
+        "email": "info@broadlandsjersey.com",
+        "phone": "+44 1534 880770",
+        "legal_notes": [
+          {
+            "title": "Broadlands Estates is regulated by the Jersey Estate Agents Association.",
+            "source": "Jersey Estate Agents Association",
+            "links": [
+              {
+                "url": "https://www.jeaa.je",
+                "label": "Jersey Estate Agents Association"
+              }
+            ]
+          }
+        ],
+        "image_url": "https://www.broadlandsjersey.com/logo.jpg",
+        "specializes_in": [
+          "Residential sales",
+          "Property management"
+        ],
+        "languages_spoken": [
+          "English",
+          "French"
+        ],
+        "years_in_business": 40,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "GBP",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Understanding local legal terminology"
+      ],
+      "tips": [
+        "Hire a local lawyer to assist with legal documents."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.gov.je/PlanningBuilding/LawsRegs/Pages/BuyingSellingProperty.aspx",
+        "title": "Government of Jersey - Buying and Selling Property"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Jersey",
+    "summary": "Jersey offers a well-connected transportation system, with public buses being the primary mode of public transport. The island's compact size makes driving convenient, and cycling is also popular. Expats will find it easy to navigate the island, with various options for local and international travel.",
+    "majorCities": [
+      {
+        "name": "St Helier",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Extensive bus network",
+          "Central hub for island transport"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "LibertyBus",
+        "type": "bus",
+        "coverage": [
+          "St Helier",
+          "St Brelade",
+          "St Saviour",
+          "St Peter",
+          "St Ouen"
+        ],
+        "operatingHours": "06:00 - 23:00",
+        "paymentOptions": [
+          "Cash",
+          "Contactless card",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "£2.20 per ride",
+          "daily": "£8.40",
+          "monthly": "£50.00"
+        },
+        "accessibility": "Wheelchair accessible buses available",
+        "apps": [
+          {
+            "url": "https://www.libertybus.je/app",
+            "title": "LibertyBus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.libertybus.je",
+            "title": "LibertyBus Website"
+          }
+        ],
+        "tips": [
+          "Purchase a monthly pass for cost savings if commuting regularly.",
+          "Check the app for real-time bus schedules."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Jersey Taxis",
+        "availability": [
+          "St Helier",
+          "St Brelade",
+          "St Saviour"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card",
+          "Mobile payment"
+        ],
+        "averageCost": "£10-£20 for a typical ride",
+        "apps": [
+          {
+            "url": "https://www.jerseytaxis.je",
+            "title": "Jersey Taxis App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Book in advance during peak hours.",
+          "Use the app for fare estimates and booking."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign license"
+        ],
+        "residents": [
+          "Jersey license after 12 months"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained roads",
+      "trafficLevels": "Moderate, higher in St Helier during peak hours",
+      "parkingAvailability": "Limited in central areas, ample in suburbs",
+      "fuelCost": "£1.30 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Europcar",
+          "Hertz"
+        ],
+        "averageCosts": "£30-£50 per day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Consider renting a car for exploring rural areas.",
+        "Parking can be challenging in St Helier; use public transport if possible."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "bus",
+          "routes": [
+            "St Helier to St Brelade",
+            "St Helier to St Ouen"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.libertybus.je",
+              "title": "LibertyBus Booking"
+            }
+          ],
+          "averageCost": "£2.20 per ride",
+          "comfort": "Comfortable seating, air-conditioned",
+          "duration": "20-30 minutes"
+        }
+      ],
+      "tips": [
+        "Use the LibertyBus app for route planning.",
+        "Buses are the most efficient way to travel between towns."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "LibertyBus",
+        "Jersey Taxis",
+        "Car rental"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option.",
+      "safetyTips": [
+        "Always wear seatbelts in cars.",
+        "Be cautious when driving on narrow rural roads."
+      ],
+      "accessibilityNotes": "Public buses are equipped for wheelchair access."
+    },
+    "seasonalConsiderations": [
+      "Tourist season (summer) may lead to crowded buses.",
+      "Winter weather can affect driving conditions."
+    ],
+    "legal_notes": [
+      {
+        "title": "Transportation services in Jersey are regulated by the Government of Jersey.",
+        "source": "Government of Jersey",
+        "links": [
+          {
+            "url": "https://www.gov.je",
+            "label": "Government of Jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Jersey experiences a temperate maritime climate, characterized by mild winters and cool summers. The island's weather is influenced by the Atlantic Ocean, leading to moderate temperatures and relatively high humidity throughout the year.",
+    "climate_classification": "Cfb (Marine West Coast Climate)",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 13,
+          "average_low_celsius": 7,
+          "average_high_fahrenheit": 55,
+          "average_low_fahrenheit": 45
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Spring in Jersey is mild with increasing sunshine and blooming flora. Rainfall is moderate, and temperatures gradually rise.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and exploring the island.",
+          "Allergy sufferers may need to prepare for pollen."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 14,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 57
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Summers are cool and pleasant with long daylight hours. Occasional rain showers occur, but sunshine is frequent.",
+        "expat_considerations": [
+          "Peak tourist season; expect crowded attractions.",
+          "Perfect for beach activities and festivals."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 17,
+          "average_low_celsius": 11,
+          "average_high_fahrenheit": 63,
+          "average_low_fahrenheit": 52
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 14
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Autumn sees a gradual cooling with increased rainfall. The island's foliage turns vibrant, creating picturesque landscapes.",
+        "expat_considerations": [
+          "Ideal for hiking and enjoying autumn colors.",
+          "Prepare for wetter conditions with appropriate clothing."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 9,
+          "average_low_celsius": 4,
+          "average_high_fahrenheit": 48,
+          "average_low_fahrenheit": 39
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 16
+        },
+        "humidity": {
+          "average_percent": 90,
+          "morning_percent": 95,
+          "evening_percent": 85
+        },
+        "description": "Winters are mild but damp, with frequent rain and overcast skies. Snow is rare but possible.",
+        "expat_considerations": [
+          "Ensure homes are well-insulated against dampness.",
+          "Limited daylight hours; plan outdoor activities accordingly."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 30,
+      "seasonal_variations": [
+        {
+          "season": "Spring",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "Pollen"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 25,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "Particulate Matter"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "Nitrogen Dioxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive individuals may experience mild effects during high pollen or pollution days."
+      ],
+      "best_regions": [
+        "St Brelade",
+        "St Ouen"
+      ],
+      "worst_regions": [
+        "St Helier"
+      ]
+    },
+    "humidity_overview": "Jersey experiences high humidity levels year-round, averaging around 80-90%. This can lead to a feeling of dampness, especially in winter months.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas"
+        ],
+        "typical_season": [
+          "Winter",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Ensure proper drainage around properties.",
+          "Stay informed about weather alerts."
+        ],
+        "emergency_resources": [
+          {
+            "title": "Jersey Met Office",
+            "url": "https://www.gov.je/weather"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "St Helier",
+        "cities": [
+          "St Helier"
+        ],
+        "climate_type": "Urban Maritime",
+        "description": "St Helier experiences slightly warmer temperatures due to urban heat effects.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher temperatures",
+          "More sheltered from winds"
+        ]
+      },
+      {
+        "region": "St Brelade",
+        "cities": [
+          "St Brelade"
+        ],
+        "climate_type": "Coastal",
+        "description": "Known for its beautiful beaches, St Brelade enjoys milder temperatures and more sunshine.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "More sunshine",
+          "Less rainfall"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May",
+      "June",
+      "September"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "St Brelade",
+          "St Ouen"
+        ],
+        "why": "These regions offer a pleasant climate with more sunshine and less rainfall."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Umbrella"
+        ],
+        "optional": [
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "T-shirts",
+          "Shorts"
+        ],
+        "optional": [
+          "Swimwear"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Raincoat",
+          "Boots"
+        ],
+        "optional": [
+          "Scarf"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Gloves"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "High humidity can affect those with respiratory conditions.",
+      "Ensure homes are ventilated to prevent mold."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather warnings and alerts are issued by the Jersey Met Office.",
+        "source": "Jersey Met Office",
+        "links": [
+          {
+            "url": "https://www.gov.je/weather",
+            "label": "Jersey Met Office"
+          }
+        ]
+      }
+    ]
+  }
+}

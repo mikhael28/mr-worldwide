@@ -1,0 +1,4050 @@
+{
+  "country_code": "AU",
+  "country": "Australia",
+  "banking": {
+    "country_code": "AU",
+    "country": "Australia",
+    "summary": "A well-established banking system with both local and international banks offering comprehensive services for residents and foreigners.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings account"
+        ],
+        "additional_documents": [
+          "Proof of temporary address",
+          "Return ticket"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student account",
+          "Basic savings account"
+        ],
+        "additional_documents": [
+          "Enrollment letter",
+          "Student ID"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Tax file number"
+        ]
+      },
+      {
+        "visa_type": "Permanent Resident",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Permanent resident card",
+          "Tax file number"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport or national ID",
+      "Proof of address (utility bill, rental agreement)",
+      "Tax file number (TFN) - required for interest reporting",
+      "Employment details or proof of income",
+      "Visa documentation"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Canada",
+        "New Zealand",
+        "Germany",
+        "France",
+        "Japan",
+        "South Korea"
+      ],
+      "reporting_requirements": [
+        "Interest income must be reported to ATO",
+        "TFN required for bank accounts",
+        "Foreign income reporting required for tax residents"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I'd like to open a bank account",
+          "translation": "I'd like to open a bank account",
+          "pronunciation": "I'd like to open a bank account"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "What documents do I need?",
+          "pronunciation": "What documents do I need?"
+        },
+        {
+          "phrase": "Can you explain the fees?",
+          "translation": "Can you explain the fees?",
+          "pronunciation": "Can you explain the fees?"
+        },
+        {
+          "phrase": "I need help with online banking",
+          "translation": "I need help with online banking",
+          "pronunciation": "I need help with online banking"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:30 AM - 4:00 PM, Monday-Friday",
+      "English is the primary language used in banks",
+      "Most banks offer extensive online and mobile banking services",
+      "Contactless payments are widely accepted",
+      "EFTPOS (Electronic Funds Transfer at Point of Sale) is the standard payment system"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Resident Banking",
+        "content": [
+          "Foreign residents may face higher fees and additional requirements"
+        ],
+        "links": []
+      },
+      {
+        "title": "Minimum Deposits",
+        "content": [
+          "Some banks require minimum deposits for certain account types"
+        ],
+        "links": []
+      },
+      {
+        "title": "International Transfers",
+        "content": [
+          "International transfers may take 2-5 business days to process"
+        ],
+        "links": []
+      },
+      {
+        "title": "ATM Fees",
+        "content": [
+          "ATM fees apply for non-bank ATMs and international cards"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Commonwealth Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.commbank.com.au",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "AUD"
+        },
+        "account_types": [
+          "Personal accounts",
+          "Business accounts",
+          "Student accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Tax file number"
+        ],
+        "branches_in_expat_areas": [
+          "Sydney CBD",
+          "Melbourne CBD",
+          "Brisbane CBD"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 30,
+          "international_transfer_outgoing": 22,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "AUD"
+        },
+        "locations": {
+          "headquarters": "Sydney",
+          "branch_locator_url": "https://www.commbank.com.au/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Westpac",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.westpac.com.au",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "AUD"
+        },
+        "account_types": [
+          "Personal accounts",
+          "Business accounts",
+          "Investment accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Tax file number"
+        ],
+        "branches_in_expat_areas": [
+          "Sydney CBD",
+          "Melbourne CBD",
+          "Perth CBD"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 25,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "AUD"
+        },
+        "locations": {
+          "headquarters": "Sydney",
+          "branch_locator_url": "https://www.westpac.com.au/branch-locator"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse cuisine influenced by British, Asian, and Mediterranean flavors, featuring fresh local produce and multicultural influences.",
+    "cost_of_living": {
+      "budget_meal": "AUD 15-25",
+      "mid_range_meal": "AUD 30-60",
+      "high_end_meal": "AUD 70+",
+      "grocery_comparison": "High"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Sydney",
+        "description": "Coastal city known for fresh seafood and modern Australian cuisine",
+        "signature_dishes": [
+          {
+            "name": "Sydney Rock Oysters",
+            "description": "Fresh local oysters served with lemon and mignonette",
+            "typical_price_range": "AUD 3-5 per oyster",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains shellfish"
+            ]
+          },
+          {
+            "name": "Barramundi",
+            "description": "Australian sea bass, often grilled or pan-fried",
+            "typical_price_range": "AUD 35-50",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains fish"
+            ]
+          },
+          {
+            "name": "Pavlova",
+            "description": "Meringue-based dessert with fresh cream and fruits",
+            "typical_price_range": "AUD 12-18",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains eggs",
+              "Contains dairy"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Melbourne",
+        "description": "Coffee culture capital with diverse international influences",
+        "signature_dishes": [
+          {
+            "name": "Flat White Coffee",
+            "description": "Espresso with steamed milk and microfoam",
+            "typical_price_range": "AUD 4-6",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains dairy"
+            ]
+          },
+          {
+            "name": "Lamingtons",
+            "description": "Sponge cake coated in chocolate and coconut",
+            "typical_price_range": "AUD 4-7",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains gluten",
+              "Contains dairy"
+            ]
+          },
+          {
+            "name": "Dim Sim",
+            "description": "Australian version of dim sum, deep-fried dumpling",
+            "typical_price_range": "AUD 2-4",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains gluten",
+              "May contain meat"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Lamb and beef",
+      "Seafood (prawns, barramundi, salmon)",
+      "Fresh vegetables",
+      "Tropical fruits",
+      "Dairy products",
+      "Grains and breads"
+    ],
+    "common_cooking_methods": [
+      "BBQ/Grilling",
+      "Roasting",
+      "Steaming",
+      "Frying",
+      "Slow cooking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Widely available in restaurants and supermarkets",
+        "common_options": [
+          "Vegetarian burgers",
+          "Pasta dishes",
+          "Salads",
+          "Vegetable curries"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Some dishes may contain hidden animal products"
+        ],
+        "tips": [
+          "Check menus carefully",
+          "Ask about ingredients",
+          "Many restaurants mark vegetarian options"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Growing availability, especially in cities",
+        "common_options": [
+          "Vegan burgers",
+          "Plant-based milk",
+          "Tofu dishes",
+          "Fruit and vegetables"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Higher prices for specialty products"
+        ],
+        "tips": [
+          "Look for vegan restaurants",
+          "Check supermarket sections",
+          "Use apps to find vegan options"
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Many restaurants offer gluten-free options",
+        "common_options": [
+          "Gluten-free bread",
+          "Rice dishes",
+          "Quinoa",
+          "Naturally gluten-free foods"
+        ],
+        "challenges": [
+          "Cross-contamination risk",
+          "Limited options in some restaurants"
+        ],
+        "tips": [
+          "Ask about gluten-free options",
+          "Check food labels",
+          "Many restaurants have gluten-free menus"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Available in major cities and Muslim communities",
+        "common_options": [
+          "Halal meat",
+          "Middle Eastern cuisine",
+          "Seafood",
+          "Vegetarian options"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Not all restaurants are halal-certified"
+        ],
+        "tips": [
+          "Look for halal certification",
+          "Ask about halal options",
+          "Check with local Muslim communities"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is safe to drink throughout Australia",
+        "High food safety standards enforced by government",
+        "Restaurants must display food safety ratings",
+        "Fresh produce is generally safe to eat"
+      ],
+      "street_food_guidance": [
+        "Generally safe, especially at food markets",
+        "Look for vendors with proper licenses",
+        "Popular at festivals and markets"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Food poisoning is rare but possible",
+        "Allergies should be clearly communicated"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Asian",
+        "availability": "Excellent",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Din Tai Fung",
+            "location": "Sydney, Melbourne",
+            "price_range": "AUD 20-40 per person",
+            "description": "Famous for xiao long bao and dim sum"
+          },
+          {
+            "name": "Pho Hung",
+            "location": "Melbourne, Sydney",
+            "price_range": "AUD 15-25 per person",
+            "description": "Authentic Vietnamese pho"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Excellent",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Grossi Florentino",
+            "location": "Melbourne",
+            "price_range": "AUD 50-100 per person",
+            "description": "High-end Italian dining"
+          },
+          {
+            "name": "Pizza e Birra",
+            "location": "Sydney",
+            "price_range": "AUD 20-35 per person",
+            "description": "Authentic Neapolitan pizza"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Middle Eastern",
+        "availability": "Good",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Abla's",
+            "location": "Melbourne",
+            "price_range": "AUD 25-45 per person",
+            "description": "Lebanese cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Mexican",
+        "availability": "Good",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "El Loco",
+            "location": "Sydney",
+            "price_range": "AUD 15-30 per person",
+            "description": "Modern Mexican street food"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Woolworths",
+        "Coles",
+        "Aldi",
+        "IGA",
+        "Foodland"
+      ],
+      "local_markets": [
+        {
+          "name": "Queen Victoria Market",
+          "location": "Melbourne",
+          "specialty": "Fresh produce, meat, and specialty foods",
+          "operating_hours": "Tuesday, Thursday-Sunday 6am-3pm"
+        },
+        {
+          "name": "Sydney Fish Market",
+          "location": "Sydney",
+          "specialty": "Fresh seafood and fish",
+          "operating_hours": "Daily 7am-4pm"
+        },
+        {
+          "name": "Adelaide Central Market",
+          "location": "Adelaide",
+          "specialty": "Fresh produce, international foods",
+          "operating_hours": "Tuesday-Saturday 7am-5:30pm"
+        },
+        {
+          "name": "Brisbane Markets",
+          "location": "Brisbane",
+          "specialty": "Fresh produce and local products",
+          "operating_hours": "Saturday-Sunday 6am-12pm"
+        }
+      ],
+      "imported_goods_availability": "Widely available",
+      "cost_comparison": "High"
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is appreciated (10-15%)",
+        "Wait to be seated in restaurants",
+        "It's acceptable to share dishes",
+        "Compliment the chef for good food"
+      ],
+      "tipping_practices": "Expected in restaurants",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Keep hands visible on the table",
+        "Wait for everyone to be served before eating",
+        "Finish everything on your plate"
+      ],
+      "cultural_notes": [
+        "Australians are generally relaxed about dining",
+        "Casual dress is acceptable in most restaurants",
+        "Booking is recommended for popular restaurants"
+      ]
+    }
+  },
+  "cultural": {
+    "country": "Australia",
+    "summary": "A rich culture known for its arts, sports, and festivals, with strong Indigenous heritage and multicultural influences.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "description": "National holiday celebrating the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National celebration",
+        "typical_activities": [
+          "Fireworks displays",
+          "Family gatherings",
+          "Beach parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated by all residents"
+          ]
+        }
+      },
+      {
+        "name": "Australia Day",
+        "description": "National day commemorating the arrival of the First Fleet",
+        "date": {
+          "fixed_date": "January 26",
+          "date_description": "January 26th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National identity and history",
+        "typical_activities": [
+          "Citizenship ceremonies",
+          "BBQs",
+          "Beach activities",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Important for understanding Australian identity"
+          ]
+        }
+      },
+      {
+        "name": "ANZAC Day",
+        "description": "Commemorates Australian and New Zealand Army Corps",
+        "date": {
+          "fixed_date": "April 25",
+          "date_description": "April 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Military remembrance",
+        "typical_activities": [
+          "Dawn services",
+          "Parades",
+          "Two-up games"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation recommended"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Sydney Festival",
+        "description": "Major arts and culture festival",
+        "date": {
+          "date_description": "January annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 21,
+        "significance": "Arts and culture celebration",
+        "typical_activities": [
+          "Theater performances",
+          "Music concerts",
+          "Art exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Sydney"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Excellent opportunity to experience Australian arts"
+          ]
+        }
+      },
+      {
+        "name": "Adelaide Fringe",
+        "description": "World's second-largest arts festival",
+        "date": {
+          "date_description": "February-March annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 31,
+        "significance": "International arts festival",
+        "typical_activities": [
+          "Comedy shows",
+          "Theater",
+          "Music",
+          "Visual arts"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Adelaide"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great for experiencing diverse cultural performances"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Melbourne Cup",
+        "description": "Australia's most famous horse race",
+        "date": {
+          "date_description": "First Tuesday in November"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Horse racing and social event",
+        "typical_activities": [
+          "Horse racing",
+          "Fashion displays",
+          "Social gatherings"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Melbourne"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major social event, dress code applies"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "description": "Christian holiday celebrating the birth of Jesus",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian religious celebration",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated regardless of religion"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Entitlements",
+        "content": [
+          "Most workers are entitled to paid public holidays",
+          "Penalty rates apply for working on public holidays"
+        ],
+        "links": []
+      },
+      {
+        "title": "Cultural Heritage Protection",
+        "content": [
+          "Indigenous cultural sites are protected by law",
+          "Respect for Aboriginal and Torres Strait Islander cultures is legally recognized"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "High-quality education system with compulsory education until age 16, offering both public and private options.",
+    "structure": {
+      "levels": [
+        "Primary (Foundation to Year 6)",
+        "Secondary (Year 7 to Year 12)",
+        "Higher Education (University/TAFE)"
+      ],
+      "compulsory_education": "Ages 6-16",
+      "progression_path": "National curriculum with state variations"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools, free for Australian residents",
+        "curriculum": [
+          "Australian Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "5-18 years",
+        "fees_range": "Free for residents, AUD 5,000-15,000 for international students",
+        "admission_requirements": [
+          "Proof of residence",
+          "Immunization records",
+          "Previous school records"
+        ],
+        "availability": "Nationwide",
+        "notable_examples": [
+          "Sydney Boys High School",
+          "Melbourne High School"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Independent schools with tuition fees",
+        "curriculum": [
+          "Australian Curriculum",
+          "International Baccalaureate",
+          "Cambridge International"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "5-18 years",
+        "fees_range": "AUD 15,000-40,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Interview",
+          "Academic assessment",
+          "Financial capacity"
+        ],
+        "availability": "Major cities and regional centers",
+        "notable_examples": [
+          "Scotch College",
+          "The King's School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "American curriculum",
+          "British curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Bilingual programs available"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "AUD 25,000-50,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "English proficiency test"
+        ],
+        "availability": "Major cities only",
+        "notable_examples": [
+          "International School of Sydney",
+          "Australian International School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Australian Curriculum, Assessment and Reporting Authority (ACARA)",
+      "international_curricula": [
+        "International Baccalaureate (IB)",
+        "Cambridge International",
+        "American curriculum"
+      ],
+      "language_requirements": "English required for public schools",
+      "examination_systems": [
+        "NAPLAN (National Assessment Program for Literacy and Numeracy)",
+        "HSC/VCE/QCE (State-based senior secondary certificates)"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January-December",
+      "terms": [
+        "Term 1: January-April (10-11 weeks)",
+        "Term 2: April-July (10-11 weeks)",
+        "Term 3: July-September (10 weeks)",
+        "Term 4: October-December (10 weeks)"
+      ],
+      "major_holidays": [
+        "Summer Holidays: December-January (6 weeks)",
+        "Autumn Holidays: April (2 weeks)",
+        "Winter Holidays: July (2 weeks)",
+        "Spring Holidays: September-October (2 weeks)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions with high international rankings",
+          "notable_examples": [
+            "University of Melbourne",
+            "University of Sydney",
+            "Australian National University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Independent institutions with specialized programs",
+          "notable_examples": [
+            "Bond University",
+            "University of Notre Dame"
+          ]
+        },
+        {
+          "name": "TAFE Institutes",
+          "description": "Technical and Further Education for vocational training",
+          "notable_examples": [
+            "TAFE NSW",
+            "TAFE Queensland"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Study Abroad: 1-2 semesters",
+        "Full Degree Programs: 3-4 years",
+        "English Language Programs",
+        "Foundation Year Programs"
+      ],
+      "admission_requirements": [
+        "Academic transcripts",
+        "English proficiency (IELTS/TOEFL)",
+        "Personal statement",
+        "Letters of recommendation",
+        "Student visa for international students"
+      ],
+      "visa_information": "Student visa (Subclass 500) required for non-Australian residents"
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support programs",
+        "Speech therapy",
+        "Occupational therapy",
+        "Psychological services"
+      ],
+      "schools": [
+        "Special Education Schools: Dedicated schools for students with disabilities",
+        "Mainstream Integration: Support within regular schools"
+      ],
+      "legal_rights": "Comprehensive support under Disability Discrimination Act"
+    },
+    "language_considerations": [
+      "English required for public schools",
+      "ESL programs available in many schools",
+      "Bilingual programs in some areas",
+      "International schools offer instruction in other languages"
+    ],
+    "registration_process": [
+      "Research schools: Visit schools and review their programs (6-12 months before enrollment)",
+      "Submit application: Complete application forms with required documents (3-6 months before enrollment)",
+      "Interview/Assessment: Meet with school staff and complete any assessments (2-3 months before enrollment)",
+      "Acceptance and enrollment: Receive acceptance and complete enrollment procedures (1-2 months before start date)"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public Schools: Free for Australian residents, AUD 200-500 additional fees per year",
+        "Private Schools: AUD 15,000-40,000 per year, AUD 1,000-3,000 additional fees",
+        "International Schools: AUD 25,000-50,000 per year, AUD 2,000-5,000 additional fees"
+      ],
+      "additional_costs": [
+        "School uniforms (AUD 200-500)",
+        "Books and supplies (AUD 300-800)",
+        "Transportation (AUD 500-1,500)",
+        "Extracurricular activities (AUD 500-2,000)"
+      ],
+      "financial_aid_options": [
+        "Government scholarships for eligible students",
+        "School-based scholarships",
+        "Payment plans for private schools"
+      ]
+    },
+    "accreditation_information": [
+      "Australian Curriculum, Assessment and Reporting Authority: Sets national curriculum standards (https://www.acara.edu.au)",
+      "State Education Departments: Oversee school registration and standards (varies by state)"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education",
+        "content": [
+          "Education is compulsory for children aged 6-16",
+          "Parents can be fined for non-attendance"
+        ],
+        "links": []
+      },
+      {
+        "title": "International Student Requirements",
+        "content": [
+          "Student visa required for international students",
+          "Must maintain full-time enrollment",
+          "Work restrictions apply"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Strong job market with opportunities in technology, healthcare, education, and skilled trades. Competitive salaries and good work-life balance.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-4 years",
+      "application_process": [
+        "Employer sponsorship required",
+        "Skills assessment for certain occupations",
+        "English language proficiency test",
+        "Health and character checks",
+        "Lodgment of visa application"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Skills assessment (if required)",
+        "English language test results",
+        "Health insurance",
+        "Police clearance certificate"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "AUD 500-1,500",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Employer Sponsorship",
+          "content": [
+            "Most work visas require employer sponsorship",
+            "Employer must demonstrate inability to find local workers"
+          ],
+          "links": []
+        },
+        {
+          "title": "Skills Assessment",
+          "content": [
+            "Required for skilled migration visas",
+            "Must be completed by approved assessing authority"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Temporary Skill Shortage (TSS) Visa (Subclass 482)",
+        "purpose": "Employer-sponsored work visa for skilled workers",
+        "eligibility": [
+          "Employer sponsorship",
+          "Skilled occupation",
+          "English proficiency",
+          "Health and character requirements"
+        ],
+        "duration": "2-4 years",
+        "extendable": true,
+        "extension_duration": "Up to 4 years total",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Employer Sponsorship",
+            "content": [
+              "Must be sponsored by approved employer",
+              "Employer must demonstrate labor market testing"
+            ],
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "Skilled Independent Visa (Subclass 189)",
+        "purpose": "Permanent residency for skilled workers without employer sponsorship",
+        "eligibility": [
+          "Points-based system",
+          "Skilled occupation",
+          "English proficiency",
+          "Age under 45",
+          "Health and character requirements"
+        ],
+        "duration": "Permanent",
+        "extendable": false,
+        "work_rights": "Full work rights in any occupation",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Points System",
+            "content": [
+              "Minimum 65 points required",
+              "Points awarded for age, skills, experience, English"
+            ],
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "Working Holiday Visa (Subclass 417/462)",
+        "purpose": "Temporary work and travel visa for young people",
+        "eligibility": [
+          "Age 18-30",
+          "Passport from eligible country",
+          "Sufficient funds",
+          "No dependent children"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "Up to 2 years total (with regional work)",
+        "work_rights": "Limited work rights (6 months per employer)",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Work Limitations",
+            "content": [
+              "Maximum 6 months with any one employer",
+              "Must be genuine holiday with work incidental"
+            ],
+            "links": []
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident for tax purposes if in Australia for 183+ days",
+        "Must declare worldwide income if tax resident",
+        "Non-residents taxed only on Australian-sourced income"
+      ],
+      "income_tax_rates": "Progressive 0-45%",
+      "tax_year": "Calendar year (July 1 - June 30)",
+      "filing_deadlines": [
+        "Individual returns due by October 31",
+        "Extended deadline available with registered tax agent",
+        "Quarterly PAYG installments for business owners"
+      ],
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Canada",
+        "New Zealand",
+        "Germany",
+        "France",
+        "Japan",
+        "South Korea",
+        "China",
+        "India"
+      ],
+      "double_taxation_agreements": [
+        "Comprehensive agreements with major trading partners",
+        "Foreign tax credits available",
+        "Reduced withholding tax rates"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Residency",
+          "content": [
+            "Determined by physical presence and intention",
+            "Residents taxed on worldwide income"
+          ],
+          "links": []
+        },
+        {
+          "title": "Foreign Income",
+          "content": [
+            "Must be declared if tax resident",
+            "Foreign tax credits may apply"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Medicare (healthcare)",
+        "Unemployment benefits (after waiting period)",
+        "Disability support",
+        "Family tax benefits",
+        "Parental leave pay"
+      ],
+      "contribution_rates": "9.5% employer superannuation contribution",
+      "legal_notes": [
+        {
+          "title": "Superannuation",
+          "content": [
+            "Mandatory employer contribution of 9.5%",
+            "Can be accessed at retirement age"
+          ],
+          "links": []
+        },
+        {
+          "title": "Medicare",
+          "content": [
+            "Available to permanent residents",
+            "Reciprocal agreements with some countries"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Appropriate work visa required",
+        "Business registration may be required",
+        "Tax registration mandatory"
+      ],
+      "business_registration_required": true,
+      "taxation": "Self-employed tax rates apply (same as employees)",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "ABN required for business activities",
+            "GST registration if turnover exceeds threshold"
+          ],
+          "links": []
+        },
+        {
+          "title": "Tax Obligations",
+          "content": [
+            "Must register for PAYG if employing others",
+            "Quarterly BAS returns required"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [
+        "Working Holiday Visa may be suitable",
+        "Tourist visa allows limited business activities",
+        "No specific digital nomad visa"
+      ],
+      "duration": "Limited by visa type",
+      "tax_implications": "Tax resident if in Australia 183+ days",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Limitations",
+          "content": [
+            "No specific digital nomad visa",
+            "Working Holiday Visa best option for short-term work"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "AUD 20.33/hour (2024)",
+      "working_hours": "38 hours/week standard",
+      "overtime_regulations": "Paid overtime at penalty rates",
+      "paid_leave_entitlement": "4 weeks annual leave per year",
+      "maternity_paternity_leave": "12 months maternity, 2 weeks paternity",
+      "termination_rules": "Notice period required (1-4 weeks based on service)",
+      "legal_notes": [
+        {
+          "title": "Fair Work Act",
+          "content": [
+            "Comprehensive employment protections",
+            "Unfair dismissal laws apply"
+          ],
+          "links": []
+        },
+        {
+          "title": "Awards and Agreements",
+          "content": [
+            "Industry-specific minimum conditions",
+            "Collective bargaining agreements"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Permanent residents can start any business",
+        "Temporary residents may face restrictions",
+        "Some industries require Australian citizenship"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Partnership",
+        "Company (Pty Ltd)",
+        "Trust",
+        "Cooperative"
+      ],
+      "minimum_capital_requirements": "No minimum for most business types",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "ABN registration required",
+            "ASIC registration for companies"
+          ],
+          "links": []
+        },
+        {
+          "title": "Foreign Investment",
+          "content": [
+            "FIRB approval may be required",
+            "Restrictions on certain sectors"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Workplace Discrimination",
+        "content": [
+          "Protected characteristics include race, gender, age, disability",
+          "Complaints handled by Fair Work Commission"
+        ],
+        "links": []
+      },
+      {
+        "title": "Work Health and Safety",
+        "content": [
+          "Comprehensive WHS laws",
+          "Employer responsibility for workplace safety"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Australia",
+    "summary": "Friendly and laid-back culture with a strong emphasis on equality, informality, and a 'fair go' mentality.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Informal greetings with first names",
+          "Strong emphasis on equality and 'mateship'",
+          "Direct communication style",
+          "Appreciation for humor and self-deprecation"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Indigenous culture",
+        "practices": [
+          "Respect for Indigenous cultures and history",
+          "Acknowledgment of traditional owners",
+          "Learning about Aboriginal and Torres Strait Islander cultures"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing Aboriginal issues insensitively",
+        "severity": "Severe",
+        "context": "Social and political discussions",
+        "recommendation": "Educate yourself before discussing, listen to Indigenous voices"
+      },
+      {
+        "description": "Assuming all Australians are the same",
+        "severity": "Moderate",
+        "context": "General interactions",
+        "recommendation": "Recognize Australia's multicultural diversity"
+      },
+      {
+        "description": "Excessive formality or pretentiousness",
+        "severity": "Mild",
+        "context": "Social and business settings",
+        "recommendation": "Adopt a more relaxed, egalitarian approach"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time but meetings may start late",
+        "Handshakes are standard for greetings",
+        "Business cards exchanged but not essential",
+        "Meetings are generally informal and collaborative",
+        "Decision-making can be consensus-based"
+      ],
+      "gift_giving": [
+        "Gifts not expected in business settings",
+        "If giving gifts, keep them modest and practical",
+        "Wine or local products are appreciated",
+        "Avoid expensive or extravagant gifts"
+      ],
+      "negotiation_style": [
+        "Direct and straightforward approach",
+        "Value honesty and transparency",
+        "Prefer win-win solutions",
+        "May use humor to diffuse tension",
+        "Respect for deadlines and commitments"
+      ],
+      "business_card_etiquette": [
+        "Exchange cards at beginning of meetings",
+        "No special rituals required",
+        "Keep cards in wallet or card holder",
+        "Follow up with email after meetings"
+      ],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Keep hands visible on the table",
+        "Use utensils for most foods",
+        "Finish everything on your plate",
+        "Compliment the chef for good food"
+      ],
+      "common_dishes": [
+        "BBQ (barbecue) - social cooking tradition",
+        "Meat pies and sausage rolls",
+        "Fish and chips",
+        "Pavlova and lamingtons",
+        "Vegemite on toast"
+      ],
+      "dining_customs": [
+        "BBQ is a social event and tradition",
+        "Sharing food is common",
+        "Pubs are important social venues",
+        "Coffee culture is strong, especially in Melbourne",
+        "Sunday roast is a family tradition"
+      ],
+      "tipping_practices": "Expected (10-15%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "G'day",
+          "pronunciation": "guh-day",
+          "meaning": "Hello",
+          "context": "Informal greeting"
+        },
+        {
+          "phrase": "No worries",
+          "pronunciation": "no wur-eez",
+          "meaning": "You're welcome/It's fine",
+          "context": "Casual response to thanks or apology"
+        },
+        {
+          "phrase": "Mate",
+          "pronunciation": "mayt",
+          "meaning": "Friend",
+          "context": "Informal term for friend"
+        },
+        {
+          "phrase": "Fair dinkum",
+          "pronunciation": "fair ding-kum",
+          "meaning": "Genuine/Real",
+          "context": "Emphasizing authenticity"
+        },
+        {
+          "phrase": "Arvo",
+          "pronunciation": "ar-vo",
+          "meaning": "Afternoon",
+          "context": "Informal abbreviation"
+        },
+        {
+          "phrase": "Barbie",
+          "pronunciation": "bar-bee",
+          "meaning": "Barbecue",
+          "context": "Informal abbreviation"
+        },
+        {
+          "phrase": "Crikey",
+          "pronunciation": "cry-key",
+          "meaning": "Expression of surprise",
+          "context": "Mild exclamation"
+        }
+      ],
+      "honorifics": [
+        "First names used in most situations",
+        "Titles (Mr., Ms., Dr.) used in formal settings",
+        "Sir/Madam used in customer service",
+        "Professor/Doctor used in academic settings"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Aboriginal issues (unless you're well-informed)",
+        "Immigration policies",
+        "Religious beliefs",
+        "Personal finances",
+        "Age and appearance"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Positive gesture",
+          "appropriate_use": "General approval or agreement"
+        },
+        {
+          "description": "Peace sign",
+          "meaning": "Friendly greeting",
+          "appropriate_use": "Casual greetings or photos"
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Direction or emphasis",
+          "appropriate_use": "General pointing is acceptable"
+        },
+        {
+          "description": "Handshakes",
+          "meaning": "Greeting and agreement",
+          "appropriate_use": "Business and formal meetings"
+        },
+        {
+          "description": "Nodding head",
+          "meaning": "Agreement",
+          "appropriate_use": "General conversation"
+        }
+      ],
+      "personal_space": "Moderate",
+      "touching": "Common among friends",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "No religion",
+        "Islam",
+        "Buddhism",
+        "Hinduism"
+      ],
+      "common_practices": [
+        "Sunday church services for Christians",
+        "Ramadan observance for Muslims",
+        "Buddhist temples in major cities",
+        "Secular approach to public life"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting religious sites",
+        "Remove shoes when required",
+        "Be quiet and respectful",
+        "Ask permission before taking photos",
+        "Follow any posted guidelines"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Christian celebration of Jesus' birth",
+          "public_observances": "Public holiday, family gatherings, gift giving"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "March/April (variable)",
+          "significance": "Christian celebration of Jesus' resurrection",
+          "public_observances": "Public holidays (Good Friday, Easter Monday), church services"
+        },
+        {
+          "name": "Ramadan",
+          "date_or_period": "Variable (lunar calendar)",
+          "significance": "Islamic month of fasting",
+          "public_observances": "Observed by Muslim community, some workplace accommodations"
+        },
+        {
+          "name": "Diwali",
+          "date_or_period": "October/November (variable)",
+          "significance": "Hindu festival of lights",
+          "public_observances": "Observed by Hindu community, public celebrations in some areas"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual",
+      "business": "Business casual",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected (10-15%)",
+    "gift_giving": [
+      "Housewarming: Wine, plants, books, local food products (modest gifts appreciated)",
+      "Birthday: Experiences, books, gift cards, personal items (not always expected for adults)",
+      "Christmas: Practical items, experiences, charitable donations (focus on spending time together)"
+    ],
+    "public_behavior": [
+      "Queue properly and wait your turn",
+      "Be respectful of public spaces",
+      "Clean up after yourself",
+      "Be considerate of others' space",
+      "Follow local laws and regulations"
+    ],
+    "home_visit_customs": [
+      "Call ahead before visiting",
+      "Bring a small gift (wine, flowers, dessert)",
+      "Remove shoes if others do",
+      "Offer to help with dishes",
+      "Stay for appropriate amount of time"
+    ],
+    "legal_notes": [
+      {
+        "title": "Anti-Discrimination Laws",
+        "content": [
+          "Comprehensive anti-discrimination legislation",
+          "Protected characteristics include race, gender, age, disability"
+        ],
+        "links": []
+      },
+      {
+        "title": "Public Behavior",
+        "content": [
+          "Laws against offensive behavior in public",
+          "Respect for Indigenous cultural sites"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Australia",
+    "summary": "Well-developed digital infrastructure with high internet penetration and mobile usage, though some rural areas face connectivity challenges.",
+    "introduction": "Australia has a mature digital landscape with widespread internet access, though the vast geography creates connectivity challenges in remote areas.",
+    "categories": [
+      {
+        "name": "Broadband Internet",
+        "description": "High-speed fixed-line internet services through NBN",
+        "apps_websites": [
+          {
+            "name": "Telstra",
+            "type": "website",
+            "description": "Major telecommunications provider",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "AUD 70-120/month",
+            "popularity_score": 9,
+            "user_base_description": "Largest telco in Australia",
+            "links": {
+              "website": "https://www.telstra.com.au"
+            }
+          },
+          {
+            "name": "Optus",
+            "type": "website",
+            "description": "Second largest telecommunications provider",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "AUD 60-100/month",
+            "popularity_score": 8,
+            "user_base_description": "Popular alternative to Telstra",
+            "links": {
+              "website": "https://www.optus.com.au"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Internet",
+        "description": "4G/5G mobile data services",
+        "apps_websites": [
+          {
+            "name": "Telstra Mobile",
+            "type": "both",
+            "description": "Mobile app for Telstra customers",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Telstra mobile customers",
+            "links": {
+              "website": "https://www.telstra.com.au/mobile",
+              "app_store": "https://apps.apple.com/au/app/telstra/id456805660",
+              "play_store": "https://play.google.com/store/apps/details?id=com.telstra.android"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High (89% of households)",
+      "mobile_usage": "Very High (95% smartphone ownership)",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets",
+        "Smart TVs"
+      ],
+      "connectivity_notes": [
+        "NBN (National Broadband Network) provides infrastructure",
+        "5G rollout ongoing in major cities",
+        "Rural areas may have limited options",
+        "Starlink available in some remote areas"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Online Privacy",
+        "content": [
+          "Privacy Act 1988 protects personal information",
+          "Data breach notification requirements"
+        ],
+        "links": []
+      },
+      {
+        "title": "Internet Censorship",
+        "content": [
+          "Minimal government censorship",
+          "Voluntary ISP filtering for illegal content"
+        ],
+        "links": []
+      },
+      {
+        "title": "Copyright Laws",
+        "content": [
+          "Strict copyright enforcement",
+          "ISP liability for copyright infringement"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "High social media usage, especially Facebook and Instagram",
+      "Online shopping is very popular",
+      "Digital banking widely adopted",
+      "Remote work increased significantly post-COVID",
+      "Strong gaming community"
+    ],
+    "recent_trends": [
+      "Increased remote work adoption",
+      "Growth in streaming services",
+      "Rise of mobile banking",
+      "Expansion of 5G networks",
+      "Increased focus on cybersecurity"
+    ],
+    "expert_recommendations": [
+      "Compare providers for best deals",
+      "Consider data caps and speeds",
+      "Check coverage before moving to rural areas",
+      "Use VPN for additional security",
+      "Backup important data regularly"
+    ]
+  },
+  "language": {
+    "summary": "English is the official language, with over 250 Indigenous languages and many immigrant languages spoken.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "Widely spoken",
+      "Familiar vocabulary",
+      "Similar to other English-speaking countries"
+    ],
+    "percentageOfSpeakers": 72.7,
+    "useInBusiness": "English required for most jobs",
+    "useInTourism": "English is the primary language in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "G'day",
+        "pronunciation": "guh-day",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "No worries",
+        "pronunciation": "no wur-eez",
+        "meaning": "You're welcome/It's fine"
+      },
+      {
+        "phrase": "Mate",
+        "pronunciation": "mayt",
+        "meaning": "Friend"
+      },
+      {
+        "phrase": "Fair dinkum",
+        "pronunciation": "fair ding-kum",
+        "meaning": "Genuine/Real"
+      },
+      {
+        "phrase": "Arvo",
+        "pronunciation": "ar-vo",
+        "meaning": "Afternoon"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Australian English",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "Majority of population",
+        "description": "Standard Australian English with unique vocabulary and pronunciation"
+      },
+      {
+        "name": "Indigenous English",
+        "regions": [
+          "Indigenous communities"
+        ],
+        "speakers": "Indigenous Australians",
+        "description": "English spoken by Indigenous Australians with cultural influences"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Mandarin",
+        "percentage": 2.7,
+        "regions": [
+          "Sydney",
+          "Melbourne"
+        ],
+        "usefulnessForExpats": "Useful for business and cultural connections"
+      },
+      {
+        "name": "Arabic",
+        "percentage": 1.4,
+        "regions": [
+          "Sydney",
+          "Melbourne"
+        ],
+        "usefulnessForExpats": "Useful for Middle Eastern communities"
+      },
+      {
+        "name": "Cantonese",
+        "percentage": 1.2,
+        "regions": [
+          "Sydney",
+          "Melbourne"
+        ],
+        "usefulnessForExpats": "Useful for Chinese communities"
+      },
+      {
+        "name": "Vietnamese",
+        "percentage": 1.1,
+        "regions": [
+          "Sydney",
+          "Melbourne"
+        ],
+        "usefulnessForExpats": "Useful for Vietnamese communities"
+      },
+      {
+        "name": "Italian",
+        "percentage": 1,
+        "regions": [
+          "Melbourne",
+          "Sydney"
+        ],
+        "usefulnessForExpats": "Useful for Italian communities"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free language learning app with gamified lessons",
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Self-study",
+          "Multiple languages"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Tafe NSW",
+        "description": "Government-funded vocational education with ESL courses",
+        "cost": "Subsidized for residents",
+        "bestFor": [
+          "Formal education",
+          "ESL certification",
+          "Residents"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "University Language Centers",
+        "description": "University-based language programs for academic and professional purposes",
+        "cost": "Varies by institution",
+        "bestFor": [
+          "Academic purposes",
+          "Professional development",
+          "International students"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language",
+        "content": [
+          "English is the de facto official language",
+          "No official language specified in constitution"
+        ],
+        "links": []
+      },
+      {
+        "title": "Indigenous Languages",
+        "content": [
+          "Over 250 Indigenous languages spoken",
+          "Many endangered or critically endangered"
+        ],
+        "links": []
+      },
+      {
+        "title": "Language Requirements",
+        "content": [
+          "English proficiency required for most visas",
+          "Language testing for permanent residency"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages are recognized, with comprehensive legal protections and straightforward processes for both residents and foreigners.",
+    "legal_notes": [
+      {
+        "title": "Marriage Act 1961",
+        "content": [
+          "Governs marriage law in Australia",
+          "Sets minimum age requirements",
+          "Defines marriage as union of two people"
+        ],
+        "links": []
+      },
+      {
+        "title": "Same-Sex Marriage",
+        "content": [
+          "Legal since 2017",
+          "Same rights as opposite-sex marriage",
+          "Full legal recognition"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Marriages",
+        "content": [
+          "Generally recognized if valid in country of celebration",
+          "May require additional documentation",
+          "Consult with legal professional"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "4 years",
+    "naturalization_requirements": [
+      "Permanent residency for at least 4 years",
+      "Good character requirements",
+      "Basic English language proficiency",
+      "Understanding of Australian values",
+      "Intention to reside in Australia"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Birth certificate",
+        "description": "Original or certified copy of birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Passport or national ID",
+        "description": "Valid passport or government-issued identification",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Divorce certificate",
+        "description": "If previously married, original divorce certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Notice of Intended Marriage (NOIM)",
+        "description": "Must be lodged with celebrant 1 month before ceremony",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Proof of identity and age",
+        "description": "Government-issued photo identification",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Lodge NOIM",
+          "description": "Submit Notice of Intended Marriage with celebrant",
+          "estimated_time": "1 day",
+          "estimated_cost": "AUD 50-100",
+          "location": "Celebrant's office",
+          "documents_needed": [
+            "Birth certificate",
+            "Passport",
+            "Divorce certificate (if applicable)"
+          ]
+        },
+        {
+          "name": "Wait period",
+          "description": "Minimum 1 month waiting period before ceremony",
+          "estimated_time": "1 month",
+          "estimated_cost": "AUD 0",
+          "location": "N/A",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage ceremony",
+          "description": "Attend ceremony with celebrant and 2 witnesses",
+          "estimated_time": "1 hour",
+          "estimated_cost": "AUD 200-400",
+          "location": "Venue of choice",
+          "documents_needed": [
+            "NOIM",
+            "Witnesses"
+          ]
+        },
+        {
+          "name": "Registration",
+          "description": "Celebrant registers marriage with Births, Deaths and Marriages",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "AUD 50",
+          "location": "Government office",
+          "documents_needed": [
+            "Marriage certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "AUD 300-500"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian (various denominations)",
+        "Jewish",
+        "Islamic",
+        "Buddhist",
+        "Hindu",
+        "Other registered religious organizations"
+      ],
+      "notes": "Civil ceremony required first, religious ceremony can follow"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Both parties must have independent legal advice",
+        "Full financial disclosure required",
+        "Must be signed and witnessed",
+        "Should be executed well before wedding"
+      ],
+      "notes": "Must be notarized and properly executed to be enforceable"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Australian inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Partner Visa (Subclass 820/801)",
+      "duration": "2 years (temporary) then permanent",
+      "extension_options": [
+        "Automatic progression to permanent visa after 2 years",
+        "Can apply for citizenship after 4 years total"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Genuine and continuing relationship",
+        "Living together or apart temporarily",
+        "Financial support evidence",
+        "Character and health requirements",
+        "Sponsor must be Australian citizen, permanent resident, or eligible NZ citizen"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Irretrievable breakdown (12 months separation)",
+        "No-fault divorce system"
+      ],
+      "property_division": "Equal division (unless special circumstances)",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "Diverse and independent media landscape with strong press freedom, featuring both traditional and digital outlets serving multicultural audiences.",
+    "media_landscape_overview": "Australia has a well-developed media sector with strong press freedom, though concentrated ownership in some areas. The landscape includes public broadcasters, commercial networks, and growing digital platforms.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Independent media with minimal government influence, strong legal protections for journalists",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "ABC (Australian Broadcasting Corporation)",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.abc.net.au",
+        "description": "Government-funded national broadcaster",
+        "coverage": "national",
+        "ownership": "Government-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "english_section": true
+      },
+      {
+        "name": "SBS (Special Broadcasting Service)",
+        "type": "television",
+        "language": [
+          "English",
+          "Multiple languages"
+        ],
+        "website": "https://www.sbs.com.au",
+        "description": "Multicultural and multilingual broadcaster",
+        "coverage": "national",
+        "ownership": "Government-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "english_section": true
+      },
+      {
+        "name": "The Australian",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.theaustralian.com.au",
+        "description": "National broadsheet newspaper",
+        "coverage": "national",
+        "ownership": "News Corp",
+        "political_leaning": "center-right",
+        "expat_relevance": 7,
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "AUD 4/week",
+          "foreign_subscription_available": true
+        }
+      },
+      {
+        "name": "Sydney Morning Herald",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.smh.com.au",
+        "description": "Major metropolitan newspaper",
+        "coverage": "regional",
+        "ownership": "Nine Entertainment",
+        "political_leaning": "center-left",
+        "expat_relevance": 8,
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "AUD 3/week",
+          "foreign_subscription_available": true
+        }
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "ABC News",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.abc.net.au/news",
+        "description": "Comprehensive national and international news",
+        "coverage": "national",
+        "ownership": "Government-owned",
+        "expat_relevance": 9,
+        "english_section": true
+      },
+      {
+        "name": "News.com.au",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.news.com.au",
+        "description": "Popular digital news platform",
+        "coverage": "national",
+        "ownership": "News Corp",
+        "expat_relevance": 7,
+        "english_section": true
+      },
+      {
+        "name": "The Conversation",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://theconversation.com/au",
+        "description": "Academic and research-based journalism",
+        "coverage": "international",
+        "ownership": "Independent",
+        "expat_relevance": 8,
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Sydney",
+        "description": "Major metropolitan area with diverse media outlets",
+        "local_outlets": [
+          {
+            "name": "Sydney Morning Herald",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.smh.com.au",
+            "description": "Major metropolitan daily",
+            "coverage": "regional",
+            "ownership": "Nine Entertainment",
+            "expat_relevance": 8
+          },
+          {
+            "name": "Daily Telegraph",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.dailytelegraph.com.au",
+            "description": "Popular tabloid",
+            "coverage": "regional",
+            "ownership": "News Corp",
+            "expat_relevance": 6
+          }
+        ]
+      },
+      {
+        "region_name": "Melbourne",
+        "description": "Cultural capital with strong media presence",
+        "local_outlets": [
+          {
+            "name": "The Age",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.theage.com.au",
+            "description": "Major metropolitan daily",
+            "coverage": "regional",
+            "ownership": "Nine Entertainment",
+            "expat_relevance": 8
+          },
+          {
+            "name": "Herald Sun",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.heraldsun.com.au",
+            "description": "Popular tabloid",
+            "coverage": "regional",
+            "ownership": "News Corp",
+            "expat_relevance": 6
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "SBS News",
+        "type": "online",
+        "language": [
+          "English",
+          "Multiple languages"
+        ],
+        "website": "https://www.sbs.com.au/news",
+        "description": "Multicultural news coverage",
+        "coverage": "national",
+        "ownership": "Government-owned",
+        "expat_relevance": 10,
+        "english_section": true
+      },
+      {
+        "name": "Expat Network",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatnetwork.com",
+        "description": "Expat community and resources",
+        "coverage": "international",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "english_section": true
+      },
+      {
+        "name": "Australian Expat",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.australianexpat.com.au",
+        "description": "Expat lifestyle and information",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 8,
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "ABC News Facebook",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/abcnews",
+          "description": "Official ABC News social media",
+          "coverage": "national",
+          "ownership": "Government-owned",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Facebook"
+          ]
+        },
+        {
+          "name": "SBS News Twitter",
+          "type": "online",
+          "language": [
+            "English",
+            "Multiple languages"
+          ],
+          "website": "https://twitter.com/SBSNews",
+          "description": "Multicultural news updates",
+          "coverage": "national",
+          "ownership": "Government-owned",
+          "expat_relevance": 9,
+          "available_platforms": [
+            "Twitter"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Australia",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "Personalized news aggregation",
+          "coverage": "national",
+          "ownership": "Google",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Web",
+            "Mobile app"
+          ]
+        },
+        {
+          "name": "Apple News",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.apple.com/apple-news",
+          "description": "Curated news from various sources",
+          "coverage": "national",
+          "ownership": "Apple",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "iOS",
+            "Web"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "Expat.com Australia",
+          "url": "https://www.expat.com/forum/viewforum.php?id=2",
+          "title": "Expat community forum",
+          "description": "Expat community forum"
+        },
+        {
+          "label": "Reddit r/Australia",
+          "url": "https://www.reddit.com/r/australia",
+          "title": "Australian community discussions",
+          "description": "Australian community discussions"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "ABC and SBS are free-to-air public broadcasters",
+      "Most major newspapers have paywalls for online content",
+      "Social media is increasingly important for news consumption",
+      "Regional newspapers provide good local coverage",
+      "Multicultural media available in major cities"
+    ],
+    "legal_notes": [
+      {
+        "title": "Press Freedom",
+        "content": [
+          "Strong legal protections for journalists",
+          "Freedom of Information laws",
+          "Defamation laws protect reputation"
+        ],
+        "links": []
+      },
+      {
+        "title": "Media Ownership",
+        "content": [
+          "Concentrated ownership in some sectors",
+          "Foreign ownership restrictions",
+          "Public broadcasters independent of government"
+        ],
+        "links": []
+      },
+      {
+        "title": "Digital Media",
+        "content": [
+          "Growing online news consumption",
+          "Social media regulation evolving",
+          "Data privacy laws apply"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities with diverse networking opportunities, language exchanges, and social groups.",
+    "legal_notes": [
+      {
+        "title": "Public Assembly",
+        "content": [
+          "No special permits required for most public gatherings",
+          "Venues may require bookings"
+        ],
+        "links": []
+      },
+      {
+        "title": "Business Networking",
+        "content": [
+          "Professional networking events may require business registration",
+          "Some events are invitation-only"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Popular platform for finding local groups and events",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "typical_demographics": "Professionals and hobbyists",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Many expat and local community groups",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "typical_demographics": "General population",
+        "cost": "Free"
+      },
+      {
+        "name": "LinkedIn",
+        "type": "online",
+        "description": "Professional networking platform",
+        "url": "https://www.linkedin.com",
+        "popularity_score": 9,
+        "typical_demographics": "Professionals",
+        "cost": "Free with premium options"
+      },
+      {
+        "name": "Eventbrite",
+        "type": "online",
+        "description": "Event discovery and ticketing platform",
+        "url": "https://www.eventbrite.com.au",
+        "popularity_score": 7,
+        "typical_demographics": "Event organizers and attendees",
+        "cost": "Free to browse, event costs vary"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Pubs and Bars",
+        "type": "offline",
+        "description": "Traditional social venues for casual meetups",
+        "popularity_score": 8,
+        "typical_demographics": "General population",
+        "cost": "Varies by venue"
+      },
+      {
+        "name": "Community Centers",
+        "type": "offline",
+        "description": "Government and community-run facilities",
+        "popularity_score": 7,
+        "typical_demographics": "Local communities",
+        "cost": "Low cost or free"
+      },
+      {
+        "name": "Coworking Spaces",
+        "type": "offline",
+        "description": "Professional environments for networking",
+        "popularity_score": 8,
+        "typical_demographics": "Professionals and entrepreneurs",
+        "cost": "Membership fees apply"
+      },
+      {
+        "name": "Parks and Beaches",
+        "type": "offline",
+        "description": "Outdoor venues for casual meetups",
+        "popularity_score": 9,
+        "typical_demographics": "General population",
+        "cost": "Free"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Language Exchange Meetups",
+        "frequency": "Weekly",
+        "description": "Practice English and other languages",
+        "typical_attendance": "10-30 people",
+        "cost_range": "Free to AUD 10"
+      },
+      {
+        "name": "Professional Networking Events",
+        "frequency": "Monthly",
+        "description": "Industry-specific networking",
+        "typical_attendance": "20-100 people",
+        "cost_range": "AUD 20-100"
+      },
+      {
+        "name": "Cultural Festivals",
+        "frequency": "Seasonal",
+        "description": "Celebrate diverse cultures",
+        "typical_attendance": "Hundreds to thousands",
+        "cost_range": "Free to AUD 50"
+      },
+      {
+        "name": "Sports and Recreation Groups",
+        "frequency": "Weekly",
+        "description": "Team sports and outdoor activities",
+        "typical_attendance": "10-50 people",
+        "cost_range": "AUD 10-50"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "British Expats in Australia",
+        "focus": [
+          "Social events",
+          "Cultural celebrations",
+          "Support networks"
+        ],
+        "size": "Large",
+        "established": "Long-standing",
+        "description": "Large community of British expats with strong social networks",
+        "typical_activities": [
+          "Social events",
+          "Cultural celebrations",
+          "Support networks"
+        ],
+        "links": [
+          {
+            "label": "British Expats Forum",
+            "url": "https://www.britishexpats.com/forum/australia/",
+            "title": "British Expats Forum",
+            "description": "Online community for British expats"
+          }
+        ]
+      },
+      {
+        "name": "American Expats",
+        "focus": [
+          "Professional networking",
+          "Cultural events",
+          "Social support"
+        ],
+        "size": "Medium",
+        "established": "Well-established",
+        "description": "Active community of American expats with professional focus",
+        "typical_activities": [
+          "Thanksgiving celebrations",
+          "Independence Day events",
+          "Professional networking"
+        ],
+        "links": [
+          {
+            "label": "American Expats Australia",
+            "url": "https://www.facebook.com/groups/americanexpatsaustralia/",
+            "title": "American Expats Australia",
+            "description": "Facebook group for American expats"
+          }
+        ]
+      },
+      {
+        "name": "Asian Expat Communities",
+        "focus": [
+          "Cultural events",
+          "Language exchange",
+          "Business networking"
+        ],
+        "size": "Large",
+        "established": "Growing",
+        "description": "Diverse communities from various Asian countries",
+        "typical_activities": [
+          "Cultural events",
+          "Language exchange",
+          "Business networking"
+        ],
+        "links": [
+          {
+            "label": "Asian Australian Network",
+            "url": "https://www.asianaustraliannetwork.com/",
+            "title": "Asian Australian Network",
+            "description": "Network for Asian Australians"
+          }
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Neighborhood Groups",
+        "focus": [
+          "Community events",
+          "Local initiatives",
+          "Social gatherings"
+        ],
+        "size": "Varies by area",
+        "established": "Long-standing",
+        "description": "Local community organizations in various neighborhoods",
+        "typical_activities": [
+          "Community events",
+          "Local initiatives",
+          "Social gatherings"
+        ],
+        "links": [
+          {
+            "label": "Local Community Centers",
+            "url": "https://www.communitycentres.com.au/",
+            "title": "Community Centers",
+            "description": "Find local community centers"
+          }
+        ]
+      },
+      {
+        "name": "Interest-Based Groups",
+        "focus": [
+          "Shared activities",
+          "Skill development",
+          "Social interaction"
+        ],
+        "size": "Varies",
+        "established": "Ongoing",
+        "description": "Hobby and interest groups across various activities",
+        "typical_activities": [
+          "Shared activities",
+          "Skill development",
+          "Social interaction"
+        ],
+        "links": [
+          {
+            "label": "Meetup Groups",
+            "url": "https://www.meetup.com/",
+            "title": "Meetup Groups",
+            "description": "Find interest-based groups"
+          }
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tech Meetups",
+        "industry": "Technology",
+        "description": "Technology industry networking and professional development",
+        "key_organizations": [
+          {
+            "name": "Startup Grind",
+            "type": "Professional network",
+            "description": "Global startup community"
+          },
+          {
+            "name": "Tech Sydney",
+            "type": "Industry group",
+            "description": "Sydney technology community"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy"
+      },
+      {
+        "name": "Finance and Business Networks",
+        "industry": "Finance and Business",
+        "description": "Financial and business professionals networking",
+        "key_organizations": [
+          {
+            "name": "Australian Business Network",
+            "type": "Professional network",
+            "description": "Business networking organization"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      },
+      {
+        "name": "Creative Industries",
+        "industry": "Creative Arts",
+        "description": "Arts, media, and creative professionals",
+        "key_organizations": [
+          {
+            "name": "Creative Industries Australia",
+            "type": "Industry group",
+            "description": "Creative industries network"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Australians are generally very friendly and welcoming",
+        "Informal social interactions are common",
+        "Strong emphasis on work-life balance",
+        "Outdoor activities are very popular"
+      ],
+      "etiquette_tips": [
+        "Be punctual for scheduled events",
+        "Bring something to share at potlucks",
+        "Respect Indigenous cultures and history",
+        "Be inclusive and welcoming to others"
+      ],
+      "common_misconceptions": [
+        "Not all Australians are the same",
+        "Australia is more than just beaches and kangaroos",
+        "Cities are diverse and multicultural",
+        "Not everyone is into sports"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Sydney",
+        "description": "Largest city with diverse expat communities",
+        "popular_areas": [
+          "CBD",
+          "Bondi",
+          "Surry Hills",
+          "Newtown"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, standard urban precautions",
+        "transportation_tips": "Extensive public transport network, ferries popular"
+      },
+      {
+        "city": "Melbourne",
+        "description": "Cultural capital with strong arts scene",
+        "popular_areas": [
+          "CBD",
+          "Fitzroy",
+          "St Kilda",
+          "Brunswick"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, good public transport",
+        "transportation_tips": "Excellent tram network, bike-friendly"
+      },
+      {
+        "city": "Brisbane",
+        "description": "Growing city with friendly atmosphere",
+        "popular_areas": [
+          "CBD",
+          "West End",
+          "New Farm",
+          "South Bank"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Generally safe, suburban areas very safe",
+        "transportation_tips": "Good bus network, river ferries available"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Formal language schools",
+        "Informal conversation groups",
+        "Online language exchange platforms",
+        "University language programs"
+      ],
+      "platforms": [
+        "Meetup.com language groups",
+        "Tandem app",
+        "HelloTalk app",
+        "Local community centers"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Australia",
+    "summary": "Foreigners can buy property with some restrictions, though FIRB approval is required for certain purchases. Strong property market with good investment opportunities.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leases common for apartments",
+        "Commercial leases typically 3-10 years",
+        "Residential leases usually 6-12 months"
+      ],
+      "renewal_options": [
+        "Automatic renewal clauses common",
+        "Rent increases typically capped",
+        "Security deposits required"
+      ],
+      "notes": [
+        "Leasehold common for apartments in major cities",
+        "Freehold more common for houses",
+        "Strata title common for apartments"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "FIRB Approval",
+        "content": [
+          "Foreign Investment Review Board approval required for residential property over AUD 1 million",
+          "New dwellings generally approved",
+          "Vacant land requires development within 4 years"
+        ],
+        "links": []
+      },
+      {
+        "title": "Property Rights",
+        "content": [
+          "Strong legal protection for property rights",
+          "Clear title system",
+          "Professional conveyancing required"
+        ],
+        "links": []
+      },
+      {
+        "title": "Strata Title",
+        "content": [
+          "Common for apartments and townhouses",
+          "Body corporate fees apply",
+          "Shared facilities and maintenance"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "House",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "AUD 500,000 - 2,000,000+",
+        "notes": [
+          "Freehold ownership",
+          "Most common in suburban areas",
+          "Backyard and garage typical"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents",
+          "Those wanting space"
+        ],
+        "restrictions_for_foreigners": [
+          "FIRB approval required for new purchases",
+          "Must sell when leaving Australia"
+        ]
+      },
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "AUD 400,000 - 1,500,000+",
+        "notes": [
+          "Strata title ownership",
+          "Body corporate fees apply",
+          "Common in CBD and inner suburbs"
+        ],
+        "suitable_for": [
+          "Professionals",
+          "Students",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "FIRB approval required for new purchases",
+          "Must sell when leaving Australia"
+        ]
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "100-200 sqm",
+        "average_price_range": "AUD 600,000 - 1,800,000",
+        "notes": [
+          "Strata title ownership",
+          "Shared walls",
+          "Popular in new developments"
+        ],
+        "suitable_for": [
+          "Families",
+          "Professionals",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "FIRB approval required for new purchases",
+          "Must sell when leaving Australia"
+        ]
+      },
+      {
+        "type": "Unit",
+        "typical_size_range": "40-120 sqm",
+        "average_price_range": "AUD 300,000 - 1,200,000",
+        "notes": [
+          "Strata title ownership",
+          "Smaller than apartments",
+          "Good entry-level option"
+        ],
+        "suitable_for": [
+          "First-time buyers",
+          "Students",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "FIRB approval required for new purchases",
+          "Must sell when leaving Australia"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Sydney",
+        "description": "Most expensive property market with high demand",
+        "average_price_per_sqm": 12000,
+        "currency": "AUD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Harbor",
+          "CBD",
+          "International schools",
+          "Hospitals"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Melbourne",
+        "description": "Cultural capital with diverse neighborhoods",
+        "average_price_per_sqm": 9000,
+        "currency": "AUD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Arts scene",
+          "Coffee culture",
+          "Parks",
+          "Universities"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Brisbane",
+        "description": "Growing market with good value and lifestyle",
+        "average_price_per_sqm": 7000,
+        "currency": "AUD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "River",
+          "Parks",
+          "Universities",
+          "Beaches nearby"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Perth",
+        "description": "Resource-driven market with good lifestyle",
+        "average_price_per_sqm": 6000,
+        "currency": "AUD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beaches",
+          "Parks",
+          "Universities",
+          "Mining industry"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property Search: Research and view properties (1-3 months)",
+        "Pre-approval: Get mortgage pre-approval (1-2 weeks)",
+        "Offer and Contract: Make offer and sign contract (1-2 weeks)",
+        "Due Diligence: Building inspection and legal review (1-2 weeks)",
+        "Settlement: Final settlement and transfer (1 day)"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Proof of identity",
+        "Financial statements",
+        "Employment verification",
+        "FIRB approval (if required)",
+        "Legal representation"
+      ],
+      "closing_costs": [
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 5
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Building inspection",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Mortgage fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Insurance",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years",
+        "30 years"
+      ],
+      "notes": [
+        "Higher deposits required for foreigners",
+        "Proof of income required",
+        "Some banks offer foreigner-friendly mortgages",
+        "Mortgage insurance may be required"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Permanent Resident",
+        "duration": "Permanent",
+        "requirements": [
+          "Valid permanent residency",
+          "Good character",
+          "Financial capacity"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": false,
+        "notes": [
+          "Full rights to buy any property",
+          "No restrictions"
+        ]
+      },
+      {
+        "visa_type": "Temporary Resident",
+        "duration": "1-4 years",
+        "requirements": [
+          "Valid temporary visa",
+          "FIRB approval",
+          "Financial capacity"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Must sell when leaving Australia",
+          "FIRB approval required"
+        ]
+      },
+      {
+        "visa_type": "Tourist/Student",
+        "duration": "3 months - 4 years",
+        "requirements": [
+          "Valid visa",
+          "Financial capacity"
+        ],
+        "allows_property_purchase": false,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Cannot buy residential property",
+          "Can only rent"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 25,
+      "rental_income_tax": 30,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": [
+        "Capital gains tax applies to investment properties",
+        "Rental income must be declared",
+        "Negative gearing available for investors",
+        "First home buyer concessions available"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Ray White",
+        "website": "https://www.raywhite.com.au",
+        "contact": "Ray White Group",
+        "email": "info@raywhite.com.au",
+        "phone": "+61 2 9258 5400",
+        "legal_notes": [],
+        "image_url": "https://www.raywhite.com.au/images/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Rural"
+        ],
+        "languages_spoken": [
+          "English"
+        ],
+        "years_in_business": 120,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 10000
+        }
+      },
+      {
+        "name": "Domain",
+        "website": "https://www.domain.com.au",
+        "contact": "Domain Group",
+        "email": "support@domain.com.au",
+        "phone": "+61 2 9258 5400",
+        "legal_notes": [],
+        "image_url": "https://www.domain.com.au/images/logo.png",
+        "specializes_in": [
+          "Property listings",
+          "Market data",
+          "Property search"
+        ],
+        "languages_spoken": [
+          "English"
+        ],
+        "years_in_business": 25,
+        "client_reviews": {
+          "rating": 4.3,
+          "count": 50000
+        }
+      },
+      {
+        "name": "Realestate.com.au",
+        "website": "https://www.realestate.com.au",
+        "contact": "REA Group",
+        "email": "support@realestate.com.au",
+        "phone": "+61 3 8620 8000",
+        "legal_notes": [],
+        "image_url": "https://www.realestate.com.au/images/logo.png",
+        "specializes_in": [
+          "Property listings",
+          "Market data",
+          "Property search"
+        ],
+        "languages_spoken": [
+          "English"
+        ],
+        "years_in_business": 20,
+        "client_reviews": {
+          "rating": 4.4,
+          "count": 75000
+        }
+      }
+    ],
+    "currency": "AUD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Legal terminology in contracts",
+        "Property inspection reports",
+        "Mortgage application forms"
+      ],
+      "tips": [
+        "Use English-speaking real estate agents",
+        "Hire professional conveyancers",
+        "Get legal advice before signing contracts"
+      ]
+    },
+    "additional_resources": [
+      {
+        "label": "FIRB Website",
+        "url": "https://firb.gov.au",
+        "title": "Foreign investment regulations",
+        "description": "Foreign investment regulations"
+      },
+      {
+        "label": "State Revenue Offices",
+        "url": "https://www.revenue.nsw.gov.au",
+        "title": "Stamp duty calculators and information",
+        "description": "Stamp duty calculators and information"
+      },
+      {
+        "label": "Real Estate Institute",
+        "url": "https://www.reia.com.au",
+        "title": "Professional real estate information",
+        "description": "Professional real estate information"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Australia",
+    "summary": "Well-developed transportation infrastructure with extensive public transport networks in major cities, though car ownership is common due to the country's vast size.",
+    "majorCities": [
+      {
+        "name": "Sydney",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Ferry network",
+          "Light rail",
+          "Comprehensive train network"
+        ]
+      },
+      {
+        "name": "Melbourne",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Iconic tram network",
+          "Extensive train network",
+          "Bike-friendly"
+        ]
+      },
+      {
+        "name": "Brisbane",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "River ferries",
+          "Bus rapid transit",
+          "Growing train network"
+        ]
+      },
+      {
+        "name": "Perth",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Free CBD bus",
+          "Train network",
+          "Ferry services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Sydney Trains",
+        "type": "train",
+        "coverage": [
+          "Sydney CBD",
+          "Western suburbs",
+          "Northern suburbs",
+          "Southern suburbs"
+        ],
+        "operatingHours": "4:00 AM - 1:00 AM",
+        "paymentOptions": [
+          "Opal card",
+          "Credit card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "AUD 3-8 per trip",
+          "daily": "AUD 16.10",
+          "monthly": "AUD 200-300"
+        },
+        "accessibility": "Good - most stations have elevators",
+        "apps": [
+          {
+            "label": "Transport NSW",
+            "url": "https://transportnsw.info",
+            "title": "Official transport app",
+            "description": "Real-time information and trip planning"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "label": "Transport NSW",
+            "url": "https://transportnsw.info",
+            "title": "Official transport website",
+            "description": "Journey planner and timetables"
+          }
+        ],
+        "tips": [
+          "Use Opal card for best value",
+          "Check for trackwork on weekends",
+          "Peak hour services are more frequent"
+        ]
+      },
+      {
+        "name": "Melbourne Trams",
+        "type": "tram",
+        "coverage": [
+          "Melbourne CBD",
+          "Inner suburbs",
+          "Eastern suburbs"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Myki card",
+          "Credit card"
+        ],
+        "fareEstimates": {
+          "basic": "AUD 4.60 per trip",
+          "daily": "AUD 9.20",
+          "monthly": "AUD 150-200"
+        },
+        "accessibility": "Good - low-floor trams available",
+        "apps": [
+          {
+            "label": "PTV",
+            "url": "https://www.ptv.vic.gov.au",
+            "title": "Public Transport Victoria app",
+            "description": "Real-time information and trip planning"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "label": "PTV",
+            "url": "https://www.ptv.vic.gov.au",
+            "title": "Public Transport Victoria",
+            "description": "Journey planner and timetables"
+          }
+        ],
+        "tips": [
+          "Free tram zone in CBD",
+          "Validate Myki card",
+          "Trams run frequently in CBD"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Sydney",
+          "Melbourne",
+          "Brisbane",
+          "Perth",
+          "Adelaide",
+          "Canberra"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "PayPal"
+        ],
+        "averageCost": "AUD 15-40 for city trips",
+        "apps": [
+          {
+            "label": "Uber",
+            "url": "https://www.uber.com/au",
+            "title": "Uber Australia",
+            "description": "Ride-sharing app"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Credit card",
+          "Valid account"
+        ],
+        "tips": [
+          "Book in advance during peak hours",
+          "Check driver rating",
+          "Share trip with friends"
+        ]
+      },
+      {
+        "name": "DiDi",
+        "availability": [
+          "Sydney",
+          "Melbourne",
+          "Brisbane",
+          "Perth"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "PayPal"
+        ],
+        "averageCost": "AUD 12-35 for city trips",
+        "apps": [
+          {
+            "label": "DiDi",
+            "url": "https://www.didiglobal.com/au",
+            "title": "DiDi Australia",
+            "description": "Ride-sharing app"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Credit card",
+          "Valid account"
+        ],
+        "tips": [
+          "Often cheaper than Uber",
+          "Good for airport transfers",
+          "Check for promotions"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Local license required after 3 months",
+          "Theory and practical tests"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Excellent",
+      "trafficLevels": "Moderate to heavy in cities",
+      "parkingAvailability": "Good in most areas",
+      "fuelCost": "AUD 1.50-2.00/liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Budget",
+          "Thrifty",
+          "Europcar"
+        ],
+        "averageCosts": "AUD 50-100/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Drive on the left side of the road",
+        "Speed limits are strictly enforced",
+        "Carry your license at all times",
+        "Be aware of wildlife on rural roads",
+        "Fuel prices vary by location"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Domestic Flights",
+          "routes": [
+            "Sydney-Melbourne",
+            "Sydney-Brisbane",
+            "Melbourne-Perth",
+            "Brisbane-Perth"
+          ],
+          "bookingOptions": [
+            {
+              "label": "Qantas",
+              "url": "https://www.qantas.com.au",
+              "title": "Qantas Airlines",
+              "description": "Australia's national airline"
+            },
+            {
+              "label": "Virgin Australia",
+              "url": "https://www.virginaustralia.com",
+              "title": "Virgin Australia",
+              "description": "Domestic airline"
+            }
+          ],
+          "averageCost": "AUD 100-500",
+          "comfort": "High",
+          "duration": "1-5 hours"
+        },
+        {
+          "type": "Trains",
+          "routes": [
+            "Sydney-Melbourne",
+            "Sydney-Brisbane",
+            "Melbourne-Adelaide"
+          ],
+          "bookingOptions": [
+            {
+              "label": "Great Southern Rail",
+              "url": "https://www.greatsouthernrail.com.au",
+              "title": "Great Southern Rail",
+              "description": "Long-distance train services"
+            }
+          ],
+          "averageCost": "AUD 50-200",
+          "comfort": "Medium",
+          "duration": "4-24 hours"
+        }
+      ],
+      "tips": [
+        "Book flights in advance for better prices",
+        "Consider fuel costs for long drives",
+        "Check road conditions for remote areas",
+        "Plan rest stops for long journeys"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental",
+        "Ride-sharing"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Use official taxi ranks or ride-sharing apps",
+        "Be aware of your surroundings at night",
+        "Keep valuables secure on public transport",
+        "Know emergency numbers (000)"
+      ],
+      "accessibilityNotes": "Good in urban areas, limited in rural areas"
+    },
+    "seasonalConsiderations": [
+      "Summer: Bushfire season affects some roads, higher fuel consumption with air conditioning, more tourists on roads",
+      "Winter: Snow affects mountain roads, reduced daylight hours, wet weather affects driving conditions",
+      "Cyclone Season: Road closures in affected areas, flooding can impact travel, check weather warnings"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Laws",
+        "content": [
+          "Speed limits strictly enforced",
+          "Random breath testing common",
+          "Mobile phone use while driving illegal"
+        ],
+        "links": []
+      },
+      {
+        "title": "Public Transport",
+        "content": [
+          "Fare evasion penalties apply",
+          "Reserved seating for elderly and disabled",
+          "Service animals allowed"
+        ],
+        "links": []
+      },
+      {
+        "title": "International Licenses",
+        "content": [
+          "Valid for 3 months for tourists",
+          "Must convert to Australian license for residents",
+          "Different requirements by state"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Varied climate with tropical, arid, and temperate zones, featuring distinct seasons and regional variations.",
+    "climate_classification": "Varied - Tropical in north, arid in center, temperate in south",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Warm and humid with occasional rain, bushfire season in many areas.",
+        "expat_considerations": [
+          "Ideal for beach activities",
+          "Bushfire awareness important",
+          "High UV index requires sun protection"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Mild temperatures with moderate rainfall.",
+        "expat_considerations": [
+          "Excellent time for outdoor activities",
+          "Good for hiking and sightseeing"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Cool and wet with clear skies in some areas.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Snow in mountain regions",
+          "Indoor activities popular"
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 22,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 72,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Pleasant temperatures with moderate rainfall.",
+        "expat_considerations": [
+          "Best time for outdoor activities",
+          "Wildflower season in Western Australia",
+          "Good for travel"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "Bushfire smoke",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Vehicle emissions",
+            "Wood smoke"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Bushfire smoke can affect respiratory health",
+        "High pollen counts in spring"
+      ],
+      "best_regions": [
+        "Tasmania",
+        "Western Australia",
+        "South Australia"
+      ],
+      "worst_regions": [
+        "Major cities during bushfire season",
+        "Industrial areas"
+      ]
+    },
+    "humidity_overview": "Moderate humidity year-round, higher in tropical north, lower in arid center.",
+    "natural_disasters": [
+      {
+        "type": "Bushfires",
+        "frequency": "Seasonal (Summer)",
+        "risk_level": "High",
+        "affected_regions": [
+          "New South Wales",
+          "Victoria",
+          "South Australia",
+          "Western Australia"
+        ],
+        "typical_season": [
+          "Summer",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Stay informed about fire warnings",
+          "Have an emergency plan",
+          "Keep emergency supplies ready",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "label": "Bureau of Meteorology",
+            "url": "http://www.bom.gov.au",
+            "title": "Bureau of Meteorology",
+            "description": "Official weather information and warnings"
+          },
+          {
+            "label": "State Emergency Services",
+            "url": "https://www.ses.nsw.gov.au",
+            "title": "State Emergency Services",
+            "description": "Emergency response and information"
+          },
+          {
+            "label": "Fire Danger Ratings",
+            "url": "http://www.bom.gov.au/weather-services/fire-weather-centre/fire-danger-ratings.shtml",
+            "title": "Fire Danger Ratings",
+            "description": "Current fire danger information"
+          }
+        ]
+      },
+      {
+        "type": "Cyclones",
+        "frequency": "Seasonal (November-April)",
+        "risk_level": "Medium",
+        "affected_regions": [
+          "Northern Territory",
+          "Queensland",
+          "Western Australia"
+        ],
+        "typical_season": [
+          "Summer",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Monitor cyclone warnings",
+          "Secure loose items",
+          "Have emergency supplies",
+          "Know evacuation procedures"
+        ],
+        "emergency_resources": [
+          {
+            "label": "Bureau of Meteorology",
+            "url": "http://www.bom.gov.au",
+            "title": "Bureau of Meteorology",
+            "description": "Official weather information and warnings"
+          },
+          {
+            "label": "State Emergency Services",
+            "url": "https://www.ses.nsw.gov.au",
+            "title": "State Emergency Services",
+            "description": "Emergency response and information"
+          },
+          {
+            "label": "Cyclone Warnings",
+            "url": "http://www.bom.gov.au/cyclone",
+            "title": "Cyclone Warnings",
+            "description": "Current cyclone information"
+          }
+        ]
+      },
+      {
+        "type": "Floods",
+        "frequency": "Occasional",
+        "risk_level": "Medium",
+        "affected_regions": [
+          "All coastal areas",
+          "River valleys"
+        ],
+        "typical_season": [
+          "Winter",
+          "Spring"
+        ],
+        "preparation_tips": [
+          "Monitor weather warnings",
+          "Avoid flood-prone areas",
+          "Have emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "label": "Bureau of Meteorology",
+            "url": "http://www.bom.gov.au",
+            "title": "Bureau of Meteorology",
+            "description": "Official weather information and warnings"
+          },
+          {
+            "label": "State Emergency Services",
+            "url": "https://www.ses.nsw.gov.au",
+            "title": "State Emergency Services",
+            "description": "Emergency response and information"
+          },
+          {
+            "label": "Flood Warnings",
+            "url": "http://www.bom.gov.au/australia/flood",
+            "title": "Flood Warnings",
+            "description": "Current flood information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Tropical North",
+        "cities": [
+          "Darwin",
+          "Cairns",
+          "Townsville"
+        ],
+        "climate_type": "Tropical",
+        "description": "Hot and humid year-round with wet and dry seasons",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Wet and dry seasons",
+          "High rainfall",
+          "Tropical storms",
+          "High humidity"
+        ]
+      },
+      {
+        "region": "Arid Center",
+        "cities": [
+          "Alice Springs",
+          "Broken Hill",
+          "Coober Pedy"
+        ],
+        "climate_type": "Desert",
+        "description": "Hot and dry with extreme temperature variations",
+        "expat_popularity": 4,
+        "notable_differences": [
+          "Low rainfall",
+          "Extreme temperature variations",
+          "Desert landscape",
+          "Clear skies"
+        ]
+      },
+      {
+        "region": "Temperate South",
+        "cities": [
+          "Sydney",
+          "Melbourne",
+          "Adelaide",
+          "Perth"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Four distinct seasons with moderate rainfall",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Moderate rainfall",
+          "Mild temperatures",
+          "Mediterranean climate",
+          "Four seasons"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "September to November (Spring) for pleasant weather",
+      "March to May (Autumn) for mild temperatures"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Sydney",
+          "Melbourne",
+          "Brisbane"
+        ],
+        "why": "Major cities with diverse communities and moderate climates"
+      },
+      {
+        "preference": "Coastal Living",
+        "regions": [
+          "Gold Coast",
+          "Sunshine Coast",
+          "Perth"
+        ],
+        "why": "Beautiful beaches and pleasant coastal climates"
+      },
+      {
+        "preference": "Adventure",
+        "regions": [
+          "Tasmania",
+          "Northern Territory",
+          "Western Australia"
+        ],
+        "why": "Unique landscapes and outdoor activities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat",
+          "Sunglasses"
+        ],
+        "optional": [
+          "Swimwear",
+          "Light rain jacket"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Light layers",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Light jacket",
+          "Umbrella"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm clothing",
+          "Waterproof jacket",
+          "Warm shoes"
+        ],
+        "optional": [
+          "Scarf",
+          "Gloves",
+          "Thermal underwear"
+        ]
+      },
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light layers",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Light jacket",
+          "Umbrella",
+          "Sunglasses"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Use high SPF sunscreen year-round",
+      "Be aware of bushfire smoke during summer",
+      "Check pollen forecasts in spring",
+      "Stay informed about weather warnings"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather Warnings",
+        "content": [
+          "Bureau of Meteorology issues official warnings",
+          "Follow emergency services advice",
+          "Stay informed during extreme weather"
+        ],
+        "links": []
+      },
+      {
+        "title": "UV Protection",
+        "content": [
+          "High UV index year-round",
+          "Sun protection required",
+          "Skin cancer awareness important"
+        ],
+        "links": []
+      },
+      {
+        "title": "Emergency Preparedness",
+        "content": [
+          "Have emergency plans",
+          "Keep emergency supplies",
+          "Know evacuation procedures"
+        ],
+        "links": []
+      }
+    ]
+  }
+}

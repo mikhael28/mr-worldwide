@@ -1,0 +1,2921 @@
+{
+  "country_code": "KR",
+  "country": "Korea, Republic of",
+  "banking": {
+    "country_code": "KR",
+    "country": "Korea, Republic of",
+    "summary": "The banking system in South Korea is modern and efficient, with a wide range of services available to both locals and expatriates. Major banks offer services in English and have branches in areas with high expat populations.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of address in Korea"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of enrollment"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Alien Registration Card",
+      "Proof of address",
+      "Visa documentation"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Australia"
+      ],
+      "reporting_requirements": [
+        "Annual income report",
+        "Foreign account disclosure"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "은행 계좌를 개설하고 싶습니다.",
+          "pronunciation": "eunhaeng gyejwareul gaeseolhago sipseumnida."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "국제 송금 수수료는 얼마입니까?",
+          "pronunciation": "gukje songgeum susuryoneun eolmaimnikka?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Korean banks are generally open from 9:00 AM to 4:00 PM on weekdays.",
+      "It is common for banks to have long queues during lunch hours.",
+      "Many banks offer online and mobile banking services in English."
+    ],
+    "legal_notes": [
+      {
+        "note": "All financial transactions are subject to Korean financial regulations.",
+        "source": "Korean Financial Supervisory Service"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Kookmin Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.kbstar.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 0,
+          "currency": "KRW"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Alien Registration Card"
+        ],
+        "branches_in_expat_areas": [
+          "Itaewon",
+          "Gangnam",
+          "Hongdae"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 10,
+          "international_transfer_incoming": 5,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Seoul",
+          "branch_locator_url": "https://www.kbstar.com/locator"
+        },
+        "legal_notes": [
+          {
+            "note": "Foreigners must provide a valid Alien Registration Card to open an account.",
+            "source": "Kookmin Bank Policy"
+          }
+        ]
+      },
+      {
+        "name": "Shinhan Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.shinhan.com",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 0,
+          "currency": "KRW"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Alien Registration Card",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Itaewon",
+          "Gangnam",
+          "Seoul Station"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 1,
+          "international_transfer_outgoing": 8,
+          "international_transfer_incoming": 4,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2.5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Seoul",
+          "branch_locator_url": "https://www.shinhan.com/locator"
+        },
+        "legal_notes": [
+          {
+            "note": "Shinhan Bank requires proof of address for account opening.",
+            "source": "Shinhan Bank Policy"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Korean cuisine is renowned for its bold flavors, diverse dishes, and emphasis on fermented foods. It is characterized by the use of spices, particularly gochujang (red chili paste), and ingredients like kimchi, rice, and vegetables. Dining in Korea is a communal experience, often involving shared dishes and a variety of side dishes known as banchan.",
+    "cost_of_living": {
+      "budget_meal": "5,000-10,000 KRW",
+      "mid_range_meal": "15,000-30,000 KRW",
+      "high_end_meal": "50,000+ KRW",
+      "grocery_comparison": "Grocery prices are generally affordable, with local produce being cheaper than imported goods."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Jeolla",
+        "description": "Known for its rich and diverse culinary traditions, Jeolla cuisine is famous for its variety of banchan and seafood dishes.",
+        "signature_dishes": [
+          {
+            "name": "Jeonju Bibimbap",
+            "description": "A mixed rice dish with assorted vegetables, beef, and a fried egg, served with gochujang.",
+            "typical_price_range": "10,000-15,000 KRW",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten-free options available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Gangwon",
+        "description": "Gangwon cuisine is known for its use of fresh mountain vegetables and hearty stews.",
+        "signature_dishes": [
+          {
+            "name": "Dakgalbi",
+            "description": "Spicy stir-fried chicken with vegetables and rice cakes.",
+            "typical_price_range": "10,000-20,000 KRW",
+            "spice_level": "High",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Kimchi",
+      "Gochujang",
+      "Soy Sauce",
+      "Garlic",
+      "Sesame Oil"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Fermenting",
+      "Steaming",
+      "Stir-frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While traditional Korean cuisine is meat-heavy, vegetarian options are available, especially in Buddhist temple cuisine.",
+        "common_options": [
+          "Bibimbap",
+          "Pajeon",
+          "Dubu Jorim"
+        ],
+        "challenges": [
+          "Hidden meat or fish in broths and sauces"
+        ],
+        "tips": [
+          "Ask for 'no meat' (고기 빼 주세요) when ordering."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Gluten is not a staple in Korean cuisine, but soy sauce and some fermented products may contain it.",
+        "common_options": [
+          "Rice-based dishes",
+          "Grilled meats"
+        ],
+        "challenges": [
+          "Soy sauce and some marinades contain gluten"
+        ],
+        "tips": [
+          "Look for gluten-free soy sauce or ask for dishes without sauce."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Always wash fruits and vegetables before consumption.",
+        "Ensure meat is thoroughly cooked."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid foods that have been sitting out for long periods."
+      ],
+      "water_safety": "Tap water is generally safe to drink, but many prefer bottled water.",
+      "common_issues": [
+        "Mild food allergies",
+        "Occasional stomach upset from spicy foods"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Seoul National University Hospital",
+          "Samsung Medical Center"
+        ],
+        "poison_control": "119"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Similar to local mid-range dining",
+        "notable_restaurants": [
+          {
+            "name": "La Bocca",
+            "location": "Gangnam, Seoul",
+            "price_range": "20,000-40,000 KRW",
+            "description": "Authentic Italian cuisine with a modern twist."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Available in urban areas",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Jyoti",
+            "location": "Itaewon, Seoul",
+            "price_range": "15,000-30,000 KRW",
+            "description": "Popular for its diverse menu and authentic flavors."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "E-Mart",
+        "Lotte Mart",
+        "Homeplus"
+      ],
+      "local_markets": [
+        {
+          "name": "Namdaemun Market",
+          "location": "Jung-gu, Seoul",
+          "specialty": "Fresh produce and street food",
+          "operating_hours": "24 hours"
+        },
+        {
+          "name": "Gwangjang Market",
+          "location": "Jongno-gu, Seoul",
+          "specialty": "Traditional Korean foods",
+          "operating_hours": "8:30 AM - 11:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are widely available but at a premium price.",
+      "cost_comparison": "Local products are more affordable than imported ones.",
+      "online_options": [
+        "Coupang",
+        "Gmarket",
+        "SSG.com"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing dishes is common.",
+        "Wait for the eldest to start eating first."
+      ],
+      "tipping_practices": "Tipping is not customary in Korea.",
+      "table_manners": [
+        "Use chopsticks and spoons appropriately.",
+        "Do not stick chopsticks upright in rice."
+      ],
+      "cultural_notes": [
+        "It is polite to pour drinks for others before your own.",
+        "Slurping noodles is acceptable and shows enjoyment."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Naengmyeon",
+          "Spring greens"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Samgyetang",
+          "Watermelon"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Songpyeon",
+          "Persimmons"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Kimchi jjigae",
+          "Hotteok"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "O'ngo Food Communications",
+        "location": "Jongno-gu, Seoul",
+        "focus": "Traditional Korean cooking",
+        "price_range": "50,000-100,000 KRW",
+        "languages_offered": [
+          "English",
+          "Korean"
+        ]
+      },
+      {
+        "name": "Korea House",
+        "location": "Jung-gu, Seoul",
+        "focus": "Korean royal cuisine",
+        "price_range": "70,000-150,000 KRW",
+        "languages_offered": [
+          "English",
+          "Korean"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Baedal Minjok",
+      "Coupang Eats",
+      "Yogiyo"
+    ]
+  },
+  "cultural": {
+    "country": "Korea, Republic of",
+    "summary": "South Korea has a rich cultural heritage that blends traditional customs with modern influences. The country celebrates numerous festivals and holidays that offer unique experiences for both locals and expatriates. Expats can engage in various cultural events to better understand and integrate into Korean society.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Seollal",
+        "local_name": "설날",
+        "description": "Korean Lunar New Year, a major holiday celebrated with family gatherings and traditional rituals.",
+        "date": {
+          "lunar_date": "1st day of the 1st lunar month",
+          "date_description": "Varies each year based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Marks the beginning of the lunar new year, a time for honoring ancestors and family reunions.",
+        "typical_activities": [
+          "Charye (ancestral rites)",
+          "Sebae (bowing to elders)",
+          "Eating tteokguk (rice cake soup)"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Many businesses close during the holiday.",
+            "Expats can participate in cultural events or visit temples."
+          ]
+        }
+      },
+      {
+        "name": "Chuseok",
+        "local_name": "추석",
+        "description": "Korean harvest festival, similar to Thanksgiving, celebrated with family and traditional foods.",
+        "date": {
+          "lunar_date": "15th day of the 8th lunar month",
+          "date_description": "Varies each year based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "A time to give thanks for the harvest and honor ancestors.",
+        "typical_activities": [
+          "Charye (ancestral rites)",
+          "Visiting family graves",
+          "Eating songpyeon (rice cakes)"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Public transport is crowded during this period.",
+            "Cultural events are held in various cities for public participation."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Boryeong Mud Festival",
+        "local_name": "보령 머드축제",
+        "description": "A popular summer festival where participants enjoy mud-based activities on the beach.",
+        "date": {
+          "fixed_date": "July",
+          "date_description": "Held annually in July"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Promotes tourism and the health benefits of Boryeong mud.",
+        "typical_activities": [
+          "Mud wrestling",
+          "Mud sliding",
+          "Live music performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Chungcheongnam-do"
+          ],
+          "main_celebration_locations": [
+            "Daecheon Beach"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Open to all, with many activities catering to international visitors.",
+            "Accommodation should be booked in advance due to high demand."
+          ]
+        }
+      },
+      {
+        "name": "Busan International Film Festival",
+        "local_name": "부산국제영화제",
+        "description": "One of Asia's most significant film festivals, showcasing films from around the world.",
+        "date": {
+          "fixed_date": "October",
+          "date_description": "Held annually in October"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Celebrates international and Asian cinema, fostering cultural exchange.",
+        "typical_activities": [
+          "Film screenings",
+          "Director Q&A sessions",
+          "Workshops and seminars"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Busan"
+          ],
+          "main_celebration_locations": [
+            "Busan Cinema Center"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tickets for popular films sell out quickly.",
+            "English subtitles are often available for non-Korean films."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Andong Mask Dance Festival",
+        "local_name": "안동국제탈춤페스티벌",
+        "description": "A festival celebrating traditional Korean mask dances and international performances.",
+        "date": {
+          "fixed_date": "September",
+          "date_description": "Held annually in late September"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Preserves and promotes traditional Korean mask dance culture.",
+        "typical_activities": [
+          "Mask dance performances",
+          "Cultural workshops",
+          "Parades"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Gyeongsangbuk-do"
+          ],
+          "main_celebration_locations": [
+            "Andong"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Interactive workshops available for foreigners.",
+            "Local accommodations may fill up quickly."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Buddha's Birthday",
+        "local_name": "석가탄신일",
+        "description": "A celebration of the birth of Buddha, observed with lantern parades and temple visits.",
+        "date": {
+          "lunar_date": "8th day of the 4th lunar month",
+          "date_description": "Varies each year based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates the birth of Siddhartha Gautama, the founder of Buddhism.",
+        "typical_activities": [
+          "Lantern parades",
+          "Temple visits",
+          "Offering ceremonies"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Temples welcome visitors, but respectful behavior is expected.",
+            "Lantern parades are open to the public."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in Korea are subject to change based on government announcements.",
+        "source": "Korean Ministry of Culture, Sports and Tourism"
+      }
+    ]
+  },
+  "education": {
+    "summary": "The education system in South Korea is highly regarded globally, known for its rigorous curriculum and emphasis on academic achievement. It is structured into primary, secondary, and higher education, with a strong focus on STEM subjects and languages.",
+    "structure": {
+      "levels": [
+        "Kindergarten",
+        "Primary School",
+        "Middle School",
+        "High School",
+        "University"
+      ],
+      "compulsory_education": "9 years (Primary and Middle School)",
+      "progression_path": "Students typically progress from primary to middle school, then to high school, and may choose to attend university or vocational schools."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools that follow the national curriculum.",
+        "curriculum": [
+          "Korean National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Korean"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Low to no fees",
+        "admission_requirements": [
+          "Residency in school district"
+        ],
+        "availability": "Widely available across the country"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools that may offer specialized curricula.",
+        "curriculum": [
+          "Korean National Curriculum",
+          "International Baccalaureate",
+          "AP"
+        ],
+        "language_of_instruction": [
+          "Korean",
+          "English"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Medium to high",
+        "admission_requirements": [
+          "Entrance exams",
+          "Interviews"
+        ],
+        "availability": "Available in major cities"
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools catering to expatriates, offering international curricula.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "High",
+        "admission_requirements": [
+          "Application forms",
+          "Interviews",
+          "Previous school records"
+        ],
+        "availability": "Primarily in Seoul and Busan",
+        "notable_examples": [
+          "Seoul Foreign School",
+          "Yongsan International School of Seoul"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Korean National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "Korean is the primary language of instruction in public schools, while international schools offer instruction in English.",
+      "examination_systems": [
+        "CSAT (College Scholastic Ability Test)",
+        "IB Exams",
+        "AP Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "March to February",
+      "terms": [
+        "Spring Term",
+        "Fall Term"
+      ],
+      "major_holidays": [
+        "Summer Vacation",
+        "Winter Vacation",
+        "Chuseok",
+        "Seollal"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "National Universities",
+          "description": "Government-funded institutions offering a wide range of programs.",
+          "notable_examples": [
+            "Seoul National University",
+            "KAIST"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions, often with specialized programs.",
+          "notable_examples": [
+            "Yonsei University",
+            "Korea University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "English-taught degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "CSAT scores",
+        "English proficiency tests for international programs"
+      ],
+      "visa_information": "Student visa (D-2) required for international students.",
+      "scholarship_opportunities": [
+        "Korean Government Scholarship Program",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs education",
+        "Inclusive education programs"
+      ],
+      "schools": [
+        "Seoul Special Education School",
+        "Busan Special Education School"
+      ],
+      "legal_rights": "Students with disabilities are entitled to appropriate education under the Special Education Act."
+    },
+    "language_considerations": [
+      "Korean language proficiency is essential for public school enrollment.",
+      "International schools offer education primarily in English."
+    ],
+    "registration_process": [
+      "Submit application forms",
+      "Provide previous school records",
+      "Attend interviews or entrance exams"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Low to no fees",
+        "Private schools: 5,000,000-20,000,000 KRW per year",
+        "International schools: 20,000,000-40,000,000 KRW per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "School meals",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Government subsidies for low-income families",
+        "Scholarships for international students"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by organizations such as the Western Association of Schools and Colleges (WASC) or the Council of International Schools (CIS)."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is compulsory for children aged 6 to 15.",
+        "source": "Korean Ministry of Education"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "South Korea offers a dynamic job market with opportunities in technology, engineering, education, and manufacturing. Foreigners can work in Korea, but most require a work visa. The country has a structured tax system and social security benefits that apply to expatriates.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-3 years",
+      "application_process": [
+        "Obtain a job offer from a Korean employer",
+        "Submit application through the employer",
+        "Provide necessary documents to the immigration office"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Korean company",
+        "Relevant qualifications and experience",
+        "Health insurance"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "60,000 KRW",
+      "renewal_process": [
+        "Submit renewal application before expiration",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are typically tied to a specific employer, requiring a new application if changing jobs.",
+          "source": "Korean Immigration Service"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "E-2 Visa",
+        "purpose": "Teaching English",
+        "eligibility": [
+          "Native English speaker",
+          "Bachelor's degree",
+          "Job offer from a Korean educational institution"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Teaching at the designated institution",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "E-2 visa holders must work at the institution specified in their visa.",
+            "source": "Korean Immigration Service"
+          }
+        ]
+      },
+      {
+        "name": "D-8 Visa",
+        "purpose": "Business Investment",
+        "eligibility": [
+          "Investment in a Korean company",
+          "Minimum investment amount requirement"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Managing the invested business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "D-8 visa holders must maintain their investment to retain visa status.",
+            "source": "Korean Immigration Service"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Korea for 183 days or more",
+        "Permanent residence in Korea"
+      ],
+      "income_tax_rates": "6% to 45%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "May 31",
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Australia"
+      ],
+      "special_expat_provisions": [
+        "Foreigners may be eligible for a flat tax rate of 19% for the first five years."
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom",
+        "Australia"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreign residents are subject to Korean income tax on their worldwide income.",
+          "source": "Korean National Tax Service"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Pension",
+        "Unemployment insurance"
+      ],
+      "contribution_rates": "9% for pension, shared between employer and employee",
+      "exemptions": [
+        "Certain short-term visa holders"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreigners on certain visas may be exempt from pension contributions.",
+          "source": "Korean National Pension Service"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "F-2 Visa",
+        "F-5 Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with the local tax office",
+        "Obtain a business registration certificate"
+      ],
+      "taxation": "Subject to self-employment tax rates",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with Korean tax regulations and file annual tax returns.",
+          "source": "Korean National Tax Service"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Korea does not currently offer a specific digital nomad visa.",
+          "source": "Korean Immigration Service"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "9,620 KRW per hour",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "150% of regular pay for overtime",
+      "paid_leave_entitlement": "15 days per year after one year of employment",
+      "maternity_paternity_leave": "90 days maternity leave, 10 days paternity leave",
+      "termination_rules": "Notice period of 30 days or payment in lieu",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with the Korean Labor Standards Act.",
+          "source": "Korean Ministry of Employment and Labor"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain industries require local partnership",
+        "Minimum investment requirements"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Corporation",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "100 million KRW for foreign-invested companies",
+      "foreign_ownership_limits": "No limits in most sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investors must comply with the Foreign Investment Promotion Act.",
+          "source": "Korean Ministry of Trade, Industry and Energy"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment laws in Korea are comprehensive and protect both local and foreign workers.",
+        "source": "Korean Ministry of Employment and Labor"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Korea, Republic of",
+    "summary": "Understanding Korean etiquette is crucial for expats to integrate smoothly into both social and professional settings. Respect for hierarchy, age, and status is deeply ingrained in Korean culture, influencing communication styles and social interactions.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Bowing is a common greeting and shows respect.",
+          "Use both hands when giving or receiving something.",
+          "Remove shoes when entering a home."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public behavior",
+        "practices": [
+          "Avoid speaking loudly in public.",
+          "Queue patiently and do not push."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with your finger",
+        "severity": "Mild",
+        "context": "General interactions",
+        "recommendation": "Use your whole hand to gesture instead."
+      },
+      {
+        "description": "Writing someone's name in red ink",
+        "severity": "Severe",
+        "context": "Cultural beliefs",
+        "recommendation": "Avoid using red ink for names as it is associated with death."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time as punctuality is highly valued.",
+        "Exchange business cards with both hands and study them briefly before putting them away."
+      ],
+      "gift_giving": [
+        "Gifts are often given at the first meeting.",
+        "Avoid giving gifts in sets of four as the number is considered unlucky."
+      ],
+      "negotiation_style": [
+        "Decisions are often made by consensus.",
+        "Be patient and avoid aggressive negotiation tactics."
+      ],
+      "business_card_etiquette": [
+        "Present your business card with both hands.",
+        "Take time to examine the card you receive."
+      ],
+      "dress_code": "Conservative and formal; suits are standard for business settings."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the eldest to start eating before you begin.",
+        "Do not lift your bowl off the table while eating."
+      ],
+      "common_dishes": [
+        "Kimchi",
+        "Bulgogi",
+        "Bibimbap"
+      ],
+      "dining_customs": [
+        "Sharing dishes is common.",
+        "Pour drinks for others before your own."
+      ],
+      "tipping_practices": "Tipping is not customary in Korea."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Annyeonghaseyo",
+          "pronunciation": "ahn-nyung-ha-se-yo",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Kamsahamnida",
+          "pronunciation": "kam-sa-ham-ni-da",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Use '-ssi' after a person's name to show respect.",
+        "Use '-nim' for higher respect, often in professional settings."
+      ],
+      "tone_and_volume": "Speak in a calm and moderate tone; avoid loudness.",
+      "taboo_topics": [
+        "North Korea",
+        "Political opinions",
+        "Personal income"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Bowing",
+          "meaning": "Respect and greeting",
+          "appropriate_use": "Use when greeting or thanking someone."
+        },
+        {
+          "description": "Waving hand with palm down",
+          "meaning": "Come here",
+          "appropriate_use": "Use to beckon someone over.",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Koreans may stand closer than Westerners are accustomed to.",
+      "touching": "Avoid excessive touching; a handshake is common.",
+      "eye_contact": "Direct eye contact can be seen as challenging; use it moderately."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Buddhism",
+        "Christianity",
+        "Confucianism"
+      ],
+      "common_practices": [
+        "Visiting temples",
+        "Participating in religious festivals"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting temples.",
+        "Remove shoes before entering temple buildings."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Buddha's Birthday",
+          "date_or_period": "8th day of the 4th lunar month",
+          "significance": "Celebrates the birth of Buddha.",
+          "public_observances": "Lantern parades and temple ceremonies."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat; avoid overly revealing clothing.",
+      "business": "Formal and conservative; suits are common.",
+      "religious_sites": "Modest clothing; cover shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches; casual wear at tourist sites."
+    },
+    "tipping_culture": "Tipping is not customary, but some upscale restaurants may add a service charge.",
+    "gift_giving": [
+      "Gifts should be wrapped nicely; avoid using white wrapping paper.",
+      "It is polite to refuse a gift once or twice before accepting."
+    ],
+    "public_behavior": [
+      "Avoid public displays of affection.",
+      "Do not speak loudly on public transportation."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as fruit or sweets, when visiting someone's home.",
+      "Remove your shoes before entering the home."
+    ],
+    "regional_differences": [
+      {
+        "region": "Jeju Island",
+        "notable_differences": [
+          "More relaxed atmosphere compared to mainland.",
+          "Unique dialect that may differ from standard Korean."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Korean laws regarding public behavior and etiquette are strictly enforced.",
+        "source": "Korean Ministry of Justice"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Korea, Republic of",
+    "summary": "South Korea boasts one of the most advanced internet infrastructures in the world, with high-speed internet widely available and comprehensive mobile coverage. This makes it an ideal location for digital nomads and expatriates who rely on reliable connectivity.",
+    "introduction": "South Korea is renowned for its cutting-edge internet technology and infrastructure. The country has consistently ranked among the top in global internet speed tests, providing seamless connectivity for both residents and visitors.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in South Korea offer a variety of plans with high-speed internet access.",
+        "apps_websites": [
+          {
+            "name": "KT (Korea Telecom)",
+            "type": "both",
+            "description": "KT is one of the largest telecommunications companies in South Korea, offering a range of internet services.",
+            "languages": [
+              {
+                "name": "Korean",
+                "code": "ko",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available starting from 30,000 KRW per month.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by both locals and expatriates for its reliable service.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.kt.com",
+              "app_store": "https://apps.apple.com/kr/app/kt/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.kt"
+            },
+            "media": [
+              {
+                "url": "https://example.com/image.jpg",
+                "type": "image",
+                "caption": "KT service coverage map",
+                "alt": "KT coverage map"
+              }
+            ],
+            "legal_considerations": [
+              "Users must comply with South Korean internet regulations."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "South Korea's mobile network operators provide extensive coverage and high-speed mobile internet.",
+        "apps_websites": [
+          {
+            "name": "SK Telecom",
+            "type": "both",
+            "description": "SK Telecom is a leading mobile network operator in South Korea, known for its fast and reliable mobile internet services.",
+            "languages": [
+              {
+                "name": "Korean",
+                "code": "ko",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile plans starting from 40,000 KRW per month.",
+            "popularity_score": 9,
+            "user_base_description": "Popular among both locals and foreigners for its extensive network coverage.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.sktelecom.com",
+              "app_store": "https://apps.apple.com/kr/app/sk-telecom/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.sktelecom"
+            },
+            "media": [
+              {
+                "url": "https://example.com/sktelecom.jpg",
+                "type": "image",
+                "caption": "SK Telecom mobile services",
+                "alt": "SK Telecom services"
+              }
+            ],
+            "legal_considerations": [
+              "SIM card registration is required for all users."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Over 95% of the population has access to high-speed internet.",
+      "mobile_usage": "Mobile phone penetration exceeds 100%, with many users owning multiple devices.",
+      "popular_devices": [
+        "Samsung Galaxy",
+        "Apple iPhone",
+        "LG"
+      ],
+      "connectivity_notes": [
+        "Public Wi-Fi is widely available in urban areas.",
+        "5G networks are extensively deployed, offering ultra-fast mobile internet speeds."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet use is subject to South Korean laws and regulations, including content restrictions.",
+        "source": "Korean Communications Commission"
+      }
+    ],
+    "cultural_notes": [
+      "South Koreans are highly connected and use digital platforms for a wide range of activities, from shopping to social networking."
+    ],
+    "recent_trends": [
+      "Increased adoption of 5G technology.",
+      "Growing popularity of online streaming services."
+    ],
+    "expert_recommendations": [
+      "Consider purchasing a local SIM card for better mobile internet rates.",
+      "Use VPN services to access restricted content if necessary."
+    ]
+  },
+  "language": {
+    "summary": "Korean, or Hangul, is the official language of South Korea. While English is taught in schools and used in business, proficiency varies. Expats may find learning basic Korean beneficial for daily life.",
+    "official": true,
+    "name": {
+      "english": "Korean",
+      "native": "한국어",
+      "nativeScript": "한글"
+    },
+    "iso639Code": "ko",
+    "scriptType": "Hangul",
+    "writingDirection": "LTR",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Korean grammar and sentence structure differ significantly from English.",
+      "The language uses honorifics and levels of politeness that can be complex for learners."
+    ],
+    "percentageOfSpeakers": 99,
+    "useInBusiness": "Korean is the primary language used in business settings, though English is also common in multinational companies.",
+    "useInTourism": "Basic Korean phrases are helpful for tourists, although English signage and assistance are available in major tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "안녕하세요",
+        "pronunciation": "annyeonghaseyo",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "감사합니다",
+        "pronunciation": "kamsahamnida",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "얼마예요?",
+        "pronunciation": "eolmayeyo?",
+        "meaning": "How much is it?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Gyeongsang",
+        "regions": [
+          "Busan",
+          "Daegu"
+        ],
+        "speakers": "Approximately 10 million",
+        "description": "Known for its distinct intonation and pronunciation differences from standard Korean."
+      },
+      {
+        "name": "Jeolla",
+        "regions": [
+          "Gwangju",
+          "Jeonju"
+        ],
+        "speakers": "Approximately 5 million",
+        "description": "Features unique vocabulary and expressions."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 10,
+        "usefulnessForExpats": "Widely taught and used in business and tourism, but proficiency varies."
+      },
+      {
+        "name": "Chinese",
+        "percentage": 1,
+        "usefulnessForExpats": "Useful in business settings and among the Chinese expat community."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Korean lessons.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Talk To Me In Korean",
+        "description": "Comprehensive resources for learning Korean, including podcasts and textbooks.",
+        "link": {
+          "url": "https://www.talktomeinkorean.com",
+          "title": "Talk To Me In Korean"
+        },
+        "cost": "Free and paid options",
+        "bestFor": [
+          "All levels",
+          "Self-study"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Yonsei Korean Language Institute",
+        "description": "Offers structured Korean language courses for foreigners.",
+        "link": {
+          "url": "https://www.yskli.com",
+          "title": "Yonsei Korean Language Institute"
+        },
+        "cost": "Varies by course",
+        "bestFor": [
+          "Serious learners",
+          "Academic study"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Korean is the official language of South Korea, and proficiency is often required for long-term residency.",
+        "source": "Korean Immigration Service"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in South Korea involves both civil and religious components, with the civil registration being mandatory for legal recognition. Foreign marriages are recognized if they comply with local laws. Marriage can affect visa status, property rights, and eligibility for naturalization.",
+    "legal_notes": [
+      {
+        "note": "Marriage must be registered with the local district office to be legally recognized.",
+        "source": "Korean Ministry of Justice"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "2 years",
+    "naturalization_requirements": [
+      "Residency in Korea",
+      "Basic Korean language proficiency",
+      "Understanding of Korean culture and laws"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages registered in Korea are generally recognized abroad, but verification with the foreign country's embassy is recommended.",
+    "required_documents": [
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification purposes.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Alien Registration Card",
+        "description": "Identification card for foreigners residing in Korea.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Certificate of No Impediment",
+          "description": "Acquire the certificate from your home country's embassy in Korea.",
+          "estimated_time": "1-2 weeks",
+          "location": "Home country's embassy",
+          "documents_needed": [
+            "Passport"
+          ]
+        },
+        {
+          "name": "Submit Marriage Registration",
+          "description": "Submit the marriage registration form at the local district office.",
+          "estimated_time": "1 day",
+          "estimated_cost": "Free",
+          "location": "Local district office",
+          "documents_needed": [
+            "Certificate of No Impediment",
+            "Passport",
+            "Alien Registration Card"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 weeks",
+      "total_estimated_cost": "Free"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Buddhist",
+        "Confucian"
+      ],
+      "notes": "Religious ceremonies are not legally binding without civil registration."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Notarized"
+      ],
+      "notes": "Prenuptial agreements are recognized but must comply with Korean law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property.",
+      "separate_property": "Property owned before marriage remains separate.",
+      "inheritance": "Spouses have inheritance rights under Korean law."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "F-6 Visa",
+      "duration": "2 years",
+      "extension_options": [
+        "2 years",
+        "5 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of cohabitation",
+        "Financial stability"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be obtained through mutual consent or court proceedings.",
+      "grounds": [
+        "Adultery",
+        "Desertion",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equitable distribution based on contribution and needs.",
+      "child_custody": "Decided based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "South Korea has a vibrant media landscape characterized by a mix of traditional and digital platforms. The country boasts a high level of internet penetration and a wide array of media outlets, both in Korean and English, catering to diverse audiences including expatriates.",
+    "media_landscape_overview": "South Korea's media landscape is diverse and dynamic, with a strong presence of both traditional media like newspapers and television, and digital platforms such as online news portals and social media. The country has a high level of internet penetration, which has led to a significant shift towards digital news consumption.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "While South Korea has a vibrant media environment, there are concerns about government influence and self-censorship among journalists.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The Korea Herald",
+        "type": "newspaper",
+        "language": [
+          "Korean",
+          "English"
+        ],
+        "website": "http://www.koreaherald.com",
+        "description": "One of the leading English-language newspapers in South Korea, covering national and international news.",
+        "coverage": "national",
+        "ownership": "Herald Corporation",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Yonhap News Agency",
+        "type": "online",
+        "language": [
+          "Korean",
+          "English"
+        ],
+        "website": "https://en.yna.co.kr",
+        "description": "South Korea's largest news agency providing comprehensive news coverage in multiple languages.",
+        "coverage": "international",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Korea Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.koreatimes.co.kr",
+        "description": "An English-language daily newspaper providing news on Korean and international issues.",
+        "coverage": "national",
+        "ownership": "Hankook Ilbo",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Arirang TV",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.arirang.com",
+        "description": "A public service channel broadcasting news and cultural programs in English.",
+        "coverage": "international",
+        "ownership": "Korea International Broadcasting Foundation",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "television",
+          "online streaming"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Seoul",
+        "description": "The capital city, Seoul, is the media hub of South Korea with numerous local and international media outlets.",
+        "local_outlets": [
+          {
+            "name": "Seoul Shinmun",
+            "type": "newspaper",
+            "language": [
+              "Korean"
+            ],
+            "website": "http://www.seoul.co.kr",
+            "description": "One of the oldest newspapers in South Korea, offering comprehensive coverage of local news.",
+            "coverage": "local",
+            "ownership": "Seoul Shinmun Co., Ltd.",
+            "political_leaning": "center",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "print",
+              "online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "10 Magazine",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.10mag.com",
+        "description": "A lifestyle magazine catering to expatriates in South Korea, covering events, culture, and local insights.",
+        "coverage": "national",
+        "ownership": "10 Media",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Naver News",
+          "type": "online",
+          "language": [
+            "Korean"
+          ],
+          "website": "https://news.naver.com",
+          "description": "A leading online news portal in South Korea, offering a wide range of news articles.",
+          "coverage": "national",
+          "ownership": "Naver Corporation",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "online",
+            "mobile app"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Daum News",
+          "type": "online",
+          "language": [
+            "Korean"
+          ],
+          "website": "https://news.daum.net",
+          "description": "A popular news aggregator providing access to a variety of news sources.",
+          "coverage": "national",
+          "ownership": "Kakao Corporation",
+          "political_leaning": "neutral",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "online",
+            "mobile app"
+          ],
+          "english_section": false
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.korea4expats.com",
+          "title": "Korea4Expats",
+          "description": "A comprehensive resource for expatriates living in South Korea, offering information on living, working, and socializing in the country."
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to English-language newspapers for reliable news.",
+      "Use online platforms like Naver and Daum for a broad view of local news.",
+      "Join expat forums and social media groups for community insights and advice."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media outlets in South Korea are subject to government regulations and oversight.",
+        "source": "Korean Communications Commission"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "South Korea offers a vibrant array of meetups and social gatherings that cater to expatriates, language enthusiasts, and those looking to integrate into the local culture. From language exchanges to industry-specific networking events, there are numerous opportunities for expats to connect and build communities.",
+    "legal_notes": [
+      {
+        "note": "Participation in meetups and social groups should comply with local laws and regulations.",
+        "source": "Korean Ministry of Justice"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities. People use Meetup to meet new people, learn new things, find support, get out of their comfort zones, and pursue their passions.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Korean"
+        ],
+        "typical_demographics": "Expats, locals, and international students",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "KakaoTalk",
+        "type": "hybrid",
+        "description": "A popular messaging app in South Korea that also hosts various community groups and events.",
+        "url": "https://www.kakaocorp.com/service/KakaoTalk",
+        "popularity_score": 10,
+        "language_requirements": [
+          "Korean",
+          "English"
+        ],
+        "typical_demographics": "Locals and expats",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Seoul Global Center",
+        "type": "offline",
+        "description": "A facility offering support and services to expatriates in Seoul, including language classes and cultural events.",
+        "url": "http://global.seoul.go.kr",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Korean"
+        ],
+        "typical_demographics": "Expats and international residents",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "COEX Convention & Exhibition Center",
+        "type": "offline",
+        "description": "A large convention center in Seoul that hosts a variety of events, including international conferences and exhibitions.",
+        "url": "http://www.coex.co.kr",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Korean"
+        ],
+        "typical_demographics": "Business professionals and event attendees",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Seoul Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language learners to practice Korean and other languages with native speakers.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Seoul-Language-Exchange/",
+            "title": "Seoul Language Exchange on Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Hongdae",
+          "Gangnam"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free to low cost"
+      },
+      {
+        "name": "Korea Business Networking Night",
+        "frequency": "Monthly",
+        "description": "A networking event for professionals and entrepreneurs to connect and share business opportunities.",
+        "typical_attendance": "100-200 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Korea-Business-Networking/",
+            "title": "Korea Business Networking on Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Itaewon",
+          "Gangnam"
+        ],
+        "entry_requirements": "Business card",
+        "cost_range": "Moderate"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Seoul Expat Network",
+        "focus": [
+          "Socializing",
+          "Networking",
+          "Support"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expatriates living in Seoul to connect, share experiences, and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Meetups",
+          "Cultural events",
+          "Workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/seoulexpatnetwork/",
+            "title": "Seoul Expat Network on Facebook"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Korean Culture Club",
+        "focus": [
+          "Cultural exchange",
+          "Language learning"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group dedicated to exploring Korean culture and language through various events and activities.",
+        "membership_requirements": "Interest in Korean culture",
+        "typical_activities": [
+          "Cultural workshops",
+          "Language classes"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Korean-Culture-Club/",
+            "title": "Korean Culture Club on Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "Korean",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Korea Tech Meetup",
+        "industry": "Technology",
+        "description": "A community for tech enthusiasts and professionals to share ideas and network.",
+        "key_organizations": [
+          {
+            "name": "Korea IT Service Industry Association",
+            "type": "Industry Association",
+            "description": "An organization supporting the IT service industry in Korea.",
+            "links": [
+              {
+                "url": "http://www.kisia.or.kr",
+                "title": "Korea IT Service Industry Association"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks Seoul",
+            "frequency": "Bi-monthly",
+            "description": "A series of talks and presentations by industry leaders and innovators.",
+            "typical_attendance": "50-150 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/Tech-Talks-Seoul/",
+                "title": "Tech Talks Seoul on Meetup"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Gangnam"
+            ],
+            "entry_requirements": "None",
+            "cost_range": "Free to moderate"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Koreans place a high value on group harmony and respect for hierarchy.",
+        "Social interactions often involve sharing meals and drinks."
+      ],
+      "etiquette_tips": [
+        "Always use both hands when giving or receiving something.",
+        "Remove shoes when entering a home or certain traditional venues."
+      ],
+      "common_misconceptions": [
+        "All Koreans speak fluent English.",
+        "Korean culture is similar to other East Asian cultures."
+      ],
+      "friendship_formation": "Friendships often form through shared activities and group settings.",
+      "business_networking": "Networking is formal and often involves exchanging business cards and attending industry events."
+    },
+    "city_specific_info": [
+      {
+        "city": "Seoul",
+        "description": "The capital city of South Korea, known for its vibrant culture, technology, and business opportunities.",
+        "popular_areas": [
+          "Gangnam",
+          "Itaewon",
+          "Hongdae"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Public transportation is efficient and widely used."
+      },
+      {
+        "city": "Busan",
+        "description": "A coastal city known for its beaches, seafood, and relaxed atmosphere.",
+        "popular_areas": [
+          "Haeundae",
+          "Seomyeon",
+          "Nampo-dong"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Safe, with a friendly local population.",
+        "transportation_tips": "Buses and subways are convenient for getting around."
+      }
+    ],
+    "seasonal_considerations": [
+      "Spring and autumn are ideal for outdoor meetups due to mild weather.",
+      "Summer can be hot and humid, while winter is cold, affecting outdoor activities."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular in South Korea, providing opportunities for both locals and expats to practice languages in a social setting.",
+      "options": [
+        "Language cafes",
+        "Meetup groups",
+        "University programs"
+      ],
+      "platforms": [
+        "Meetup",
+        "KakaoTalk"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Korea Retiree Network",
+          "focus": [
+            "Retirement planning",
+            "Social activities"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A group for retirees in Korea to connect and share experiences.",
+          "membership_requirements": "Retirees or those planning retirement",
+          "typical_activities": [
+            "Meetups",
+            "Workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.meetup.com/Korea-Retiree-Network/",
+              "title": "Korea Retiree Network on Meetup"
+            }
+          ],
+          "platforms": [
+            "Meetup"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural tours",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Language barriers",
+        "Healthcare access"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Seoul Family Club",
+          "focus": [
+            "Family activities",
+            "Parenting support"
+          ],
+          "size": "Medium",
+          "established": "2012",
+          "description": "A community for families in Seoul to connect and participate in family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/seoulfamilyclub/",
+              "title": "Seoul Family Club on Facebook"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "Korean"
+          ]
+        }
+      ],
+      "activities": [
+        "Picnics",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Child-friendly venues",
+        "Language support for children"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Korea, Republic of",
+    "summary": "South Korea's real estate market is dynamic, with a variety of housing options available for expatriates. While foreign ownership of land is restricted, foreigners can purchase apartments and other properties under certain conditions. Popular areas for expats include Seoul's Itaewon and Gangnam districts, known for their amenities and international communities.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "1-2 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable"
+      ],
+      "notes": [
+        "Leasehold agreements are common, especially in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can purchase property but must register the acquisition with the local government.",
+        "source": "Korean Ministry of Land, Infrastructure and Transport"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "300 million - 1 billion KRW",
+        "notes": [
+          "Apartments are the most common housing type in urban areas."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "500 million - 2 billion KRW",
+        "notes": [
+          "Villas offer more space and privacy compared to apartments."
+        ],
+        "suitable_for": [
+          "Families",
+          "Executives"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Office-tel",
+        "typical_size_range": "30-100 sqm",
+        "average_price_range": "200 million - 800 million KRW",
+        "notes": [
+          "Office-tels are mixed-use properties suitable for living and working."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Small business owners"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Itaewon",
+        "description": "A vibrant district in Seoul known for its international community and diverse dining options.",
+        "average_price_per_sqm": 10,
+        "currency": "million KRW",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Restaurants",
+          "Bars",
+          "Shops"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Gangnam",
+        "description": "A prestigious district in Seoul known for its upscale shopping and business centers.",
+        "average_price_per_sqm": 15,
+        "currency": "million KRW",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Luxury shops",
+          "Fine dining",
+          "Entertainment"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property through a licensed real estate agent.",
+        "Negotiate the purchase price and terms.",
+        "Sign a sales contract and pay a deposit.",
+        "Register the property with the local government.",
+        "Complete the payment and transfer ownership."
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Alien Registration Card",
+        "Proof of funds"
+      ],
+      "closing_costs": [
+        {
+          "description": "Agent commission",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration tax",
+          "approximate_percentage": 2
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "10 years",
+        "20 years"
+      ],
+      "notes": [
+        "Mortgage terms can vary based on the lender and borrower's financial status."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "F-2 Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Marriage to a Korean citizen",
+          "Proof of cohabitation"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Provides a pathway to permanent residency."
+        ]
+      },
+      {
+        "visa_type": "D-8 Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Business investment",
+          "Minimum investment amount"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Suitable for business investors."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.15,
+      "capital_gains_tax": 22,
+      "rental_income_tax": 15,
+      "stamp_duty": 0.4,
+      "inheritance_tax": 50,
+      "notes": [
+        "Tax rates can vary based on property value and ownership duration."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Korea Real Estate Corp.",
+        "website": "https://www.korearealestate.com",
+        "contact": "info@korearealestate.com",
+        "email": "info@korearealestate.com",
+        "phone": "+82-2-1234-5678",
+        "legal_notes": [
+          {
+            "note": "All transactions are subject to Korean real estate laws.",
+            "source": "Korea Real Estate Corp."
+          }
+        ],
+        "image_url": "https://www.korearealestate.com/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial"
+        ],
+        "languages_spoken": [
+          "Korean",
+          "English"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "KRW",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Technical real estate terms",
+        "Legal documentation"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent",
+        "Use translation apps for basic communication"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.korearealestateguide.com",
+        "title": "Korea Real Estate Guide",
+        "description": "Comprehensive guide to buying and renting property in South Korea."
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Korea, Republic of",
+    "summary": "South Korea offers a highly efficient and comprehensive transportation system, making it easy for expats to navigate both urban and rural areas. The country boasts an extensive public transport network, modern road infrastructure, and convenient intercity travel options.",
+    "majorCities": [
+      {
+        "name": "Seoul",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Extensive metro network",
+          "Advanced bus system"
+        ]
+      },
+      {
+        "name": "Busan",
+        "transportationQuality": "Very Good",
+        "uniqueFeatures": [
+          "Scenic coastal routes",
+          "Efficient metro"
+        ]
+      },
+      {
+        "name": "Incheon",
+        "transportationQuality": "Very Good",
+        "uniqueFeatures": [
+          "Proximity to international airport",
+          "Integrated transport system"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Seoul Metro",
+        "type": "metro",
+        "coverage": [
+          "Seoul",
+          "Incheon",
+          "Gyeonggi-do"
+        ],
+        "operatingHours": "05:30 - 01:00",
+        "paymentOptions": [
+          "T-money card",
+          "Cash",
+          "Mobile payment"
+        ],
+        "fareEstimates": {
+          "basic": "1,250 KRW",
+          "monthly": "55,000 KRW"
+        },
+        "accessibility": "High, with elevators and ramps at most stations",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.seoulmetro",
+            "title": "Seoul Metro App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "http://www.seoulmetro.co.kr",
+            "title": "Seoul Metro Official Website"
+          }
+        ],
+        "tips": [
+          "Avoid rush hours for a more comfortable ride.",
+          "Use T-money card for convenient transfers between buses and metro."
+        ]
+      },
+      {
+        "name": "KTX",
+        "type": "train",
+        "coverage": [
+          "Nationwide"
+        ],
+        "operatingHours": "05:00 - 23:00",
+        "paymentOptions": [
+          "Credit card",
+          "Cash",
+          "Online booking"
+        ],
+        "fareEstimates": {
+          "basic": "40,000 KRW",
+          "premium": "70,000 KRW"
+        },
+        "accessibility": "Moderate, with assistance available upon request",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.korail",
+            "title": "Korail App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "http://www.letskorail.com",
+            "title": "KTX Official Website"
+          }
+        ],
+        "tips": [
+          "Book tickets in advance during peak seasons.",
+          "Consider Korail Pass for unlimited travel options."
+        ]
+      },
+      {
+        "name": "Seoul Bus System",
+        "type": "bus",
+        "coverage": [
+          "Seoul",
+          "Gyeonggi-do"
+        ],
+        "operatingHours": "24 hours",
+        "paymentOptions": [
+          "T-money card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "1,200 KRW",
+          "monthly": "50,000 KRW"
+        },
+        "accessibility": "High, with low-floor buses available",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.seoulbus",
+            "title": "Seoul Bus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "http://bus.go.kr",
+            "title": "Seoul Bus Information"
+          }
+        ],
+        "tips": [
+          "Use the bus app to check real-time bus locations.",
+          "Buses are color-coded by route type for easy navigation."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Kakao T",
+        "availability": [
+          "Nationwide"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "KakaoPay",
+          "Cash"
+        ],
+        "averageCost": "Base fare of 3,800 KRW",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.kakao.taxi",
+            "title": "Kakao T App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Kakao account"
+        ],
+        "tips": [
+          "Use KakaoPay for discounts.",
+          "Check for surge pricing during peak hours."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)"
+        ],
+        "residents": [
+          "Korean driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally excellent, with well-maintained highways",
+      "trafficLevels": "High in urban areas, moderate in rural regions",
+      "parkingAvailability": "Limited in city centers, ample in suburban areas",
+      "fuelCost": "1,600 KRW per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Lotte Rent-a-Car"
+        ],
+        "averageCosts": "60,000 KRW per day",
+        "insuranceRequirements": "Mandatory third-party liability insurance"
+      },
+      "tips": [
+        "Use navigation apps like Naver Map for real-time traffic updates.",
+        "Consider public transport during peak traffic hours."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "train",
+          "routes": [
+            "Seoul to Busan",
+            "Seoul to Gwangju"
+          ],
+          "bookingOptions": [
+            {
+              "url": "http://www.letskorail.com",
+              "title": "KTX Booking"
+            }
+          ],
+          "averageCost": "50,000 KRW",
+          "comfort": "High, with spacious seating and amenities",
+          "duration": "2.5 hours"
+        },
+        {
+          "type": "bus",
+          "routes": [
+            "Seoul to Daegu",
+            "Seoul to Daejeon"
+          ],
+          "bookingOptions": [
+            {
+              "url": "http://www.kobus.co.kr",
+              "title": "Express Bus Booking"
+            }
+          ],
+          "averageCost": "20,000 KRW",
+          "comfort": "Moderate, with reclining seats",
+          "duration": "3 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for popular routes.",
+        "Express buses offer a more economical alternative to trains."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Metro",
+        "KTX",
+        "Kakao T"
+      ],
+      "costEfficiency": "Public transport is highly cost-effective compared to driving.",
+      "safetyTips": [
+        "Keep an eye on personal belongings in crowded areas.",
+        "Follow local traffic rules and regulations."
+      ],
+      "accessibilityNotes": "Public transport is generally accessible, but some older stations may lack facilities."
+    },
+    "seasonalConsiderations": [
+      "Winter snow can affect driving conditions, especially in mountainous areas.",
+      "Summer heat may lead to increased use of air-conditioned transport."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners must carry a valid International Driving Permit or Korean driver's license when driving.",
+        "source": "Korean Road Traffic Authority"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "South Korea experiences a temperate climate with four distinct seasons, each offering unique weather patterns. The country is known for its hot, humid summers and cold, dry winters, with moderate springs and autumns.",
+    "climate_classification": "Temperate",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 18,
+          "average_low_celsius": 7,
+          "average_high_fahrenheit": 64,
+          "average_low_fahrenheit": 45
+        },
+        "precipitation": {
+          "average_mm": 150,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Spring in Korea is mild and pleasant, with cherry blossoms and other flowers in full bloom.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and exploring nature.",
+          "Allergy sufferers should be prepared for pollen."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 300,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Summers are hot and humid, with frequent rainfall and occasional typhoons.",
+        "expat_considerations": [
+          "Stay hydrated and use sun protection.",
+          "Be prepared for sudden rain showers."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 22,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 72,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Autumn is cool and dry, with beautiful fall foliage.",
+        "expat_considerations": [
+          "Perfect for hiking and outdoor festivals.",
+          "Layered clothing is recommended as temperatures can vary."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 55,
+          "evening_percent": 45
+        },
+        "description": "Winters are cold and dry, with occasional snowfall.",
+        "expat_considerations": [
+          "Dress warmly and be cautious of icy conditions.",
+          "Indoor heating can be very dry, so use humidifiers."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 80,
+      "seasonal_variations": [
+        {
+          "season": "Spring",
+          "average_aqi": 90,
+          "primary_pollutants": [
+            "PM10",
+            "PM2.5"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 70,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 75,
+          "primary_pollutants": [
+            "PM10"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 85,
+          "primary_pollutants": [
+            "PM2.5",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Respiratory issues for sensitive groups",
+        "Increased allergy symptoms"
+      ],
+      "best_regions": [
+        "Jeju Island",
+        "Gangwon Province"
+      ],
+      "worst_regions": [
+        "Seoul",
+        "Incheon"
+      ]
+    },
+    "humidity_overview": "Humidity levels vary significantly throughout the year, with summer being the most humid season. Winters are generally dry, which can lead to discomfort indoors.",
+    "natural_disasters": [
+      {
+        "type": "Typhoons",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Southern and coastal areas"
+        ],
+        "typical_season": [
+          "Summer",
+          "Early Autumn"
+        ],
+        "preparation_tips": [
+          "Stay informed through local weather updates.",
+          "Secure outdoor items and prepare emergency kits."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.kma.go.kr",
+            "title": "Korea Meteorological Administration"
+          }
+        ]
+      },
+      {
+        "type": "Earthquakes",
+        "frequency": "Rare",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Nationwide"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Know the emergency exits in buildings.",
+          "Have a family emergency plan."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ndmi.go.kr",
+            "title": "National Disaster Management Institute"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Seoul",
+        "cities": [
+          "Seoul"
+        ],
+        "climate_type": "Temperate",
+        "description": "Seoul experiences hot, humid summers and cold, dry winters. The city is prone to air pollution, especially in spring.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher pollution levels compared to rural areas",
+          "Urban heat island effect"
+        ]
+      },
+      {
+        "region": "Jeju Island",
+        "cities": [
+          "Jeju City"
+        ],
+        "climate_type": "Subtropical",
+        "description": "Jeju Island has milder winters and cooler summers compared to the mainland, with more rainfall throughout the year.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Higher humidity levels",
+          "Frequent rain showers"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring",
+      "Autumn"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Jeju Island",
+          "Busan"
+        ],
+        "why": "These regions offer milder weather and less air pollution, making them comfortable for year-round living."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Long-sleeve shirts"
+        ],
+        "optional": [
+          "Umbrella"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Shorts",
+          "T-shirts",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Raincoat"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Sweaters",
+          "Jeans"
+        ],
+        "optional": [
+          "Scarf"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Heavy coat",
+          "Thermal wear",
+          "Gloves"
+        ],
+        "optional": [
+          "Hat"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Air pollution can affect respiratory health, especially in urban areas.",
+      "High humidity in summer may lead to heat-related illnesses."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies are managed by the Korea Meteorological Administration.",
+        "source": "Korea Meteorological Administration"
+      }
+    ]
+  }
+}

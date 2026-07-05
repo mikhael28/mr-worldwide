@@ -1,0 +1,2628 @@
+{
+  "country_code": "KG",
+  "country": "Kyrgyzstan",
+  "banking": {
+    "country_code": "KG",
+    "country": "Kyrgyzstan",
+    "summary": "Kyrgyzstan's banking system is evolving with a mix of local and international banks offering services to expats. While English support is limited, major banks provide essential services such as online banking and international transfers. Expats can open accounts with the right documentation, though some processes may require patience due to language barriers.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Work permit"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Enrollment certificate"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Tax identification number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Russia",
+        "Kazakhstan"
+      ],
+      "reporting_requirements": [
+        "Annual tax return"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Мен банк эсебин ачкым келет.",
+          "pronunciation": "Men bank esebin achkym kelet."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Төлөмдөр кандай?",
+          "pronunciation": "Tölömdör kanday?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Cash is commonly used in Kyrgyzstan, though card payments are becoming more widespread.",
+      "ATMs are available in major cities but may charge fees for international cards."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners must comply with local banking regulations and may need to report foreign accounts to their home country."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Kyrgyz Investment and Credit Bank (KICB)",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.kicb.net",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 50,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Bishkek",
+          "Osh"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 3,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Bishkek",
+          "branch_locator_url": "https://www.kicb.net/en/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "KICB complies with all local banking regulations and offers services to foreigners with valid documentation."
+          }
+        ]
+      },
+      {
+        "name": "Optima Bank",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.optimabank.kg",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "account_types": [
+          "Checking",
+          "Savings"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Bishkek"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 3,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0.5,
+          "atm_withdrawal_international": 2.5,
+          "currency": "KGS"
+        },
+        "locations": {
+          "headquarters": "Bishkek",
+          "branch_locator_url": "https://www.optimabank.kg/en/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Optima Bank requires all foreign account holders to maintain compliance with Kyrgyz regulations."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Kyrgyzstan's cuisine is a reflection of its nomadic heritage and diverse cultural influences, featuring hearty dishes that are rich in meat, dairy, and grains. The food culture is communal, with meals often shared among family and friends.",
+    "cost_of_living": {
+      "budget_meal": "150-300 KGS",
+      "mid_range_meal": "500-1000 KGS",
+      "high_end_meal": "1500-3000 KGS",
+      "grocery_comparison": "Groceries are generally affordable, with local products being cheaper than imported goods."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Bishkek",
+        "description": "As the capital city, Bishkek offers a mix of traditional Kyrgyz dishes and international cuisines.",
+        "signature_dishes": [
+          {
+            "name": "Beshbarmak",
+            "description": "A traditional dish made with boiled meat (usually lamb or beef) and served with noodles.",
+            "typical_price_range": "300-500 KGS",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten"
+            ]
+          },
+          {
+            "name": "Lagman",
+            "description": "A noodle dish with meat and vegetables, influenced by Uyghur cuisine.",
+            "typical_price_range": "200-400 KGS",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Osh",
+        "description": "Known for its rich culinary traditions, Osh is famous for its plov.",
+        "signature_dishes": [
+          {
+            "name": "Osh Plov",
+            "description": "A rice dish cooked with meat, carrots, and onions, often served during celebrations.",
+            "typical_price_range": "250-450 KGS",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Meat",
+      "Dairy",
+      "Noodles",
+      "Rice",
+      "Potatoes"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Stewing",
+      "Grilling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are limited but available, especially in urban areas.",
+        "common_options": [
+          "Salads",
+          "Vegetable soups"
+        ],
+        "challenges": [
+          "Meat is a staple in most dishes"
+        ],
+        "tips": [
+          "Ask for dishes without meat or visit international restaurants."
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Halal food is widely available due to the Muslim majority.",
+        "common_options": [
+          "Most local dishes"
+        ],
+        "challenges": [
+          "Cross-contamination in mixed kitchens"
+        ],
+        "tips": [
+          "Look for halal-certified restaurants."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables before consumption.",
+        "Ensure meat is thoroughly cooked."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Avoid raw or undercooked foods."
+      ],
+      "water_safety": "Tap water is not recommended for drinking; use bottled or filtered water.",
+      "common_issues": [
+        "Foodborne illnesses",
+        "Traveler's diarrhea"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "National Hospital Bishkek",
+          "Osh Regional Hospital"
+        ]
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Common in major cities",
+        "price_comparison": "Higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Prego",
+            "location": "Bishkek",
+            "price_range": "1000-2000 KGS",
+            "description": "Popular for its authentic Italian pizzas and pastas."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Widely available",
+        "price_comparison": "Comparable to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Golden Dragon",
+            "location": "Osh",
+            "price_range": "500-1000 KGS",
+            "description": "Known for its diverse menu and authentic flavors."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Frunze",
+        "Narodny",
+        "Globus"
+      ],
+      "local_markets": [
+        {
+          "name": "Osh Bazaar",
+          "location": "Bishkek",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "8 AM - 8 PM"
+        },
+        {
+          "name": "Jayma Bazaar",
+          "location": "Osh",
+          "specialty": "Spices and textiles",
+          "operating_hours": "9 AM - 7 PM"
+        }
+      ],
+      "imported_goods_availability": "Available but expensive",
+      "cost_comparison": "Local products are more affordable than imported ones.",
+      "online_options": [
+        "Globus Online",
+        "Frunze Delivery"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared.",
+        "Guests are served first."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated; 5-10% is common in restaurants.",
+      "table_manners": [
+        "Use your right hand for eating.",
+        "Wait for the host to start the meal."
+      ],
+      "cultural_notes": [
+        "Hospitality is a key aspect of Kyrgyz culture."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Winter",
+        "foods": [
+          "Kuurdak",
+          "Shorpo"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Chalap",
+          "Boorsok"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Kyrgyz Cuisine Workshop",
+        "location": "Bishkek",
+        "focus": "Traditional Kyrgyz dishes",
+        "price_range": "1000-1500 KGS",
+        "languages_offered": [
+          "English",
+          "Russian"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Namba Food",
+      "Glovo"
+    ]
+  },
+  "cultural": {
+    "country": "Kyrgyzstan",
+    "summary": "Kyrgyzstan is rich in cultural heritage, with a blend of nomadic traditions and influences from neighboring cultures. The country celebrates a variety of festivals and holidays that reflect its diverse history and traditions, offering expats numerous opportunities to engage and integrate into the local culture.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Көз карандысыздык күнү",
+        "description": "Celebration of Kyrgyzstan's independence from the Soviet Union in 1991.",
+        "date": {
+          "fixed_date": "August 31",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the country's independence and national pride.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations and parades.",
+            "Be respectful of national symbols."
+          ]
+        }
+      },
+      {
+        "name": "Nowruz",
+        "local_name": "Нооруз",
+        "description": "A traditional festival celebrating the Persian New Year and the arrival of spring.",
+        "date": {
+          "fixed_date": "March 21",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Symbolizes renewal and the start of a new year.",
+        "typical_activities": [
+          "Family gatherings",
+          "Traditional music and dance",
+          "Special meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in community events.",
+            "Try traditional Nowruz foods."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "World Nomad Games",
+        "description": "An international cultural festival celebrating nomadic heritage through traditional sports and games.",
+        "date": {
+          "date_description": "Held every two years, usually in September"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Promotes cultural exchange and the preservation of nomadic traditions.",
+        "typical_activities": [
+          "Traditional sports competitions",
+          "Cultural exhibitions",
+          "Craft fairs"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Issyk-Kul region"
+          ],
+          "main_celebration_locations": [
+            "Cholpon-Ata"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Attend events and workshops.",
+            "Engage with local artisans."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Orozo Ait",
+        "local_name": "Орозо айт",
+        "description": "The celebration marking the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1st Shawwal",
+          "date_description": "Date varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "A time of feasting and giving thanks after Ramadan.",
+        "typical_activities": [
+          "Family gatherings",
+          "Feasting",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect fasting practices during Ramadan.",
+            "Join in feasting if invited."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Kurban Ait",
+        "local_name": "Курман айт",
+        "description": "Also known as Eid al-Adha, this is a major Islamic festival commemorating the willingness of Ibrahim to sacrifice his son as an act of obedience to God.",
+        "date": {
+          "lunar_date": "10th Dhu al-Hijjah",
+          "date_description": "Date varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "A time for sacrifice and charity.",
+        "typical_activities": [
+          "Animal sacrifice",
+          "Family meals",
+          "Charitable acts"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Understand the significance of the festival.",
+            "Participate in charitable activities."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays may affect business hours and public services. Expats should plan accordingly."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Kyrgyzstan's education system is structured into primary, secondary, and higher education levels. While the national curriculum is predominantly in Kyrgyz and Russian, there are several international schools catering to expats. Higher education institutions offer a range of programs, with some international collaborations.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 7 to 16",
+      "progression_path": "Primary to Secondary to Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, primarily serving expatriate communities.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 5,000 - 15,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "QSI International School of Bishkek",
+          "Silk Road International School"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Kyrgyz National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Kyrgyz",
+          "Russian"
+        ],
+        "age_range": "7-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence proof",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering a variety of curricula.",
+        "curriculum": [
+          "Kyrgyz National Curriculum",
+          "Russian Curriculum"
+        ],
+        "language_of_instruction": [
+          "Kyrgyz",
+          "Russian"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 1,000 - 5,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Interview"
+        ],
+        "availability": "Major cities"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Kyrgyz National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "Proficiency in Kyrgyz or Russian for public schools; English for international schools",
+      "examination_systems": [
+        "Unified National Testing",
+        "International Baccalaureate Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Autumn Term",
+        "Spring Term",
+        "Summer Term"
+      ],
+      "major_holidays": [
+        "Winter Break",
+        "Spring Break",
+        "Summer Vacation"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Kyrgyz National University",
+            "Osh State University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions, some with international affiliations.",
+          "notable_examples": [
+            "American University of Central Asia",
+            "Kyrgyz-Turkish Manas University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exams"
+      ],
+      "visa_information": "Student visa required for international students",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Special needs education"
+      ],
+      "schools": [
+        "Specialized schools in major cities"
+      ],
+      "legal_rights": "Right to education for all children, including those with disabilities"
+    },
+    "language_considerations": [
+      "Kyrgyz and Russian are the primary languages in public education",
+      "English is prevalent in international schools"
+    ],
+    "registration_process": [
+      "Submit application",
+      "Provide required documents",
+      "Attend interview or assessment"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "USD 1,000 - 15,000 for private and international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "International schools often have accreditation from bodies like CIS or NEASC",
+      "Public and private schools follow national accreditation standards"
+    ],
+    "legal_notes": [
+      {
+        "note": "All children residing in Kyrgyzstan have the right to access education, regardless of nationality."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Kyrgyzstan offers a developing job market with opportunities primarily in sectors such as agriculture, mining, and services. Foreigners can work in Kyrgyzstan, but they must navigate the visa and work permit processes. Business opportunities exist, particularly in tourism and agriculture, but understanding local regulations is crucial.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Kyrgyz employer",
+        "Submit application to the State Migration Service",
+        "Provide necessary documentation including passport, employment contract, and employer's business license"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Employer's business license",
+        "Proof of qualifications"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "Approx. 200 USD",
+      "renewal_process": [
+        "Submit renewal application before expiration",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are typically tied to a specific employer and job position."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Kyrgyz employer"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Work visas are contingent upon obtaining a work permit."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Proof of business activities or investments"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Limited to business meetings and negotiations",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not permit employment."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Kyrgyzstan for 183 days or more in a calendar year"
+      ],
+      "income_tax_rates": "10% flat rate",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 1st",
+      "tax_treaties": [
+        "Russia",
+        "Kazakhstan",
+        "Turkey"
+      ],
+      "special_expat_provisions": [
+        "Foreigners may be subject to different tax rates based on bilateral agreements."
+      ],
+      "double_taxation_agreements": [
+        "Russia",
+        "Kazakhstan",
+        "Turkey"
+      ],
+      "legal_notes": [
+        {
+          "note": "Tax residents are taxed on worldwide income, while non-residents are taxed only on Kyrgyz-source income."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension",
+        "Healthcare"
+      ],
+      "contribution_rates": "10% of gross salary",
+      "exemptions": [
+        "Diplomats"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees, including foreigners."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Work Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register as an individual entrepreneur",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Flat tax rate of 10% on income",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax laws."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Kyrgyzstan does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "1,750 KGS per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "1.5 times regular pay for overtime",
+      "paid_leave_entitlement": "28 days per year",
+      "maternity_paternity_leave": "Maternity leave: 126 days; Paternity leave: Not specified",
+      "termination_rules": "Notice period of 1 month required",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with the Labor Code of Kyrgyzstan."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors may require local partnerships"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Joint Stock Company",
+        "Individual Entrepreneur"
+      ],
+      "minimum_capital_requirements": "1,000 KGS for LLC",
+      "foreign_ownership_limits": "No limits in most sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investors are generally treated the same as local investors, but some sectors may have restrictions."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners must comply with Kyrgyz labor and immigration laws to work legally in the country."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Kyrgyzstan",
+    "summary": "In Kyrgyzstan, social customs and etiquette are deeply rooted in tradition and respect. Understanding the nuances of communication, both verbal and nonverbal, is essential for expats to integrate smoothly into the local culture.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Shake hands with everyone present, starting with the eldest.",
+          "Use both hands or the right hand with the left hand placed on the forearm as a sign of respect."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Always accept food or drink when offered as a sign of respect.",
+          "Bring a small gift when visiting someone's home, such as chocolates or sweets."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with the finger",
+        "severity": "Mild",
+        "context": "General",
+        "recommendation": "Use the whole hand to gesture instead."
+      },
+      {
+        "description": "Speaking loudly or aggressively",
+        "severity": "Moderate",
+        "context": "Public settings",
+        "recommendation": "Maintain a calm and respectful tone."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time, but expect meetings to start a bit late.",
+        "Exchange business cards with both hands."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but appreciated.",
+        "Avoid overly expensive gifts to prevent embarrassment."
+      ],
+      "negotiation_style": [
+        "Indirect communication is preferred.",
+        "Building personal relationships is key before business discussions."
+      ],
+      "business_card_etiquette": [
+        "Present and receive cards with both hands.",
+        "Take a moment to look at the card before putting it away."
+      ],
+      "dress_code": "Conservative business attire is recommended."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Use your right hand for eating."
+      ],
+      "common_dishes": [
+        "Beshbarmak",
+        "Plov",
+        "Lagman"
+      ],
+      "dining_customs": [
+        "Meals are often communal and shared.",
+        "Guests are served first."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated; 5-10% is common in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Salamatsyzby",
+          "pronunciation": "sah-lah-maht-siz-bih",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Rahmat",
+          "pronunciation": "rah-maht",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Use 'ake' for older men and 'apa' for older women as a sign of respect."
+      ],
+      "tone_and_volume": "Maintain a moderate tone and volume; avoid speaking loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal income"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Use when agreeing or acknowledging."
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use in informal settings.",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Maintain an arm's length distance during conversations.",
+      "touching": "Handshakes are common; other forms of touch are reserved for close friends and family.",
+      "eye_contact": "Maintain moderate eye contact to show attentiveness."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly.",
+        "Remove shoes before entering mosques."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "End of Ramadan",
+          "significance": "Celebrates the end of fasting.",
+          "public_observances": "Family gatherings and feasting."
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "10th Dhu al-Hijjah",
+          "significance": "Commemorates Ibrahim's willingness to sacrifice his son.",
+          "public_observances": "Animal sacrifices and charity."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest; avoid revealing clothing.",
+      "business": "Conservative business attire is recommended.",
+      "religious_sites": "Modest clothing; women may need to cover their heads.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches, but cover up when leaving the area."
+    },
+    "tipping_culture": "Tipping is not obligatory but appreciated; small amounts are common in restaurants and for services.",
+    "gift_giving": [
+      "Gifts are appreciated, especially when visiting homes.",
+      "Avoid giving alcohol unless you are sure it is acceptable."
+    ],
+    "public_behavior": [
+      "Avoid public displays of affection.",
+      "Be respectful and polite in public interactions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering.",
+      "Bring a small gift for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Osh",
+        "notable_differences": [
+          "More conservative in dress and behavior compared to Bishkek."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Respect local laws and customs, especially regarding religious practices and public behavior."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Kyrgyzstan",
+    "summary": "Kyrgyzstan's internet infrastructure is developing, with growing access to broadband and mobile internet services. While urban areas like Bishkek and Osh have decent connectivity, rural areas may experience slower speeds and less reliable service. Mobile coverage is extensive, making it a viable option for digital nomads and expats.",
+    "introduction": "The internet landscape in Kyrgyzstan is expanding, with improvements in infrastructure and increased availability of digital services. Expats will find a range of options for staying connected, though quality and speed can vary significantly between urban and rural areas.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering broadband and mobile internet services.",
+        "apps_websites": [
+          {
+            "name": "Kyrgyztelecom",
+            "type": "both",
+            "description": "The largest telecommunications provider in Kyrgyzstan, offering broadband and mobile services.",
+            "languages": [
+              {
+                "name": "Kyrgyz",
+                "code": "ky",
+                "support_level": "full"
+              },
+              {
+                "name": "Russian",
+                "code": "ru",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Monthly plans starting from 500 KGS for broadband.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by locals and expats for reliable internet access.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.kt.kg"
+            }
+          },
+          {
+            "name": "Beeline Kyrgyzstan",
+            "type": "both",
+            "description": "A major mobile operator providing mobile and broadband internet services.",
+            "languages": [
+              {
+                "name": "Kyrgyz",
+                "code": "ky",
+                "support_level": "full"
+              },
+              {
+                "name": "Russian",
+                "code": "ru",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile data plans starting from 200 KGS.",
+            "popularity_score": 7,
+            "user_base_description": "Popular among mobile users for its extensive coverage.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.beeline.kg"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 40% of the population has internet access.",
+      "mobile_usage": "Mobile internet is widely used, with over 80% mobile penetration.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Urban areas generally have better internet speeds and reliability.",
+        "Rural areas may experience slower connections and limited service options."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet censorship is minimal, but some websites may be blocked for political reasons."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is popular among younger demographics.",
+      "WhatsApp and Telegram are commonly used for communication."
+    ],
+    "recent_trends": [
+      "Increasing investment in fiber-optic infrastructure.",
+      "Growing popularity of online streaming services."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for unrestricted access to global content.",
+      "Choose a mobile data plan for flexibility and coverage, especially when traveling outside urban areas."
+    ]
+  },
+  "language": {
+    "summary": "Kyrgyzstan is a multilingual country with Kyrgyz and Russian as the official languages. While Kyrgyz is the state language, Russian is widely used in business and government. Expats may find it beneficial to learn basic phrases in both languages, though English is increasingly spoken in urban areas and among the younger population.",
+    "official": true,
+    "name": {
+      "english": "Kyrgyz",
+      "native": "Кыргыз тили",
+      "nativeScript": "Кыргыз тили"
+    },
+    "iso639Code": "ky",
+    "scriptType": "Cyrillic",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Kyrgyz uses the Cyrillic script, which may be unfamiliar to those used to the Latin alphabet.",
+      "The grammar and pronunciation can be challenging for English speakers."
+    ],
+    "percentageOfSpeakers": 71,
+    "useInBusiness": "Kyrgyz is used in government and local business settings, but Russian is more prevalent in business contexts.",
+    "useInTourism": "Kyrgyz is used in local tourism, but Russian and English are also common in tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "Салам",
+        "pronunciation": "Salam",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Рахмат",
+        "pronunciation": "Rahmat",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Кандайсыз?",
+        "pronunciation": "Kandaysyz?",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Northern Kyrgyz",
+        "regions": [
+          "Bishkek",
+          "Chuy"
+        ],
+        "speakers": "Approximately 2 million",
+        "description": "The dialect spoken in the northern regions, including the capital city, Bishkek."
+      },
+      {
+        "name": "Southern Kyrgyz",
+        "regions": [
+          "Osh",
+          "Jalal-Abad"
+        ],
+        "speakers": "Approximately 1.5 million",
+        "description": "The dialect spoken in the southern regions, known for slight variations in pronunciation and vocabulary."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Russian",
+        "percentage": 30,
+        "regions": [
+          "Nationwide, more common in urban areas"
+        ],
+        "usefulnessForExpats": "Highly useful for communication in business and government."
+      },
+      {
+        "name": "Uzbek",
+        "percentage": 14,
+        "regions": [
+          "Southern regions"
+        ],
+        "usefulnessForExpats": "Useful in regions with a significant Uzbek population."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering basic Kyrgyz lessons.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo website"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Kyrgyz Language Resources",
+        "description": "A comprehensive website with resources for learning Kyrgyz.",
+        "link": {
+          "url": "http://www.kyrgyzlanguage.com",
+          "description": "Kyrgyz Language Resources website"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Intermediate learners",
+          "Self-study"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Kyrgyz Language Course at AUCA",
+        "description": "An in-depth Kyrgyz language course offered by the American University of Central Asia.",
+        "link": {
+          "url": "https://www.auca.kg",
+          "description": "AUCA website"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "Serious learners",
+          "Academic study"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Kyrgyz is the official state language, and its use is encouraged in all official communications."
+      },
+      {
+        "note": "Russian is recognized as an official language for interethnic communication."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Kyrgyzstan is governed by civil law, and both civil and religious ceremonies are recognized. Foreigners can marry in Kyrgyzstan, but must adhere to local legal requirements. The marriage must be registered with the civil registry to be legally valid.",
+    "legal_notes": [
+      {
+        "note": "Marriage must be registered with the local civil registry office to be legally recognized."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Permanent residency",
+      "Proficiency in Kyrgyz or Russian",
+      "Proof of financial stability"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages registered in Kyrgyzstan are generally recognized abroad, but it is advisable to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate of both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Application",
+          "description": "Submit the marriage application along with required documents to the local civil registry office.",
+          "estimated_time": "1-2 days",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Attend Interview",
+          "description": "Both parties must attend an interview at the civil registry office.",
+          "estimated_time": "1 day",
+          "location": "Local civil registry office",
+          "documents_needed": []
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Attend the civil marriage ceremony at the registry office.",
+          "estimated_time": "1 day",
+          "location": "Local civil registry office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "1-2 weeks",
+      "total_estimated_cost": "50-100 USD"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic",
+        "Christian"
+      ],
+      "notes": "Religious ceremonies are recognized but must be accompanied by civil registration to be legally valid."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Notarized"
+      ],
+      "notes": "Prenuptial agreements are recognized and enforceable under Kyrgyz law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property.",
+      "separate_property": "Property owned before marriage or received as a gift or inheritance remains separate.",
+      "inheritance": "Inheritance laws favor spouses and children, but a will can specify different arrangements."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial means",
+        "Valid passport"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party through the local civil court.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Equitable distribution of marital property, considering contributions of both parties.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "Kyrgyzstan's media landscape is a mix of state-owned and private outlets, with a growing presence of online platforms. While most media is in Kyrgyz and Russian, there are limited English-language options. Press freedom is a concern, with occasional government interference.",
+    "media_landscape_overview": "The media in Kyrgyzstan is diverse, with a range of newspapers, television channels, and online platforms. State influence is significant, but there are also independent outlets. The digital space is expanding, providing more avenues for information dissemination.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Kyrgyzstan's press freedom is limited, with government influence and occasional censorship affecting media operations.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Kabar",
+        "type": "online",
+        "language": [
+          "Kyrgyz",
+          "Russian"
+        ],
+        "website": "http://kabar.kg",
+        "description": "A major national news agency providing news in Kyrgyz and Russian.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "24.kg",
+        "type": "online",
+        "language": [
+          "Russian"
+        ],
+        "website": "https://24.kg",
+        "description": "An independent news outlet offering comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Times of Central Asia",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.timesca.com",
+        "description": "An English-language news website covering Central Asia, including Kyrgyzstan.",
+        "coverage": "international",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Bishkek",
+        "description": "The capital city has a vibrant media scene with several local outlets.",
+        "local_outlets": [
+          {
+            "name": "Vecherniy Bishkek",
+            "type": "newspaper",
+            "language": [
+              "Russian"
+            ],
+            "website": "https://www.vb.kg",
+            "description": "A popular daily newspaper in Bishkek offering news and analysis.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "center",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "print",
+              "web"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Kyrgyzstan",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatkyrgyzstan.com",
+        "description": "A website providing resources and news for expats living in Kyrgyzstan.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Kloop",
+          "type": "online",
+          "language": [
+            "Kyrgyz",
+            "Russian"
+          ],
+          "website": "https://kloop.kg",
+          "description": "A youth-oriented news platform active on social media.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "web",
+            "social media"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Akipress",
+          "type": "online",
+          "language": [
+            "Kyrgyz",
+            "Russian"
+          ],
+          "website": "https://akipress.com",
+          "description": "A news aggregator providing a wide range of news from Kyrgyzstan and Central Asia.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "web"
+          ],
+          "english_section": false
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/network/asia/kyrgyzstan/",
+          "description": "Expat.com Kyrgyzstan Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Use a VPN to access a wider range of international news sources.",
+      "Follow multiple outlets to get diverse perspectives.",
+      "Be cautious of potential biases in state-owned media."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media outlets must comply with Kyrgyzstan's laws, which may include restrictions on content deemed sensitive by the government."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Kyrgyzstan offers a variety of meetups and social groups for expats looking to integrate into the local community. From language exchanges to cultural events, there are numerous opportunities to connect with both locals and other expatriates.",
+    "legal_notes": [
+      {
+        "note": "Participation in social groups and meetups is generally informal, but expats should be aware of local laws and customs when engaging in public events."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and creating local community groups and events.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Russian"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various groups focused on expat life and events in Kyrgyzstan.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Russian"
+        ],
+        "typical_demographics": "Expats, travelers, and locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Sierra Coffee",
+        "type": "offline",
+        "description": "A popular café in Bishkek known for hosting language exchanges and expat meetups.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Russian"
+        ],
+        "typical_demographics": "Expats, students, and young professionals",
+        "cost": "Moderate"
+      },
+      {
+        "name": "Bishkek Park",
+        "type": "offline",
+        "description": "A central location in Bishkek where many community events and meetups take place.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "None"
+        ],
+        "typical_demographics": "Families, expats, and locals",
+        "cost": "Free"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Bishkek Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language learners to practice different languages.",
+        "typical_attendance": "20-30 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/bishkeklanguageexchange",
+            "description": "Bishkek Language Exchange Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Bishkek"
+        ],
+        "entry_requirements": "Open to all language levels",
+        "cost_range": "Free"
+      },
+      {
+        "name": "International Women's Club",
+        "frequency": "Monthly",
+        "description": "A social group for women from different countries to connect and support each other.",
+        "typical_attendance": "15-20 people",
+        "links": [
+          {
+            "url": "https://www.iwc-bishkek.com",
+            "description": "International Women's Club Bishkek"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Bishkek"
+        ],
+        "entry_requirements": "Membership required",
+        "cost_range": "Membership fee applies"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Bishkek Expat Community",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A vibrant community of expats living in Bishkek, organizing various social and cultural events.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural tours",
+          "Networking events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/bishkekexpats",
+            "description": "Bishkek Expat Community Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Kyrgyz Cultural Society",
+        "focus": [
+          "Cultural Preservation",
+          "Community Building"
+        ],
+        "size": "Medium",
+        "established": "2005",
+        "description": "A group dedicated to preserving and promoting Kyrgyz culture through events and workshops.",
+        "membership_requirements": "Open to all interested in Kyrgyz culture",
+        "typical_activities": [
+          "Cultural workshops",
+          "Festivals",
+          "Community gatherings"
+        ],
+        "links": [
+          {
+            "url": "https://www.kyrgyzculturalsociety.kg",
+            "description": "Kyrgyz Cultural Society Website"
+          }
+        ],
+        "platforms": [
+          "Website"
+        ],
+        "language_requirements": [
+          "Kyrgyz",
+          "Russian"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Kyrgyzstan Business Network",
+        "industry": "Business",
+        "description": "A network for business professionals to connect and share opportunities in Kyrgyzstan.",
+        "key_organizations": [
+          {
+            "name": "American Chamber of Commerce in Kyrgyzstan",
+            "type": "Business Association",
+            "description": "An organization supporting American businesses and fostering trade relations.",
+            "links": [
+              {
+                "url": "https://www.amcham.kg",
+                "description": "AmCham Kyrgyzstan"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Breakfast",
+            "frequency": "Monthly",
+            "description": "A networking breakfast for business professionals to discuss industry trends.",
+            "typical_attendance": "30-50 people",
+            "links": [
+              {
+                "url": "https://www.amcham.kg/events",
+                "description": "AmCham Events"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Bishkek"
+            ],
+            "entry_requirements": "Open to members and guests",
+            "cost_range": "Paid"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Kyrgyzstan has a strong emphasis on community and family ties.",
+        "Hospitality is a significant aspect of the culture."
+      ],
+      "etiquette_tips": [
+        "Always greet with a handshake and a smile.",
+        "Be respectful of elders and local customs."
+      ],
+      "common_misconceptions": [
+        "That Kyrgyzstan is not safe for foreigners; in reality, it is generally safe with friendly locals."
+      ],
+      "friendship_formation": "Friendships are often formed through shared activities and mutual interests.",
+      "business_networking": "Networking is crucial and often involves building personal relationships before business discussions."
+    },
+    "city_specific_info": [
+      {
+        "city": "Bishkek",
+        "description": "The capital city and cultural hub of Kyrgyzstan, offering a range of activities for expats.",
+        "popular_areas": [
+          "Ala-Too Square",
+          "Dordoi Plaza",
+          "Panfilov Park"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious of pickpocketing in crowded areas.",
+        "transportation_tips": "Public transport is affordable; taxis are widely available."
+      },
+      {
+        "city": "Osh",
+        "description": "A city known for its rich history and cultural diversity, with a welcoming atmosphere for expats.",
+        "popular_areas": [
+          "Sulaiman-Too",
+          "Osh Bazaar",
+          "Navoi Park"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Safe, but stay aware of your surroundings in busy markets.",
+        "transportation_tips": "Shared taxis and minibuses are common and inexpensive."
+      }
+    ],
+    "seasonal_considerations": [
+      "Winter can be harsh, affecting travel and outdoor activities.",
+      "Summer is ideal for outdoor events and exploring the countryside."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange meetups are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "Informal meetups",
+        "Structured classes",
+        "Online exchanges"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Kyrgyzstan Retiree Network",
+          "focus": [
+            "Retirement Planning",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2015",
+          "description": "A community for retirees to connect and share experiences in Kyrgyzstan.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Monthly gatherings",
+            "Travel excursions"
+          ],
+          "links": [
+            {
+              "url": "https://www.retireinkyrgyzstan.com",
+              "description": "Kyrgyzstan Retiree Network Website"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English",
+            "Russian"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural tours",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Bishkek Family Club",
+          "focus": [
+            "Family Activities",
+            "Child Development"
+          ],
+          "size": "Medium",
+          "established": "2012",
+          "description": "A club for families to participate in activities and support child development.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Educational workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.bishkekfamilyclub.com",
+              "description": "Bishkek Family Club Website"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English",
+            "Russian"
+          ]
+        }
+      ],
+      "activities": [
+        "Family outings",
+        "Educational programs",
+        "Cultural events"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child-friendly facilities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Kyrgyzstan",
+    "summary": "Kyrgyzstan's real estate market is developing, with opportunities for both buying and renting properties. While foreign ownership of land is restricted, foreigners can purchase apartments and other types of property. Expats often find suitable housing in major cities like Bishkek and Osh, where amenities and services are more accessible.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-10 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Leasehold agreements are common for commercial properties."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners are not allowed to own land but can purchase apartments and commercial properties."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "USD 30,000 - 150,000",
+        "notes": [
+          "Apartments are the most common property type available to foreigners."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "USD 50,000 - 300,000",
+        "notes": [
+          "Houses with land are available but land ownership is restricted."
+        ],
+        "suitable_for": [
+          "Families",
+          "Expats with long-term plans"
+        ],
+        "restrictions_for_foreigners": [
+          "Cannot own the land"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Bishkek",
+        "description": "The capital city, offering a mix of modern and traditional housing options.",
+        "average_price_per_sqm": 700,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Osh",
+        "description": "Known for its cultural heritage and vibrant markets.",
+        "average_price_per_sqm": 500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Local markets",
+          "Cultural sites",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property through a real estate agent.",
+        "Negotiate the price and terms.",
+        "Sign a preliminary agreement.",
+        "Conduct due diligence and property inspection.",
+        "Finalize the sale with a notary."
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "30%",
+      "interest_rates": "N/A",
+      "term_lengths": [],
+      "notes": [
+        "Most property purchases by foreigners are cash transactions."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "60 days",
+        "requirements": [
+          "Valid passport",
+          "Proof of accommodation"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Can be extended for an additional 30 days."
+        ]
+      },
+      {
+        "visa_type": "Investor Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of investment",
+          "Valid passport"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Suitable for those investing in local businesses or property."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.35,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 10,
+      "stamp_duty": 0.5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Tax rates are subject to change based on government policies."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Kyrgyz Real Estate Agency",
+        "website": "https://www.kyrgyzrealestate.kg",
+        "contact": "info@kyrgyzrealestate.kg",
+        "email": "info@kyrgyzrealestate.kg",
+        "phone": "+996 312 123456",
+        "legal_notes": [
+          {
+            "note": "The agency complies with local real estate regulations."
+          }
+        ],
+        "image_url": "https://www.kyrgyzrealestate.kg/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Russian",
+          "Kyrgyz"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "KGS",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Kyrgyz or Russian",
+        "Limited English-speaking agents"
+      ],
+      "tips": [
+        "Hire a translator",
+        "Use bilingual real estate agents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.kyrgyzrealestateguide.com",
+        "description": "Comprehensive guide to buying property in Kyrgyzstan."
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Kyrgyzstan",
+    "summary": "Kyrgyzstan offers a variety of transportation options suitable for expats, including public transport, ride-hailing services, and driving. The country's mountainous terrain can affect travel times, but major cities like Bishkek and Osh have well-developed infrastructure. International travel is facilitated by Manas International Airport in Bishkek.",
+    "majorCities": [
+      {
+        "name": "Bishkek",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Extensive marshrutka network",
+          "Central bus station for intercity travel"
+        ]
+      },
+      {
+        "name": "Osh",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Cultural and historical sites accessible by public transport"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Bishkek Marshrutkas",
+        "type": "bus",
+        "coverage": [
+          "Bishkek"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "10 KGS"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Carry small change for fare",
+          "Routes are often crowded during peak hours"
+        ]
+      },
+      {
+        "name": "Bishkek Trolleybus",
+        "type": "bus",
+        "coverage": [
+          "Bishkek"
+        ],
+        "operatingHours": "6:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "8 KGS"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Check the route number before boarding",
+          "Trolleybuses are less frequent than marshrutkas"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yandex.Taxi",
+        "availability": [
+          "Bishkek",
+          "Osh"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card"
+        ],
+        "averageCost": "100-200 KGS for short distances",
+        "apps": [
+          {
+            "url": "https://taxi.yandex.com",
+            "description": "Yandex.Taxi App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with internet access",
+          "Yandex.Taxi app"
+        ],
+        "tips": [
+          "Confirm the fare before starting the ride",
+          "Ensure the driver follows the app's route"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)"
+        ],
+        "residents": [
+          "Kyrgyz driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies from good in cities to poor in rural areas",
+      "trafficLevels": "Moderate to heavy in cities",
+      "parkingAvailability": "Limited in city centers",
+      "fuelCost": "Approx. 50 KGS per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Local agencies"
+        ],
+        "averageCosts": "USD 30-50 per day",
+        "insuranceRequirements": "Mandatory third-party liability insurance"
+      },
+      "tips": [
+        "Drive cautiously in mountainous areas",
+        "Be aware of local driving customs"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Bishkek to Osh",
+            "Bishkek to Karakol"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.bus.kg",
+              "description": "Bus Booking Website"
+            }
+          ],
+          "averageCost": "500-800 KGS",
+          "comfort": "Basic",
+          "duration": "10-12 hours"
+        },
+        {
+          "type": "Train",
+          "routes": [
+            "Bishkek to Balykchy"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.kjd.kg",
+              "description": "Kyrgyz Railways"
+            }
+          ],
+          "averageCost": "200-400 KGS",
+          "comfort": "Moderate",
+          "duration": "4-5 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance",
+        "Carry snacks and water for long journeys"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Yandex.Taxi for convenience",
+        "Marshrutkas for budget travel"
+      ],
+      "costEfficiency": "Public transport is very affordable",
+      "safetyTips": [
+        "Avoid traveling alone at night",
+        "Keep valuables secure"
+      ],
+      "accessibilityNotes": "Limited accessibility for disabled passengers in public transport"
+    },
+    "seasonalConsiderations": [
+      "Winter snow can affect road conditions",
+      "Summer heat may impact vehicle performance"
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners must adhere to local driving laws and regulations."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Kyrgyzstan experiences a continental climate with significant regional variations due to its mountainous terrain. The country has cold winters and warm summers, with precipitation varying greatly across regions.",
+    "climate_classification": "Continental",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": -2,
+          "average_low_celsius": -12,
+          "average_high_fahrenheit": 28,
+          "average_low_fahrenheit": 10
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Winters are cold with snow in most regions, especially in the mountains.",
+        "expat_considerations": [
+          "Prepare for cold temperatures with appropriate clothing.",
+          "Snow can affect transportation, especially in rural areas."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 3,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 37
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 75,
+          "evening_percent": 55
+        },
+        "description": "Spring is mild with increasing temperatures and occasional rain.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and exploring nature.",
+          "Be prepared for sudden weather changes."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 60,
+          "evening_percent": 40
+        },
+        "description": "Summers are warm to hot with low humidity and minimal rainfall.",
+        "expat_considerations": [
+          "Best time for trekking and outdoor sports.",
+          "Ensure adequate hydration and sun protection."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 18,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 64,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Autumn is cool with colorful foliage and moderate rainfall.",
+        "expat_considerations": [
+          "Great time for cultural festivals and local events.",
+          "Prepare for cooler evenings."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 70,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 80,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups should reduce prolonged outdoor exertion during high AQI periods."
+      ],
+      "best_regions": [
+        "Issyk-Kul",
+        "Naryn"
+      ],
+      "worst_regions": [
+        "Bishkek",
+        "Osh"
+      ]
+    },
+    "humidity_overview": "Humidity levels vary significantly, with higher levels in winter and lower in summer, affecting comfort levels.",
+    "natural_disasters": [
+      {
+        "type": "Earthquake",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Bishkek",
+          "Osh"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Have an emergency kit ready.",
+          "Know the safe spots in your home."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.mes.kg",
+            "description": "Ministry of Emergency Situations"
+          }
+        ]
+      },
+      {
+        "type": "Landslide",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Mountainous areas"
+        ],
+        "typical_season": [
+          "Spring",
+          "Summer"
+        ],
+        "preparation_tips": [
+          "Avoid traveling in affected areas during heavy rains.",
+          "Stay informed about local weather conditions."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.mes.kg",
+            "description": "Ministry of Emergency Situations"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Bishkek",
+        "cities": [
+          "Bishkek"
+        ],
+        "climate_type": "Continental",
+        "description": "Bishkek experiences hot summers and cold winters with moderate rainfall.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Urban heat island effect",
+          "Higher pollution levels"
+        ]
+      },
+      {
+        "region": "Issyk-Kul",
+        "cities": [
+          "Cholpon-Ata"
+        ],
+        "climate_type": "Microclimate",
+        "description": "Milder climate with cooler summers and warmer winters due to the lake's influence.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Lower humidity",
+          "Less temperature variation"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring",
+      "Autumn"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Issyk-Kul"
+        ],
+        "why": "Moderate temperatures and beautiful natural scenery."
+      },
+      {
+        "preference": "Urban Amenities",
+        "regions": [
+          "Bishkek"
+        ],
+        "why": "Access to services and expat communities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Thermal wear",
+          "Heavy coat",
+          "Boots"
+        ],
+        "optional": [
+          "Snow gear"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Altitude sickness can be a concern in mountainous areas.",
+      "Stay hydrated and protect against sun exposure in summer."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather conditions can affect travel and transportation; plan accordingly."
+      }
+    ]
+  }
+}

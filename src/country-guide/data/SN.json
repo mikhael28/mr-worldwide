@@ -1,0 +1,2549 @@
+{
+  "country_code": "SN",
+  "country": "Senegal",
+  "banking": {
+    "country_code": "SN",
+    "country": "Senegal",
+    "summary": "Senegal's banking system is relatively developed with a mix of local and international banks. Expats can open accounts, but it is advisable to have a basic understanding of French as it is the primary language used in banking.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of residence in Senegal"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Residency Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-currency Account"
+        ],
+        "additional_documents": [
+          "Proof of residence in Senegal"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Employment contract (if applicable)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "Morocco",
+        "Ivory Coast"
+      ],
+      "reporting_requirements": [
+        "Annual tax return"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "zhuh voo-dray oo-vrir uh kohnt bahn-kair"
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Quels sont les frais?",
+          "pronunciation": "kel sohn lay fray"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "It is common to experience longer wait times in banks.",
+      "Most transactions are conducted in French, so it is beneficial to have a basic understanding of the language."
+    ],
+    "legal_notes": [
+      {
+        "note": "All financial transactions are subject to local regulations and oversight by the Central Bank of West African States (BCEAO)."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Société Générale Sénégal",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.societegenerale.sn",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 100000,
+          "currency": "XOF"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Dakar",
+          "Saint-Louis"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5000,
+          "international_transfer_outgoing": 10000,
+          "international_transfer_incoming": 5000,
+          "atm_withdrawal_domestic": 500,
+          "atm_withdrawal_international": 2500,
+          "currency": "XOF"
+        },
+        "locations": {
+          "headquarters": "Dakar",
+          "branch_locator_url": "https://www.societegenerale.sn/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Société Générale Sénégal is regulated by the Central Bank of West African States (BCEAO)."
+          }
+        ]
+      },
+      {
+        "name": "Ecobank Sénégal",
+        "international": true,
+        "english_support": false,
+        "website": "https://www.ecobank.com/sn",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 25000,
+          "checking": 50000,
+          "currency": "XOF"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Dakar",
+          "Thiès"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 3000,
+          "international_transfer_outgoing": 8000,
+          "international_transfer_incoming": 4000,
+          "atm_withdrawal_domestic": 400,
+          "atm_withdrawal_international": 2000,
+          "currency": "XOF"
+        },
+        "locations": {
+          "headquarters": "Dakar",
+          "branch_locator_url": "https://www.ecobank.com/sn/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Ecobank Sénégal is a member of the Ecobank Group and is regulated by the Central Bank of West African States (BCEAO)."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Senegalese cuisine is a vibrant mix of African, French, and Portuguese influences, characterized by its use of fresh seafood, rice, and a variety of vegetables and spices. Dining in Senegal is a communal experience, often involving shared dishes and a strong emphasis on hospitality.",
+    "cost_of_living": {
+      "budget_meal": "1500-3000 XOF",
+      "mid_range_meal": "5000-10000 XOF",
+      "high_end_meal": "15000-30000 XOF",
+      "grocery_comparison": "Grocery costs in Senegal are generally lower than in Western countries, but imported goods can be expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Dakar",
+        "description": "Dakar, being the capital, offers a diverse range of traditional and modern Senegalese dishes.",
+        "signature_dishes": [
+          {
+            "name": "Thieboudienne",
+            "description": "A flavorful dish made with fish, rice, and vegetables, often considered the national dish of Senegal.",
+            "typical_price_range": "2000-5000 XOF",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains fish",
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/thieboudienne.jpg"
+          },
+          {
+            "name": "Yassa Poulet",
+            "description": "Chicken marinated with lemon, onions, and mustard, then grilled and served with rice.",
+            "typical_price_range": "2500-6000 XOF",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains poultry"
+            ],
+            "image_url": "https://example.com/yassa_poulet.jpg"
+          }
+        ]
+      },
+      {
+        "region": "Casamance",
+        "description": "Known for its lush landscapes, Casamance offers unique dishes with a focus on fresh produce.",
+        "signature_dishes": [
+          {
+            "name": "Caldou",
+            "description": "A dish made with fish, cooked in a lime and palm oil sauce, served with rice.",
+            "typical_price_range": "2000-4000 XOF",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains fish",
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/caldou.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Fish",
+      "Peanuts",
+      "Millet",
+      "Cassava",
+      "Okra"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Frying",
+      "Boiling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While traditional Senegalese cuisine is heavily based on fish and meat, vegetarian options are available.",
+        "common_options": [
+          "Salads",
+          "Vegetable stews"
+        ],
+        "challenges": [
+          "Limited vegetarian-specific dishes"
+        ],
+        "tips": [
+          "Request dishes without meat or fish",
+          "Explore international restaurants for more options"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Senegal is predominantly Muslim, so halal food is widely available.",
+        "common_options": [
+          "Most local dishes"
+        ],
+        "challenges": [
+          "Ensuring imported products are halal"
+        ],
+        "tips": [
+          "Look for halal certification on packaged goods"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly before consumption.",
+        "Ensure meat and seafood are well-cooked."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid raw or undercooked foods."
+      ],
+      "water_safety": "Tap water is not recommended for drinking. Use bottled or filtered water.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Principal Hospital, Dakar",
+          "Fann Hospital, Dakar"
+        ],
+        "poison_control": "191"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Common in major cities like Dakar",
+        "price_comparison": "Generally more expensive than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "La Piazza",
+            "location": "Dakar",
+            "price_range": "10000-20000 XOF",
+            "description": "Offers a wide range of authentic Italian dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in urban areas",
+        "price_comparison": "Moderately priced",
+        "notable_restaurants": [
+          {
+            "name": "Chez Loutcha",
+            "location": "Dakar",
+            "price_range": "8000-15000 XOF"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Auchan",
+        "Casino",
+        "Citydia"
+      ],
+      "local_markets": [
+        {
+          "name": "Marché Sandaga",
+          "location": "Dakar",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "8 AM - 7 PM"
+        },
+        {
+          "name": "Marché Kermel",
+          "location": "Dakar",
+          "specialty": "Seafood and artisanal products",
+          "operating_hours": "8 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are cheaper than imported goods.",
+      "online_options": [
+        "Club Tiossane",
+        "SenMarket"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared from a communal bowl.",
+        "It is polite to wash hands before eating."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is customary in restaurants.",
+      "table_manners": [
+        "Eat with the right hand.",
+        "Wait for the host to invite you to start eating."
+      ],
+      "cultural_notes": [
+        "Hospitality is highly valued, and guests are often offered the best portions.",
+        "It is customary to greet everyone at the table before starting a meal."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season (June to October)",
+        "foods": [
+          "Mangoes",
+          "Corn"
+        ]
+      },
+      {
+        "season": "Dry Season (November to May)",
+        "foods": [
+          "Peanuts",
+          "Millet"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Senegalese Cooking Class",
+        "location": "Dakar",
+        "focus": "Traditional Senegalese dishes",
+        "price_range": "20000-30000 XOF",
+        "languages_offered": [
+          "French",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Yassir",
+      "Jumia Food"
+    ]
+  },
+  "cultural": {
+    "country": "Senegal",
+    "summary": "Senegal is a culturally rich country with a blend of African traditions, Islamic influences, and French colonial heritage. The country is known for its vibrant music, dance, and art scenes. Expats will find numerous opportunities to engage in cultural events and integrate into the local community.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Fête de l'Indépendance",
+        "description": "Celebrates Senegal's independence from France in 1960.",
+        "date": {
+          "fixed_date": "April 4",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the day Senegal gained independence from colonial rule.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Be respectful of national pride and avoid political discussions."
+          ]
+        }
+      },
+      {
+        "name": "Tabaski",
+        "local_name": "Eid al-Adha",
+        "description": "A major Islamic festival commemorating the willingness of Ibrahim to sacrifice his son as an act of obedience to God.",
+        "date": {
+          "lunar_date": "10th day of Dhu al-Hijjah",
+          "date_description": "Based on the Islamic lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "One of the most important Islamic holidays, celebrated with prayers and feasts.",
+        "typical_activities": [
+          "Animal sacrifices",
+          "Family gatherings",
+          "Charitable acts"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect religious practices and dress modestly.",
+            "Participate in communal meals if invited."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Dakar Biennale",
+        "local_name": "Dak'Art",
+        "description": "A major contemporary African art exhibition held every two years in Dakar.",
+        "date": {
+          "date_description": "Held every two years, typically in May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Showcases contemporary African art and promotes cultural exchange.",
+        "typical_activities": [
+          "Art exhibitions",
+          "Workshops",
+          "Cultural discussions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Dakar"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Engage with local artists and attend workshops."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Saint-Louis Jazz Festival",
+        "local_name": "Festival de Jazz de Saint-Louis",
+        "description": "An annual jazz festival held in the historic city of Saint-Louis, attracting musicians from around the world.",
+        "date": {
+          "date_description": "Typically held in May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Celebrates jazz music and promotes cultural tourism.",
+        "typical_activities": [
+          "Jazz concerts",
+          "Street performances",
+          "Music workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Saint-Louis"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Purchase tickets in advance for popular performances."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "local_name": "Ramadan",
+        "description": "A holy month of fasting, prayer, and reflection observed by Muslims worldwide.",
+        "date": {
+          "lunar_date": "9th month of the Islamic calendar",
+          "date_description": "Based on the Islamic lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "A time for spiritual reflection, self-improvement, and heightened devotion.",
+        "typical_activities": [
+          "Fasting from dawn to sunset",
+          "Evening prayers",
+          "Breaking fast with family"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Be respectful of those fasting and avoid eating in public during daylight hours."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays and religious observances may affect business hours and public services."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Senegal's education system is structured into primary, secondary, and higher education levels. The system is influenced by French educational models, with French as the primary language of instruction. There are also several international schools catering to the expatriate community, offering curricula such as the International Baccalaureate and American programs.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "6-16 years",
+      "progression_path": "Primary to Secondary to Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "American",
+          "British"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "3,000-20,000 USD per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance test"
+        ],
+        "availability": "High in urban areas like Dakar",
+        "notable_examples": [
+          "International School of Dakar",
+          "Lycée Jean Mermoz"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Senegalese National Curriculum"
+        ],
+        "language_of_instruction": [
+          "French"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free or minimal fees",
+        "admission_requirements": [
+          "Birth certificate",
+          "Proof of residence"
+        ],
+        "availability": "Nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Senegalese National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American",
+        "British"
+      ],
+      "language_requirements": "Proficiency in French for public schools; English or French for international schools",
+      "examination_systems": [
+        "Brevet de Fin d'Études Moyennes",
+        "Baccalauréat"
+      ]
+    },
+    "calendar": {
+      "academic_year": "October to July",
+      "terms": [
+        "Term 1: October - December",
+        "Term 2: January - March",
+        "Term 3: April - July"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Break"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Cheikh Anta Diop University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions offering specialized programs.",
+          "notable_examples": [
+            "Université Gaston Berger"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with European and American universities"
+      ],
+      "admission_requirements": [
+        "Baccalauréat",
+        "Entrance exam"
+      ],
+      "visa_information": "Student visa required for international students",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "International scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized teaching staff"
+      ],
+      "schools": [
+        "Ecole Spéciale de Dakar"
+      ],
+      "legal_rights": "Children with disabilities have the right to education under Senegalese law."
+    },
+    "language_considerations": [
+      "French is the primary language of instruction in public schools.",
+      "International schools may offer instruction in English."
+    ],
+    "registration_process": [
+      "Submit application to school",
+      "Provide necessary documentation",
+      "Attend interview or entrance exam if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free or minimal fees",
+        "International schools: 3,000-20,000 USD per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "International schools may be accredited by bodies such as the Council of International Schools (CIS) or the International Baccalaureate Organization (IBO)."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is compulsory for children aged 6 to 16 years in Senegal."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Senegal offers a growing job market with opportunities in sectors such as agriculture, mining, tourism, and telecommunications. Expats can find work, but it often requires securing a work permit and understanding local labor laws.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Senegalese employer",
+        "Submit application to the Ministry of Labor",
+        "Provide necessary documentation including a valid passport, employment contract, and proof of qualifications"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications",
+        "Medical certificate"
+      ],
+      "processing_time": "4-8 weeks",
+      "cost": "50,000 XOF",
+      "renewal_process": [
+        "Submit renewal application before expiration",
+        "Provide updated employment contract and proof of continued employment"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed annually."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Senegalese employer",
+          "Valid work permit"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work visas are contingent on maintaining employment with the sponsoring employer."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Proof of business activities",
+          "Invitation from a Senegalese company"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Limited to business meetings and negotiations",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not permit employment in Senegal."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Senegal for more than 183 days in a calendar year",
+        "Permanent home or substantial economic interests in Senegal"
+      ],
+      "income_tax_rates": "0-40% based on income brackets",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "France",
+        "Morocco",
+        "Ivory Coast"
+      ],
+      "special_expat_provisions": [
+        "Non-residents are taxed only on Senegalese-sourced income"
+      ],
+      "double_taxation_agreements": [
+        "France",
+        "Morocco"
+      ],
+      "legal_notes": [
+        {
+          "note": "Senegal has tax treaties to prevent double taxation with several countries."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Pension",
+        "Family benefits"
+      ],
+      "contribution_rates": "Employer: 16%, Employee: 5.6%",
+      "exemptions": [
+        "Diplomats",
+        "Certain international organization employees"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees, including expatriates."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Freelance visa or business registration"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the local Chamber of Commerce",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Freelancers are subject to personal income tax on their earnings.",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax regulations."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Senegal does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "209 XOF per hour",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime is paid at 110% of the regular rate",
+      "paid_leave_entitlement": "24 days per year",
+      "maternity_paternity_leave": "Maternity leave: 14 weeks, Paternity leave: 1 day",
+      "termination_rules": "Notice period of 1 month for employees with less than 5 years of service",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with Senegalese labor laws."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors may require local partnership"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Limited Liability Company (SARL)",
+        "Public Limited Company (SA)"
+      ],
+      "minimum_capital_requirements": "1,000,000 XOF for SARL",
+      "foreign_ownership_limits": "No general limits, but sector-specific restrictions may apply",
+      "legal_notes": [
+        {
+          "note": "Foreign investors are encouraged, but certain sectors may have restrictions."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "All foreign workers must comply with Senegalese labor and immigration laws."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Senegal",
+    "summary": "Senegal is a country rich in cultural diversity and traditions. Understanding local customs, etiquette, and communication styles is essential for expats to integrate smoothly into Senegalese society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Greetings are very important and often lengthy.",
+          "A handshake is common, sometimes followed by touching the heart.",
+          "In rural areas, it is customary to ask about family and health."
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Casamance",
+            "variation": "In some areas, a bow or nod is used as a greeting."
+          }
+        ]
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Guests are often offered food and drink, and it is polite to accept.",
+          "It is customary to bring a small gift when visiting someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with the index finger",
+        "severity": "Mild",
+        "context": "General interaction",
+        "recommendation": "Use the whole hand or thumb instead."
+      },
+      {
+        "description": "Discussing politics or religion",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Avoid these topics unless you know the person well."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but not always strictly observed.",
+        "Begin meetings with greetings and small talk."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but appreciated.",
+        "If giving a gift, avoid overly expensive items."
+      ],
+      "negotiation_style": [
+        "Negotiations may be lengthy; patience is important.",
+        "Building personal relationships is key to successful negotiations."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards after initial introductions.",
+        "Treat business cards with respect and review them before putting them away."
+      ],
+      "dress_code": "Business attire is formal, with suits for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Eat with the right hand.",
+        "Wait for the host to invite you to start eating."
+      ],
+      "common_dishes": [
+        "Thieboudienne",
+        "Yassa Poulet"
+      ],
+      "dining_customs": [
+        "Meals are often shared from a communal bowl.",
+        "It is polite to wash hands before eating."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is customary in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Nanga def?",
+          "pronunciation": "Nan-ga def?",
+          "meaning": "How are you?",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Jërëjëf",
+          "pronunciation": "Jeh-reh-jef",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Monsieur",
+        "Madame"
+      ],
+      "tone_and_volume": "Polite and moderate; avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use to show agreement or approval."
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Close personal space is common, especially in crowded areas.",
+      "touching": "Handshakes are common; hugs may occur between friends.",
+      "eye_contact": "Direct eye contact is generally positive but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Christianity"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting mosques.",
+        "Remove shoes before entering."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "End of Ramadan",
+          "significance": "Celebrates the end of fasting during Ramadan.",
+          "public_observances": "Prayers, feasting, and giving to charity."
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "10th day of Dhu al-Hijjah",
+          "significance": "Commemorates Ibrahim's willingness to sacrifice his son.",
+          "public_observances": "Animal sacrifices, family gatherings."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest; avoid revealing clothing.",
+      "business": "Formal attire is expected in business settings.",
+      "religious_sites": "Modest clothing required; women should cover their heads.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches but cover up when leaving the beach.",
+      "regional_variations": [
+        {
+          "region": "Rural areas",
+          "specific_guidance": "Dress more conservatively than in urban areas."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is appreciated but not obligatory; small tips for good service are common.",
+    "gift_giving": [
+      "Bring small gifts when visiting homes, such as sweets or tea.",
+      "Avoid giving alcohol unless you are sure it is appropriate."
+    ],
+    "public_behavior": [
+      "Respect elders and authority figures.",
+      "Avoid public displays of affection."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering if others do so.",
+      "It is polite to bring a small gift for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Casamance",
+        "notable_differences": [
+          "More relaxed social norms compared to northern regions."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public behavior and dress codes may be subject to local laws and customs, especially in religious areas."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Senegal",
+    "summary": "Senegal's internet infrastructure is developing, with increasing availability of broadband and mobile internet services. While urban areas like Dakar have better connectivity, rural regions may experience slower speeds and less reliable service.",
+    "introduction": "Senegal is making strides in improving its internet infrastructure, with a focus on expanding broadband access and enhancing mobile network coverage. The country aims to support digital growth and provide better connectivity for both residents and expats.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering internet services in Senegal, including broadband and mobile internet.",
+        "apps_websites": [
+          {
+            "name": "Orange Senegal",
+            "type": "both",
+            "description": "A leading telecom provider in Senegal, offering mobile and broadband internet services.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on data usage and speed.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by locals and expats for reliable internet services.",
+            "links": {
+              "website": "https://www.orange.sn",
+              "app_store": "https://apps.apple.com/sn/app/orange-et-moi-senegal/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.orange.sn"
+            }
+          },
+          {
+            "name": "Tigo Senegal",
+            "type": "both",
+            "description": "A major telecom operator providing mobile and internet services across Senegal.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Offers competitive pricing for mobile and broadband packages.",
+            "popularity_score": 8,
+            "user_base_description": "Popular among urban and rural users for its extensive coverage.",
+            "links": {
+              "website": "https://www.tigo.sn",
+              "app_store": "https://apps.apple.com/sn/app/tigo-senegal/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.tigo.sn"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 70% of the population has access to the internet.",
+      "mobile_usage": "Mobile phone penetration is high, with over 90% of the population using mobile devices.",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Urban areas have better internet speeds and reliability.",
+        "Rural areas may experience slower speeds and less consistent service."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet usage is subject to local regulations and monitoring by the Senegalese government."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for communication and news.",
+      "WhatsApp and Facebook are the most popular platforms for social interaction."
+    ],
+    "recent_trends": [
+      "Increasing investment in fiber optic infrastructure to improve broadband speeds.",
+      "Growing interest in digital services and e-commerce platforms."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure internet access.",
+      "Choose a reliable ISP with good customer service for the best experience."
+    ]
+  },
+  "language": {
+    "summary": "Senegal is a multilingual country with French as the official language. Wolof is widely spoken and serves as a lingua franca among the diverse ethnic groups. Expats will find that learning basic French or Wolof greatly enhances communication and integration into the local community.",
+    "official": true,
+    "name": {
+      "english": "French",
+      "native": "Français",
+      "nativeScript": "Français"
+    },
+    "iso639Code": "fr",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "French grammar and pronunciation can be challenging for English speakers.",
+      "Understanding local dialects and accents may require additional effort."
+    ],
+    "percentageOfSpeakers": 20,
+    "useInBusiness": "French is the primary language used in business, government, and education.",
+    "useInTourism": "French is commonly used in the tourism industry, though English is also understood in major tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "Bonjour",
+        "pronunciation": "bohn-zhoor",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Merci",
+        "pronunciation": "mehr-see",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "S'il vous plaît",
+        "pronunciation": "seel voo pleh",
+        "meaning": "Please"
+      }
+    ],
+    "majorDialects": [],
+    "otherSpokenLanguages": [
+      {
+        "name": "Wolof",
+        "percentage": 80,
+        "regions": [
+          "Dakar",
+          "Thies",
+          "Saint-Louis"
+        ],
+        "usefulnessForExpats": "Wolof is widely spoken and understanding it can greatly enhance social integration."
+      },
+      {
+        "name": "Pulaar",
+        "percentage": 24,
+        "regions": [
+          "Fouta",
+          "Casamance"
+        ],
+        "usefulnessForExpats": "Useful for communication in specific regions with high Pulaar-speaking populations."
+      },
+      {
+        "name": "Serer",
+        "percentage": 15,
+        "regions": [
+          "Central Senegal"
+        ],
+        "usefulnessForExpats": "Beneficial for interaction in regions with Serer communities."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering French courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers free resources for learning French, including audio and video materials.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages/french/",
+          "title": "BBC Languages"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-study",
+          "Supplementary learning"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française Dakar",
+        "description": "Provides structured French language courses at various levels.",
+        "link": {
+          "url": "https://www.afdakar.org",
+          "title": "Alliance Française Dakar"
+        },
+        "cost": "Varies by course level",
+        "bestFor": [
+          "Structured learning",
+          "Immersive experience"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "French is the official language of Senegal, and proficiency is often required for official documentation and legal proceedings."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Senegal is governed by both civil and religious laws. Foreigners can marry in Senegal, but must adhere to specific legal requirements. The recognition of marriages abroad depends on the laws of the foreigner's home country.",
+    "legal_notes": [
+      {
+        "note": "Marriage laws in Senegal are influenced by both civil and religious principles, and the legal age for marriage is 18 for both men and women."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Senegal",
+      "Proficiency in French or a local language",
+      "Proof of integration into Senegalese society"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Senegal are generally recognized abroad, but it is advisable to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "An official copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Passport",
+        "description": "A valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Residency Permit",
+        "description": "Proof of legal residence in Senegal.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Required Documents",
+          "description": "Gather all necessary documents, including birth certificates and certificates of no impediment.",
+          "estimated_time": "2-4 weeks",
+          "location": "Home country and Senegal",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Passport",
+            "Residency Permit"
+          ]
+        },
+        {
+          "name": "Submit Documents to Local Authorities",
+          "description": "Submit all documents to the local civil registry office in Senegal.",
+          "estimated_time": "1 day",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Passport",
+            "Residency Permit"
+          ]
+        },
+        {
+          "name": "Civil Marriage Ceremony",
+          "description": "Attend the civil marriage ceremony at the local registry office.",
+          "estimated_time": "1 day",
+          "location": "Local civil registry office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "3-5 weeks",
+      "total_estimated_cost": "50,000 XOF"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic",
+        "Christian"
+      ],
+      "notes": "While religious ceremonies are recognized, a civil ceremony is mandatory for legal recognition."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be signed before the marriage",
+        "Must be notarized"
+      ],
+      "notes": "Prenuptial agreements are recognized in Senegal and can cover property and financial matters."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Inheritance laws follow civil law principles, with a portion reserved for children and spouse."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Sufficient financial resources"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party and is processed through the civil court system.",
+      "grounds": [
+        "Mutual consent",
+        "Adultery",
+        "Abandonment",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equitable distribution of marital property, considering contributions and needs.",
+      "child_custody": "Determined based on the best interests of the child, with joint custody as a common outcome."
+    }
+  },
+  "media": {
+    "summary": "Senegal's media landscape is diverse, with a mix of state-owned and private outlets. The country has a vibrant press scene, though challenges to press freedom exist. Expats will find limited English-language media, but there are resources available to stay informed.",
+    "media_landscape_overview": "Senegal's media landscape includes newspapers, radio, television, and online platforms. While French is the predominant language, some outlets provide content in English. The media is a mix of state-owned and private entities, with radio being the most popular medium.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Senegal has a relatively free press compared to other African nations, but journalists face occasional harassment and censorship, particularly on sensitive topics.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Le Soleil",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "http://www.lesoleil.sn",
+        "description": "A leading daily newspaper in Senegal, covering national and international news.",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "print",
+          "online"
+        ]
+      },
+      {
+        "name": "Sud Quotidien",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "http://www.sudonline.sn",
+        "description": "An independent daily newspaper known for its critical reporting and analysis.",
+        "coverage": "national",
+        "ownership": "private",
+        "political_leaning": "center-left",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "print",
+          "online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Africa Report",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.theafricareport.com",
+        "description": "Provides news and analysis on African politics, economics, and culture, including coverage of Senegal.",
+        "coverage": "international",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Dakar",
+        "description": "The capital city with a concentration of media outlets, offering a wide range of news and entertainment.",
+        "local_outlets": [
+          {
+            "name": "Dakaractu",
+            "type": "online",
+            "language": [
+              "French"
+            ],
+            "website": "http://www.dakaractu.com",
+            "description": "An online news portal providing updates on local and national events.",
+            "coverage": "regional",
+            "ownership": "private",
+            "political_leaning": "neutral",
+            "expat_relevance": 7,
+            "available_platforms": [
+              "online"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Dakar",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat-dakar.com",
+        "description": "A platform for expats in Senegal, offering classifieds, forums, and local news.",
+        "coverage": "local",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Seneweb",
+          "type": "online",
+          "language": [
+            "French"
+          ],
+          "website": "http://www.seneweb.com",
+          "description": "A popular online news portal aggregating news from various sources.",
+          "coverage": "national",
+          "ownership": "private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "online"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "AllAfrica",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://allafrica.com",
+          "description": "Aggregates news from across Africa, including Senegal.",
+          "coverage": "international",
+          "ownership": "private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/destination/africa/senegal/",
+          "title": "Expat.com Senegal Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider using a VPN to access international news sites.",
+      "Follow local social media pages for real-time updates.",
+      "Engage with expat forums for community insights and news."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Senegal is regulated by the National Audiovisual Regulatory Council (CNRA), which oversees broadcasting standards and practices."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Senegal offers a vibrant expat community with numerous opportunities for social integration, language exchange, and networking. From online platforms to regular events, expats can find a variety of meetups to suit their interests and needs.",
+    "legal_notes": [
+      {
+        "note": "Participation in meetups and social groups should comply with local laws and regulations, including any applicable COVID-19 restrictions."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, including expat groups in Senegal.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats and locals interested in various activities",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Numerous Facebook groups cater to expats in Senegal, offering a space for networking and socializing.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Institut Français Dakar",
+        "type": "offline",
+        "description": "A cultural center offering language courses, cultural events, and a space for social gatherings.",
+        "url": "https://www.institutfrancais-senegal.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "French"
+        ],
+        "typical_demographics": "Expats, students, and locals",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Terrou-Bi Hotel",
+        "type": "offline",
+        "description": "A popular venue for expat meetups, offering dining and event spaces.",
+        "url": "https://www.terroubi.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats and tourists",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Dakar Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular gathering for expats to network and socialize in Dakar.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Dakar-Expat-Meetup",
+            "title": "Dakar Expat Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Almadies",
+          "Plateau"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to low-cost"
+      },
+      {
+        "name": "French-English Language Exchange",
+        "frequency": "Weekly",
+        "description": "An event for practicing French and English with native speakers.",
+        "typical_attendance": "10-30 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/FrenchEnglishExchangeDakar",
+            "title": "French-English Language Exchange"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Mermoz",
+          "Fann"
+        ],
+        "entry_requirements": "Basic knowledge of French or English",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Dakar Expats",
+        "focus": [
+          "Networking",
+          "Socializing",
+          "Support"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expats living in Dakar, offering support and social opportunities.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Meetups",
+          "Cultural events",
+          "Workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/DakarExpats",
+            "title": "Dakar Expats"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Senegalese-French Cultural Exchange",
+        "focus": [
+          "Cultural Exchange",
+          "Language Learning"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group focused on cultural exchange between Senegalese and French-speaking expats.",
+        "membership_requirements": "Interest in cultural exchange",
+        "typical_activities": [
+          "Language classes",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.institutfrancais-senegal.com",
+            "title": "Institut Français Senegal"
+          }
+        ],
+        "platforms": [
+          "Institut Français Dakar"
+        ],
+        "language_requirements": [
+          "French"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Senegal Business Network",
+        "industry": "Business",
+        "description": "A network for professionals and entrepreneurs in Senegal to connect and collaborate.",
+        "key_organizations": [
+          {
+            "name": "Chamber of Commerce Dakar",
+            "type": "Business Association",
+            "description": "Supports business development and networking in Dakar.",
+            "links": [
+              {
+                "url": "https://www.cciad.sn",
+                "title": "Chamber of Commerce Dakar"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Networking Event",
+            "frequency": "Monthly",
+            "description": "A networking event for business professionals in Dakar.",
+            "typical_attendance": "50-100 people",
+            "links": [
+              {
+                "url": "https://www.cciad.sn/events",
+                "title": "Chamber of Commerce Events"
+              }
+            ],
+            "platforms": [
+              "Chamber of Commerce Dakar"
+            ],
+            "neighborhoods": [
+              "Plateau"
+            ],
+            "entry_requirements": "Business professionals",
+            "cost_range": "Moderate"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social gatherings often include both expats and locals.",
+        "Networking is informal and often occurs in social settings."
+      ],
+      "etiquette_tips": [
+        "Be open to meeting new people and engaging in conversations.",
+        "Respect cultural differences and be willing to learn."
+      ],
+      "common_misconceptions": [
+        "Expats may assume English is widely spoken; learning basic French or Wolof is beneficial."
+      ],
+      "friendship_formation": "Friendships often form through regular social interactions and shared interests.",
+      "business_networking": "Building personal relationships is key to successful business networking in Senegal."
+    },
+    "city_specific_info": [
+      {
+        "city": "Dakar",
+        "description": "The capital city of Senegal, offering a vibrant expat community and numerous social opportunities.",
+        "popular_areas": [
+          "Almadies",
+          "Plateau",
+          "Mermoz"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Taxis and public buses are common; consider using ride-sharing apps for convenience."
+      },
+      {
+        "city": "Saint-Louis",
+        "description": "A historic city known for its cultural events and relaxed atmosphere.",
+        "popular_areas": [
+          "Island of Saint-Louis",
+          "Sor"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Safe, but remain aware of your surroundings.",
+        "transportation_tips": "Walking and cycling are popular; taxis are available for longer distances."
+      }
+    ],
+    "seasonal_considerations": [
+      "During the rainy season (June to October), some outdoor events may be rescheduled."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "French-English exchanges",
+        "Wolof classes"
+      ],
+      "platforms": [
+        "Institut Français Dakar",
+        "Local language schools"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Senegal",
+          "focus": [
+            "Retirement",
+            "Socializing"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees living in Senegal to connect and share experiences.",
+          "membership_requirements": "Retired individuals",
+          "typical_activities": [
+            "Social gatherings",
+            "Travel excursions"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/RetireesInSenegal",
+              "title": "Retirees in Senegal"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Social events",
+        "Cultural tours"
+      ],
+      "considerations": [
+        "Access to healthcare",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Dakar",
+          "focus": [
+            "Family Activities",
+            "Support"
+          ],
+          "size": "Medium",
+          "established": "2015",
+          "description": "A group for families living in Dakar, offering support and family-friendly activities.",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/FamiliesInDakar",
+              "title": "Families in Dakar"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Childcare availability"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Senegal",
+    "summary": "Senegal's real estate market is growing, with opportunities for both buying and renting properties. Foreigners can purchase property, but there are specific legal requirements and processes to follow. Popular areas for expats include Dakar, Almadies, and Mermoz, known for their amenities and proximity to services.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable terms upon expiration"
+      ],
+      "notes": [
+        "Leasehold agreements are common for foreigners."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can purchase property but not land. Leasehold agreements are typically used for land."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "50,000-150,000 USD",
+        "notes": [
+          "Popular among expats for convenience and amenities."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "150,000-500,000 USD",
+        "notes": [
+          "Ideal for larger families or those seeking more space."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-250 sqm",
+        "average_price_range": "100,000-300,000 USD",
+        "notes": [
+          "Common in suburban areas with more land."
+        ],
+        "suitable_for": [
+          "Families",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Dakar",
+        "description": "The capital city, offering a mix of modern and traditional living.",
+        "average_price_per_sqm": 1500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Cultural centers"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Almadies",
+        "description": "A high-end area in Dakar known for its beaches and nightlife.",
+        "average_price_per_sqm": 2000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Luxury dining",
+          "Nightlife"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Mermoz",
+        "description": "A residential area in Dakar popular with families.",
+        "average_price_per_sqm": 1200,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Parks",
+          "Schools",
+          "Local markets"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Hire a notary to handle the transaction.",
+        "Conduct due diligence and property inspection.",
+        "Sign the sale agreement and pay a deposit.",
+        "Complete the transaction with the notary."
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Sale agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners with certain conditions."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residency Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of income",
+          "Health insurance",
+          "Background check"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Residency visa is required for long-term stays."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 1.5,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 15,
+      "stamp_duty": 5,
+      "inheritance_tax": 5,
+      "notes": [
+        "Tax rates are subject to change and may vary by region."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Senegal Realty",
+        "website": "https://www.senegalrealty.com",
+        "contact": "info@senegalrealty.com",
+        "email": "info@senegalrealty.com",
+        "phone": "+221 33 123 4567",
+        "legal_notes": [
+          {
+            "note": "Senegal Realty is a licensed real estate agency in Senegal."
+          }
+        ],
+        "image_url": "https://www.senegalrealty.com/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "French"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "XOF",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in French",
+        "Limited English-speaking agents"
+      ],
+      "tips": [
+        "Hire a bilingual agent",
+        "Learn basic French phrases"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.propertysenegal.com",
+        "title": "Property Senegal"
+      },
+      {
+        "url": "https://www.dakarhousing.com",
+        "title": "Dakar Housing"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Senegal",
+    "summary": "Senegal offers a variety of transportation options for expats, including public buses, ride-hailing services, and rental cars. While Dakar has a more developed infrastructure, other regions may have limited options. Understanding local transportation customs and planning ahead can enhance mobility.",
+    "majorCities": [
+      {
+        "name": "Dakar",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Dakar Dem Dikk buses",
+          "Blaise Diagne International Airport"
+        ]
+      },
+      {
+        "name": "Saint-Louis",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Historic city with limited public transport"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Dakar Dem Dikk",
+        "type": "bus",
+        "coverage": [
+          "Dakar",
+          "Suburban areas"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Prepaid cards"
+        ],
+        "fareEstimates": {
+          "basic": "200-500 XOF",
+          "monthly": "10,000 XOF"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "url": "http://www.demdikk.com",
+            "title": "Dakar Dem Dikk Official Website"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Have small change ready for fare payment."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yassir",
+        "availability": [
+          "Dakar",
+          "Thies"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card"
+        ],
+        "averageCost": "1,000-3,000 XOF per trip",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.yassir",
+            "title": "Yassir App on Google Play"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check the app for estimated fares before booking.",
+          "Ensure your phone is charged for navigation."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Senegalese driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies from good in cities to poor in rural areas",
+      "trafficLevels": "High in Dakar, moderate elsewhere",
+      "parkingAvailability": "Limited in city centers",
+      "fuelCost": "Approximately 800 XOF per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Local agencies"
+        ],
+        "averageCosts": "30,000-50,000 XOF per day",
+        "insuranceRequirements": "Mandatory third-party insurance"
+      },
+      "tips": [
+        "Avoid driving during rush hours in Dakar.",
+        "Be cautious of pedestrians and animals on rural roads."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Dakar to Saint-Louis",
+            "Dakar to Thies"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.senbus.com",
+              "title": "Senbus Booking"
+            }
+          ],
+          "averageCost": "5,000-10,000 XOF",
+          "comfort": "Basic",
+          "duration": "4-6 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for popular routes.",
+        "Carry snacks and water for long journeys."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Ride-hailing is cost-effective for short distances.",
+      "safetyTips": [
+        "Use reputable taxi services.",
+        "Avoid traveling alone at night in unfamiliar areas."
+      ],
+      "accessibilityNotes": "Public transport may not be fully accessible for those with mobility issues."
+    },
+    "seasonalConsiderations": [
+      "Roads can be slippery during the rainy season (June to October).",
+      "Traffic may increase during major festivals and holidays."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving without a valid license or insurance is illegal in Senegal."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Senegal has a tropical climate characterized by a distinct dry and rainy season. The dry season, from November to May, is marked by cooler temperatures and lower humidity, making it the most comfortable time for expats. The rainy season, from June to October, brings higher temperatures and humidity, with frequent thunderstorms.",
+    "climate_classification": "Tropical savanna climate (Aw)",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 10,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "The dry season is characterized by cooler temperatures and lower humidity, with minimal rainfall. It is the most comfortable period for outdoor activities and travel.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and travel.",
+          "Lower risk of mosquito-borne diseases."
+        ]
+      },
+      {
+        "name": "Rainy Season",
+        "months": [
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 300,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The rainy season is marked by higher temperatures and humidity, with frequent thunderstorms and heavy rainfall. Flooding can occur in some areas.",
+        "expat_considerations": [
+          "Prepare for heavy rainfall and possible flooding.",
+          "Increased risk of mosquito-borne diseases; use repellents."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 60,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Dust",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Rainy Season",
+          "average_aqi": 70,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Respiratory issues for sensitive individuals during high pollution days.",
+        "Use air purifiers indoors if necessary."
+      ],
+      "best_regions": [
+        "Dakar",
+        "Saint-Louis"
+      ],
+      "worst_regions": [
+        "Kaolack",
+        "Tambacounda"
+      ]
+    },
+    "humidity_overview": "Humidity levels in Senegal are generally high, especially during the rainy season. The dry season offers more comfortable humidity levels, particularly in the mornings and evenings.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Annual",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Dakar",
+          "Casamance"
+        ],
+        "typical_season": [
+          "Rainy Season"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.protectioncivile.sn",
+            "title": "Senegal Civil Protection"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Dakar",
+        "cities": [
+          "Dakar"
+        ],
+        "climate_type": "Tropical savanna",
+        "description": "Dakar experiences mild temperatures and lower humidity during the dry season, with more pronounced rainfall in the rainy season.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Coastal breezes provide some relief from heat."
+        ]
+      },
+      {
+        "region": "Casamance",
+        "cities": [
+          "Ziguinchor"
+        ],
+        "climate_type": "Tropical rainforest",
+        "description": "Casamance has a more humid climate with higher rainfall compared to northern regions.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Lush landscapes due to higher rainfall."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Dakar",
+          "Saint-Louis"
+        ],
+        "why": "These regions offer a more moderate climate with less humidity and cooler temperatures during the dry season."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunglasses",
+          "Hat"
+        ],
+        "optional": [
+          "Light jacket for cooler evenings"
+        ]
+      },
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Mosquito repellent"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially during the hot and humid rainy season.",
+      "Use mosquito repellent to prevent malaria and dengue fever."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather conditions can affect travel and transportation; plan accordingly."
+      }
+    ]
+  }
+}

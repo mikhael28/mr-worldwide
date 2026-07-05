@@ -1,0 +1,3207 @@
+{
+  "country_code": "AT",
+  "country": "Austria",
+  "banking": {
+    "country_code": "AT",
+    "country": "Austria",
+    "summary": "A stable banking system with a mix of local and international banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist visa",
+        "eligible_for_accounts": [
+          "Basic savings"
+        ],
+        "additional_documents": [
+          "Proof of accommodation"
+        ]
+      },
+      {
+        "visa_type": "Residence permit",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings",
+          "Investment"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Residence registration"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Tax identification number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Germany",
+        "Switzerland",
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration",
+        "Foreign account reporting for tax residents"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Ich möchte ein Bankkonto eröffnen",
+          "pronunciation": "Ikh MERKH-teh ine BANK-kon-toh eh-RERF-nen"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "Sprechen Sie Englisch?",
+          "pronunciation": "SHPREKH-en zee ENG-lish?"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "Welche Dokumente brauche ich?",
+          "pronunciation": "VEL-kheh do-ku-MEN-teh BROW-kheh ikh?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 3:00 PM, Monday-Friday",
+      "German is the primary language used in banks.",
+      "Appointments are often preferred for account opening",
+      "Austrian banks are known for their conservative approach and stability"
+    ],
+    "legal_notes": [
+      {
+        "title": "EU Banking Regulations",
+        "content": [
+          "Austrian banks follow EU banking directives and regulations"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Erste Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.erstebank.at",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Student",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Income verification"
+        ],
+        "branches_in_expat_areas": [
+          "Vienna city center",
+          "Salzburg",
+          "Innsbruck"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 5,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 4,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Vienna",
+          "branch_locator_url": "https://www.erstebank.at/en/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Raiffeisen Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.raiffeisen.at",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 100,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Premium",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment contract"
+        ],
+        "branches_in_expat_areas": [
+          "Vienna",
+          "Graz",
+          "Linz"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Vienna",
+          "branch_locator_url": "https://www.raiffeisen.at/en/branches"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A rich cuisine known for its pastries, meats, and coffee culture.",
+    "cost_of_living": {
+      "budget_meal": "EUR 10-15",
+      "mid_range_meal": "EUR 20-40",
+      "high_end_meal": "EUR 50+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Vienna",
+        "description": "Imperial cuisine with influences from the former Austro-Hungarian Empire",
+        "signature_dishes": [
+          {
+            "name": "Wiener Schnitzel",
+            "description": "Breaded veal cutlet, traditionally served with potato salad",
+            "typical_price_range": "EUR 15-25",
+            "dietary_notes": [
+              "Contains gluten",
+              "Can be made with pork or chicken"
+            ]
+          },
+          {
+            "name": "Sachertorte",
+            "description": "Famous chocolate cake with apricot jam and chocolate glaze",
+            "typical_price_range": "EUR 5-8",
+            "dietary_notes": [
+              "Contains gluten",
+              "Contains eggs",
+              "Contains nuts"
+            ]
+          },
+          {
+            "name": "Tafelspitz",
+            "description": "Boiled beef with vegetables and horseradish sauce",
+            "typical_price_range": "EUR 18-28"
+          }
+        ]
+      },
+      {
+        "region": "Salzburg",
+        "description": "Alpine cuisine with hearty mountain dishes",
+        "signature_dishes": [
+          {
+            "name": "Salzburger Nockerl",
+            "description": "Sweet soufflé dessert representing the mountains around Salzburg",
+            "typical_price_range": "EUR 8-12",
+            "dietary_notes": [
+              "Contains gluten",
+              "Contains eggs",
+              "Vegetarian"
+            ]
+          },
+          {
+            "name": "Kasnocken",
+            "description": "Cheese dumplings with crispy onions",
+            "typical_price_range": "EUR 12-18",
+            "dietary_notes": [
+              "Contains gluten",
+              "Vegetarian"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Meat",
+      "Potatoes",
+      "Bread",
+      "Dairy",
+      "Apples",
+      "Cabbage"
+    ],
+    "common_cooking_methods": [
+      "Baking",
+      "Boiling",
+      "Roasting",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian options available",
+        "common_options": [
+          "Käsespätzle",
+          "Vegetable soups",
+          "Salads"
+        ],
+        "challenges": [
+          "Traditional cuisine is meat-heavy"
+        ],
+        "tips": [
+          "Look for 'vegetarisch' on menus",
+          "Many restaurants now offer plant-based options"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Limited but increasing vegan options",
+        "common_options": [
+          "Vegan restaurants in cities",
+          "Plant-based milk alternatives"
+        ],
+        "challenges": [
+          "Traditional dishes often contain dairy"
+        ],
+        "tips": [
+          "Check specialized vegan restaurants",
+          "Learn key German phrases for dietary restrictions"
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Gluten-free options available but limited",
+        "common_options": [
+          "Gluten-free bread",
+          "Rice dishes",
+          "Salads"
+        ],
+        "challenges": [
+          "Bread and pastries are central to Austrian cuisine"
+        ],
+        "tips": [
+          "Look for 'glutenfrei' labels",
+          "Many supermarkets have gluten-free sections"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is safe to drink",
+        "High food safety standards",
+        "Restaurants are regularly inspected"
+      ],
+      "street_food_guidance": [
+        "Generally safe",
+        "Popular at Christmas markets"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Rare food poisoning incidents"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Figlmüller",
+            "location": "Vienna",
+            "price_range": "EUR 15-30",
+            "description": "Famous for schnitzel but also serves Italian dishes"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Good in major cities",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Mochi",
+            "location": "Vienna",
+            "price_range": "EUR 20-35",
+            "description": "Modern Asian fusion cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Turkish",
+        "availability": "Common, especially kebabs",
+        "price_comparison": "Budget-friendly"
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Spar",
+        "Billa",
+        "Hofer (Aldi)",
+        "Merkur"
+      ],
+      "local_markets": [
+        {
+          "name": "Naschmarkt",
+          "location": "Vienna",
+          "specialty": "Fresh produce, international foods",
+          "operating_hours": "Monday-Saturday 6:00-19:30"
+        },
+        {
+          "name": "Salzburg Farmers Market",
+          "location": "Salzburg city center",
+          "specialty": "Local produce, organic foods",
+          "operating_hours": "Thursday and Saturday mornings"
+        }
+      ],
+      "imported_goods_availability": "Widely available",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Billa Online",
+        "Gurkerl.at"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is appreciated (10%)",
+        "Wait to be seated in restaurants"
+      ],
+      "tipping_practices": "Expected in restaurants",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Keep hands visible on the table"
+      ],
+      "cultural_notes": [
+        "Austrians value punctuality for dinner reservations",
+        "Coffee culture is important - don't rush"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Asparagus (Spargel)",
+          "Fresh herbs",
+          "Spring vegetables"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Apricots",
+          "Berries",
+          "Fresh salads",
+          "Grilled meats"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Pumpkin",
+          "Game meat",
+          "New wine (Heuriger)",
+          "Chestnuts"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Christmas cookies",
+          "Mulled wine (Glühwein)",
+          "Hearty stews",
+          "Root vegetables"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Vienna Cooking School",
+        "location": "Vienna",
+        "focus": "Traditional Austrian cuisine",
+        "price_range": "EUR 80-150",
+        "languages_offered": [
+          "German",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Lieferando",
+      "Mjam",
+      "Uber Eats"
+    ]
+  },
+  "cultural": {
+    "country": "Austria",
+    "summary": "A rich cultural heritage known for music, art, and architecture.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Neujahr",
+        "description": "Celebration of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday marking the start of the new year",
+        "typical_activities": [
+          "Fireworks",
+          "New Year concerts",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Most businesses closed",
+            "Public transport limited"
+          ]
+        }
+      },
+      {
+        "name": "Epiphany",
+        "local_name": "Heilige Drei Könige",
+        "description": "Christian holiday celebrating the visit of the Magi",
+        "date": {
+          "fixed_date": "January 6",
+          "date_description": "January 6th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Religious holiday marking the end of Christmas season",
+        "typical_activities": [
+          "Church services",
+          "Star singers visiting homes"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Religious significance",
+            "Many shops closed"
+          ]
+        }
+      },
+      {
+        "name": "Easter Monday",
+        "local_name": "Ostermontag",
+        "description": "Christian holiday following Easter Sunday",
+        "date": {
+          "lunar_date": "First Monday after Easter Sunday",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian celebration of resurrection",
+        "typical_activities": [
+          "Family meals",
+          "Easter egg hunts",
+          "Church services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Family-oriented holiday",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "Labour Day",
+        "local_name": "Tag der Arbeit",
+        "description": "International workers' day",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of workers' rights and achievements",
+        "typical_activities": [
+          "Labor demonstrations",
+          "Political rallies",
+          "Family outings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Political significance",
+            "Many events in Vienna"
+          ]
+        }
+      },
+      {
+        "name": "Ascension Day",
+        "local_name": "Christi Himmelfahrt",
+        "description": "Christian holiday celebrating Christ's ascension",
+        "date": {
+          "lunar_date": "39 days after Easter Sunday",
+          "date_description": "Varies annually, always on a Thursday"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Religious holiday in Christian calendar",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Hiking"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Religious significance",
+            "Long weekend opportunity"
+          ]
+        }
+      },
+      {
+        "name": "Whit Monday",
+        "local_name": "Pfingstmontag",
+        "description": "Christian holiday following Pentecost",
+        "date": {
+          "lunar_date": "50 days after Easter Sunday",
+          "date_description": "Varies annually, always on a Monday"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian celebration of the Holy Spirit",
+        "typical_activities": [
+          "Church services",
+          "Family activities",
+          "Outdoor events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Religious background helpful",
+            "Good for travel"
+          ]
+        }
+      },
+      {
+        "name": "Corpus Christi",
+        "local_name": "Fronleichnam",
+        "description": "Catholic holiday honoring the Eucharist",
+        "date": {
+          "lunar_date": "60 days after Easter Sunday",
+          "date_description": "Varies annually, always on a Thursday"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Important Catholic celebration",
+        "typical_activities": [
+          "Religious processions",
+          "Church services",
+          "Decorations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Catholic tradition",
+            "Processions in city centers"
+          ]
+        }
+      },
+      {
+        "name": "Assumption of Mary",
+        "local_name": "Mariä Himmelfahrt",
+        "description": "Catholic holiday celebrating Mary's assumption into heaven",
+        "date": {
+          "fixed_date": "August 15",
+          "date_description": "August 15th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Important Marian feast in Catholic tradition",
+        "typical_activities": [
+          "Church services",
+          "Religious processions",
+          "Herb blessing"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Catholic significance",
+            "Summer holiday period"
+          ]
+        }
+      },
+      {
+        "name": "National Day",
+        "local_name": "Nationalfeiertag",
+        "description": "Celebration of Austrian neutrality and independence",
+        "date": {
+          "fixed_date": "October 26",
+          "date_description": "October 26th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates Austrian neutrality declaration in 1955",
+        "typical_activities": [
+          "Open house at government buildings",
+          "Military displays",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Vienna",
+            "Salzburg",
+            "Innsbruck"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great opportunity to learn about Austrian history",
+            "Free museum entries"
+          ]
+        }
+      },
+      {
+        "name": "All Saints' Day",
+        "local_name": "Allerheiligen",
+        "description": "Christian holiday honoring all saints",
+        "date": {
+          "fixed_date": "November 1",
+          "date_description": "November 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian remembrance of saints and deceased",
+        "typical_activities": [
+          "Cemetery visits",
+          "Grave decorations",
+          "Church services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Solemn occasion",
+            "Family tradition"
+          ]
+        }
+      },
+      {
+        "name": "Immaculate Conception",
+        "local_name": "Mariä Empfängnis",
+        "description": "Catholic holiday celebrating Mary's conception",
+        "date": {
+          "fixed_date": "December 8",
+          "date_description": "December 8th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Important Marian feast in Catholic tradition",
+        "typical_activities": [
+          "Church services",
+          "Christmas market preparations",
+          "Religious observances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Catholic tradition",
+            "Christmas season begins"
+          ]
+        }
+      },
+      {
+        "name": "Christmas Day",
+        "local_name": "Christtag",
+        "description": "Christian celebration of Christ's birth",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Major Christian holiday celebrating birth of Jesus",
+        "typical_activities": [
+          "Family gatherings",
+          "Gift exchange",
+          "Traditional meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Family-oriented",
+            "Most services closed"
+          ]
+        }
+      },
+      {
+        "name": "St. Stephen's Day",
+        "local_name": "Stefanitag",
+        "description": "Christian holiday honoring St. Stephen",
+        "date": {
+          "fixed_date": "December 26",
+          "date_description": "December 26th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian feast day and Boxing Day equivalent",
+        "typical_activities": [
+          "Family visits",
+          "Continued Christmas celebrations",
+          "Sports events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Extended Christmas celebration",
+            "Good for travel"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Salzburg Festival",
+        "local_name": "Salzburger Festspiele",
+        "description": "World-renowned classical music and opera festival",
+        "date": {
+          "date_description": "July to August annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 45,
+        "significance": "One of the world's most prestigious classical music festivals",
+        "typical_activities": [
+          "Opera performances",
+          "Classical concerts",
+          "Theater productions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Salzburg"
+          ],
+          "main_celebration_locations": [
+            "Salzburg city center"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Expensive tickets",
+            "Book accommodation early",
+            "Dress code for events"
+          ]
+        }
+      },
+      {
+        "name": "Vienna Festival",
+        "local_name": "Wiener Festwochen",
+        "description": "International theater and arts festival",
+        "date": {
+          "date_description": "May to June annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 35,
+        "significance": "Major international arts festival showcasing contemporary works",
+        "typical_activities": [
+          "Theater performances",
+          "Dance shows",
+          "Contemporary art exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Vienna"
+          ],
+          "main_celebration_locations": [
+            "Vienna city center"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International productions",
+            "English subtitles available",
+            "Varied price ranges"
+          ]
+        }
+      },
+      {
+        "name": "Linz Festival",
+        "local_name": "Ars Electronica Festival",
+        "description": "Festival for art, technology and society",
+        "date": {
+          "date_description": "September annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Leading festival for digital arts and electronic music",
+        "typical_activities": [
+          "Digital art exhibitions",
+          "Technology demonstrations",
+          "Electronic music concerts"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Upper Austria"
+          ],
+          "main_celebration_locations": [
+            "Linz"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tech-focused",
+            "English presentations",
+            "Interactive exhibits"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Tyrolean Folk Festival",
+        "local_name": "Tiroler Volksfest",
+        "description": "Traditional Alpine folk celebration",
+        "date": {
+          "date_description": "Summer months in various locations"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebration of Tyrolean culture and traditions",
+        "typical_activities": [
+          "Traditional music",
+          "Folk dancing",
+          "Local cuisine",
+          "Traditional costumes"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Tyrol"
+          ],
+          "main_celebration_locations": [
+            "Innsbruck",
+            "Various Tyrolean villages"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Traditional dress encouraged",
+            "Family-friendly",
+            "Local dialect prevalent"
+          ]
+        }
+      },
+      {
+        "name": "Styrian Wine Festival",
+        "local_name": "Steirisches Weinfest",
+        "description": "Celebration of Styrian wine culture",
+        "date": {
+          "date_description": "September to October annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 14,
+        "significance": "Celebration of local wine harvest and culture",
+        "typical_activities": [
+          "Wine tastings",
+          "Vineyard tours",
+          "Traditional music",
+          "Local food"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Styria"
+          ],
+          "main_celebration_locations": [
+            "Graz",
+            "Wine regions of Styria"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Wine knowledge helpful",
+            "Designated drivers needed",
+            "Advance booking recommended"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Advent Season",
+        "local_name": "Adventzeit",
+        "description": "Christian preparation period before Christmas",
+        "date": {
+          "date_description": "Four weeks before Christmas"
+        },
+        "is_public_holiday": false,
+        "duration_days": 28,
+        "significance": "Important Christian season of preparation and reflection",
+        "typical_activities": [
+          "Advent calendars",
+          "Christmas markets",
+          "Advent wreaths",
+          "Carol singing"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Christmas markets are major tourist attractions",
+            "Family traditions",
+            "Gift-giving customs"
+          ]
+        }
+      },
+      {
+        "name": "Lent",
+        "local_name": "Fastenzeit",
+        "description": "Christian period of fasting and penance before Easter",
+        "date": {
+          "date_description": "40 days before Easter"
+        },
+        "is_public_holiday": false,
+        "duration_days": 40,
+        "significance": "Christian period of spiritual preparation",
+        "typical_activities": [
+          "Fasting",
+          "Prayer",
+          "Charitable giving",
+          "Simple meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Religious significance",
+            "Some restaurants offer Lenten menus",
+            "Reduced festivities"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Regulations",
+        "content": [
+          "All public holidays are legally protected",
+          "Shops and most businesses close on public holidays",
+          "Public transport operates on reduced schedules"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 15.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-15",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [],
+    "curriculum": {
+      "national_curriculum": "Austrian national curriculum",
+      "international_curricula": [],
+      "language_requirements": "German required",
+      "examination_systems": []
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First",
+        "Second"
+      ],
+      "major_holidays": []
+    },
+    "higher_education": {
+      "university_types": [],
+      "international_programs": [],
+      "admission_requirements": [],
+      "visa_information": "Student visa required for non-Austrian residents"
+    },
+    "special_education": {
+      "services_available": [],
+      "schools": [],
+      "legal_rights": "Limited access"
+    },
+    "language_considerations": [
+      "German required for public schools"
+    ],
+    "registration_process": [],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools"
+      ],
+      "additional_costs": [
+        "Books",
+        "Uniforms"
+      ],
+      "financial_aid_options": []
+    },
+    "accreditation_information": [],
+    "legal_notes": []
+  },
+  "employment": {
+    "summary": "Job market is stable, with opportunities in various sectors.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years",
+      "application_process": [
+        "Submit application to Austrian embassy/consulate",
+        "Provide employment contract from Austrian employer",
+        "Submit required documents and fees",
+        "Attend interview if required",
+        "Wait for processing and approval"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract from Austrian employer",
+        "Proof of qualifications",
+        "Health insurance coverage",
+        "Clean criminal record",
+        "Proof of accommodation in Austria"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "EUR 200-500",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "EU Citizens Exemption",
+          "content": [
+            "EU/EEA citizens do not need work permits",
+            "Swiss citizens have special agreements",
+            "Family members of EU citizens may have simplified procedures"
+          ],
+          "links": [],
+          "last_updated": "2024-01-01"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Red-White-Red Card",
+        "purpose": "Skilled workers and their families",
+        "eligibility": [
+          "Skilled workers in shortage occupations",
+          "University graduates",
+          "Self-employed key workers",
+          "Start-up founders"
+        ],
+        "duration": "12 months initially",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Unrestricted employment",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Points-based System",
+            "content": [
+              "Based on qualifications, work experience, language skills",
+              "Minimum 70 points required for most categories",
+              "Age, education, and German language skills are key factors"
+            ],
+            "links": [],
+            "last_updated": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "name": "EU Blue Card",
+        "purpose": "Highly qualified workers",
+        "eligibility": [
+          "University degree or 5+ years professional experience",
+          "Job offer with salary 1.5x average Austrian salary",
+          "Health insurance coverage"
+        ],
+        "duration": "2 years initially",
+        "extendable": true,
+        "extension_duration": "3 years",
+        "work_rights": "Employment in qualified position",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Salary Requirements",
+            "content": [
+              "Minimum salary threshold updated annually",
+              "Lower threshold for shortage occupations",
+              "Includes all compensation and benefits"
+            ],
+            "links": [],
+            "last_updated": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "name": "Seasonal Worker Permit",
+        "purpose": "Temporary seasonal employment",
+        "eligibility": [
+          "Job offer in seasonal industry",
+          "Maximum 6 months per year",
+          "Tourism, agriculture, or construction sectors"
+        ],
+        "duration": "Up to 6 months",
+        "extendable": false,
+        "work_rights": "Specific employer and sector only",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Sector Limitations",
+            "content": [
+              "Limited to specific seasonal industries",
+              "Cannot be extended beyond 6 months",
+              "Must leave Austria between seasons"
+            ],
+            "links": [],
+            "last_updated": "2024-01-01"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if staying more than 183 days per year",
+        "Resident if center of vital interests is in Austria",
+        "Resident if habitual abode is in Austria"
+      ],
+      "income_tax_rates": "Progressive 0-55%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "April 30 for self-filing",
+        "June 30 with tax advisor"
+      ],
+      "tax_treaties": [
+        "Germany",
+        "Switzerland",
+        "United Kingdom",
+        "United States",
+        "Canada",
+        "France",
+        "Italy",
+        "Netherlands",
+        "Belgium",
+        "Sweden",
+        "Norway"
+      ],
+      "special_expat_provisions": [
+        "Foreign tax credit for taxes paid abroad",
+        "Exemption for certain foreign-source income",
+        "Special rules for diplomatic personnel"
+      ],
+      "double_taxation_agreements": [
+        "Comprehensive network with 90+ countries",
+        "Prevents double taxation of income",
+        "Provides for information exchange"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Obligations",
+          "content": [
+            "All residents must file annual tax returns",
+            "Employers withhold income tax from salaries",
+            "Social security contributions are mandatory"
+          ],
+          "links": [],
+          "last_updated": "2024-01-01"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Unemployment benefits",
+        "Pension contributions",
+        "Accident insurance",
+        "Family allowances",
+        "Maternity/paternity benefits"
+      ],
+      "contribution_rates": "18% employee, 21% employer",
+      "exemptions": [
+        "Diplomatic personnel",
+        "Certain international organization employees",
+        "Posted workers under EU regulations"
+      ],
+      "legal_notes": [
+        {
+          "title": "Coverage Requirements",
+          "content": [
+            "Mandatory for all employees",
+            "Self-employed must register separately",
+            "Coverage begins from first day of employment"
+          ],
+          "links": [],
+          "last_updated": "2024-01-01"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Red-White-Red Card for self-employed",
+        "Business registration required",
+        "Proof of financial resources",
+        "Professional qualifications verification"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with local business authority",
+        "Obtain trade license if required",
+        "Register for tax purposes",
+        "Arrange social security coverage",
+        "Open business bank account"
+      ],
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Must register as self-employed",
+            "Different rules for regulated professions",
+            "VAT registration required above threshold"
+          ],
+          "links": [],
+          "last_updated": "2024-01-01"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available",
+            "Standard work permit rules apply",
+            "Tourist visa allows up to 90 days without work authorization"
+          ],
+          "links": [],
+          "last_updated": "2024-01-01"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "EUR 1,500/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "5 weeks/year",
+      "maternity_paternity_leave": "16 weeks maternity, 2 weeks paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": [
+        {
+          "title": "Employee Protections",
+          "content": [
+            "Strong worker protection laws",
+            "Collective bargaining agreements common",
+            "Works councils in larger companies"
+          ],
+          "links": [],
+          "last_updated": "2024-01-01"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some regulated professions require Austrian/EU qualifications",
+        "Certain sectors require special permits",
+        "Real estate activities may have restrictions"
+      ],
+      "company_types": [
+        "Limited Liability",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "EUR 35,000 for Limited Liability",
+      "foreign_ownership_limits": "Generally no restrictions for EU citizens",
+      "legal_notes": [
+        {
+          "title": "Business Formation",
+          "content": [
+            "Professional legal advice recommended",
+            "Notarization required for company formation",
+            "Trade licenses required for many activities"
+          ],
+          "links": [],
+          "last_updated": "2024-01-01"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law Overview",
+        "content": [
+          "Austrian employment law is comprehensive and employee-friendly",
+          "Collective agreements are common and legally binding",
+          "Labor courts handle employment disputes"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Austria",
+    "summary": "Polite and formal culture with a strong emphasis on manners.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Punctuality is highly valued and expected",
+          "Formal greetings with handshakes are standard",
+          "Use titles and surnames until invited to use first names"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Home visits",
+        "practices": [
+          "Remove shoes when entering homes",
+          "Bring flowers or small gifts when visiting homes",
+          "Wait for the host to begin eating before starting your meal"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Dining and meals",
+        "practices": [
+          "Keep hands visible on the table during meals",
+          "Stand when someone enters the room as a sign of respect"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing World War II and Nazi period inappropriately",
+        "severity": "Severe",
+        "context": "Social and business conversations",
+        "recommendation": "Avoid unless in appropriate historical or educational context"
+      },
+      {
+        "description": "Confusing Austria with Australia",
+        "severity": "Moderate",
+        "context": "General conversation",
+        "recommendation": "Be aware of the difference and show knowledge of Austrian culture"
+      },
+      {
+        "description": "Loud or boisterous behavior in public",
+        "severity": "Moderate",
+        "context": "Public spaces and transportation",
+        "recommendation": "Maintain quiet, respectful demeanor in public"
+      },
+      {
+        "description": "Pointing with index finger",
+        "severity": "Mild",
+        "context": "General interactions",
+        "recommendation": "Use open hand gestures instead"
+      },
+      {
+        "description": "Wearing casual clothes to formal events",
+        "severity": "Moderate",
+        "context": "Business and formal social events",
+        "recommendation": "Dress appropriately for the occasion"
+      },
+      {
+        "description": "Interrupting others while speaking",
+        "severity": "Moderate",
+        "context": "All conversations",
+        "recommendation": "Wait for natural pauses to contribute to conversation"
+      },
+      {
+        "description": "Discussing personal finances or income",
+        "severity": "Moderate",
+        "context": "Social conversations",
+        "recommendation": "Keep financial matters private"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive exactly on time or slightly early",
+        "Dress conservatively and formally",
+        "Bring business cards in German and English",
+        "Stand when being introduced",
+        "Maintain formal address until invited otherwise",
+        "Prepare thoroughly for meetings",
+        "Follow agenda strictly",
+        "Allow senior person to lead discussions"
+      ],
+      "gift_giving": [
+        "Small gifts are appropriate for business relationships",
+        "Avoid expensive gifts which may be seen as bribes",
+        "Quality items from your home country are appreciated",
+        "Wrap gifts nicely",
+        "Present gifts at the end of meetings",
+        "Avoid personal items",
+        "Books about your country or culture are good choices"
+      ],
+      "negotiation_style": [
+        "Austrians prefer direct, honest communication",
+        "Decisions are made slowly and methodically",
+        "Hierarchy is respected in decision-making",
+        "Facts and logic are more important than emotion",
+        "Contracts are taken very seriously",
+        "Build relationships before discussing business",
+        "Avoid high-pressure tactics",
+        "Be prepared with detailed information"
+      ],
+      "business_card_etiquette": [
+        "Exchange cards at the beginning of meetings",
+        "Present with both hands",
+        "Include academic titles and degrees",
+        "Have cards translated into German",
+        "Treat received cards with respect",
+        "Don't write on someone's business card in their presence",
+        "Store cards in a card case, not wallet"
+      ],
+      "dress_code": "Business formal"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Keep hands visible on the table",
+        "Use utensils for most foods, including fruit",
+        "Wait for 'Guten Appetit' before eating",
+        "Finish everything on your plate",
+        "Keep elbows off the table",
+        "Pass dishes to the right",
+        "Don't start eating until everyone is served",
+        "Place utensils parallel on plate when finished"
+      ],
+      "common_dishes": [
+        "Wiener Schnitzel - breaded veal cutlet",
+        "Sachertorte - chocolate cake with apricot jam",
+        "Apfelstrudel - apple strudel pastry",
+        "Goulash - hearty beef stew",
+        "Kaiserschmarrn - shredded pancake dessert",
+        "Tafelspitz - boiled beef with vegetables"
+      ],
+      "dining_customs": [
+        "Meals are social occasions for conversation",
+        "Coffee culture is very important",
+        "Breakfast is typically light",
+        "Lunch is the main meal of the day",
+        "Dinner is usually eaten early (6-7 PM)",
+        "Wine or beer may accompany meals",
+        "Dessert and coffee are separate courses"
+      ],
+      "tipping_practices": "Expected (10%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Guten Tag",
+          "pronunciation": "GOO-ten tahk",
+          "meaning": "Good day",
+          "context": "Formal greeting used throughout the day"
+        },
+        {
+          "phrase": "Grüß Gott",
+          "pronunciation": "groos got",
+          "meaning": "God greet you",
+          "context": "Traditional Austrian greeting, especially in rural areas"
+        },
+        {
+          "phrase": "Bitte",
+          "pronunciation": "BIT-teh",
+          "meaning": "Please/You're welcome",
+          "context": "Used for requests and responses to thanks"
+        },
+        {
+          "phrase": "Danke",
+          "pronunciation": "DAHN-keh",
+          "meaning": "Thank you",
+          "context": "Standard expression of gratitude"
+        },
+        {
+          "phrase": "Entschuldigung",
+          "pronunciation": "ent-SHOOL-di-goong",
+          "meaning": "Excuse me/Sorry",
+          "context": "Used for apologies and getting attention"
+        },
+        {
+          "phrase": "Sprechen Sie Englisch?",
+          "pronunciation": "SHPREKH-en zee ENG-lish",
+          "meaning": "Do you speak English?",
+          "context": "Polite way to ask about English language ability"
+        },
+        {
+          "phrase": "Wie geht es Ihnen?",
+          "pronunciation": "vee gayt es EE-nen",
+          "meaning": "How are you?",
+          "context": "Formal way to ask about someone's well-being"
+        },
+        {
+          "phrase": "Auf Wiedersehen",
+          "pronunciation": "owf VEE-der-zayn",
+          "meaning": "Goodbye",
+          "context": "Standard formal farewell"
+        }
+      ],
+      "honorifics": [
+        "Herr - Mr. (for men)",
+        "Frau - Mrs./Ms. (for women)",
+        "Doktor - Doctor (for PhD holders)",
+        "Professor - Professor (for university professors)",
+        "Magister - Master's degree holder",
+        "Use titles with surnames until invited to use first names"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Personal finances and income",
+        "World War II and Nazi period (unless appropriate context)",
+        "Personal relationships and family problems",
+        "Criticism of Austrian culture or traditions",
+        "Loud political opinions",
+        "Personal health issues"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Firm handshake with eye contact",
+          "meaning": "Respectful greeting and farewell",
+          "appropriate_use": "Business and formal social situations"
+        },
+        {
+          "description": "Maintaining good posture",
+          "meaning": "Shows respect and professionalism",
+          "appropriate_use": "All social and business interactions"
+        },
+        {
+          "description": "Open palm gestures",
+          "meaning": "Openness and honesty",
+          "appropriate_use": "When explaining or directing"
+        },
+        {
+          "description": "Nodding",
+          "meaning": "Agreement and understanding",
+          "appropriate_use": "During conversations to show engagement"
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Can be seen as rude or aggressive",
+          "appropriate_use": "Avoid in all situations",
+          "avoid": true
+        },
+        {
+          "description": "Excessive hand movements",
+          "meaning": "Can be distracting or inappropriate",
+          "appropriate_use": "Keep gestures moderate and controlled",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Moderate",
+      "touching": "Common among friends",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays",
+        "Religious holidays are widely observed",
+        "Catholic traditions are prevalent",
+        "Religious processions during holidays",
+        "Blessing of food during Easter",
+        "Christmas markets and traditions"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches",
+        "Remove hats inside religious buildings",
+        "Speak quietly or remain silent",
+        "Don't take photos during services",
+        "Follow posted guidelines",
+        "Show respect during religious ceremonies"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25-26",
+          "significance": "Celebration of Christ's birth",
+          "public_observances": "Family gatherings, gift exchange, church services"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies annually",
+          "significance": "Christian celebration of resurrection",
+          "public_observances": "Church services, family meals, Easter egg hunts"
+        },
+        {
+          "name": "Epiphany",
+          "date_or_period": "January 6",
+          "significance": "Visit of the Magi to baby Jesus",
+          "public_observances": "Star singers, church services"
+        },
+        {
+          "name": "Assumption of Mary",
+          "date_or_period": "August 15",
+          "significance": "Mary's assumption into heaven",
+          "public_observances": "Church services, religious processions"
+        },
+        {
+          "name": "All Saints' Day",
+          "date_or_period": "November 1",
+          "significance": "Honoring all saints and deceased",
+          "public_observances": "Cemetery visits, grave decorations"
+        },
+        {
+          "name": "Corpus Christi",
+          "date_or_period": "Varies annually",
+          "significance": "Catholic celebration of the Eucharist",
+          "public_observances": "Religious processions, church services"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Smart casual",
+      "business": "Formal",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected (10%)",
+    "gift_giving": [
+      "Bring flowers when visiting homes (odd numbers, avoid chrysanthemums)",
+      "Quality chocolates or wine are appropriate",
+      "Gifts from your home country are appreciated",
+      "Wrap gifts nicely",
+      "Open gifts immediately when received",
+      "Express genuine appreciation",
+      "Avoid expensive gifts in business settings"
+    ],
+    "public_behavior": [
+      "Keep noise levels down in public",
+      "Queue politely and wait your turn",
+      "Offer seats to elderly and pregnant women",
+      "Don't eat or drink on public transport",
+      "Keep public spaces clean",
+      "Respect cycling lanes and pedestrian areas",
+      "Follow traffic rules strictly",
+      "Be punctual for all appointments"
+    ],
+    "home_visit_customs": [
+      "Always call ahead before visiting",
+      "Arrive exactly on time",
+      "Bring a small gift for the host",
+      "Remove shoes at the entrance",
+      "Wait to be seated",
+      "Compliment the home and food",
+      "Offer to help with dishes",
+      "Don't overstay your welcome"
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Austrian culture values formality and respect",
+          "Understanding local customs helps with integration",
+          "Business relationships are built on trust and reliability"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Austria",
+    "summary": "Good internet access with high mobile usage.",
+    "introduction": "Developing digital landscape",
+    "categories": [
+      {
+        "name": "Broadband Services",
+        "description": "High-speed internet providers and services",
+        "apps_websites": []
+      },
+      {
+        "name": "Mobile Networks",
+        "description": "Mobile network coverage and services",
+        "apps_websites": []
+      },
+      {
+        "name": "Digital Infrastructure",
+        "description": "Fiber optic and 5G network development",
+        "apps_websites": []
+      },
+      {
+        "name": "Digital Privacy",
+        "description": "Privacy laws and data protection services",
+        "apps_websites": []
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High",
+      "mobile_usage": "Very High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "5G networks available in major cities",
+        "Free WiFi common in cafes and public spaces",
+        "Rural areas may have slower speeds",
+        "Fiber optic expansion ongoing"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Digital Privacy",
+        "content": [
+          "GDPR compliance required for all services",
+          "Strong data protection laws",
+          "Right to digital privacy protected"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ],
+    "cultural_notes": [
+      "Digital payment methods widely accepted",
+      "Online government services available",
+      "Tech-savvy population",
+      "Growing startup ecosystem"
+    ],
+    "recent_trends": [
+      "Increased remote work adoption",
+      "Digital transformation in government",
+      "Growing e-commerce sector",
+      "Expansion of digital banking services"
+    ],
+    "expert_recommendations": [
+      "Use reputable internet service providers",
+      "Consider mobile data plans for travel",
+      "Take advantage of free public WiFi",
+      "Ensure VPN compliance with local laws"
+    ]
+  },
+  "language": {
+    "summary": "German is the official language, with various dialects spoken.",
+    "official": true,
+    "name": {
+      "english": "German",
+      "native": "Deutsch"
+    },
+    "iso639Code": "de",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Complex grammar",
+      "Varied dialects"
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "German required for most jobs",
+    "useInTourism": "English widely spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Guten Tag",
+        "pronunciation": "GOO-ten tahk",
+        "meaning": "Good day"
+      },
+      {
+        "phrase": "Sprechen Sie Englisch?",
+        "pronunciation": "SHPREKH-en zee ENG-lish",
+        "meaning": "Do you speak English?"
+      },
+      {
+        "phrase": "Wo ist...?",
+        "pronunciation": "voh ist",
+        "meaning": "Where is...?"
+      },
+      {
+        "phrase": "Wie viel kostet das?",
+        "pronunciation": "vee feel KOS-tet das",
+        "meaning": "How much does this cost?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Viennese German",
+        "regions": [
+          "Vienna"
+        ],
+        "speakers": "Urban dialect with unique vocabulary",
+        "description": "Moderate difficulty for learners"
+      },
+      {
+        "name": "Tyrolean German",
+        "regions": [
+          "Tyrol"
+        ],
+        "speakers": "Alpine dialect with Bavarian influences",
+        "description": "Challenging for non-native speakers"
+      },
+      {
+        "name": "Styrian German",
+        "regions": [
+          "Styria"
+        ],
+        "speakers": "Regional dialect with distinct pronunciation",
+        "description": "Moderate difficulty for learners"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 73,
+        "usefulnessForExpats": "Widely spoken in tourism and business"
+      },
+      {
+        "name": "Turkish",
+        "percentage": 2.3,
+        "usefulnessForExpats": "Immigrant communities"
+      },
+      {
+        "name": "Serbian/Croatian/Bosnian",
+        "percentage": 2.2,
+        "usefulnessForExpats": "Immigrant communities"
+      },
+      {
+        "name": "Hungarian",
+        "percentage": 0.5,
+        "usefulnessForExpats": "Border regions and historical communities"
+      }
+    ],
+    "learningResources": [
+      {
+        "name": "Goethe Institute Vienna",
+        "type": "Course",
+        "cost": "EUR 300-800 per course",
+        "description": "Official German language institute"
+      },
+      {
+        "name": "Vienna University German Courses",
+        "type": "Course",
+        "cost": "EUR 200-500 per semester",
+        "description": "University-level German instruction"
+      },
+      {
+        "name": "Duolingo",
+        "type": "App",
+        "cost": "Free/Premium available",
+        "description": "Popular language learning app"
+      },
+      {
+        "name": "Babbel",
+        "type": "Website",
+        "cost": "EUR 10-15/month",
+        "description": "Comprehensive online German courses"
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Requirements",
+        "content": [
+          "German required for citizenship applications",
+          "B1 level German needed for permanent residence",
+          "Some professions require specific German certifications"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil marriages recognized.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "content": [
+          "Same-sex marriage legal since 2019",
+          "Civil ceremony required for legal recognition",
+          "Religious ceremonies are additional, not legally binding alone"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Proof of stable relationship",
+      "Basic German language skills (A2 level)",
+      "Clean criminal record",
+      "Proof of integration into Austrian society",
+      "Financial stability"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Birth certificates",
+        "description": "Official birth certificate for both parties",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Passport copies",
+        "description": "Valid passport copies for identification",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Certificate of no impediment to marriage",
+        "description": "Document proving legal ability to marry",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce decree (if previously married)",
+        "description": "Official divorce documentation if applicable",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Death certificate (if widowed)",
+        "description": "Death certificate of previous spouse if applicable",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Proof of residence in Austria",
+        "description": "Documentation showing Austrian residence",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit application to local registry office",
+          "description": "File marriage application with required documents",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "EUR 50-100",
+          "location": "Local registry office (Standesamt)",
+          "documents_needed": [
+            "All required documents",
+            "Application form"
+          ]
+        },
+        {
+          "name": "Provide required documents",
+          "description": "Submit all necessary documentation for review",
+          "estimated_time": "1 day",
+          "location": "Registry office",
+          "documents_needed": [
+            "Birth certificates",
+            "Passports",
+            "Other required docs"
+          ]
+        },
+        {
+          "name": "Schedule civil ceremony",
+          "description": "Book date and time for official ceremony",
+          "estimated_time": "2-4 weeks waiting period",
+          "estimated_cost": "EUR 100-200",
+          "location": "Registry office or approved venue",
+          "documents_needed": [
+            "Confirmation of document approval"
+          ]
+        },
+        {
+          "name": "Attend ceremony with witnesses",
+          "description": "Official marriage ceremony with required witnesses",
+          "estimated_time": "1 hour",
+          "location": "Registry office or approved venue",
+          "documents_needed": [
+            "ID documents",
+            "Witness identification"
+          ]
+        },
+        {
+          "name": "Receive marriage certificate",
+          "description": "Obtain official marriage certificate",
+          "estimated_time": "Same day or 1-2 weeks",
+          "estimated_cost": "EUR 20-50",
+          "location": "Registry office",
+          "documents_needed": [
+            "Proof of ceremony completion"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "EUR 200-400"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Notarization required",
+        "Both parties must have legal representation",
+        "Full financial disclosure required"
+      ],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Austrian inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually",
+        "Path to permanent residence after 5 years",
+        "Accelerated naturalization after 6 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Sponsor's financial stability",
+        "Health insurance coverage",
+        "Clean criminal record"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A mix of local and international media outlets.",
+    "media_landscape_overview": "Diverse media landscape",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Independent media with minimal government influence",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "ORF (Austrian Broadcasting Corporation)",
+        "type": "television",
+        "language": [
+          "German"
+        ],
+        "website": "https://orf.at",
+        "description": "Main public television and radio broadcaster",
+        "coverage": "national",
+        "ownership": "Public",
+        "expat_relevance": 7
+      },
+      {
+        "name": "Der Standard",
+        "type": "newspaper",
+        "language": [
+          "German"
+        ],
+        "website": "https://derstandard.at",
+        "description": "Liberal daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 6
+      },
+      {
+        "name": "Die Presse",
+        "type": "newspaper",
+        "language": [
+          "German"
+        ],
+        "website": "https://diepresse.com",
+        "description": "Conservative daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 5
+      },
+      {
+        "name": "Kronen Zeitung",
+        "type": "newspaper",
+        "language": [
+          "German"
+        ],
+        "website": "https://krone.at",
+        "description": "Popular tabloid newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 4
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Local Austria",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thelocal.at",
+        "description": "English-language news for expats",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 10
+      },
+      {
+        "name": "Austria Today",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://austriatoday.at",
+        "description": "English news about Austria",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 8
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Vienna",
+        "description": "Media outlets focused on Vienna and surrounding areas",
+        "local_outlets": [
+          {
+            "name": "Wiener Zeitung",
+            "type": "newspaper",
+            "language": [
+              "German"
+            ],
+            "website": "https://www.wienerzeitung.at",
+            "description": "Vienna's official newspaper",
+            "coverage": "regional",
+            "ownership": "State-owned",
+            "expat_relevance": 5
+          }
+        ]
+      },
+      {
+        "region_name": "Salzburg",
+        "description": "Regional media for Salzburg province",
+        "local_outlets": [
+          {
+            "name": "Salzburger Nachrichten",
+            "type": "newspaper",
+            "language": [
+              "German"
+            ],
+            "website": "https://www.sn.at",
+            "description": "Regional newspaper for Salzburg",
+            "coverage": "regional",
+            "ownership": "Private",
+            "expat_relevance": 4
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.com Austria",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat.com/en/destination/europe/austria/",
+        "description": "Expat community and information platform",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9
+      },
+      {
+        "name": "InterNations Austria",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.internations.org/austria-expats",
+        "description": "Professional expat networking platform",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 8
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "ORF on Facebook",
+          "type": "online",
+          "language": [
+            "German"
+          ],
+          "website": "https://www.facebook.com/orf",
+          "description": "ORF social media presence",
+          "coverage": "national",
+          "ownership": "Public",
+          "expat_relevance": 5
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Austria",
+          "type": "online",
+          "language": [
+            "German",
+            "English"
+          ],
+          "website": "https://news.google.com/topstories?hl=de&gl=AT&ceid=AT:de",
+          "description": "Aggregated Austrian news",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 7
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "Reddit r/Austria",
+          "url": "https://www.reddit.com/r/Austria/",
+          "title": "Austrian Reddit community"
+        },
+        {
+          "label": "Expat Facebook groups",
+          "url": "https://www.facebook.com/groups/expatsinaustria/",
+          "title": "Facebook groups for expats"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Learn basic German to access local news",
+      "Follow English-language expat media",
+      "Use translation tools for German content",
+      "Join expat social media groups for community news"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Freedom",
+        "content": [
+          "Press freedom protected by constitution",
+          "Independent public broadcasting",
+          "Minimal government censorship"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [
+      {
+        "title": "Assembly Rights",
+        "content": [
+          "Freedom of assembly protected",
+          "Registration required for large events",
+          "Public gatherings generally permitted"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "International meetup platform",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "typical_demographics": "International professionals and expats"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Social media networking",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "typical_demographics": "Diverse expat communities"
+      },
+      {
+        "name": "InterNations",
+        "type": "online",
+        "description": "Professional expat network",
+        "url": "https://www.internations.org",
+        "popularity_score": 8,
+        "typical_demographics": "Professional expats"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Traditional Viennese Cafes",
+        "type": "offline",
+        "description": "Historic coffee houses for informal meetings",
+        "typical_demographics": "Mixed locals and tourists"
+      },
+      {
+        "name": "English Bookshops",
+        "type": "offline",
+        "description": "Community gathering spots for English speakers",
+        "typical_demographics": "English-speaking expats"
+      },
+      {
+        "name": "International Bars",
+        "type": "offline",
+        "description": "Expat-friendly venues for social gatherings",
+        "typical_demographics": "Young professionals and expats"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Vienna International Meetup",
+        "frequency": "Weekly",
+        "description": "Regular social gathering for internationals",
+        "typical_attendance": "20-50 people"
+      },
+      {
+        "name": "Language Exchange Events",
+        "frequency": "Multiple times per week",
+        "description": "German-English language practice",
+        "typical_attendance": "15-30 people"
+      },
+      {
+        "name": "Professional Networking Events",
+        "frequency": "Monthly",
+        "description": "Business networking for expats",
+        "typical_attendance": "30-100 people"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "American Community",
+        "focus": [
+          "Cultural events",
+          "Professional networking",
+          "Social gatherings"
+        ],
+        "size": "Large",
+        "established": "Long-established",
+        "description": "Active American expat community in major cities",
+        "links": [
+          {
+            "label": "American Chamber of Commerce",
+            "url": "https://www.amcham.at",
+            "title": "American business community"
+          }
+        ]
+      },
+      {
+        "name": "British Community",
+        "focus": [
+          "Cultural activities",
+          "Professional networking"
+        ],
+        "size": "Medium",
+        "established": "Well-established",
+        "description": "British expat community with regular events",
+        "links": [
+          {
+            "label": "British Community Association",
+            "url": "https://www.britishcommunity.at",
+            "title": "British expat organization"
+          }
+        ]
+      },
+      {
+        "name": "International Students",
+        "focus": [
+          "Student activities",
+          "Academic support",
+          "Social events"
+        ],
+        "size": "Large",
+        "established": "Continuously renewed",
+        "description": "Large international student community",
+        "links": [
+          {
+            "label": "ESN Austria",
+            "url": "https://esn.at",
+            "title": "Erasmus Student Network"
+          }
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Vienna Cultural Associations",
+        "focus": [
+          "Cultural activities",
+          "Local traditions",
+          "Arts"
+        ],
+        "size": "Large",
+        "established": "Historic",
+        "description": "Local cultural and hobby groups",
+        "membership_requirements": "Basic German language skills helpful",
+        "links": []
+      },
+      {
+        "name": "Sports Clubs",
+        "focus": [
+          "Sports",
+          "Fitness",
+          "Recreation"
+        ],
+        "size": "Large",
+        "established": "Well-established",
+        "description": "Local sports and fitness communities",
+        "membership_requirements": "Open to all",
+        "links": []
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Technology Network",
+        "industry": "Technology",
+        "description": "Tech professionals and entrepreneurs",
+        "key_organizations": [
+          {
+            "name": "Vienna Tech Meetup",
+            "type": "Professional group",
+            "description": "Technology professionals networking"
+          },
+          {
+            "name": "Startup Grind Vienna",
+            "type": "Startup community",
+            "description": "Entrepreneur networking events"
+          }
+        ]
+      },
+      {
+        "name": "Finance Network",
+        "industry": "Finance",
+        "description": "Financial services networking",
+        "key_organizations": [
+          {
+            "name": "CFA Society Austria",
+            "type": "Professional association",
+            "description": "Investment professionals"
+          }
+        ]
+      },
+      {
+        "name": "Academic Network",
+        "industry": "Academia",
+        "description": "Academic and research professionals",
+        "key_organizations": [
+          {
+            "name": "University Networks",
+            "type": "Academic institution",
+            "description": "Inter-university collaboration"
+          }
+        ]
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Austrians value punctuality and formality",
+        "Business relationships develop slowly",
+        "Social hierarchy is respected"
+      ],
+      "etiquette_tips": [
+        "Be punctual for all meetups",
+        "Use formal address initially",
+        "Bring small gifts to home gatherings"
+      ],
+      "common_misconceptions": [
+        "Austrians are unfriendly (they're actually reserved)",
+        "German skills not needed (helpful for deeper integration)",
+        "All events are in English (many are German-only)"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Vienna",
+        "description": "Major hub for expat activities with excellent infrastructure",
+        "popular_areas": [
+          "City center",
+          "Leopoldstadt",
+          "Mariahilf"
+        ],
+        "expat_density": "High",
+        "transportation_tips": "Excellent public transport to venues"
+      },
+      {
+        "city": "Salzburg",
+        "description": "Smaller but active expat community in historic setting",
+        "popular_areas": [
+          "Old town",
+          "University area"
+        ],
+        "expat_density": "Medium",
+        "transportation_tips": "Walkable city center"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Formal language exchange programs",
+        "Informal conversation groups",
+        "University language partnerships",
+        "Online language exchange platforms"
+      ],
+      "platforms": [
+        "HelloTalk app",
+        "Tandem language exchange",
+        "University language centers",
+        "Local conversation cafes"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Austria",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [],
+      "renewal_options": [],
+      "notes": []
+    },
+    "legal_notes": [],
+    "property_types": [],
+    "popular_locations": [],
+    "purchase_process": {
+      "steps": [],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [],
+      "closing_costs": []
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "2-4%",
+      "term_lengths": [],
+      "notes": []
+    },
+    "visa_requirements": [],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 30,
+      "rental_income_tax": 25,
+      "stamp_duty": 3,
+      "inheritance_tax": 0,
+      "notes": []
+    },
+    "real_estate_partners": [],
+    "currency": "EUR",
+    "language_barriers": {
+      "level": "moderate",
+      "common_challenges": [],
+      "tips": []
+    },
+    "additional_resources": []
+  },
+  "transportation": {
+    "country": "Austria",
+    "summary": "Well-developed transportation infrastructure with various options.",
+    "majorCities": [
+      {
+        "name": "Vienna",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Comprehensive metro system (U-Bahn)",
+          "Extensive tram network",
+          "City bike sharing system",
+          "Well-integrated public transport"
+        ]
+      },
+      {
+        "name": "Salzburg",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Compact city center walkable",
+          "Efficient bus system",
+          "Tourist transport cards available",
+          "Easy access to surrounding mountains"
+        ]
+      },
+      {
+        "name": "Innsbruck",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Mountain cable cars and funiculars",
+          "Ski resort connections",
+          "Compact city center",
+          "Regional train connections"
+        ]
+      },
+      {
+        "name": "Graz",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Tram and bus network",
+          "Bike-friendly infrastructure",
+          "Historic city center",
+          "Regional connections"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Vienna Public Transport (Wiener Linien)",
+        "type": "metro",
+        "coverage": [
+          "Vienna city and suburbs"
+        ],
+        "operatingHours": "5:00 AM - 12:30 AM (24/7 on weekends)",
+        "paymentOptions": [
+          "Cash",
+          "Card",
+          "Mobile app",
+          "Annual passes"
+        ],
+        "fareEstimates": {
+          "basic": "EUR 2.40 single ticket",
+          "daily": "EUR 8.00",
+          "monthly": "EUR 51.00"
+        },
+        "accessibility": "Wheelchair accessible stations marked",
+        "apps": [
+          {
+            "label": "WienMobil",
+            "url": "https://www.wienerlinien.at/eportal3/ep/channelView.do/pageTypeId/66526/channelId/-46649",
+            "title": "Official Vienna transport app"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "label": "Wiener Linien",
+            "url": "https://www.wienerlinien.at",
+            "title": "Official Vienna public transport website"
+          }
+        ],
+        "tips": [
+          "Buy tickets before boarding",
+          "Validate tickets when boarding",
+          "Keep tickets until end of journey",
+          "Consider weekly/monthly passes for longer stays"
+        ]
+      },
+      {
+        "name": "Austrian Federal Railways (ÖBB)",
+        "type": "train",
+        "coverage": [
+          "Nationwide rail network",
+          "International connections"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM (varies by route)",
+        "paymentOptions": [
+          "Online booking",
+          "Station machines",
+          "Mobile app",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "EUR 10-50 depending on distance",
+          "premium": "EUR 20-100 for first class"
+        },
+        "accessibility": "Most trains wheelchair accessible",
+        "apps": [
+          {
+            "label": "ÖBB Scotty",
+            "url": "https://www.oebb.at/en/",
+            "title": "Official ÖBB mobile app"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "label": "ÖBB",
+            "url": "https://www.oebb.at/en/",
+            "title": "Austrian Federal Railways"
+          }
+        ],
+        "tips": [
+          "Book in advance for better prices",
+          "Consider rail passes for multiple journeys",
+          "First class offers more comfort",
+          "Punctuality is highly valued"
+        ]
+      },
+      {
+        "name": "Regional Bus Services",
+        "type": "bus",
+        "coverage": [
+          "Rural areas",
+          "Mountain regions",
+          "City connections"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM (varies by region)",
+        "paymentOptions": [
+          "Cash",
+          "Regional transport cards",
+          "Mobile tickets"
+        ],
+        "fareEstimates": {
+          "basic": "EUR 2-15 depending on distance"
+        },
+        "accessibility": "Limited wheelchair accessibility",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "label": "Verkehrsverbund Ost-Region",
+            "url": "https://www.vor.at",
+            "title": "Eastern Austria transport association"
+          }
+        ],
+        "tips": [
+          "Check schedules in advance",
+          "Limited service on Sundays",
+          "Essential for reaching remote areas",
+          "Coordinate with train schedules"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Vienna",
+          "Salzburg",
+          "Innsbruck",
+          "Graz"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "PayPal",
+          "Cash (limited)"
+        ],
+        "averageCost": "EUR 8-25 for city trips",
+        "apps": [
+          {
+            "label": "Uber",
+            "url": "https://www.uber.com",
+            "title": "Uber ride-hailing app"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Payment method",
+          "Account registration"
+        ],
+        "tips": [
+          "More expensive than public transport",
+          "Surge pricing during peak times",
+          "Limited availability in rural areas",
+          "Good for airport transfers"
+        ]
+      },
+      {
+        "name": "Bolt",
+        "availability": [
+          "Vienna",
+          "Graz"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "EUR 6-20 for city trips",
+        "apps": [
+          {
+            "label": "Bolt",
+            "url": "https://bolt.eu",
+            "title": "Bolt ride-hailing app"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Payment method",
+          "Account registration"
+        ],
+        "tips": [
+          "Often cheaper than Uber",
+          "Good alternative in supported cities",
+          "Cash payment accepted",
+          "Quick pickup times"
+        ]
+      },
+      {
+        "name": "Traditional Taxis",
+        "availability": [
+          "All major cities",
+          "Rural areas"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card"
+        ],
+        "averageCost": "EUR 10-30 for city trips",
+        "apps": [],
+        "requirementsForUse": [
+          "Phone booking or street hailing"
+        ],
+        "tips": [
+          "More expensive than ride-hailing",
+          "Available 24/7 in cities",
+          "Can be hailed on street",
+          "Reliable for airport transfers"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Austrian driving license required after 6 months",
+          "EU licenses valid"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Good",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Good",
+      "fuelCost": "EUR 1.30-1.80/liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Europcar",
+          "Sixt",
+          "Budget"
+        ],
+        "averageCosts": "EUR 40-80/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Vignette required for highways",
+        "Winter tires mandatory November-April",
+        "Strict speed limits enforced",
+        "Parking meters common in city centers",
+        "Low emission zones in some cities",
+        "Mountain driving requires experience"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train (ÖBB)",
+          "routes": [
+            "Vienna-Salzburg",
+            "Vienna-Innsbruck",
+            "Vienna-Graz"
+          ],
+          "bookingOptions": [
+            {
+              "label": "ÖBB Website",
+              "url": "https://www.oebb.at/en/",
+              "title": "Official booking platform"
+            }
+          ],
+          "averageCost": "EUR 20-60",
+          "comfort": "High",
+          "duration": "2-4 hours between major cities"
+        },
+        {
+          "type": "Bus (FlixBus)",
+          "routes": [
+            "Major cities",
+            "International connections"
+          ],
+          "bookingOptions": [
+            {
+              "label": "FlixBus",
+              "url": "https://www.flixbus.com",
+              "title": "FlixBus booking platform"
+            }
+          ],
+          "averageCost": "EUR 10-30",
+          "comfort": "Moderate",
+          "duration": "3-6 hours between major cities"
+        },
+        {
+          "type": "Car Rental",
+          "routes": [
+            "Flexible routing",
+            "Scenic routes"
+          ],
+          "bookingOptions": [
+            {
+              "label": "Rental Car Comparison",
+              "url": "https://www.rentalcars.com",
+              "title": "Compare rental car prices"
+            }
+          ],
+          "averageCost": "EUR 40-80/day plus fuel",
+          "comfort": "High",
+          "duration": "2-4 hours between major cities"
+        }
+      ],
+      "tips": [
+        "Book train tickets in advance for better prices",
+        "Consider rail passes for multiple journeys",
+        "Bus travel is budget-friendly but slower",
+        "Car rental offers flexibility for rural areas",
+        "Check weather conditions for mountain routes"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Keep tickets and documents handy",
+        "Be aware of pickpockets on public transport",
+        "Follow traffic rules strictly when driving",
+        "Use official taxi services",
+        "Check weather conditions for mountain travel"
+      ],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [
+      "Winter: Snow chains or winter tires required for mountain driving",
+      "Summer: Increased tourist traffic in popular destinations",
+      "Spring/Fall: Weather can change quickly in mountain areas",
+      "Christmas markets: Increased public transport usage in December",
+      "Ski season: Special transport to ski resorts available"
+    ],
+    "legal_notes": [
+      {
+        "title": "Transportation Regulations",
+        "content": [
+          "Highway vignette required for all vehicles",
+          "Strict enforcement of traffic laws",
+          "Public transport tickets must be validated"
+        ],
+        "links": [],
+        "last_updated": "2024-01-01"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Temperate climate with four distinct seasons.",
+    "climate_classification": "Temperate",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Good time for outdoor activities"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Cold temperatures with snow in some regions.",
+        "expat_considerations": [
+          "Dress warmly",
+          "Expect snow in mountainous areas"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 30,
+      "seasonal_variations": [
+        {
+          "season": "Spring",
+          "average_aqi": 25,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 40,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality"
+      ],
+      "best_regions": [
+        "Vienna",
+        "Salzburg"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [],
+    "regional_variations": [],
+    "best_times_to_visit": [
+      "April to June for pleasant weather"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Vienna",
+          "Graz"
+        ],
+        "why": "Major cities with diverse communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Gloves",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months"
+    ],
+    "legal_notes": []
+  }
+}

@@ -1,0 +1,2159 @@
+{
+  "country_code": "AM",
+  "country": "Armenia",
+  "banking": {
+    "country_code": "AM",
+    "country": "Armenia",
+    "summary": "Armenia's banking system has modernized significantly since independence, offering a mix of local and international banks with digital services. The Central Bank of Armenia regulates the sector, ensuring stability and compliance with international standards. Foreign currency accounts are widely available, and most banks offer English-speaking services in major cities.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-3 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings accounts"
+        ],
+        "additional_documents": [
+          "Hotel booking",
+          "Return ticket"
+        ]
+      },
+      {
+        "visa_type": "Residency Visa",
+        "eligible_for_accounts": [
+          "All account types",
+          "Credit cards",
+          "Loans"
+        ],
+        "additional_documents": [
+          "Residency permit",
+          "Tax ID number"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "All account types",
+          "Salary accounts"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Work permit"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Valid passport",
+      "Visa or residency permit",
+      "Proof of address in Armenia",
+      "Proof of income or employment",
+      "Tax identification number (for residents)",
+      "Initial deposit (varies by bank)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Russia",
+        "Iran",
+        "Georgia",
+        "Belarus",
+        "Ukraine",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Tajikistan",
+        "Lebanon",
+        "Syria",
+        "Austria",
+        "Bulgaria",
+        "Canada",
+        "China",
+        "Croatia",
+        "Cyprus",
+        "Czech Republic",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "India",
+        "Indonesia",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Netherlands",
+        "Poland",
+        "Romania",
+        "Slovenia",
+        "Switzerland",
+        "Thailand",
+        "United Kingdom"
+      ],
+      "reporting_requirements": [
+        "Annual tax returns for residents",
+        "Foreign account reporting for tax residents",
+        "Capital gains reporting on investments",
+        "Rental income reporting if applicable"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Ես ուզում եմ բանկային հաշիվ բացել",
+          "pronunciation": "Yes uzum yem bankain hashiv batsel"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "Ինչ փաստաթղթեր են պետք?",
+          "pronunciation": "Inch pastatghter yen petk?"
+        },
+        {
+          "phrase": "Can you help me in English?",
+          "translation": "Կարող եք ինձ օգնել անգլերենով?",
+          "pronunciation": "Karogh yek indz ognel anglerenov?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 5:00 PM, Monday-Friday; some branches open Saturday mornings",
+      "Armenian is the primary language, but English and Russian are commonly spoken in major banks",
+      "Personal relationships matter - building rapport with your banker is beneficial",
+      "Cash is still widely used, though card payments are increasingly common",
+      "ATMs are abundant in Yerevan and other major cities",
+      "Mobile banking apps are modern and user-friendly"
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking Regulations",
+        "content": [
+          "All banks in Armenia are regulated by the Central Bank of Armenia and must comply with international banking standards."
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Exchange Controls",
+        "content": [
+          "No significant restrictions on foreign currency transactions for residents and non-residents."
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "ACBA Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.acba.am/en",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 10000,
+          "checking": 5000,
+          "currency": "AMD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Foreign Currency",
+          "Term Deposits"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa/Residency",
+          "Proof of address",
+          "Initial deposit"
+        ],
+        "branches_in_expat_areas": [
+          "Yerevan Center",
+          "Northern Avenue",
+          "Cascade",
+          "Arabkir"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 1000,
+          "international_transfer_outgoing": 5000,
+          "international_transfer_incoming": 2000,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 1000,
+          "currency": "AMD"
+        },
+        "locations": {
+          "headquarters": "Yerevan",
+          "branch_locator_url": "https://www.acba.am/en/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Ameriabank",
+        "international": true,
+        "english_support": true,
+        "website": "https://ameriabank.am/en",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 5000,
+          "checking": 0,
+          "currency": "AMD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Premium",
+          "Business",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa/Residency",
+          "Proof of income"
+        ],
+        "branches_in_expat_areas": [
+          "Republic Square",
+          "Komitas",
+          "Mashtots Avenue"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 3000,
+          "international_transfer_incoming": 1000,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 800,
+          "currency": "AMD"
+        },
+        "locations": {
+          "headquarters": "Yerevan",
+          "branch_locator_url": "https://ameriabank.am/en/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "VTB Bank Armenia",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.vtb.am/en",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 20000,
+          "checking": 10000,
+          "currency": "AMD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Premium",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa/Residency",
+          "Proof of address",
+          "Proof of income"
+        ],
+        "branches_in_expat_areas": [
+          "Yerevan Center",
+          "Kentron"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 2000,
+          "international_transfer_outgoing": 8000,
+          "international_transfer_incoming": 3000,
+          "atm_withdrawal_domestic": 200,
+          "atm_withdrawal_international": 1500,
+          "currency": "AMD"
+        },
+        "locations": {
+          "headquarters": "Yerevan",
+          "branch_locator_url": "https://www.vtb.am/en/offices"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Armenian cuisine is a rich tapestry of flavors influenced by Mediterranean, Middle Eastern, and Caucasian traditions. Known for its use of fresh herbs, grilled meats, and hearty stews, Armenian food emphasizes quality ingredients and time-honored cooking methods. The cuisine features an abundance of vegetables, legumes, and grains, making it suitable for various dietary preferences.",
+    "cost_of_living": {
+      "budget_meal": "AMD 2,000-4,000 ($5-10 USD)",
+      "mid_range_meal": "AMD 5,000-10,000 ($12-25 USD)",
+      "high_end_meal": "AMD 15,000+ ($35+ USD)",
+      "grocery_comparison": "30-40% less expensive than Western Europe, similar to Eastern European prices"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Yerevan",
+        "description": "Urban cuisine with international influences and traditional Armenian dishes",
+        "signature_dishes": [
+          {
+            "name": "Khorovats",
+            "description": "Armenian barbecue with marinated lamb, pork, or chicken",
+            "typical_price_range": "AMD 3,000-6,000",
+            "spice_level": "Mild to Medium",
+            "dietary_notes": [
+              "Gluten-free",
+              "Can be made with chicken for lighter option"
+            ]
+          },
+          {
+            "name": "Dolma",
+            "description": "Grape leaves stuffed with rice, herbs, and sometimes meat",
+            "typical_price_range": "AMD 2,500-4,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian version available",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Lavash",
+            "description": "Traditional thin flatbread, UNESCO-recognized",
+            "typical_price_range": "AMD 200-500",
+            "spice_level": "None",
+            "dietary_notes": [
+              "Vegan",
+              "Contains gluten"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Syunik Province",
+        "description": "Southern cuisine with Persian influences and unique local specialties",
+        "signature_dishes": [
+          {
+            "name": "Zhingalov Hats",
+            "description": "Flatbread stuffed with wild herbs and greens",
+            "typical_price_range": "AMD 1,500-2,500",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian",
+              "Vegan",
+              "Contains gluten"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Lori Province",
+        "description": "Northern mountain cuisine with hearty stews and dairy products",
+        "signature_dishes": [
+          {
+            "name": "Khash",
+            "description": "Traditional soup made from cow's feet, served hot in winter",
+            "typical_price_range": "AMD 2,000-3,500",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Not suitable for vegetarians",
+              "High in collagen"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Lamb and mutton",
+      "Chicken and pork",
+      "Fresh herbs (parsley, cilantro, dill, mint)",
+      "Bulgur wheat",
+      "Rice",
+      "Eggplant",
+      "Tomatoes",
+      "Onions",
+      "Garlic",
+      "Pomegranate",
+      "Walnuts",
+      "Cheese (especially string cheese)",
+      "Yogurt",
+      "Olive oil",
+      "Sumac",
+      "Red pepper paste"
+    ],
+    "common_cooking_methods": [
+      "Grilling (khorovats)",
+      "Slow braising and stewing",
+      "Stuffing vegetables",
+      "Baking in clay ovens",
+      "Fermenting and pickling",
+      "Smoking meats",
+      "Making preserves and jams"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Many traditional dishes are naturally vegetarian",
+        "common_options": [
+          "Dolma with rice and herbs",
+          "Zhingalov hats",
+          "Various bean and lentil dishes",
+          "Seasonal vegetable stews",
+          "Fresh salads with herbs"
+        ],
+        "challenges": [
+          "Meat-based broths used in some seemingly vegetarian dishes",
+          "Limited understanding of vegetarianism in rural areas"
+        ],
+        "tips": [
+          "Learn key phrases in Armenian",
+          "Stick to well-known vegetarian dishes",
+          "Ask about ingredients in broths and sauces"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "More challenging but possible with careful selection",
+        "common_options": [
+          "Zhingalov hats",
+          "Vegetable-based dolma",
+          "Lentil soups",
+          "Fresh fruit and nuts",
+          "Grilled vegetables"
+        ],
+        "challenges": [
+          "Dairy products commonly used",
+          "Limited vegan awareness",
+          "Butter often used in cooking"
+        ],
+        "tips": [
+          "Shop at markets for fresh produce",
+          "Cook at home when possible",
+          "Communicate dietary restrictions clearly"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Many traditional dishes are naturally gluten-free",
+        "common_options": [
+          "Grilled meats",
+          "Rice-based dishes",
+          "Most soups and stews",
+          "Fresh salads",
+          "Dairy products"
+        ],
+        "challenges": [
+          "Lavash bread is ubiquitous",
+          "Some sauces may contain flour",
+          "Limited gluten-free bread options"
+        ],
+        "tips": [
+          "Focus on naturally gluten-free dishes",
+          "Ask about thickening agents in sauces",
+          "Bring gluten-free products from home initially"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink in Yerevan and major cities",
+        "High food safety standards in licensed restaurants",
+        "Fresh produce should be washed thoroughly",
+        "Dairy products are generally safe from reputable sources"
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe in urban areas",
+        "Look for busy vendors with high turnover",
+        "Avoid food that has been sitting out for long periods",
+        "Grilled items are typically safer than cold preparations"
+      ],
+      "water_safety": "Bottled water recommended in rural areas and for sensitive stomachs",
+      "common_issues": [
+        "Occasional stomach upset from rich foods",
+        "Altitude sickness in mountainous regions"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Erebuni Medical Center: +374 10 540 540",
+          "Armenia Medical Center: +374 10 540 000",
+          "Surb Grigor Lusavorich Medical Center: +374 10 544 444"
+        ],
+        "poison_control": "+374 10 538 194"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "20-30% more expensive than local food",
+        "notable_restaurants": [
+          {
+            "name": "Dolmama",
+            "location": "Pushkin Street, Yerevan",
+            "price_range": "AMD 8,000-15,000",
+            "description": "Upscale Armenian-Italian fusion"
+          },
+          {
+            "name": "Taverna Yerevan",
+            "location": "Saryan Street, Yerevan",
+            "price_range": "AMD 5,000-10,000",
+            "description": "Authentic Italian with local ingredients"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Middle Eastern",
+        "availability": "Common",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Babylon",
+            "location": "Northern Avenue, Yerevan",
+            "price_range": "AMD 4,000-8,000",
+            "description": "Lebanese and Syrian specialties"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Limited but growing",
+        "price_comparison": "30-50% more expensive",
+        "notable_restaurants": [
+          {
+            "name": "Fuji",
+            "location": "Amiryan Street, Yerevan",
+            "price_range": "AMD 6,000-12,000",
+            "description": "Japanese sushi and Asian fusion"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "European",
+        "availability": "Good selection",
+        "price_comparison": "Similar to local upscale dining",
+        "notable_restaurants": [
+          {
+            "name": "Sherep",
+            "location": "Buzand Street, Yerevan",
+            "price_range": "AMD 7,000-14,000",
+            "description": "Modern European cuisine"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Yerevan City",
+        "SAS Supermarket",
+        "Carrefour",
+        "Star",
+        "Nor Zovq",
+        "City"
+      ],
+      "local_markets": [
+        {
+          "name": "GUM Market",
+          "location": "Mashtots Avenue, Yerevan",
+          "specialty": "Fresh produce, spices, dried fruits",
+          "operating_hours": "8:00 AM - 6:00 PM daily"
+        },
+        {
+          "name": "Vernissage Market",
+          "location": "Republic Square area, Yerevan",
+          "specialty": "Weekend market with food vendors",
+          "operating_hours": "Weekends 10:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Pak Shuka",
+          "location": "Malatia-Sebastia, Yerevan",
+          "specialty": "Large covered market with everything",
+          "operating_hours": "7:00 AM - 7:00 PM daily"
+        }
+      ],
+      "imported_goods_availability": "Good selection in Yerevan, limited in rural areas",
+      "cost_comparison": "Local products very affordable, imported goods 50-100% more expensive",
+      "online_options": [
+        "Sas.am",
+        "List.am grocery delivery",
+        "Yandex.Eats"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common and expected",
+        "The eldest or most honored guest is served first",
+        "It's polite to try everything offered",
+        "Toasting is an important part of meals",
+        "Meals are social events that can last hours"
+      ],
+      "tipping_practices": "10-15% expected in restaurants, round up for casual dining",
+      "table_manners": [
+        "Use utensils for most dishes",
+        "Bread is often used to scoop food",
+        "Keep hands visible on the table",
+        "Wait for the host to begin eating"
+      ],
+      "cultural_notes": [
+        "Armenians are very hospitable and may insist on feeding guests",
+        "Refusing food can be considered rude",
+        "Business meals are common for building relationships",
+        "Family meals are central to Armenian culture"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Fresh herbs and greens",
+          "Zhingalov hats with wild herbs",
+          "Young grape leaves for dolma",
+          "Fresh cheese and dairy products"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Grilled meats and vegetables",
+          "Fresh fruit preserves",
+          "Cold soups and salads",
+          "Seasonal fruit (apricots, peaches, grapes)"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Harvest vegetables",
+          "Pickled vegetables for winter",
+          "Nuts and dried fruits",
+          "Wine and cognac production"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Khash (traditional soup)",
+          "Hearty stews and braises",
+          "Preserved meats",
+          "Hot tea and coffee"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Yerevan Cooking School",
+        "location": "Central Yerevan",
+        "focus": "Traditional Armenian dishes",
+        "price_range": "AMD 15,000-25,000 per class",
+        "languages_offered": [
+          "English",
+          "Armenian",
+          "Russian"
+        ]
+      },
+      {
+        "name": "Tufenkian Heritage Hotels Cooking Classes",
+        "location": "Various locations",
+        "focus": "Regional specialties",
+        "price_range": "AMD 20,000-35,000 per class",
+        "languages_offered": [
+          "English",
+          "Armenian"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Yandex.Eats",
+      "Menu.am",
+      "Glovo",
+      "SAS delivery"
+    ]
+  },
+  "cultural": {
+    "country": "Armenia",
+    "summary": "Armenia boasts one of the world's oldest cultures, with a rich heritage spanning over 3,000 years. As the first nation to officially adopt Christianity (301 AD), religious traditions deeply influence cultural practices. The culture emphasizes family, hospitality, education, and preserving traditions while embracing modernity.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Armenian Apostolic Church calendar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Նոր Տարի",
+        "description": "Celebrated with family gatherings, gift-giving, and festive meals",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Start of the new year with family traditions",
+        "typical_activities": [
+          "Family dinners",
+          "Gift exchanges",
+          "Fireworks displays",
+          "Church services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major celebration with family focus",
+            "Shops and services closed",
+            "Good time to experience Armenian hospitality"
+          ]
+        }
+      },
+      {
+        "name": "Armenian Christmas",
+        "local_name": "Սուրբ Ծնունդ",
+        "description": "Armenian Apostolic Church celebrates Christmas on January 6th",
+        "date": {
+          "fixed_date": "January 6",
+          "date_description": "January 6th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Religious celebration of Christ's birth",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Traditional meals",
+          "Blessing of water"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Religious significance important to understand",
+            "Different date from Western Christmas",
+            "Beautiful church services open to visitors"
+          ]
+        }
+      },
+      {
+        "name": "Army Day",
+        "local_name": "Բանակի օր",
+        "description": "Honors the Armenian Armed Forces",
+        "date": {
+          "fixed_date": "January 28",
+          "date_description": "January 28th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National defense and military service recognition",
+        "typical_activities": [
+          "Military parades",
+          "Ceremonies",
+          "Veteran honors"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Yerevan",
+            "Gyumri"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Patriotic holiday",
+            "Military displays in major cities",
+            "Respectful observation appropriate"
+          ]
+        }
+      },
+      {
+        "name": "International Women's Day",
+        "local_name": "Կանանց միջազգային օր",
+        "description": "Celebration of women's achievements and rights",
+        "date": {
+          "fixed_date": "March 8",
+          "date_description": "March 8th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Recognition of women's contributions to society",
+        "typical_activities": [
+          "Flower giving",
+          "Special events",
+          "Family celebrations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Flowers and gifts common",
+            "Good opportunity for cultural participation"
+          ]
+        }
+      },
+      {
+        "name": "Genocide Remembrance Day",
+        "local_name": "Եղեռնի զոհերի հիշատակի օր",
+        "description": "Commemoration of the Armenian Genocide victims",
+        "date": {
+          "fixed_date": "April 24",
+          "date_description": "April 24th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Remembrance of 1915 Armenian Genocide victims",
+        "typical_activities": [
+          "Memorial services",
+          "Tsitsernakaberd memorial visits",
+          "Moment of silence",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Tsitsernakaberd Memorial, Yerevan"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Solemn day of remembrance",
+            "Important historical significance",
+            "Respectful participation welcomed",
+            "Educational opportunity about Armenian history"
+          ]
+        }
+      },
+      {
+        "name": "Victory and Peace Day",
+        "local_name": "Հաղթանակի և խաղաղության օր",
+        "description": "Commemorates WWII victory and peace",
+        "date": {
+          "fixed_date": "May 9",
+          "date_description": "May 9th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "WWII victory commemoration",
+        "typical_activities": [
+          "Veteran parades",
+          "Memorial ceremonies",
+          "Flower laying"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Historical significance",
+            "Veteran appreciation",
+            "Peaceful observation appropriate"
+          ]
+        }
+      },
+      {
+        "name": "First Republic Day",
+        "local_name": "Առաջին Հանրապետության օր",
+        "description": "Celebrates the establishment of the First Republic of Armenia",
+        "date": {
+          "fixed_date": "May 28",
+          "date_description": "May 28th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Independence and statehood celebration",
+        "typical_activities": [
+          "Cultural events",
+          "Concerts",
+          "Historical exhibitions"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "National pride celebration",
+            "Cultural events open to all",
+            "Good learning opportunity"
+          ]
+        }
+      },
+      {
+        "name": "Constitution Day",
+        "local_name": "Սահմանադրության օր",
+        "description": "Celebrates the adoption of Armenia's Constitution",
+        "date": {
+          "fixed_date": "July 5",
+          "date_description": "July 5th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Constitutional democracy celebration",
+        "typical_activities": [
+          "Civic ceremonies",
+          "Educational events",
+          "Government activities"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Civic holiday",
+            "Government focus",
+            "Educational value for understanding Armenian democracy"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Անկախության օր",
+        "description": "Celebrates Armenia's independence from the Soviet Union",
+        "date": {
+          "fixed_date": "September 21",
+          "date_description": "September 21st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Modern independence celebration",
+        "typical_activities": [
+          "Parades",
+          "Concerts",
+          "Fireworks",
+          "Cultural festivals"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Republic Square, Yerevan"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major national celebration",
+            "Festive atmosphere",
+            "Great cultural experience",
+            "Family-friendly events"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Vardavar",
+        "local_name": "Վարդավառ",
+        "description": "Ancient water festival with Christian overlay, people splash water on each other",
+        "date": {
+          "date_description": "14 weeks after Easter (moveable feast)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Ancient pagan festival adapted to Christianity",
+        "typical_activities": [
+          "Water splashing",
+          "Street celebrations",
+          "Family gatherings",
+          "Church services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Fun, interactive celebration",
+            "Bring extra clothes",
+            "Family-friendly",
+            "Ancient traditions"
+          ]
+        }
+      },
+      {
+        "name": "Yerevan Wine Days",
+        "local_name": "Երևանի գինու օրեր",
+        "description": "Annual wine festival celebrating Armenian viticulture",
+        "date": {
+          "date_description": "Usually in May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebration of Armenian wine culture",
+        "typical_activities": [
+          "Wine tastings",
+          "Cultural performances",
+          "Food vendors",
+          "Live music"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Republic Square, Yerevan"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great introduction to Armenian wines",
+            "International atmosphere",
+            "Food and culture combined"
+          ]
+        }
+      },
+      {
+        "name": "Golden Apricot Film Festival",
+        "local_name": "Ոսկե ծիրան",
+        "description": "International film festival showcasing regional cinema",
+        "date": {
+          "date_description": "Usually in July"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Cultural exchange through cinema",
+        "typical_activities": [
+          "Film screenings",
+          "Director meetings",
+          "Cultural events",
+          "Awards ceremony"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Various venues in Yerevan"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International event",
+            "English subtitles available",
+            "Cultural networking opportunities"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Areni Wine Festival",
+        "local_name": "Արենի գինու փառատոն",
+        "description": "Celebration of wine-making in the historic Areni region",
+        "date": {
+          "date_description": "Usually in October"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Regional wine heritage celebration",
+        "typical_activities": [
+          "Wine tastings",
+          "Traditional music",
+          "Local food",
+          "Vineyard tours"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Vayots Dzor Province"
+          ],
+          "main_celebration_locations": [
+            "Areni village"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Beautiful rural setting",
+            "Authentic local experience",
+            "Wine education opportunity"
+          ]
+        }
+      },
+      {
+        "name": "Gyumri Harvest Festival",
+        "local_name": "Գյումրի բերքահավաք",
+        "description": "Agricultural celebration in Armenia's second city",
+        "date": {
+          "date_description": "Usually in September"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Agricultural heritage and community celebration",
+        "typical_activities": [
+          "Farmers markets",
+          "Traditional crafts",
+          "Folk dancing",
+          "Local cuisine"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Shirak Province"
+          ],
+          "main_celebration_locations": [
+            "Gyumri city center"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Authentic rural culture",
+            "Family-friendly",
+            "Local crafts and products"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Easter",
+        "local_name": "Զատիկ",
+        "description": "Most important Christian holiday in Armenian Apostolic Church",
+        "date": {
+          "date_description": "First Sunday after the first full moon following the spring equinox"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Resurrection of Jesus Christ",
+        "typical_activities": [
+          "Church services",
+          "Egg dyeing",
+          "Family feasts",
+          "Traditional games"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Most important religious holiday",
+            "Beautiful church services",
+            "Family-centered celebration",
+            "Traditional foods"
+          ]
+        }
+      },
+      {
+        "name": "Assumption of Mary",
+        "local_name": "Վերափոխում",
+        "description": "Important feast day in Armenian Apostolic Church",
+        "date": {
+          "fixed_date": "August 15",
+          "date_description": "August 15th annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Religious observance of Mary's assumption",
+        "typical_activities": [
+          "Church services",
+          "Blessing ceremonies",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Religious significance",
+            "Beautiful church ceremonies",
+            "Respectful observation welcomed"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Religious Freedom",
+        "content": [
+          "Armenia guarantees freedom of religion while maintaining the Armenian Apostolic Church as the national church."
+        ],
+        "links": []
+      },
+      {
+        "title": "Cultural Heritage Protection",
+        "content": [
+          "Armenian cultural sites and traditions are protected under national heritage laws."
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Armenia has a well-developed education system with strong emphasis on academic achievement. Education is compulsory and free until age 16, with many international schools available in Yerevan for expat families.",
+    "structure": {
+      "levels": [
+        "Pre-primary (3-6 years)",
+        "Primary (6-10 years)",
+        "Basic Secondary (10-15 years)",
+        "Senior Secondary (15-18 years)",
+        "Higher Education (18+ years)"
+      ],
+      "compulsory_education": "Ages 6-16 (10 years)",
+      "progression_path": "Students progress through national curriculum with final exams determining university admission"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "State-funded schools following Armenian national curriculum",
+        "curriculum": [
+          "Armenian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Armenian"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free tuition, minimal fees for materials",
+        "admission_requirements": [
+          "Residency in school district",
+          "Age-appropriate enrollment"
+        ],
+        "availability": "Widely available throughout Armenia",
+        "notable_examples": [
+          "Yerevan School #8",
+          "Gyumri School #5"
+        ]
+      },
+      {
+        "name": "Private Armenian Schools",
+        "description": "Private institutions offering enhanced Armenian curriculum",
+        "curriculum": [
+          "Enhanced Armenian Curriculum",
+          "Additional Languages"
+        ],
+        "language_of_instruction": [
+          "Armenian",
+          "English",
+          "Russian"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "AMD 500,000-2,000,000 per year",
+        "admission_requirements": [
+          "Entrance exams",
+          "Application process",
+          "Fee payment"
+        ],
+        "availability": "Mainly in Yerevan and major cities",
+        "notable_examples": [
+          "Mkhitar Sebastatsi Educational Complex",
+          "Ayb School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula for expat families",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French",
+          "German"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "USD 8,000-15,000 per year",
+        "admission_requirements": [
+          "English proficiency",
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Limited to Yerevan",
+        "notable_examples": [
+          "QSI International School of Yerevan",
+          "Yerevan International School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Armenian national curriculum emphasizing Armenian language, history, mathematics, sciences, and arts",
+      "international_curricula": [
+        "International Baccalaureate (IB)",
+        "Cambridge International",
+        "American High School Diploma"
+      ],
+      "language_requirements": "Armenian language required in public schools, English/other languages in international schools",
+      "examination_systems": [
+        "National Secondary Education Exams",
+        "University Entrance Exams",
+        "International Baccalaureate Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September 1 - June 15",
+      "terms": [
+        "First Term (September-December)",
+        "Second Term (January-March)",
+        "Third Term (April-June)"
+      ],
+      "major_holidays": [
+        "New Year Break (Dec 31-Jan 8)",
+        "Spring Break (March)",
+        "Summer Holiday (June-August)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering undergraduate and graduate programs",
+          "notable_examples": [
+            "Yerevan State University",
+            "American University of Armenia",
+            "National Academy of Sciences"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions with specialized programs",
+          "notable_examples": [
+            "Eurasia International University",
+            "University of Traditional Medicine"
+          ]
+        }
+      ],
+      "international_programs": [
+        "English-taught programs",
+        "Exchange programs with European universities",
+        "Joint degree programs"
+      ],
+      "admission_requirements": [
+        "Secondary education certificate",
+        "Entrance exams",
+        "Language proficiency",
+        "Application documents"
+      ],
+      "visa_information": "Student visa required for non-Armenian residents, allows part-time work",
+      "scholarship_opportunities": [
+        "Government scholarships for international students",
+        "Merit-based scholarships",
+        "Need-based financial aid"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support",
+        "Learning disability assistance",
+        "Physical disability accommodations"
+      ],
+      "schools": [
+        "Specialized schools for hearing impaired",
+        "Schools for visually impaired",
+        "Inclusive education programs"
+      ],
+      "legal_rights": "Limited but improving access to special education services"
+    },
+    "language_considerations": [
+      "Armenian required for public schools",
+      "International schools offer instruction in English/other languages",
+      "Language support available for non-Armenian speakers"
+    ],
+    "registration_process": [
+      "Contact school directly",
+      "Submit required documents",
+      "Complete application forms",
+      "Pay applicable fees",
+      "Attend orientation"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private Armenian schools: AMD 500,000-2,000,000/year",
+        "International schools: USD 8,000-15,000/year"
+      ],
+      "additional_costs": [
+        "Books and materials: AMD 50,000-100,000/year",
+        "Uniforms: AMD 30,000-50,000",
+        "Transportation: AMD 100,000-200,000/year",
+        "Meals: AMD 200,000-300,000/year"
+      ],
+      "financial_aid_options": [
+        "Government scholarships",
+        "School-based financial aid",
+        "International organization grants"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education accreditation required",
+      "International schools often have additional accreditations",
+      "University programs accredited by National Academy of Sciences"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Rights",
+        "content": [
+          "All children in Armenia have the right to free basic education regardless of nationality."
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Armenia's job market is competitive but growing, with strong opportunities in IT, agriculture, tourism, and manufacturing. The country has become a regional tech hub with many international companies establishing offices in Yerevan. Foreign workers need proper permits, but the process is relatively straightforward for skilled professionals.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year (renewable)",
+      "application_process": [
+        "Submit application to Ministry of Labor",
+        "Provide required documents",
+        "Pay processing fees",
+        "Wait for approval",
+        "Collect permit"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Educational credentials",
+        "Medical certificate",
+        "Criminal background check",
+        "Employer sponsorship"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "AMD 50,000-100,000",
+      "linked_to_employer": true,
+      "legal_notes": []
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Armenia",
+        "eligibility": [
+          "Job offer from Armenian employer",
+          "Required qualifications",
+          "Clean criminal record"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year increments",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities and entrepreneurship",
+        "eligibility": [
+          "Business plan",
+          "Financial resources",
+          "Investment in Armenian business"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year increments",
+        "work_rights": "Can work in own business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Residents are taxed on worldwide income",
+        "Non-residents taxed only on Armenian-source income",
+        "Tax residency determined by 183+ days in Armenia"
+      ],
+      "income_tax_rates": "Progressive 0-23%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "March 31 for individual returns",
+        "March 20 for corporate returns"
+      ],
+      "tax_treaties": [
+        "Russia",
+        "Iran",
+        "Georgia",
+        "Belarus",
+        "Ukraine",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Tajikistan",
+        "Lebanon",
+        "Syria",
+        "Austria",
+        "Bulgaria",
+        "Canada",
+        "China",
+        "Croatia",
+        "Cyprus",
+        "Czech Republic",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "India",
+        "Indonesia",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Netherlands",
+        "Poland",
+        "Romania",
+        "Slovenia",
+        "Switzerland",
+        "Thailand",
+        "United Kingdom"
+      ],
+      "double_taxation_agreements": [
+        "Russia",
+        "Iran",
+        "Georgia",
+        "Belarus",
+        "Ukraine",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Tajikistan",
+        "Lebanon",
+        "Syria",
+        "Austria",
+        "Bulgaria",
+        "Canada",
+        "China",
+        "Croatia",
+        "Cyprus",
+        "Czech Republic",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "India",
+        "Indonesia",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Netherlands",
+        "Poland",
+        "Romania",
+        "Slovenia",
+        "Switzerland",
+        "Thailand",
+        "United Kingdom"
+      ],
+      "legal_notes": []
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Pension contributions",
+        "Unemployment benefits",
+        "Maternity/paternity benefits"
+      ],
+      "contribution_rates": "5% employee, 10% employer",
+      "legal_notes": []
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Work permit",
+        "Business registration"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Submit application to State Register",
+        "Provide required documents",
+        "Pay registration fees",
+        "Obtain tax ID"
+      ],
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": []
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": []
+    },
+    "employment_rights": {
+      "minimum_wage": "AMD 150,000/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime at 150% rate",
+      "paid_leave_entitlement": "20 working days/year minimum",
+      "maternity_paternity_leave": "140 days maternity, 14 days paternity",
+      "termination_rules": "30-day notice period required",
+      "legal_notes": []
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors restricted to Armenian citizens",
+        "Foreign ownership limits in certain industries"
+      ],
+      "company_types": [
+        "Limited Liability Company (LLC)",
+        "Joint Stock Company",
+        "Sole Proprietorship",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "AMD 100,000 for LLC, AMD 10,000,000 for JSC",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": []
+    },
+    "legal_notes": [
+      {
+        "title": "Labor Code",
+        "content": [
+          "Armenian Labor Code governs employment relationships and worker rights."
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Armenia",
+    "summary": "Friendly and warm culture with strong family values.",
+    "social_customs": [],
+    "taboos_and_offenses": [],
+    "business_etiquette": {
+      "meeting_customs": [],
+      "gift_giving": [],
+      "negotiation_style": [],
+      "business_card_etiquette": [],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [],
+      "common_dishes": [],
+      "dining_customs": [],
+      "tipping_practices": "Expected (10%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [],
+      "honorifics": [],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": []
+    },
+    "nonverbal_communication": {
+      "gestures": [],
+      "personal_space": "Close",
+      "touching": "Common among same gender",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity"
+      ],
+      "common_practices": [],
+      "holy_sites_etiquette": [],
+      "religious_holidays": []
+    },
+    "dress_code": {
+      "everyday": "Smart casual",
+      "business": "Formal",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected (10%)",
+    "gift_giving": [],
+    "public_behavior": [],
+    "home_visit_customs": [],
+    "legal_notes": []
+  },
+  "internet": {
+    "country": "Armenia",
+    "summary": "Improving digital infrastructure with increasing internet access.",
+    "introduction": "Growing digital landscape",
+    "categories": [],
+    "digital_landscape": {
+      "internet_penetration": "Moderate",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": []
+    },
+    "legal_notes": [],
+    "cultural_notes": [],
+    "recent_trends": [],
+    "expert_recommendations": []
+  },
+  "language": {
+    "summary": "Armenian is the official language, with Russian spoken widely.",
+    "official": true,
+    "name": {
+      "english": "Armenian",
+      "native": "Հայերեն"
+    },
+    "iso639Code": "hy",
+    "scriptType": "Armenian",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Unique alphabet",
+      "Complex grammar"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Armenian required for most jobs",
+    "useInTourism": "English and Russian spoken in tourist areas",
+    "keyPhrases": [],
+    "majorDialects": [],
+    "otherSpokenLanguages": [],
+    "learningResources": [],
+    "legal_notes": []
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized.",
+    "legal_notes": [],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [],
+    "marriage_registration_process": {
+      "steps": [],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "AMD 50,000-100,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Armenian inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [],
+      "work_permission": true,
+      "requirements": []
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A developing media landscape with a mix of local and international outlets.",
+    "media_landscape_overview": "Mix of local and international media",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [],
+    "english_language_outlets": [],
+    "local_media_by_region": [],
+    "expat_focused_media": [],
+    "digital_news_platforms": {
+      "social_media_news_sources": [],
+      "news_aggregators": [],
+      "expat_forums": []
+    },
+    "media_consumption_tips": [],
+    "legal_notes": []
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [],
+    "popular_digital_platforms": [],
+    "popular_physical_venues": [],
+    "regular_events": [],
+    "expat_communities": [],
+    "local_communities": [],
+    "industry_networks": [],
+    "social_cultural_context": {
+      "key_differences": [],
+      "etiquette_tips": [],
+      "common_misconceptions": [],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [],
+      "platforms": []
+    }
+  },
+  "real_estate": {
+    "country": "Armenia",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [],
+      "renewal_options": [],
+      "notes": []
+    },
+    "legal_notes": [],
+    "property_types": [],
+    "popular_locations": [],
+    "purchase_process": {
+      "steps": [],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [],
+      "closing_costs": []
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30-40%",
+      "interest_rates": "5-7%",
+      "term_lengths": [],
+      "notes": []
+    },
+    "visa_requirements": [],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 20,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": []
+    },
+    "real_estate_partners": [],
+    "currency": "AMD",
+    "language_barriers": {
+      "level": "moderate",
+      "common_challenges": [],
+      "tips": []
+    },
+    "additional_resources": []
+  },
+  "transportation": {
+    "country": "Armenia",
+    "summary": "Developing transportation infrastructure with increasing options.",
+    "majorCities": [],
+    "publicTransportation": [],
+    "rideHailingServices": [],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Limited",
+      "fuelCost": "AMD 400-600/liter",
+      "rentalOptions": {
+        "companies": [],
+        "averageCosts": "AMD 10,000-20,000/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": []
+    },
+    "intercityTravel": {
+      "options": [],
+      "tips": []
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "Continental climate with four distinct seasons.",
+    "climate_classification": "Continental",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 40,
+          "morning_percent": 45,
+          "evening_percent": 35
+        },
+        "description": "Hot and dry with low humidity.",
+        "expat_considerations": [
+          "Stay hydrated",
+          "Plan outdoor activities for early morning or late evening"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with increasing rainfall.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Cold temperatures with snow in some regions.",
+        "expat_considerations": [
+          "Dress warmly",
+          "Expect snow in mountainous areas"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Can be poor in urban areas during winter"
+      ],
+      "best_regions": [
+        "Yerevan",
+        "Dilijan"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [
+      {
+        "type": "Earthquakes",
+        "frequency": "Occasional",
+        "risk_level": "High",
+        "affected_regions": [
+          "Yerevan",
+          "Gyumri"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Armenian Ministry of Emergency Situations",
+            "url": "https://www.mes.am/",
+            "description": "Official emergency information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Yerevan",
+        "cities": [
+          "Yerevan"
+        ],
+        "climate_type": "Continental",
+        "description": "Warm summers and cold winters with urban amenities",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher temperatures in summer",
+          "Cultural diversity"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April to June for pleasant weather",
+      "September to October for cultural experiences"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Yerevan"
+        ],
+        "why": "Major city with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing"
+        ],
+        "optional": [
+          "Scarf",
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Gloves",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure"
+    ],
+    "legal_notes": []
+  }
+}

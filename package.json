@@ -1,6 +1,6 @@
 {
   "name": "national-metadata",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Comprehensive metadata for all nation-states and their associated territories, including demographics, taxation, prosperity rankings, immigration, healthcare data and mapping data through topojson & geojson.",
   "type": "module",
   "main": "dist/index.js",
@@ -30,12 +30,24 @@
     },
     "./maps/continents/*": "./dist/mapping/continental-geojson/*",
     "./maps/countries/*": "./dist/mapping/topojson/*",
-    "./flags/*": "./dist/flag-svg/*"
+    "./flags/*": "./dist/flag-svg/*",
+    "./country-guide": {
+      "import": "./dist/country-guide/index.js",
+      "require": "./dist/country-guide/index.js",
+      "types": "./dist/country-guide/index.d.ts"
+    },
+    "./country-guide/data/*": "./dist/country-guide/data/*",
+    "./country-guide/*": {
+      "import": "./dist/country-guide/*.js",
+      "require": "./dist/country-guide/*.js",
+      "types": "./dist/country-guide/*.d.ts"
+    }
   },
   "scripts": {
-    "build": "tsc && npm run copy-flags && npm run copy-geojson",
+    "build": "tsc && npm run copy-flags && npm run copy-geojson && npm run copy-guides",
     "copy-flags": "mkdir -p dist/flag-svg && cp -r src/flag-svg/* dist/flag-svg/",
     "copy-geojson": "mkdir -p dist/mapping/continental-geojson dist/mapping/topojson && cp src/mapping/continental-geojson/*.json dist/mapping/continental-geojson/ && cp src/mapping/topojson/*.json dist/mapping/topojson/",
+    "copy-guides": "mkdir -p dist/country-guide/data && cp src/country-guide/data/*.json dist/country-guide/data/",
     "dev": "tsc --watch",
     "prepublishOnly": "npm run build",
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -107,6 +119,7 @@
     "dist/mapping/**/*",
     "dist/mapping/continental-geojson/*.json",
     "dist/mapping/topojson/*.json",
+    "dist/country-guide/data/*.json",
     "README.md",
     "LICENSE"
   ]

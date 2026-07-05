@@ -1,0 +1,2592 @@
+{
+  "country_code": "GA",
+  "country": "Gabon",
+  "banking": {
+    "country_code": "GA",
+    "country": "Gabon",
+    "summary": "Gabon has a developing banking sector with a mix of local and international banks. Expats can access a variety of banking services, although English support may be limited. It's advisable to have some knowledge of French or use translation services.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of Address",
+          "Reference Letter"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Employment Contract"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of Address",
+      "Employment Contract (if applicable)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "Belgium"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "zhuh voo-dray oo-vrir uh cont ban-kair"
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Quels sont les frais?",
+          "pronunciation": "kel son lay fray"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours are typically from 8 AM to 3 PM, Monday to Friday.",
+      "It's common for banks to require a face-to-face meeting to open an account."
+    ],
+    "legal_notes": [
+      {
+        "title": "Ensure all documents are translated into French if required.",
+        "source": "Gabonese Banking Authority"
+      }
+    ],
+    "banks": [
+      {
+        "name": "BGFI Bank",
+        "international": true,
+        "english_support": false,
+        "website": "https://www.bgfi.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 100000,
+          "checking": 50000,
+          "currency": "XAF"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of Address",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Libreville",
+          "Port-Gentil"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5000,
+          "international_transfer_outgoing": 15000,
+          "international_transfer_incoming": 10000,
+          "atm_withdrawal_domestic": 500,
+          "atm_withdrawal_international": 2500,
+          "currency": "XAF"
+        },
+        "locations": {
+          "headquarters": "Libreville",
+          "branch_locator_url": "https://www.bgfi.com/branches"
+        },
+        "legal_notes": [
+          {
+            "title": "BGFI Bank requires all documents to be in French.",
+            "source": "BGFI Bank Customer Service"
+          }
+        ]
+      },
+      {
+        "name": "ECOBANK Gabon",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.ecobank.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 25000,
+          "currency": "XAF"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Business Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Libreville",
+          "Port-Gentil"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 3000,
+          "international_transfer_outgoing": 12000,
+          "international_transfer_incoming": 8000,
+          "atm_withdrawal_domestic": 400,
+          "atm_withdrawal_international": 2000,
+          "currency": "XAF"
+        },
+        "locations": {
+          "headquarters": "Libreville",
+          "branch_locator_url": "https://www.ecobank.com/locations"
+        },
+        "legal_notes": [
+          {
+            "title": "ECOBANK requires a minimum deposit for account opening.",
+            "source": "ECOBANK Terms and Conditions"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Gabonese cuisine is a blend of traditional African ingredients and French culinary influences. The diet is rich in tropical fruits, vegetables, fish, and meats, with a focus on hearty stews and grilled dishes. Dining in Gabon offers a mix of local flavors and international options, catering to various dietary needs.",
+    "cost_of_living": {
+      "budget_meal": "2000-5000 XAF",
+      "mid_range_meal": "5000-15000 XAF",
+      "high_end_meal": "15000-30000 XAF",
+      "grocery_comparison": "Grocery prices in Gabon can be higher than in other African countries due to import costs."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Coastal Gabon",
+        "description": "Known for its seafood dishes, often featuring fresh fish and shellfish.",
+        "signature_dishes": [
+          {
+            "name": "Poisson Braisé",
+            "description": "Grilled fish marinated with spices and served with plantains.",
+            "typical_price_range": "3000-7000 XAF",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Nyembwe Chicken",
+            "description": "Chicken cooked in a sauce made from palm nuts.",
+            "typical_price_range": "5000-10000 XAF",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains nuts"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Inland Gabon",
+        "description": "Features hearty stews and dishes made from game meat and local vegetables.",
+        "signature_dishes": [
+          {
+            "name": "Saka-Saka",
+            "description": "Cassava leaves cooked with palm oil and fish or meat.",
+            "typical_price_range": "2000-5000 XAF",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegan option available"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Cassava",
+      "Plantains",
+      "Fish",
+      "Chicken",
+      "Palm Oil",
+      "Peanuts"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Boiling",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are available but may be limited outside major cities.",
+        "common_options": [
+          "Vegetable stews",
+          "Rice and beans"
+        ],
+        "challenges": [
+          "Limited variety in rural areas"
+        ],
+        "tips": [
+          "Ask for dishes without meat and verify ingredients."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Many traditional dishes are naturally gluten-free.",
+        "common_options": [
+          "Grilled fish",
+          "Cassava-based dishes"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly to restaurant staff."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure meat is well-cooked."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Avoid raw or undercooked foods."
+      ],
+      "water_safety": "Tap water is not safe to drink. Use bottled or boiled water.",
+      "common_issues": [
+        "Foodborne illnesses",
+        "Traveler's diarrhea"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Libreville General Hospital",
+          "Owendo Hospital"
+        ],
+        "poison_control": "1413"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "French",
+        "availability": "Widely available in major cities.",
+        "price_comparison": "Similar to European prices.",
+        "notable_restaurants": [
+          {
+            "name": "Le Confidentiel",
+            "location": "Libreville",
+            "price_range": "15000-30000 XAF",
+            "description": "Upscale French dining experience."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in urban areas.",
+        "price_comparison": "Moderately priced.",
+        "notable_restaurants": [
+          {
+            "name": "China Town",
+            "location": "Libreville",
+            "price_range": "10000-20000 XAF"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Mbolo",
+        "Prix Import"
+      ],
+      "local_markets": [
+        {
+          "name": "Mont-Bouet Market",
+          "location": "Libreville",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "6 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Imported goods are generally more expensive than local products.",
+      "online_options": [
+        "Jumia Gabon"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common.",
+        "Meals are often a social event."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory. 10% is customary in restaurants.",
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Use the right hand for eating."
+      ],
+      "cultural_notes": [
+        "Hospitality is highly valued.",
+        "Guests are often served first."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season",
+        "foods": [
+          "Mangoes",
+          "Pineapples"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "foods": [
+          "Avocados",
+          "Papayas"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Gabonese Cooking Workshop",
+        "location": "Libreville",
+        "focus": "Traditional Gabonese dishes",
+        "price_range": "20000-40000 XAF",
+        "languages_offered": [
+          "French",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "HelloFood Gabon",
+      "Jumia Food"
+    ]
+  },
+  "cultural": {
+    "country": "Gabon",
+    "summary": "Gabon is a culturally rich country with a blend of traditional African customs and French influences. The cultural landscape is vibrant, with numerous festivals and events that offer expats opportunities to engage and integrate into the local community.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Fête Nationale",
+        "description": "Celebrates Gabon's independence from France in 1960.",
+        "date": {
+          "fixed_date": "August 17",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the country's independence and national pride.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local celebrations and parades.",
+            "Respect local customs and dress appropriately."
+          ]
+        }
+      },
+      {
+        "name": "New Year's Day",
+        "local_name": "Jour de l'An",
+        "description": "Celebration of the first day of the year.",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the beginning of the new year.",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations and events.",
+            "Be mindful of cultural norms during festivities."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Bwiti Festival",
+        "local_name": "Fête de Bwiti",
+        "description": "A traditional spiritual festival celebrated by the Fang people.",
+        "date": {
+          "lunar_date": "Varies",
+          "date_description": "Based on lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebrates the Bwiti religion and its practices.",
+        "typical_activities": [
+          "Rituals",
+          "Dancing",
+          "Music"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Estuaire",
+            "Ogooué-Ivindo"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Participation is typically limited to observers.",
+            "Respect the spiritual nature of the festival."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Gabonese Carnival",
+        "local_name": "Carnaval Gabonais",
+        "description": "A vibrant celebration featuring parades and cultural displays.",
+        "date": {
+          "fixed_date": "February",
+          "date_description": "Held annually in February"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Showcases Gabonese culture and traditions.",
+        "typical_activities": [
+          "Parades",
+          "Costume displays",
+          "Music and dance"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Libreville",
+            "Port-Gentil"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Expats are encouraged to participate in parades.",
+            "Costumes are often worn, so consider dressing up."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "local_name": "Noël",
+        "description": "Celebration of the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "A major Christian holiday celebrated by many Gabonese.",
+        "typical_activities": [
+          "Church services",
+          "Family meals",
+          "Gift exchanges"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local church services.",
+            "Participate in family gatherings if invited."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public holidays are observed nationwide, and businesses may close during these times.",
+        "source": "Gabonese Ministry of Culture"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Gabon offers a mix of public, private, and international schools, with education being compulsory from ages 6 to 16. The education system is influenced by the French model, and French is the primary language of instruction. Expat families often opt for international schools due to language and curriculum preferences.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "6 to 16 years",
+      "progression_path": "Primary to Secondary to Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate communities.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3 to 18 years",
+        "fees_range": "5,000,000 to 15,000,000 XAF per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance test"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "American International School of Libreville",
+          "Ecole Ruban Vert"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "French National Curriculum"
+        ],
+        "language_of_instruction": [
+          "French"
+        ],
+        "age_range": "6 to 18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residency",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools that may offer different curricula.",
+        "curriculum": [
+          "French National Curriculum",
+          "Bilingual Programs"
+        ],
+        "language_of_instruction": [
+          "French",
+          "English"
+        ],
+        "age_range": "3 to 18 years",
+        "fees_range": "1,000,000 to 10,000,000 XAF per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records"
+        ],
+        "availability": "Major cities"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "French National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "French proficiency required for public schools; English proficiency for international schools",
+      "examination_systems": [
+        "Baccalauréat",
+        "IGCSE",
+        "IB Diploma"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Term 1: September to December",
+        "Term 2: January to March",
+        "Term 3: April to June"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Université Omar Bongo",
+            "Université des Sciences et Techniques de Masuku"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions with specialized programs.",
+          "notable_examples": [
+            "Institut Supérieur de Technologie"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with French universities",
+        "Partnerships with international institutions"
+      ],
+      "admission_requirements": [
+        "Baccalauréat or equivalent",
+        "Entrance exam"
+      ],
+      "visa_information": "Student visa required for international students",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "International scholarships for specific programs"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Special needs education"
+      ],
+      "schools": [
+        "Centre d'Education Spécialisée de Libreville"
+      ],
+      "legal_rights": "Children with disabilities have the right to education and support services."
+    },
+    "language_considerations": [
+      "French is the primary language of instruction in public schools.",
+      "International schools offer instruction in English.",
+      "Bilingual programs are available in some private schools."
+    ],
+    "registration_process": [
+      "Contact the school directly for application forms.",
+      "Submit required documents such as birth certificate and previous school records.",
+      "Attend an interview or entrance test if required."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: 1,000,000 to 10,000,000 XAF per year",
+        "International schools: 5,000,000 to 15,000,000 XAF per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and supplies",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international schools",
+        "Government aid for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by international bodies such as the Council of International Schools.",
+      "Public and private schools follow the Ministry of Education's standards."
+    ],
+    "legal_notes": [
+      {
+        "title": "Education is compulsory for children aged 6 to 16.",
+        "source": "Gabonese Ministry of Education"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Gabon offers a range of employment opportunities, particularly in the oil and mining sectors. The job market is competitive, and proficiency in French is often required. Work permits are necessary for foreign workers, and the process can be complex. Business opportunities exist, especially in sectors like construction, telecommunications, and agriculture.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Gabonese employer",
+        "Submit application through the employer to the Ministry of Labor",
+        "Provide necessary documentation including passport, employment contract, and proof of qualifications"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications",
+        "Medical certificate"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "Approximately 200,000 XAF",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract and proof of continued employment"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits are employer-specific and must be renewed if changing jobs.",
+          "source": "Gabonese Ministry of Labor"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Gabonese company",
+          "Approval of work permit"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Work visas are contingent on holding a valid work permit.",
+            "source": "Gabonese Immigration Authority"
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Proof of business activities",
+          "Invitation from a Gabonese business"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Limited to business meetings and negotiations",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Business visas do not permit employment.",
+            "source": "Gabonese Immigration Authority"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Gabon for more than 183 days in a calendar year",
+        "Permanent home in Gabon"
+      ],
+      "income_tax_rates": "0% to 35% depending on income level",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "France",
+        "Belgium"
+      ],
+      "special_expat_provisions": [
+        "Expatriates may be eligible for certain tax exemptions based on bilateral agreements."
+      ],
+      "double_taxation_agreements": [
+        "France",
+        "Belgium"
+      ],
+      "legal_notes": [
+        {
+          "title": "Ensure compliance with local tax laws to avoid penalties.",
+          "source": "Gabonese Tax Authority"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "16% of gross salary (8% employer, 8% employee)",
+      "exemptions": [
+        "Diplomatic staff"
+      ],
+      "legal_notes": [
+        {
+          "title": "Foreign workers must contribute to the Gabonese social security system unless exempted by international agreements.",
+          "source": "Gabonese Social Security Fund"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Work Visa with freelance endorsement"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with the Gabonese Chamber of Commerce",
+        "Obtain necessary permits and licenses"
+      ],
+      "taxation": "Subject to personal income tax and business taxes",
+      "legal_notes": [
+        {
+          "title": "Freelancers must comply with local business registration and tax requirements.",
+          "source": "Gabonese Chamber of Commerce"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Digital nomads must enter on a tourist or business visa and are not permitted to work for Gabonese companies.",
+          "source": "Gabonese Immigration Authority"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "150,000 XAF per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime paid at 150% of normal rate",
+      "paid_leave_entitlement": "24 days per year",
+      "maternity_paternity_leave": "14 weeks maternity leave, 10 days paternity leave",
+      "termination_rules": "Notice period of 1 month required for termination",
+      "legal_notes": [
+        {
+          "title": "Employment contracts must comply with the Labor Code of Gabon.",
+          "source": "Gabonese Ministry of Labor"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors may require local partnership"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Limited Liability Company",
+        "Public Limited Company"
+      ],
+      "minimum_capital_requirements": "1,000,000 XAF for LLC",
+      "foreign_ownership_limits": "No limits in most sectors",
+      "legal_notes": [
+        {
+          "title": "Foreign investors are encouraged, but some sectors may have restrictions.",
+          "source": "Gabonese Investment Promotion Agency"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Ensure compliance with all local employment and business laws to avoid legal issues.",
+        "source": "Gabonese Ministry of Labor"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Gabon",
+    "summary": "Gabonese etiquette is a blend of traditional African customs and French influences. Understanding local social customs, business etiquette, and communication styles is essential for expats to integrate smoothly into Gabonese society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes are common and should be warm and friendly.",
+          "It's customary to ask about the family and well-being during greetings."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Social Gatherings",
+        "practices": [
+          "Arrive on time, but being slightly late is often acceptable.",
+          "Bring a small gift, such as sweets or wine, when invited to someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing politics or criticizing the government.",
+        "severity": "Severe",
+        "context": "Public and private conversations",
+        "recommendation": "Avoid political discussions unless you know the person well."
+      },
+      {
+        "description": "Using the left hand for eating or giving items.",
+        "severity": "Moderate",
+        "context": "Dining and social interactions",
+        "recommendation": "Use the right hand for eating and handing over items."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may not start on time.",
+        "Begin meetings with small talk before discussing business."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but are appreciated.",
+        "If giving a gift, choose something modest and of good quality."
+      ],
+      "negotiation_style": [
+        "Negotiations may be slow; patience is key.",
+        "Building personal relationships is important for successful negotiations."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Present and receive cards with both hands."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to begin eating before you start.",
+        "It's polite to try a bit of everything offered."
+      ],
+      "common_dishes": [
+        "Poulet Nyembwe",
+        "Poisson Braisé"
+      ],
+      "dining_customs": [
+        "Meals are often a communal affair.",
+        "It's common to share dishes."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory. A 10% tip is considered generous."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Bonjour",
+          "pronunciation": "bohn-zhoor",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Merci",
+          "pronunciation": "mehr-see",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Monsieur",
+        "Madame"
+      ],
+      "tone_and_volume": "Maintain a moderate tone and volume; avoid speaking too loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Personal wealth"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Informal settings"
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude or impolite",
+          "appropriate_use": "Avoid in formal settings",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Gabonese people may stand closer than Westerners are used to.",
+      "touching": "Handshakes are common; hugs are reserved for close friends.",
+      "eye_contact": "Maintain eye contact during conversations, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "Islam",
+        "Traditional African religions"
+      ],
+      "common_practices": [
+        "Attending church services",
+        "Observing religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting religious sites.",
+        "Remove shoes if required."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebration of the birth of Jesus Christ.",
+          "public_observances": "Church services and family gatherings."
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "Varies",
+          "significance": "Marks the end of Ramadan.",
+          "public_observances": "Prayers and feasting."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat attire is common.",
+      "business": "Formal business attire is expected.",
+      "religious_sites": "Modest clothing is required.",
+      "beaches_and_tourist_areas": "Swimwear is appropriate at beaches, but cover up when leaving the beach."
+    },
+    "tipping_culture": "Tipping is not obligatory but appreciated. A 10% tip is customary in restaurants.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings.",
+      "Avoid giving overly expensive gifts, as it may be seen as showy."
+    ],
+    "public_behavior": [
+      "Public displays of affection should be minimal.",
+      "Respect elders and authority figures."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift when visiting someone's home.",
+      "Compliment the host on their hospitality."
+    ],
+    "regional_differences": [
+      {
+        "region": "Libreville",
+        "notable_differences": [
+          "More Western influence in business and social settings."
+        ]
+      },
+      {
+        "region": "Rural Areas",
+        "notable_differences": [
+          "Traditional customs are more prevalent."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Respect local customs and traditions to avoid misunderstandings.",
+        "source": "Gabonese Ministry of Culture"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Gabon",
+    "summary": "Gabon offers a developing internet infrastructure with growing mobile coverage and internet speeds. Expats and digital nomads can find reliable connectivity in major cities, though rural areas may have limited access.",
+    "introduction": "Gabon is working towards improving its internet infrastructure, with a focus on expanding mobile networks and increasing internet speeds. While urban areas like Libreville and Port-Gentil have better connectivity, rural regions may experience slower speeds and less reliable service.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Gabon offer a range of services, including broadband and mobile internet.",
+        "apps_websites": [
+          {
+            "name": "Gabon Telecom",
+            "type": "both",
+            "description": "The leading ISP in Gabon, offering broadband and mobile internet services.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on speed and data limits.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by locals and expats in urban areas.",
+            "international_alternatives": [
+              {
+                "name": "Orange",
+                "type": "both",
+                "description": "International telecom operator providing services in Gabon.",
+                "languages": [
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "Web",
+                  "iOS",
+                  "Android"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Offers competitive pricing for mobile and broadband services.",
+                "popularity_score": 7,
+                "user_base_description": "Popular among expats and locals for its reliability.",
+                "links": {
+                  "website": "https://www.orange.com"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.gabontelecom.ga"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Mobile network operators provide extensive coverage in urban areas, with growing reach in rural regions.",
+        "apps_websites": [
+          {
+            "name": "Airtel Gabon",
+            "type": "both",
+            "description": "A major mobile network operator offering voice and data services.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Prepaid and postpaid plans available.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used for its extensive coverage and competitive pricing.",
+            "links": {
+              "website": "https://www.airtel.ga"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 62% of the population has internet access.",
+      "mobile_usage": "High mobile phone penetration with over 90% of the population using mobile phones.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Fiber optic connections are available in major cities.",
+        "Rural areas may experience slower internet speeds and less reliable connectivity."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet censorship is minimal, but users should be aware of local laws regarding online content.",
+        "source": "Gabonese Telecommunications Authority"
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for communication and news.",
+      "WhatsApp and Facebook are popular platforms for staying connected."
+    ],
+    "recent_trends": [
+      "Increased investment in fiber optic infrastructure.",
+      "Growing interest in digital services and e-commerce."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure internet access.",
+      "Choose a reliable ISP with good customer service for the best experience."
+    ]
+  },
+  "language": {
+    "summary": "French is the official language of Gabon, widely used in government, education, and business. While many Gabonese speak local languages, French is essential for expats to navigate daily life and work environments.",
+    "official": true,
+    "name": {
+      "english": "French",
+      "native": "Français",
+      "nativeScript": "Français"
+    },
+    "iso639Code": "fr",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "French grammar and pronunciation can be challenging for English speakers.",
+      "The use of gendered nouns and verb conjugations requires practice."
+    ],
+    "percentageOfSpeakers": 80,
+    "useInBusiness": "French is the primary language used in business settings, making it crucial for professional communication.",
+    "useInTourism": "French is predominantly used in the tourism industry, with limited English support available.",
+    "keyPhrases": [
+      {
+        "phrase": "Bonjour",
+        "pronunciation": "bohn-zhoor",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Merci",
+        "pronunciation": "mehr-see",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Parlez-vous anglais?",
+        "pronunciation": "par-lay voo ahn-glay?",
+        "meaning": "Do you speak English?"
+      }
+    ],
+    "majorDialects": [],
+    "otherSpokenLanguages": [
+      {
+        "name": "Fang",
+        "percentage": 32,
+        "regions": [
+          "Northern Gabon",
+          "Libreville"
+        ],
+        "usefulnessForExpats": "Useful for social integration in regions where Fang is predominant."
+      },
+      {
+        "name": "Myene",
+        "percentage": 10,
+        "regions": [
+          "Coastal regions"
+        ],
+        "usefulnessForExpats": "Limited usefulness unless residing in specific coastal areas."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering French courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française",
+        "description": "Offers structured French language courses in Gabon.",
+        "link": {
+          "url": "https://www.alliancefr.org",
+          "title": "Alliance Française"
+        },
+        "cost": "Varies by course level",
+        "bestFor": [
+          "Structured learning",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Provides free online resources for learning French.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages/french/",
+          "title": "BBC Languages"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-study",
+          "Supplementary learning"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "All official documents must be in French, and legal proceedings are conducted in French.",
+        "source": "Gabonese Ministry of Justice"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Gabon is governed by both civil and customary laws. Foreigners can marry in Gabon, but must adhere to specific legal requirements. Civil marriages are mandatory for legal recognition, and religious ceremonies can be performed additionally. The process involves several steps, including document preparation and registration at the local civil registry.",
+    "legal_notes": [
+      {
+        "title": "All documents must be translated into French and certified by the relevant authorities.",
+        "source": "Gabonese Ministry of Justice"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Gabon",
+      "Proof of integration into Gabonese society",
+      "Basic knowledge of French"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Gabon are recognized abroad if registered with the local civil registry.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "An official copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that the individual is free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Proof of Residence",
+        "description": "Document showing legal residence in Gabon.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and prepare all required documents, ensuring they are translated and authenticated.",
+          "estimated_time": "2-4 weeks",
+          "location": "Home country and Gabon",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Passport",
+            "Proof of Residence"
+          ]
+        },
+        {
+          "name": "Civil Registry Appointment",
+          "description": "Schedule an appointment at the local civil registry to submit documents and apply for marriage.",
+          "estimated_time": "1 day",
+          "location": "Local civil registry",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Passport",
+            "Proof of Residence"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Attend the civil marriage ceremony at the registry office.",
+          "estimated_time": "1 day",
+          "location": "Local civil registry",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "3-6 weeks",
+      "total_estimated_cost": "50,000 XAF"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Islamic"
+      ],
+      "notes": "Religious ceremonies are optional and must follow the civil marriage."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Signed before the marriage",
+        "Witnessed by a legal professional"
+      ],
+      "notes": "Prenuptial agreements must comply with Gabonese law and be registered with the civil registry."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Inheritance laws favor direct descendants, but spouses have rights to a portion of the estate."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "1 year",
+        "2 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of financial support",
+        "Health insurance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party through the civil court system.",
+      "grounds": [
+        "Adultery",
+        "Desertion",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "Gabon has a diverse media landscape with a mix of state-owned and private outlets. While French is the predominant language, there are limited English-language resources available. The media environment is characterized by government influence, but digital platforms are increasingly popular among the youth and expat communities.",
+    "media_landscape_overview": "Gabonese media includes newspapers, television, radio, and online platforms. The government maintains significant control over major outlets, although private media exists. The rise of digital media is changing how information is consumed, with social media playing a crucial role in news dissemination.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Press freedom in Gabon is limited, with government influence over media content. Journalists face challenges such as censorship and legal restrictions.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "L'Union",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "http://www.union.sonapresse.com",
+        "description": "The leading daily newspaper in Gabon, covering national and international news.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      },
+      {
+        "name": "Gabon 24",
+        "type": "television",
+        "language": [
+          "French"
+        ],
+        "website": "http://www.gabon24.ga",
+        "description": "A state-owned television channel providing news and entertainment.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "Television",
+          "Online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Gabon Review",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.gabonreview.com",
+        "description": "An online platform offering news and analysis about Gabon in English.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Libreville",
+        "description": "The capital city with a concentration of media outlets.",
+        "local_outlets": [
+          {
+            "name": "Radio Gabon",
+            "type": "radio",
+            "language": [
+              "French"
+            ],
+            "website": "http://www.radiogabon.ga",
+            "description": "A popular radio station providing news and music.",
+            "coverage": "local",
+            "ownership": "State-owned",
+            "political_leaning": "state-owned",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Radio",
+              "Online"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Gabon Review",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.gabonreview.com",
+        "description": "An online platform offering news and analysis about Gabon in English.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Gabon Actu",
+          "type": "online",
+          "language": [
+            "French"
+          ],
+          "website": "http://www.gabonactu.com",
+          "description": "A digital platform providing news updates and articles.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Online"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Gabon Media Time",
+          "type": "online",
+          "language": [
+            "French"
+          ],
+          "website": "http://www.gabonmediatime.com",
+          "description": "An aggregator providing a wide range of news articles from various sources.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Online"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/destination/africa/gabon/",
+          "title": "Expat.com Gabon Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider using a VPN for unrestricted access to international news.",
+      "Follow multiple sources to get a balanced view of current events.",
+      "Engage with local social media groups to stay informed about community news."
+    ],
+    "legal_notes": [
+      {
+        "title": "Journalists must adhere to Gabonese laws regarding press and publication.",
+        "source": "Gabonese Ministry of Communication"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Gabon offers a variety of meetups and social gatherings that cater to expats, focusing on community building, language exchange, and social integration. These events provide opportunities for networking and cultural immersion, helping expats settle into Gabonese society.",
+    "legal_notes": [
+      {
+        "title": "Participation in social groups and events should respect local customs and regulations.",
+        "source": "Gabonese Ministry of Culture"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and creating local community groups and events.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats and locals interested in social and professional networking",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various groups on Facebook cater to expats in Gabon, offering a space to share information and organize events.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Institut Français du Gabon",
+        "type": "offline",
+        "description": "A cultural center in Libreville offering events, language courses, and cultural activities.",
+        "url": "http://www.institutfrancais-gabon.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "French"
+        ],
+        "typical_demographics": "Expats, locals, and French speakers",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Le Pelisson Café",
+        "type": "offline",
+        "description": "A popular café in Libreville that hosts informal meetups and social gatherings.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "French",
+          "English"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Cost of food and drinks"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Expat Networking Night",
+        "frequency": "Monthly",
+        "description": "A networking event for expats to meet and connect with each other.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/expat-networking-gabon",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Libreville"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Language Exchange Meetup",
+        "frequency": "Bi-weekly",
+        "description": "A casual meetup for language enthusiasts to practice French and other languages.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/languageexchangegabon",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "neighborhoods": [
+          "Libreville"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Gabon Expats",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community of expats living in Gabon, offering support and organizing social events.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/gabonexpats",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Libreville Cultural Club",
+        "focus": [
+          "Cultural Exchange",
+          "Community Building"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group focused on cultural exchange and community activities in Libreville.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural workshops",
+          "Community service"
+        ],
+        "links": [
+          {
+            "url": "http://www.institutfrancais-gabon.com",
+            "title": "Institut Français du Gabon"
+          }
+        ],
+        "platforms": [
+          "Institut Français du Gabon"
+        ],
+        "language_requirements": [
+          "French"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Gabon Business Network",
+        "industry": "Business",
+        "description": "A network for professionals in Gabon to connect and share business opportunities.",
+        "key_organizations": [
+          {
+            "name": "Gabon Chamber of Commerce",
+            "type": "Chamber of Commerce",
+            "description": "Supports business development and networking in Gabon.",
+            "links": [
+              {
+                "url": "http://www.ccigabon.com",
+                "title": "Chamber of Commerce"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Breakfast",
+            "frequency": "Monthly",
+            "description": "A breakfast meeting for business professionals to network and discuss industry trends.",
+            "typical_attendance": "30-50 people",
+            "links": [
+              {
+                "url": "http://www.ccigabon.com/events",
+                "title": "Event Page"
+              }
+            ],
+            "platforms": [
+              "Gabon Chamber of Commerce"
+            ],
+            "neighborhoods": [
+              "Libreville"
+            ],
+            "entry_requirements": "Open to business professionals",
+            "cost_range": "10,000-20,000 XAF"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social gatherings in Gabon are often informal and relaxed.",
+        "Networking is typically done in person rather than online."
+      ],
+      "etiquette_tips": [
+        "Be punctual for meetings, but expect some flexibility with start times.",
+        "Dress modestly for social events, especially in formal settings."
+      ],
+      "common_misconceptions": [
+        "Assuming everyone speaks English; French is the primary language.",
+        "Underestimating the importance of personal relationships in business."
+      ],
+      "friendship_formation": "Friendships are often formed through shared activities and regular social interactions.",
+      "business_networking": "Building personal relationships is crucial for successful business networking."
+    },
+    "city_specific_info": [
+      {
+        "city": "Libreville",
+        "description": "The capital city of Gabon, known for its vibrant expat community and cultural diversity.",
+        "popular_areas": [
+          "Centre Ville",
+          "Glass"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in less populated areas at night.",
+        "transportation_tips": "Taxis are widely available, and car rentals are a convenient option."
+      },
+      {
+        "city": "Port-Gentil",
+        "description": "A major port city with a growing expat community, especially in the oil industry.",
+        "popular_areas": [
+          "Downtown",
+          "Sogara"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Safe, but remain vigilant in unfamiliar areas.",
+        "transportation_tips": "Public transport is limited; consider renting a car."
+      }
+    ],
+    "seasonal_considerations": [
+      "During the rainy season, some outdoor events may be canceled or rescheduled."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange programs are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "Informal meetups",
+        "Structured language classes"
+      ],
+      "platforms": [
+        "Meetup",
+        "Institut Français du Gabon"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Gabon Retirees Club",
+          "focus": [
+            "Social Activities",
+            "Support"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees in Gabon to connect and support each other.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Monthly lunches",
+            "Day trips"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/gabonretirees",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural outings"
+      ],
+      "considerations": [
+        "Access to healthcare facilities",
+        "Social security benefits"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Gabon Family Network",
+          "focus": [
+            "Family Activities",
+            "Support"
+          ],
+          "size": "Medium",
+          "established": "2015",
+          "description": "A network for families in Gabon to connect and share resources.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Family picnics",
+            "Educational workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/gabonfamilynetwork",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Playdates",
+        "Family-friendly events"
+      ],
+      "considerations": [
+        "Access to international schools",
+        "Child-friendly amenities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Gabon",
+    "summary": "Gabon offers a range of real estate options for expats, from modern apartments in urban areas to spacious villas in suburban settings. The property market is developing, with opportunities for both buying and renting. Foreigners face some restrictions on land ownership but can purchase properties with certain conditions.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "30 years",
+        "50 years"
+      ],
+      "renewal_options": [
+        "Negotiable with the landowner"
+      ],
+      "notes": [
+        "Leasehold agreements must be registered with local authorities."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreigners can purchase property but not land. Leasehold agreements are a common alternative.",
+        "source": "Gabonese Ministry of Housing"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "50,000,000 - 150,000,000 XAF",
+        "notes": [
+          "Condos are popular in urban areas like Libreville."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "150,000,000 - 500,000,000 XAF",
+        "notes": [
+          "Villas often come with gardens and pools."
+        ],
+        "suitable_for": [
+          "Families",
+          "Executives"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "100,000,000 - 300,000,000 XAF",
+        "notes": [
+          "Houses are available in both urban and suburban areas."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Libreville",
+        "description": "The capital city with a mix of modern and traditional housing options.",
+        "average_price_per_sqm": 1000000,
+        "currency": "XAF",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Port-Gentil",
+        "description": "A major port city known for its oil industry and expat community.",
+        "average_price_per_sqm": 800000,
+        "currency": "XAF",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Beaches",
+          "Restaurants",
+          "Marinas"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property through a real estate agent.",
+        "Negotiate the purchase price and terms.",
+        "Conduct a property inspection.",
+        "Sign a preliminary sales agreement.",
+        "Complete due diligence and obtain necessary approvals.",
+        "Sign the final sales contract and register the property."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary sales agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "5-8%",
+      "term_lengths": [
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Mortgages are available from local banks, but terms may vary."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of property ownership",
+          "Financial stability"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Residence visas are linked to property ownership."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 15,
+      "stamp_duty": 5,
+      "inheritance_tax": 10,
+      "notes": [
+        "Taxes are subject to change based on government policy."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Gabon Realty",
+        "website": "https://www.gabonrealty.ga",
+        "contact": "info@gabonrealty.ga",
+        "email": "info@gabonrealty.ga",
+        "phone": "+241 01 234 5678",
+        "legal_notes": [
+          {
+            "title": "Ensure all transactions are conducted in accordance with Gabonese law.",
+            "source": "Gabon Realty Legal Team"
+          }
+        ],
+        "image_url": "https://www.gabonrealty.ga/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "French",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "XAF",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in French",
+        "Limited English-speaking agents"
+      ],
+      "tips": [
+        "Hire a bilingual agent",
+        "Use translation services for documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.gabonrealestateguide.com",
+        "title": "Gabon Real Estate Guide"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Gabon",
+    "summary": "Gabon offers a variety of transportation options, including public transport, ride-hailing services, and driving. While public transport is limited, expats can rely on taxis and ride-hailing apps for local mobility. Driving is common, but road conditions can vary. International travel is facilitated through major airports in Libreville and Port-Gentil.",
+    "majorCities": [
+      {
+        "name": "Libreville",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Major airport",
+          "Central hub for taxis and buses"
+        ]
+      },
+      {
+        "name": "Port-Gentil",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Port city",
+          "Limited public transport"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Libreville Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Libreville"
+        ],
+        "operatingHours": "6 AM - 9 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "200 XAF",
+          "monthly": "5000 XAF"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses can be crowded during peak hours",
+          "Keep small change for fare payment"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yango",
+        "availability": [
+          "Libreville",
+          "Port-Gentil"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card"
+        ],
+        "averageCost": "1000-3000 XAF per ride",
+        "apps": [
+          {
+            "url": "https://yango.com",
+            "title": "Yango App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check driver ratings before booking",
+          "Confirm fare estimate before starting the ride"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Gabonese driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies, with some well-maintained roads in cities and rougher roads in rural areas",
+      "trafficLevels": "Moderate to heavy in cities",
+      "parkingAvailability": "Limited in city centers, more available in suburban areas",
+      "fuelCost": "Approx. 600 XAF per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz"
+        ],
+        "averageCosts": "50,000 XAF per day",
+        "insuranceRequirements": "Mandatory third-party liability insurance"
+      },
+      "tips": [
+        "Drive cautiously, especially at night",
+        "Be aware of local traffic laws"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Libreville to Port-Gentil",
+            "Libreville to Franceville"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.gabonbus.com",
+              "title": "Gabon Bus Booking"
+            }
+          ],
+          "averageCost": "10,000-20,000 XAF",
+          "comfort": "Basic",
+          "duration": "4-8 hours depending on the route"
+        },
+        {
+          "type": "Domestic Flight",
+          "routes": [
+            "Libreville to Port-Gentil",
+            "Libreville to Franceville"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.africanaviation.com",
+              "title": "African Aviation"
+            }
+          ],
+          "averageCost": "100,000-200,000 XAF",
+          "comfort": "Standard",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance during peak travel seasons",
+        "Check flight schedules as they can change frequently"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Ride-hailing services are cost-effective for short distances",
+      "safetyTips": [
+        "Avoid traveling alone at night",
+        "Use reputable taxi services"
+      ],
+      "accessibilityNotes": "Public transport may not be accessible for those with mobility issues"
+    },
+    "seasonalConsiderations": [
+      "Roads can become muddy and difficult to navigate during the rainy season"
+    ],
+    "legal_notes": [
+      {
+        "title": "Ensure your vehicle is insured and all documents are up to date.",
+        "source": "Gabonese Ministry of Transport"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Gabon has an equatorial climate characterized by high temperatures and humidity throughout the year. The country experiences distinct wet and dry seasons, with regional variations in weather patterns. Expats should prepare for a hot and humid environment, particularly in coastal regions.",
+    "climate_classification": "Tropical rainforest climate (Af)",
+    "seasons": [
+      {
+        "name": "Rainy Season",
+        "months": [
+          "October",
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "The rainy season in Gabon is characterized by heavy rainfall and high humidity. Thunderstorms are common, and temperatures remain warm.",
+        "expat_considerations": [
+          "Prepare for frequent rain and potential flooding.",
+          "Ensure housing has adequate drainage and waterproofing.",
+          "Plan indoor activities during heavy downpours."
+        ]
+      },
+      {
+        "name": "Dry Season",
+        "months": [
+          "June",
+          "July",
+          "August",
+          "September"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 21,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 70
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "The dry season is marked by lower humidity and less rainfall. Temperatures are slightly cooler, making it a more comfortable time for outdoor activities.",
+        "expat_considerations": [
+          "Ideal time for travel and outdoor exploration.",
+          "Less risk of mosquito-borne diseases due to reduced standing water.",
+          "Plan for cooler evenings, especially inland."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 35,
+      "seasonal_variations": [
+        {
+          "season": "Rainy Season",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Dry Season",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "Dust",
+            "PM10"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with occasional spikes in pollutants.",
+        "Sensitive groups should monitor air quality during the dry season."
+      ],
+      "best_regions": [
+        "Coastal areas",
+        "Libreville"
+      ],
+      "worst_regions": [
+        "Inland areas during the dry season"
+      ]
+    },
+    "humidity_overview": "Gabon experiences high humidity year-round, with levels often exceeding 80%. Coastal areas tend to be more humid than inland regions.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas",
+          "River basins"
+        ],
+        "typical_season": [
+          "Rainy Season"
+        ],
+        "preparation_tips": [
+          "Ensure proper drainage around homes.",
+          "Have an emergency kit ready.",
+          "Stay informed about weather forecasts."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.gabonemergency.gov",
+            "title": "Gabon Emergency Services"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Coastal Gabon",
+        "cities": [
+          "Libreville",
+          "Port-Gentil"
+        ],
+        "climate_type": "Tropical rainforest",
+        "description": "Coastal regions experience higher humidity and more consistent rainfall throughout the year.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher humidity levels",
+          "More frequent rain showers"
+        ]
+      },
+      {
+        "region": "Inland Gabon",
+        "cities": [
+          "Franceville",
+          "Oyem"
+        ],
+        "climate_type": "Tropical savanna",
+        "description": "Inland areas have a slightly drier climate with more pronounced dry and wet seasons.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "More distinct seasonal changes",
+          "Cooler temperatures in the dry season"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "June",
+      "July",
+      "August",
+      "September"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Coastal living",
+        "regions": [
+          "Libreville",
+          "Port-Gentil"
+        ],
+        "why": "Access to amenities, international schools, and a vibrant expat community."
+      },
+      {
+        "preference": "Milder climate",
+        "regions": [
+          "Franceville"
+        ],
+        "why": "Less humidity and cooler temperatures during the dry season."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Light sweater for cooler evenings"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Light jacket for evenings"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Mosquito-borne diseases like malaria are prevalent; use repellent and nets.",
+      "Stay hydrated to cope with high humidity.",
+      "Monitor air quality if sensitive to pollutants."
+    ],
+    "legal_notes": [
+      {
+        "title": "Ensure compliance with local building codes for flood protection.",
+        "source": "Gabonese Ministry of Environment"
+      }
+    ]
+  }
+}

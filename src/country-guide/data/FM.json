@@ -1,0 +1,2362 @@
+{
+  "country_code": "FM",
+  "country": "Micronesia, Federated States of",
+  "banking": {
+    "country_code": "FM",
+    "country": "Micronesia, Federated States of",
+    "summary": "The banking system in the Federated States of Micronesia is relatively limited, with a few local banks and branches of foreign banks. Expatriates may find banking services basic compared to those in more developed countries. However, essential services such as savings and checking accounts, online banking, and international transfers are available.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": false,
+    "typical_opening_timeframe": "2-4 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of Address",
+          "Passport"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Employment Contract",
+          "Proof of Address",
+          "Passport"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of Address",
+      "Visa"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States"
+      ],
+      "reporting_requirements": [
+        "Annual Income Declaration"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Kommol nan open bank account.",
+          "pronunciation": "Koh-mohl nahn oh-pehn bank account."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "Kommol nan fees nan international transfers?",
+          "pronunciation": "Koh-mohl nahn fees nahn international transfers?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours are typically from 9 AM to 3 PM, Monday to Friday.",
+      "It is advisable to schedule appointments for more complex banking needs.",
+      "Cash is widely used, and ATMs may not be available in remote areas."
+    ],
+    "legal_notes": [
+      {
+        "note": "Banking regulations are overseen by the Banking Board of the Federated States of Micronesia."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank of the Federated States of Micronesia",
+        "international": false,
+        "english_support": true,
+        "website": "http://www.bankofmicronesia.com",
+        "expat_friendly_score": 6,
+        "mobile_app_available": false,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 50,
+          "checking": 100,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of Address",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Pohnpei",
+          "Chuuk"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 3,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Pohnpei",
+          "branch_locator_url": "http://www.bankofmicronesia.com/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Accounts are insured by the FSM Deposit Insurance Corporation."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "The cuisine of the Federated States of Micronesia is heavily influenced by its tropical environment and oceanic surroundings. Traditional dishes often feature seafood, coconut, and root vegetables. While local food is predominant, there are some expat-friendly options available, particularly in larger islands like Pohnpei and Chuuk.",
+    "cost_of_living": {
+      "budget_meal": "5-10 USD",
+      "mid_range_meal": "15-30 USD",
+      "high_end_meal": "50-100 USD",
+      "grocery_comparison": "Grocery prices are generally higher than in the continental U.S. due to import costs."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Pohnpei",
+        "description": "Pohnpei cuisine is known for its use of local ingredients such as breadfruit, taro, and fish.",
+        "signature_dishes": [
+          {
+            "name": "Pohnpei Pepper Chicken",
+            "description": "Chicken cooked with locally grown Pohnpei pepper, known for its unique flavor.",
+            "typical_price_range": "10-15 USD",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Sakau",
+            "description": "A traditional drink made from the roots of the kava plant, often consumed during social gatherings.",
+            "typical_price_range": "5-10 USD",
+            "dietary_notes": [
+              "Vegan"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Chuuk",
+        "description": "Chuukese cuisine features a variety of seafood and root vegetables, often prepared in traditional ways.",
+        "signature_dishes": [
+          {
+            "name": "Taro and Coconut Soup",
+            "description": "A hearty soup made with taro root and coconut milk.",
+            "typical_price_range": "8-12 USD",
+            "dietary_notes": [
+              "Vegan",
+              "Gluten-free"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Coconut",
+      "Taro",
+      "Breadfruit",
+      "Fish",
+      "Banana"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Grilling",
+      "Steaming",
+      "Fermenting"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are limited but available, mostly consisting of root vegetables and fruits.",
+        "common_options": [
+          "Taro dishes",
+          "Fruit salads"
+        ],
+        "challenges": [
+          "Limited variety in remote areas"
+        ],
+        "tips": [
+          "Consider supplementing with imported goods from local markets."
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Many traditional dishes are naturally gluten-free.",
+        "common_options": [
+          "Fish dishes",
+          "Coconut-based dishes"
+        ],
+        "challenges": [
+          "Cross-contamination in mixed kitchens"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly when dining out."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure seafood is fresh and properly cooked."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid raw or undercooked seafood from street vendors."
+      ],
+      "water_safety": "Tap water is not always safe to drink; bottled water is recommended.",
+      "common_issues": [
+        "Foodborne illnesses from improperly stored seafood"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Pohnpei State Hospital",
+          "Chuuk State Hospital"
+        ]
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "American",
+        "availability": "Moderate, mainly in larger towns",
+        "price_comparison": "Similar to mid-range local options",
+        "notable_restaurants": [
+          {
+            "name": "Rusty Anchor",
+            "location": "Kolonia, Pohnpei",
+            "price_range": "15-30 USD",
+            "description": "Offers a mix of American and local dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Limited, mostly in Pohnpei",
+        "price_comparison": "Comparable to local dining",
+        "notable_restaurants": [
+          {
+            "name": "China Star",
+            "location": "Kolonia, Pohnpei",
+            "price_range": "10-20 USD"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Ace Commercial Center",
+        "Palm Terrace"
+      ],
+      "local_markets": [
+        {
+          "name": "Pohnpei Public Market",
+          "location": "Kolonia, Pohnpei",
+          "specialty": "Fresh produce and seafood",
+          "operating_hours": "6 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Imported goods are typically 20-50% more expensive than local products.",
+      "online_options": [
+        "None"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "It is customary to share food with guests.",
+        "Eating with hands is common, especially for traditional dishes."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated in tourist areas.",
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "It is polite to try a bit of every dish offered."
+      ],
+      "cultural_notes": [
+        "Food is often seen as a communal experience.",
+        "Respect for elders is shown by serving them first."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season (May to October)",
+        "foods": [
+          "Breadfruit",
+          "Mangoes",
+          "Pineapples"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Island Cooking Experience",
+        "location": "Kolonia, Pohnpei",
+        "focus": "Traditional Micronesian dishes",
+        "price_range": "30-50 USD",
+        "languages_offered": [
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "None"
+    ]
+  },
+  "cultural": {
+    "country": "Micronesia, Federated States of",
+    "summary": "The Federated States of Micronesia (FSM) is a culturally rich nation with diverse traditions and customs. The country is made up of four states: Yap, Chuuk, Pohnpei, and Kosrae, each with its unique cultural identity. Traditional dances, music, and crafts are integral parts of Micronesian culture. Expatriates can immerse themselves in local customs by participating in festivals, attending community events, and respecting local traditions.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Constitution Day",
+        "local_name": "Constitution Day",
+        "description": "Celebrates the adoption of the FSM Constitution.",
+        "date": {
+          "fixed_date": "May 10",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the establishment of the FSM as a sovereign nation.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Community gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect local customs during celebrations.",
+            "Participate in community events if invited."
+          ]
+        }
+      },
+      {
+        "name": "FSM Independence Day",
+        "local_name": "Independence Day",
+        "description": "Commemorates the independence of FSM from the United States.",
+        "date": {
+          "fixed_date": "November 3",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates FSM's independence and sovereignty.",
+        "typical_activities": [
+          "Official ceremonies",
+          "Traditional dances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Attend public events as an observer.",
+            "Engage with locals to learn about the significance of the day."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Yap Day",
+        "local_name": "Yap Day",
+        "description": "A cultural festival celebrating Yapese traditions and customs.",
+        "date": {
+          "fixed_date": "March 1",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Showcases Yapese culture through traditional dances, crafts, and food.",
+        "typical_activities": [
+          "Traditional dances",
+          "Craft demonstrations",
+          "Local food tasting"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Yap"
+          ],
+          "main_celebration_locations": [
+            "Colonia"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect traditional attire requirements.",
+            "Participate in activities to learn about Yapese culture."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Chuuk Lagoon Festival",
+        "local_name": "Chuuk Lagoon Festival",
+        "description": "A celebration of Chuuk's maritime heritage and culture.",
+        "date": {
+          "date_description": "Varies annually, usually in July"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Highlights the importance of the sea in Chuukese culture.",
+        "typical_activities": [
+          "Canoe races",
+          "Cultural performances",
+          "Seafood feasts"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Chuuk"
+          ],
+          "main_celebration_locations": [
+            "Weno"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Engage with locals to understand the cultural significance.",
+            "Participate in non-competitive activities."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "local_name": "Christmas",
+        "description": "A Christian holiday celebrating the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "A major religious holiday observed by Christians worldwide.",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift exchanges"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local church services if invited.",
+            "Respect religious customs and practices."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays are regulated by the national government, but regional celebrations may vary by state."
+      }
+    ]
+  },
+  "education": {
+    "summary": "The education system in the Federated States of Micronesia (FSM) is influenced by the American education model, with public education available up to high school. Educational facilities are limited, especially on smaller islands, and resources may vary significantly between urban and rural areas.",
+    "structure": {
+      "levels": [
+        "Early Childhood Education",
+        "Elementary Education",
+        "Secondary Education",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 14",
+      "progression_path": "Students typically progress from elementary to secondary school, followed by opportunities for higher education either locally or abroad."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools providing education from elementary to high school.",
+        "curriculum": [
+          "FSM National Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residency",
+          "Birth certificate"
+        ],
+        "availability": "Widely available across all states"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering various curricula, often with a focus on religious or international education.",
+        "curriculum": [
+          "FSM National Curriculum",
+          "International Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Varies by school",
+        "admission_requirements": [
+          "Application form",
+          "Interview"
+        ],
+        "availability": "Limited, mostly in urban areas",
+        "notable_examples": [
+          "Xavier High School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering mainly to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "6-18",
+        "fees_range": "High",
+        "admission_requirements": [
+          "Application form",
+          "Interview",
+          "Previous school records"
+        ],
+        "availability": "Very limited"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "FSM National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American Curriculum"
+      ],
+      "language_requirements": "English is the primary language of instruction, though local languages may be used in early education.",
+      "examination_systems": [
+        "FSM National Examinations",
+        "International Baccalaureate Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "August to June",
+      "terms": [
+        "Fall Term",
+        "Spring Term"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Vacation"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "College of Micronesia-FSM",
+          "description": "The main institution for higher education in FSM, offering associate degrees and certificates.",
+          "notable_examples": [
+            "College of Micronesia-FSM"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with universities in the United States and other Pacific nations."
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination"
+      ],
+      "visa_information": "Student visas are required for international students, with support available through the institution."
+    },
+    "special_education": {
+      "services_available": [
+        "Individualized Education Programs (IEPs)",
+        "Speech therapy",
+        "Occupational therapy"
+      ],
+      "schools": [
+        "Special education services are integrated within public schools."
+      ],
+      "legal_rights": "Students with disabilities are entitled to appropriate education under FSM law."
+    },
+    "language_considerations": [
+      "English is the primary language of instruction.",
+      "Local languages may be used in early childhood education."
+    ],
+    "registration_process": [
+      "Contact the school directly for application forms.",
+      "Submit required documents such as birth certificate and proof of residency.",
+      "Attend an interview if required."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools are free.",
+        "Private and international schools range from $1,000 to $10,000 annually."
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and supplies",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for higher education",
+        "Government assistance for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "Schools are accredited by the FSM Department of Education.",
+      "Higher education institutions may have regional accreditation."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is governed by the FSM Department of Education, which sets standards and policies for all educational institutions."
+      }
+    ]
+  },
+  "employment": {
+    "country": "Micronesia, Federated States of",
+    "summary": "The job market in the Federated States of Micronesia is limited, with most opportunities in government, education, and tourism sectors. Foreigners can work, but they often require a work permit and a valid visa. Business opportunities exist in tourism, agriculture, and fisheries, but foreign investment is subject to restrictions.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application to the Division of Immigration and Labor",
+        "Provide proof of employment offer",
+        "Submit valid passport and visa",
+        "Pay application fee"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment offer",
+        "Proof of qualifications",
+        "Health certificate"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "100 USD",
+      "renewal_process": [
+        "Submit renewal application",
+        "Provide updated employment contract",
+        "Pay renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed annually."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Micronesian employer",
+          "Valid passport"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Allowed with a valid work permit",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work visas are contingent upon holding a valid work permit."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Proof of business activities",
+          "Valid passport"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Not allowed",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not permit employment."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183 days or more in a tax year"
+      ],
+      "income_tax_rates": "10% on income up to 11,000 USD, 15% on income over 11,000 USD",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 15",
+      "tax_treaties": [
+        "United States"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt if taxed in the home country"
+      ],
+      "double_taxation_agreements": [
+        "United States"
+      ],
+      "legal_notes": [
+        {
+          "note": "Taxation is governed by the FSM National Government."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Retirement",
+        "Disability",
+        "Survivor benefits"
+      ],
+      "contribution_rates": "7.5% of gross income",
+      "exemptions": [
+        "Diplomatic personnel"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the local government",
+        "Obtain a business license"
+      ],
+      "taxation": "Subject to income tax",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business regulations."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "No specific provisions for digital nomads exist."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "2.65 USD per hour",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "1.5 times the regular rate for hours over 40 per week",
+      "paid_leave_entitlement": "10 days per year",
+      "maternity_paternity_leave": "8 weeks maternity leave",
+      "termination_rules": "Notice period required, severance pay based on tenure",
+      "legal_notes": [
+        {
+          "note": "Employment laws are governed by the FSM Labor Code."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreign ownership limited in certain sectors"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Partnership",
+        "Corporation"
+      ],
+      "minimum_capital_requirements": "5,000 USD for foreign-owned businesses",
+      "foreign_ownership_limits": "Up to 49% in restricted sectors",
+      "legal_notes": [
+        {
+          "note": "Business regulations vary by state and sector."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment and business activities are subject to national and state regulations."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Micronesia, Federated States of",
+    "summary": "The Federated States of Micronesia is a culturally rich nation with diverse traditions and customs. Understanding local etiquette is crucial for expatriates to integrate smoothly into the community. Respect for elders, communal living, and traditional customs are highly valued.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet people with a smile and a slight nod.",
+          "Use titles and last names unless invited to use first names.",
+          "Respect for elders is paramount; always greet them first."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Community and Family",
+        "practices": [
+          "Participate in community events when invited.",
+          "Family gatherings are important; be respectful and courteous."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing at people or objects with your finger.",
+        "severity": "Mild",
+        "context": "General Social Interactions",
+        "recommendation": "Use your whole hand to gesture instead."
+      },
+      {
+        "description": "Discussing sensitive topics such as politics or religion.",
+        "severity": "Moderate",
+        "context": "Conversations",
+        "recommendation": "Avoid these topics unless you know the person well."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but meetings may start late.",
+        "Begin meetings with small talk to build rapport."
+      ],
+      "gift_giving": [
+        "Gifts are not expected but appreciated; avoid overly expensive items.",
+        "Present gifts with both hands as a sign of respect."
+      ],
+      "negotiation_style": [
+        "Decisions may take time; patience is important.",
+        "Focus on building relationships rather than aggressive bargaining."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Treat business cards with respect; do not write on them in front of the giver."
+      ],
+      "dress_code": "Business casual is generally acceptable, but formal attire may be required for official meetings."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "It is polite to try a bit of every dish offered."
+      ],
+      "common_dishes": [
+        "Taro and Coconut Soup",
+        "Pohnpei Pepper Chicken"
+      ],
+      "dining_customs": [
+        "Food is often shared communally.",
+        "It is common to eat with hands for traditional dishes."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated in tourist areas."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Kaselehlie",
+          "pronunciation": "Kah-seh-leh-lee",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Kommol tata",
+          "pronunciation": "Koh-mohl tah-tah",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Chief"
+      ],
+      "tone_and_volume": "Maintain a calm and moderate tone; avoid speaking loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal finances"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or acknowledgment",
+          "appropriate_use": "Use to show understanding or agreement."
+        },
+        {
+          "description": "Waving",
+          "meaning": "Greeting or farewell",
+          "appropriate_use": "Use to greet or say goodbye.",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Personal space is respected, but close proximity is common in crowded areas.",
+      "touching": "Handshakes are common; avoid overly familiar gestures with strangers.",
+      "eye_contact": "Maintain eye contact to show attentiveness, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays",
+        "Celebration of Christian holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Be respectful during religious services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Church services, family gatherings."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual and comfortable, suitable for tropical climate.",
+      "business": "Business casual; formal attire for official meetings.",
+      "religious_sites": "Modest clothing, covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches, but cover up when leaving the beach area."
+    },
+    "tipping_culture": "Tipping is not a common practice but is appreciated in tourist areas.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected; avoid overly expensive items.",
+      "Present gifts with both hands as a sign of respect."
+    ],
+    "public_behavior": [
+      "Respect for elders is important; greet them first.",
+      "Avoid public displays of affection."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering a home.",
+      "Bring a small gift, such as food or drink, when visiting."
+    ],
+    "regional_differences": [
+      {
+        "region": "Yap",
+        "notable_differences": [
+          "Traditional dress is more common in rural areas.",
+          "Yap Day is a significant cultural event."
+        ]
+      },
+      {
+        "region": "Chuuk",
+        "notable_differences": [
+          "Chuuk Lagoon Festival highlights maritime culture.",
+          "Traditional navigation and canoe building are important cultural aspects."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Etiquette and customs may vary between the different states of Micronesia; it is advisable to learn about local practices."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Micronesia, Federated States of",
+    "summary": "Internet connectivity in the Federated States of Micronesia is developing, with limited infrastructure and varying speeds across the islands. While mobile coverage is improving, digital services can be inconsistent, posing challenges for digital nomads.",
+    "introduction": "The Federated States of Micronesia (FSM) is an island nation in the Pacific Ocean, where internet infrastructure is still in the growth phase. Connectivity varies significantly between urban centers and remote islands, impacting internet speeds and mobile coverage.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering internet services in FSM.",
+        "apps_websites": [
+          {
+            "name": "FSM Telecom",
+            "type": "website",
+            "description": "FSM Telecom is the primary internet service provider in Micronesia, offering broadband and mobile internet services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Monthly plans vary based on speed and data limits.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by residents and businesses across FSM.",
+            "links": {
+              "website": "http://www.fsmtc.fm"
+            },
+            "media": [
+              {
+                "url": "http://www.fsmtc.fm/images/logo.png",
+                "type": "image",
+                "caption": "FSM Telecom Logo",
+                "alt": "FSM Telecom Logo"
+              }
+            ],
+            "legal_considerations": [
+              "Subject to FSM telecommunications regulations."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Networks",
+        "description": "Mobile network providers and coverage in FSM.",
+        "apps_websites": [
+          {
+            "name": "FSM Telecom Mobile",
+            "type": "both",
+            "description": "FSM Telecom provides mobile network services with coverage across the main islands.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Prepaid and postpaid plans available.",
+            "popularity_score": 7,
+            "user_base_description": "Main mobile service provider in FSM, used by locals and expats.",
+            "links": {
+              "website": "http://www.fsmtc.fm/mobile",
+              "app_store": "https://apps.apple.com/app/fsm-telecom-mobile/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=fsm.telecom.mobile"
+            },
+            "media": [
+              {
+                "url": "http://www.fsmtc.fm/images/mobile-network.jpg",
+                "type": "image",
+                "caption": "FSM Telecom Mobile Network",
+                "alt": "FSM Telecom Mobile Network"
+              }
+            ],
+            "legal_considerations": [
+              "Complies with FSM mobile telecommunications regulations."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 30% of the population has access to the internet.",
+      "mobile_usage": "Mobile phone usage is widespread, with increasing smartphone adoption.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Internet speeds are generally slow, especially on outer islands.",
+        "Fiber optic connections are limited to major islands.",
+        "Satellite internet is available but expensive."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet services are regulated by the FSM Telecommunications Act."
+      }
+    ],
+    "cultural_notes": [
+      "Internet access is considered a luxury in some remote areas.",
+      "Community internet centers are common in urban areas."
+    ],
+    "recent_trends": [
+      "Expansion of fiber optic networks to improve connectivity.",
+      "Increased use of mobile data services."
+    ],
+    "expert_recommendations": [
+      "Consider using a combination of mobile data and broadband for reliable internet access.",
+      "Digital nomads should prepare for potential connectivity issues and plan accordingly."
+    ]
+  },
+  "language": {
+    "summary": "The Federated States of Micronesia (FSM) is a linguistically diverse nation with multiple languages spoken across its islands. English is the official language and is widely used in government, education, and business. However, each state has its own indigenous languages, which are integral to local culture and daily life.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English",
+      "nativeScript": "English"
+    },
+    "iso639Code": "eng",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "English is a global language with extensive resources available for learning.",
+      "Many expatriates are already familiar with English, reducing the language barrier."
+    ],
+    "percentageOfSpeakers": 58,
+    "useInBusiness": "English is the primary language used in business settings, facilitating communication with international partners.",
+    "useInTourism": "English is widely used in the tourism industry, making it easy for tourists to navigate and communicate.",
+    "keyPhrases": [
+      {
+        "phrase": "Hello",
+        "pronunciation": "Heh-loh",
+        "meaning": "A common greeting."
+      },
+      {
+        "phrase": "Thank you",
+        "pronunciation": "Thangk yoo",
+        "meaning": "Expression of gratitude."
+      }
+    ],
+    "majorDialects": [],
+    "otherSpokenLanguages": [
+      {
+        "name": "Chuukese",
+        "percentage": 20,
+        "regions": [
+          "Chuuk"
+        ],
+        "usefulnessForExpats": "Useful for deeper cultural integration in Chuuk."
+      },
+      {
+        "name": "Pohnpeian",
+        "percentage": 10,
+        "regions": [
+          "Pohnpei"
+        ],
+        "usefulnessForExpats": "Beneficial for engaging with local communities in Pohnpei."
+      },
+      {
+        "name": "Yapese",
+        "percentage": 5,
+        "regions": [
+          "Yap"
+        ],
+        "usefulnessForExpats": "Helpful for understanding local traditions in Yap."
+      },
+      {
+        "name": "Kosraean",
+        "percentage": 3,
+        "regions": [
+          "Kosrae"
+        ],
+        "usefulnessForExpats": "Useful for cultural activities in Kosrae."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app that offers English courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Learning English",
+        "description": "A comprehensive resource for learning English with lessons and exercises.",
+        "link": {
+          "url": "https://www.bbc.co.uk/learningenglish",
+          "title": "BBC Learning English"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Intermediate learners",
+          "Advanced learners"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "English Grammar in Use",
+        "description": "A self-study reference and practice book for intermediate learners of English.",
+        "cost": "Approximately $30",
+        "bestFor": [
+          "Intermediate learners"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "English is the official language of the Federated States of Micronesia, used in all official documents and proceedings."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in the Federated States of Micronesia is governed by both national and state laws, with civil marriages being the most common form. Foreigners can marry locals, but certain legal requirements must be met. Recognition of foreign marriages is generally straightforward, and marriage can have implications for visa and residency status.",
+    "legal_notes": [
+      {
+        "note": "Marriage laws in the Federated States of Micronesia are subject to both national and state regulations, which may vary."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in FSM",
+      "Good moral character",
+      "Basic knowledge of English and local customs"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in FSM are generally recognized abroad, subject to the laws of the foreign country.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate to verify age and identity.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving that there are no legal barriers to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Necessary Documents",
+          "description": "Gather all required documents, including passport, birth certificate, and certificate of no impediment.",
+          "estimated_time": "1-2 weeks",
+          "location": "Home country and FSM",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Submit Application",
+          "description": "Submit the marriage application to the local civil registry office.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Attend Marriage Ceremony",
+          "description": "Participate in the civil marriage ceremony conducted by a licensed officiant.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office or approved venue",
+          "documents_needed": [
+            "Marriage Application"
+          ]
+        },
+        {
+          "name": "Register Marriage",
+          "description": "Register the marriage with the local authorities to obtain a marriage certificate.",
+          "estimated_time": "1-2 weeks",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Marriage Certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-4 weeks",
+      "total_estimated_cost": "200-300 USD"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Catholic"
+      ],
+      "notes": "While religious ceremonies are recognized, a civil registration is required for legal recognition."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Witnessed by a legal professional"
+      ],
+      "notes": "Prenuptial agreements are enforceable if they meet legal standards and are fair to both parties."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage or acquired by gift or inheritance remains separate.",
+      "inheritance": "Spouses have inheritance rights, but these can be modified by a will."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Valid passport",
+        "Financial support evidence"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be filed on the grounds of irreconcilable differences or fault-based reasons.",
+      "grounds": [
+        "Adultery",
+        "Desertion",
+        "Cruelty"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Determined based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "The media landscape in the Federated States of Micronesia is limited, with a few local outlets providing news and information. English-language media is available but not extensive, and expat-focused content is scarce. Access to information can be challenging due to the geographical dispersion of the islands.",
+    "media_landscape_overview": "Micronesia's media landscape consists primarily of state-owned and local outlets, with limited reach and resources. The country lacks a diverse media environment, and most news is disseminated through radio and newspapers. Internet-based media is growing but still faces infrastructure challenges.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Press freedom in Micronesia is generally respected, but the small size of the media market and limited resources can lead to self-censorship and a lack of investigative journalism.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The Kaselehlie Press",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.kpress.info",
+        "description": "A bi-weekly newspaper covering national and regional news in Micronesia.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Kaselehlie Press",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.kpress.info",
+        "description": "A bi-weekly newspaper covering national and regional news in Micronesia.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Pohnpei",
+        "description": "Pohnpei has a few local radio stations and newspapers that provide regional news.",
+        "local_outlets": [
+          {
+            "name": "V6AH Radio",
+            "type": "radio",
+            "language": [
+              "English",
+              "Pohnpeian"
+            ],
+            "website": "http://www.v6ah.fm",
+            "description": "A local radio station broadcasting news and entertainment.",
+            "coverage": "regional",
+            "ownership": "State-owned",
+            "political_leaning": "state-owned",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "FM",
+              "online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "FSM Information Services",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/fsminfo",
+          "description": "Official government page providing news and updates.",
+          "coverage": "national",
+          "ownership": "State-owned",
+          "political_leaning": "state-owned",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Facebook"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/destination/oceania/micronesia/",
+          "title": "Expat.com Micronesia Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Rely on a combination of local newspapers and online sources for comprehensive news coverage.",
+      "Join expat forums and social media groups for community-driven news and updates.",
+      "Consider using a VPN to access international news websites for broader perspectives."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media operations in Micronesia are subject to national regulations, which aim to ensure freedom of expression while maintaining public order."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "The Federated States of Micronesia offers a variety of social and networking opportunities for expatriates, ranging from language exchanges to cultural events. While the expat community is relatively small, there are several platforms and events that facilitate integration and community building.",
+    "legal_notes": [
+      {
+        "note": "Meetup activities should comply with local laws and regulations, including any restrictions on gatherings."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A platform where expats and locals create groups to organize events and share information.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp",
+        "type": "online",
+        "description": "A messaging app used for organizing informal meetups and staying connected with the community.",
+        "url": "https://www.whatsapp.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Rusty Anchor",
+        "type": "offline",
+        "description": "A popular restaurant and bar in Kolonia, Pohnpei, where expats often gather.",
+        "popularity_score": 6,
+        "typical_demographics": "Expats and tourists",
+        "cost": "Moderate"
+      },
+      {
+        "name": "Pohnpei Public Market",
+        "type": "offline",
+        "description": "A bustling market where locals and expats can meet and experience local culture.",
+        "popularity_score": 5,
+        "typical_demographics": "Locals and expats",
+        "cost": "Free entry"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Pohnpei Language Exchange",
+        "frequency": "Weekly",
+        "description": "A weekly meetup for language practice and cultural exchange between locals and expats.",
+        "typical_attendance": "10-20 people",
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Kolonia"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Expat Social Night",
+        "frequency": "Monthly",
+        "description": "A social gathering for expatriates to network and socialize.",
+        "typical_attendance": "20-30 people",
+        "platforms": [
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Kolonia"
+        ],
+        "entry_requirements": "Expatriates",
+        "cost_range": "Varies by venue"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Micronesia Expat Network",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "Small",
+        "established": "2015",
+        "description": "A community of expatriates living in Micronesia, focused on building connections and sharing experiences.",
+        "membership_requirements": "Open to expatriates",
+        "typical_activities": [
+          "Social gatherings",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/micronesiaexpatnetwork",
+            "title": "Micronesia Expat Network"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Pohnpei Cultural Association",
+        "focus": [
+          "Cultural Exchange",
+          "Community Building"
+        ],
+        "size": "Medium",
+        "established": "2000",
+        "description": "A local organization promoting cultural exchange and understanding between locals and expatriates.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural workshops",
+          "Festivals"
+        ],
+        "links": [
+          {
+            "url": "http://www.pohnpeiculture.org",
+            "title": "Pohnpei Cultural Association"
+          }
+        ],
+        "platforms": [
+          "Website"
+        ],
+        "language_requirements": [
+          "English",
+          "Pohnpeian"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Micronesia Business Network",
+        "industry": "Business",
+        "description": "A network for business professionals in Micronesia to connect and collaborate.",
+        "key_organizations": [
+          {
+            "name": "FSM Chamber of Commerce",
+            "type": "Business Association",
+            "description": "An organization supporting business development in Micronesia.",
+            "links": [
+              {
+                "url": "http://www.fsmchamber.org",
+                "title": "FSM Chamber of Commerce"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Luncheon",
+            "frequency": "Quarterly",
+            "description": "A luncheon event for business networking and discussions.",
+            "typical_attendance": "30-50 people",
+            "platforms": [
+              "FSM Chamber of Commerce"
+            ],
+            "entry_requirements": "Business professionals",
+            "cost_range": "20-30 USD"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Community-oriented culture with strong family ties.",
+        "Emphasis on respect for elders and traditional customs."
+      ],
+      "etiquette_tips": [
+        "Greet elders first and use formal titles.",
+        "Participate in community events when invited."
+      ],
+      "common_misconceptions": [
+        "Assuming all islands have the same customs.",
+        "Underestimating the importance of traditional practices."
+      ],
+      "friendship_formation": "Friendships are often formed through community events and shared activities.",
+      "business_networking": "Focus on building personal relationships before discussing business."
+    },
+    "city_specific_info": [
+      {
+        "city": "Kolonia",
+        "description": "The capital of Pohnpei and a hub for expatriates and locals alike.",
+        "popular_areas": [
+          "Downtown",
+          "Waterfront"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Generally safe, but exercise caution at night.",
+        "transportation_tips": "Taxis and car rentals are available; public transport is limited."
+      }
+    ],
+    "seasonal_considerations": [
+      "Rainy season may affect outdoor events and transportation."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Opportunities for language practice and cultural exchange with locals.",
+      "options": [
+        "Language exchange meetups",
+        "Cultural workshops"
+      ],
+      "platforms": [
+        "Facebook Groups",
+        "WhatsApp"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Micronesia",
+          "focus": [
+            "Retirement",
+            "Leisure Activities"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees living in Micronesia to connect and share experiences.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Social gatherings",
+            "Leisure trips"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/retireesinmicronesia",
+              "title": "Retirees in Micronesia"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Leisure trips",
+        "Cultural events"
+      ],
+      "considerations": [
+        "Healthcare access may be limited on smaller islands."
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Micronesia Family Network",
+          "focus": [
+            "Family Activities",
+            "Childcare"
+          ],
+          "size": "Medium",
+          "established": "2016",
+          "description": "A network for families living in Micronesia to connect and support each other.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Family outings",
+            "Playgroups"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/micronesiafamilynetwork",
+              "title": "Micronesia Family Network"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Family outings"
+      ],
+      "considerations": [
+        "Limited access to specialized childcare services."
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Micronesia, Federated States of",
+    "summary": "The real estate market in the Federated States of Micronesia is relatively undeveloped, with limited options for foreign ownership. Most properties are available on a leasehold basis, and the market is primarily driven by local demand. Housing options vary from traditional homes to modern apartments, with expat-friendly areas concentrated in urban centers like Pohnpei.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "25 years",
+        "50 years"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to government approval"
+      ],
+      "notes": [
+        "Lease terms are subject to negotiation and may vary by location."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreign ownership of land is restricted, and property purchases are typically on a leasehold basis."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "House",
+        "typical_size_range": "100-250 sqm",
+        "average_price_range": "50,000-150,000 USD",
+        "notes": [
+          "Houses are often built in traditional styles with modern amenities."
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "Leasehold only"
+        ]
+      },
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "30,000-100,000 USD",
+        "notes": [
+          "Apartments are more common in urban areas like Pohnpei."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "Leasehold only"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Kolonia, Pohnpei",
+        "description": "The capital of Pohnpei, offering a mix of traditional and modern housing options.",
+        "average_price_per_sqm": 500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Restaurants",
+          "Shops",
+          "Schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Weno, Chuuk",
+        "description": "A major urban center in Chuuk, known for its cultural significance and local markets.",
+        "average_price_per_sqm": 400,
+        "currency": "USD",
+        "popular_with_expats": false,
+        "safety_rating": 6,
+        "amenities": [
+          "Markets",
+          "Local shops"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Identify a suitable property and negotiate lease terms.",
+        "Engage a local attorney to review the lease agreement.",
+        "Submit the lease agreement for government approval.",
+        "Finalize the lease and make payment."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Lease agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Government fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "30%",
+      "interest_rates": "N/A",
+      "term_lengths": [
+        "N/A"
+      ],
+      "notes": [
+        "Financing options are limited, and most purchases are made in cash."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of investment",
+          "Valid passport"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Investor visas are linked to property investments."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 5,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "Tax rates are subject to change and may vary by state."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Micronesia Realty",
+        "website": "http://www.micronesiarealty.com",
+        "contact": "John Doe",
+        "email": "contact@micronesiarealty.com",
+        "phone": "+691-320-1234",
+        "legal_notes": [
+          {
+            "note": "Micronesia Realty is licensed to operate in all states of FSM."
+          }
+        ],
+        "image_url": "http://www.micronesiarealty.com/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Leasehold agreements"
+        ],
+        "languages_spoken": [
+          "English",
+          "Pohnpeian"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 50
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents may not be available in English."
+      ],
+      "tips": [
+        "Hire a local translator for important transactions.",
+        "Learn basic Pohnpeian phrases."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "http://www.fsmlaw.org",
+        "title": "FSM Legal Information"
+      },
+      {
+        "url": "http://www.fsmchamber.org",
+        "title": "FSM Chamber of Commerce"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Micronesia, Federated States of",
+    "summary": "Transportation in the Federated States of Micronesia is limited due to the country's geographic dispersion across multiple islands. Public transport options are minimal, and most travel between islands is by air or sea. Local mobility is primarily facilitated by private vehicles, taxis, and small boats.",
+    "majorCities": [
+      {
+        "name": "Kolonia",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Limited public transport",
+          "Taxi services available"
+        ]
+      },
+      {
+        "name": "Weno",
+        "transportationQuality": "Basic",
+        "uniqueFeatures": [
+          "Reliance on private vehicles",
+          "Boat services for inter-island travel"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Local Bus Services",
+        "type": "bus",
+        "coverage": [
+          "Kolonia",
+          "Weno"
+        ],
+        "operatingHours": "6 AM - 6 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "1-2 USD"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses may not run on a fixed schedule",
+          "Be prepared for crowded conditions"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Local Taxi Services",
+        "availability": [
+          "Kolonia",
+          "Weno"
+        ],
+        "paymentOptions": [
+          "Cash"
+        ],
+        "averageCost": "5-10 USD per trip",
+        "apps": [],
+        "requirementsForUse": [
+          "Phone call to book",
+          "Cash payment"
+        ],
+        "tips": [
+          "Negotiate fare before starting the trip",
+          "Taxis may not have meters"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "FSM driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varied, with some paved roads in urban areas and unpaved roads in rural areas",
+      "trafficLevels": "Low to moderate",
+      "parkingAvailability": "Generally available, but limited in busy areas",
+      "fuelCost": "Approximately 4 USD per gallon",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Budget"
+        ],
+        "averageCosts": "50-70 USD per day",
+        "insuranceRequirements": "Basic insurance required"
+      },
+      "tips": [
+        "Drive cautiously on unpaved roads",
+        "Check vehicle condition before renting"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Air travel",
+          "routes": [
+            "Pohnpei to Chuuk",
+            "Pohnpei to Yap"
+          ],
+          "bookingOptions": [
+            {
+              "url": "http://www.airmicronesia.com",
+              "title": "Air Micronesia"
+            }
+          ],
+          "averageCost": "150-300 USD",
+          "comfort": "Basic",
+          "duration": "1-2 hours"
+        },
+        {
+          "type": "Boat travel",
+          "routes": [
+            "Pohnpei to Kosrae",
+            "Chuuk to Weno"
+          ],
+          "bookingOptions": [],
+          "averageCost": "50-100 USD",
+          "comfort": "Basic",
+          "duration": "6-12 hours"
+        }
+      ],
+      "tips": [
+        "Book flights in advance due to limited availability",
+        "Check weather conditions before traveling by boat"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Car rentals",
+        "Local taxis"
+      ],
+      "costEfficiency": "Moderate, with taxis being relatively affordable",
+      "safetyTips": [
+        "Always wear seatbelts",
+        "Avoid driving at night on rural roads"
+      ],
+      "accessibilityNotes": "Limited options for individuals with disabilities"
+    },
+    "seasonalConsiderations": [
+      "Rainy season may cause delays in boat travel",
+      "Road conditions can deteriorate during heavy rains"
+    ],
+    "legal_notes": [
+      {
+        "note": "Transportation regulations are governed by the FSM Department of Transportation, Communication & Infrastructure."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "The Federated States of Micronesia experiences a tropical marine climate with relatively consistent temperatures year-round. The region is characterized by high humidity, significant rainfall, and occasional typhoons. Expats should be prepared for a warm and humid environment with seasonal variations in precipitation.",
+    "climate_classification": "Tropical Rainforest Climate (Af)",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 250,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The dry season in Micronesia is characterized by reduced rainfall and slightly cooler temperatures, making it a more comfortable time for outdoor activities.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and travel between islands.",
+          "Less humidity makes it more comfortable for newcomers."
+        ]
+      },
+      {
+        "name": "Rainy Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 88,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 400,
+          "rainy_days": 25
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "The rainy season brings heavy rainfall and high humidity, with frequent afternoon showers and occasional storms.",
+        "expat_considerations": [
+          "Expect frequent rain and potential travel disruptions.",
+          "Prepare for high humidity and ensure adequate ventilation in living spaces."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 45,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Rainy Season",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive individuals may experience minor respiratory issues during high humidity."
+      ],
+      "best_regions": [
+        "Pohnpei",
+        "Kosrae"
+      ],
+      "worst_regions": [
+        "Chuuk",
+        "Yap"
+      ]
+    },
+    "humidity_overview": "Micronesia experiences high humidity year-round, averaging between 80% and 90%. The humidity is generally higher during the rainy season, which can make the climate feel warmer than the actual temperature.",
+    "natural_disasters": [
+      {
+        "type": "Typhoons",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Chuuk",
+          "Yap"
+        ],
+        "typical_season": [
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "preparation_tips": [
+          "Secure loose outdoor items.",
+          "Have an emergency kit ready.",
+          "Stay informed through local news and alerts."
+        ],
+        "emergency_resources": [
+          {
+            "url": "http://www.weather.gov.fm",
+            "title": "FSM Weather Service"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Pohnpei",
+        "cities": [
+          "Kolonia"
+        ],
+        "climate_type": "Tropical Rainforest",
+        "description": "Pohnpei is one of the wettest places on earth, with lush vegetation and frequent rainfall throughout the year.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher rainfall compared to other regions.",
+          "Rich biodiversity and natural beauty."
+        ]
+      },
+      {
+        "region": "Chuuk",
+        "cities": [
+          "Weno"
+        ],
+        "climate_type": "Tropical",
+        "description": "Chuuk experiences warm temperatures and high humidity, with a significant amount of rainfall during the rainy season.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Higher risk of typhoons.",
+          "Cultural and historical significance."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Climate",
+        "regions": [
+          "Pohnpei"
+        ],
+        "why": "Pohnpei offers a stable climate with lush landscapes and a vibrant expat community."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Light jacket for cooler evenings"
+        ]
+      },
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Mosquito repellent"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated to cope with high humidity.",
+      "Use mosquito repellent to prevent mosquito-borne diseases.",
+      "Be cautious of heat exhaustion during outdoor activities."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies are managed by the FSM National Disaster Management Office."
+      }
+    ]
+  }
+}

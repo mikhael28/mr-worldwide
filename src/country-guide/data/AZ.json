@@ -1,0 +1,3687 @@
+{
+  "country_code": "AZ",
+  "country": "Azerbaijan",
+  "banking": {
+    "country_code": "AZ",
+    "country": "Azerbaijan",
+    "summary": "A developing banking system with both local and international banks. The banking sector has modernized significantly with digital services available. Foreigners can open accounts with proper documentation.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Temporary Residence Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "additional_documents": [
+          "Residence permit",
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings"
+        ],
+        "additional_documents": [
+          "Proof of accommodation",
+          "Return ticket"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport with valid visa",
+      "Proof of address in Azerbaijan",
+      "Employment contract or proof of income",
+      "Tax identification number (if applicable)",
+      "Initial deposit (varies by bank)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Russia",
+        "Turkey",
+        "Georgia",
+        "Ukraine"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration required for residents",
+        "Foreign account reporting for tax residents",
+        "Capital gains reporting for investment accounts"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Mən bank hesabı açmaq istəyirəm",
+          "pronunciation": "Men bank hesabi achmaq istayiram"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "İngilis dilində danışırsınız?",
+          "pronunciation": "Ingilis dilinde danishirsiniz?"
+        },
+        {
+          "phrase": "I need help with my account",
+          "translation": "Hesabımla bağlı köməyə ehtiyacım var",
+          "pronunciation": "Hesabimla bagli komeye ehtiyajim var"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 6:00 PM, Monday-Friday",
+      "Azerbaijani is the primary language used in banks",
+      "Personal relationships are important in banking",
+      "Cash is still widely used, especially in smaller cities",
+      "Digital banking is growing rapidly in Baku"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Exchange Regulations",
+        "content": [
+          "Foreign currency transactions are regulated by the Central Bank of Azerbaijan"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      },
+      {
+        "title": "Anti-Money Laundering",
+        "content": [
+          "Strict AML/KYC procedures apply to all account openings"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024"
+      }
+    ],
+    "banks": [
+      {
+        "name": "International Bank of Azerbaijan",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.ibar.az",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 50,
+          "currency": "AZN"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Investment",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Proof of income",
+          "Initial deposit"
+        ],
+        "branches_in_expat_areas": [
+          "Baku City Center",
+          "Narimanov District",
+          "Yasamal District"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "AZN"
+        },
+        "locations": {
+          "headquarters": "Baku",
+          "branch_locator_url": "https://www.ibar.az/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Kapital Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.kapitalbank.az",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 50,
+          "checking": 25,
+          "currency": "AZN"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment verification"
+        ],
+        "branches_in_expat_areas": [
+          "Baku",
+          "Ganja",
+          "Sumgayit"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 3,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 12,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "AZN"
+        },
+        "locations": {
+          "headquarters": "Baku",
+          "branch_locator_url": "https://www.kapitalbank.az/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Pasha Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.pashabank.az",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 100,
+          "currency": "AZN"
+        },
+        "account_types": [
+          "Premium Savings",
+          "Business",
+          "Investment",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Proof of income",
+          "Bank references"
+        ],
+        "branches_in_expat_areas": [
+          "Baku Financial District",
+          "Oil Workers District"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 8,
+          "currency": "AZN"
+        },
+        "locations": {
+          "headquarters": "Baku",
+          "branch_locator_url": "https://www.pashabank.az/contact"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse cuisine influenced by Middle Eastern and Mediterranean flavors, featuring rich stews, grilled meats, and aromatic rice dishes. Azerbaijani cuisine is known for its use of saffron, herbs, and fresh ingredients.",
+    "cost_of_living": {
+      "budget_meal": "AZN 10-15",
+      "mid_range_meal": "AZN 20-40",
+      "high_end_meal": "AZN 50+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Baku",
+        "description": "Cosmopolitan cuisine with international influences and traditional Azerbaijani dishes",
+        "signature_dishes": [
+          {
+            "name": "Plov",
+            "description": "Azerbaijani rice pilaf with saffron, meat, and dried fruits",
+            "typical_price_range": "AZN 15-25",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Dolma",
+            "description": "Grape leaves stuffed with rice, herbs, and sometimes meat",
+            "typical_price_range": "AZN 12-20",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian option available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Ganja",
+        "description": "Traditional mountain cuisine with hearty stews and bread-based dishes",
+        "signature_dishes": [
+          {
+            "name": "Kutab",
+            "description": "Thin flatbread filled with greens, meat, or pumpkin",
+            "typical_price_range": "AZN 8-15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian option available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Shaki",
+        "description": "Known for its sweet pastries and traditional desserts",
+        "signature_dishes": [
+          {
+            "name": "Shaki Halva",
+            "description": "Traditional sweet pastry with nuts and honey",
+            "typical_price_range": "AZN 10-20",
+            "spice_level": "None",
+            "dietary_notes": [
+              "Contains nuts",
+              "High sugar content"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Lamb",
+      "Rice",
+      "Saffron",
+      "Fresh herbs (dill, parsley, cilantro)",
+      "Pomegranate",
+      "Nuts (walnuts, almonds)",
+      "Dried fruits",
+      "Yogurt",
+      "Bread (lavash, tandir)"
+    ],
+    "common_cooking_methods": [
+      "Grilling (kebabs)",
+      "Slow cooking (stews)",
+      "Steaming (dumplings)",
+      "Baking (breads and pastries)",
+      "Frying (vegetables and meat)"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited but growing vegetarian options available",
+        "common_options": [
+          "Dolma with rice",
+          "Vegetable stews",
+          "Fresh salads"
+        ],
+        "challenges": [
+          "Limited restaurant options",
+          "Language barriers"
+        ],
+        "tips": [
+          "Learn key phrases in Azerbaijani",
+          "Look for 'vegetarian' sections in menus"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Most meat is halal in Azerbaijan",
+        "common_options": [
+          "All traditional meat dishes",
+          "Most restaurants"
+        ],
+        "challenges": [
+          "Not all restaurants are certified halal"
+        ],
+        "tips": [
+          "Ask about halal certification",
+          "Look for halal symbols"
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Some traditional dishes are naturally gluten-free",
+        "common_options": [
+          "Rice-based dishes",
+          "Grilled meats",
+          "Fresh vegetables"
+        ],
+        "challenges": [
+          "Limited awareness of gluten intolerance"
+        ],
+        "tips": [
+          "Learn to explain dietary needs in Azerbaijani",
+          "Bring translation cards"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink in major cities",
+        "High food safety standards in established restaurants",
+        "Avoid raw vegetables from street vendors",
+        "Choose busy restaurants with high turnover"
+      ],
+      "street_food_guidance": [
+        "Generally safe from established vendors",
+        "Avoid food that has been sitting out",
+        "Choose vendors with high customer traffic",
+        "Be cautious with dairy products in hot weather"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Occasional stomach upset from rich foods",
+        "Spice sensitivity for some visitors"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Baku Central Hospital",
+          "Emergency: 103"
+        ],
+        "poison_control": "Emergency: 103"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in Baku",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Pizza House",
+            "location": "Baku City Center",
+            "price_range": "AZN 20-40",
+            "description": "Popular Italian chain with local branches"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in major cities",
+        "price_comparison": "Slightly higher than local",
+        "notable_restaurants": [
+          {
+            "name": "Dragon Palace",
+            "location": "Baku",
+            "price_range": "AZN 25-50",
+            "description": "Authentic Chinese cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Turkish",
+        "availability": "Very common due to cultural similarities",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Sultan Saray",
+            "location": "Baku",
+            "price_range": "AZN 15-35",
+            "description": "Traditional Turkish dishes"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Bravo",
+        "Araz",
+        "Gilan",
+        "Neptun"
+      ],
+      "local_markets": [
+        {
+          "name": "Taza Bazaar",
+          "location": "Baku",
+          "specialty": "Fresh produce and spices",
+          "operating_hours": "6:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Yashil Bazaar",
+          "location": "Baku",
+          "specialty": "Organic and local products",
+          "operating_hours": "7:00 AM - 7:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Bravo Online",
+        "Araz Delivery"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is appreciated (10%)",
+        "Sharing food is common",
+        "Remove shoes when entering traditional homes",
+        "Wait for the host to begin eating"
+      ],
+      "tipping_practices": "Expected in restaurants",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Bread is often used to scoop food",
+        "Finish everything on your plate",
+        "Compliment the cook"
+      ],
+      "cultural_notes": [
+        "Meals are social events",
+        "Tea is served throughout the meal",
+        "Refusing food can be considered rude"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Fresh herbs",
+          "Young vegetables",
+          "Spring lamb"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Fresh fruits",
+          "Grilled vegetables",
+          "Cold soups"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Pomegranates",
+          "Nuts",
+          "Preserved foods"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Hearty stews",
+          "Preserved meats",
+          "Hot soups"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Azerbaijani Cooking Experience",
+        "location": "Baku",
+        "focus": "Traditional Azerbaijani dishes",
+        "price_range": "AZN 50-100",
+        "languages_offered": [
+          "English",
+          "Russian",
+          "Azerbaijani"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Wolt",
+      "Glovo",
+      "Local restaurant delivery"
+    ]
+  },
+  "cultural": {
+    "country": "Azerbaijan",
+    "summary": "A rich culture known for its music, dance, and hospitality. Azerbaijani culture blends Turkic, Persian, and Caucasian influences with strong traditions of hospitality and family values.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Yeni İl",
+        "description": "Celebration of the new year with family gatherings and fireworks",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International new year celebration",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks displays",
+          "Gift giving"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Baku",
+            "Major cities"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Family-oriented holiday"
+          ]
+        }
+      },
+      {
+        "name": "International Women's Day",
+        "local_name": "Qadınlar Günü",
+        "description": "Celebration of women's achievements and rights",
+        "date": {
+          "fixed_date": "March 8",
+          "date_description": "March 8th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International women's rights celebration",
+        "typical_activities": [
+          "Gift giving to women",
+          "Flower presentations",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely observed",
+            "Gift-giving tradition"
+          ]
+        }
+      },
+      {
+        "name": "Novruz Bayramı",
+        "local_name": "Novruz Bayramı",
+        "description": "Ancient spring festival celebrating the new year and nature's renewal",
+        "date": {
+          "fixed_date": "March 20-21",
+          "date_description": "Spring equinox (March 20-21)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Traditional spring festival and new year celebration",
+        "typical_activities": [
+          "Bonfire jumping",
+          "Egg painting",
+          "Traditional games",
+          "Family feasts",
+          "Spring cleaning"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "All regions",
+            "Traditional villages"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Most important cultural holiday",
+            "Family-oriented",
+            "Traditional customs"
+          ]
+        }
+      },
+      {
+        "name": "Victory Day",
+        "local_name": "Zəfər Günü",
+        "description": "Commemoration of victory in World War II",
+        "date": {
+          "fixed_date": "May 9",
+          "date_description": "May 9th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Military victory commemoration",
+        "typical_activities": [
+          "Military parades",
+          "Memorial ceremonies",
+          "Veteran honors"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Baku",
+            "Military memorials"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Military-focused holiday",
+            "Respectful observation recommended"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Müstəqillik Günü",
+        "description": "Celebration of Azerbaijan's independence from the Soviet Union",
+        "date": {
+          "fixed_date": "October 18",
+          "date_description": "October 18th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National independence celebration",
+        "typical_activities": [
+          "Flag ceremonies",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Baku",
+            "Government buildings"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "National pride celebration",
+            "Cultural performances"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Baku Jazz Festival",
+        "local_name": "Bakı Caz Festivalı",
+        "description": "International jazz festival featuring local and international artists",
+        "date": {
+          "date_description": "October annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "International cultural exchange through music",
+        "typical_activities": [
+          "Jazz concerts",
+          "Workshops",
+          "Street performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Baku",
+            "Various venues"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International event",
+            "English-friendly",
+            "Cultural exchange"
+          ]
+        }
+      },
+      {
+        "name": "Ganja Music Festival",
+        "local_name": "Gəncə Musiqi Festivalı",
+        "description": "Traditional and contemporary music festival",
+        "date": {
+          "date_description": "Summer months"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Regional cultural celebration",
+        "typical_activities": [
+          "Music performances",
+          "Cultural workshops",
+          "Local cuisine"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Ganja"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Regional culture",
+            "Traditional music",
+            "Local cuisine"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Pomegranate Festival",
+        "local_name": "Nar Festivalı",
+        "description": "Celebration of pomegranate harvest in Goychay region",
+        "date": {
+          "date_description": "October-November"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Agricultural celebration and regional pride",
+        "typical_activities": [
+          "Pomegranate tasting",
+          "Traditional crafts",
+          "Local cuisine"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Goychay",
+            "Goychay region"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Agricultural tradition",
+            "Local culture",
+            "Seasonal celebration"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "local_name": "Ramazan",
+        "description": "Islamic month of fasting and spiritual reflection",
+        "date": {
+          "lunar_date": "9th month of Islamic calendar",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Islamic religious observance",
+        "typical_activities": [
+          "Fasting",
+          "Prayer",
+          "Charity",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Religious observance",
+            "Respectful behavior",
+            "Cultural sensitivity"
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "Ramazan Bayramı",
+        "description": "Festival marking the end of Ramadan",
+        "date": {
+          "lunar_date": "End of 9th month of Islamic calendar",
+          "date_description": "Varies annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Islamic celebration",
+        "typical_activities": [
+          "Prayer",
+          "Family feasts",
+          "Gift giving",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Religious celebration",
+            "Family-oriented",
+            "Cultural respect"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Religious Observances",
+        "content": [
+          "Religious holidays are officially recognized",
+          "Non-Muslims should respect religious customs"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 15. The system follows a Soviet-influenced structure with increasing internationalization in higher education. Azerbaijani is the primary language of instruction.",
+    "structure": {
+      "levels": [
+        "Primary (1-4 grades)",
+        "Secondary (5-9 grades)",
+        "High School (10-11 grades)",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6-15",
+      "progression_path": "National curriculum with standardized testing"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "State-funded schools following national curriculum",
+        "curriculum": [
+          "Azerbaijani National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Azerbaijani",
+          "Russian (some schools)"
+        ],
+        "age_range": "6-17 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Birth certificate",
+          "Medical certificate",
+          "Residence registration"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Baku School #1",
+          "Ganja School #5"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Private schools offering international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Russian"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "AZN 5,000-15,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Entrance exam",
+          "Previous school records"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "Baku International School",
+          "European Azerbaijan School"
+        ]
+      },
+      {
+        "name": "Russian Schools",
+        "description": "Schools with Russian language instruction",
+        "curriculum": [
+          "Russian National Curriculum",
+          "Azerbaijani requirements"
+        ],
+        "language_of_instruction": [
+          "Russian"
+        ],
+        "age_range": "6-17 years",
+        "fees_range": "Free to moderate fees",
+        "admission_requirements": [
+          "Language proficiency",
+          "Standard school requirements"
+        ],
+        "availability": "Available in major cities",
+        "notable_examples": [
+          "Baku Russian School #160"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Azerbaijani national curriculum with focus on Azerbaijani language, history, and culture",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British A-Levels",
+        "American High School Diploma"
+      ],
+      "language_requirements": "Azerbaijani required for public schools, English for international schools",
+      "examination_systems": [
+        "National Assessment",
+        "International Baccalaureate",
+        "A-Levels"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First Term (September-December)",
+        "Second Term (January-June)"
+      ],
+      "major_holidays": [
+        "New Year (2 weeks)",
+        "Novruz (1 week)",
+        "Summer break (3 months)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering undergraduate and graduate programs",
+          "notable_examples": [
+            "Baku State University",
+            "Azerbaijan State Oil Academy"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions with international partnerships",
+          "notable_examples": [
+            "ADA University",
+            "Khazar University"
+          ]
+        },
+        {
+          "name": "Technical Institutes",
+          "description": "Specialized institutions for technical and vocational education",
+          "notable_examples": [
+            "Azerbaijan Technical University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "English-taught programs in business and engineering",
+        "Exchange programs with European universities",
+        "Joint degree programs with international partners"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination",
+        "Language proficiency (Azerbaijani or English)",
+        "Medical certificate"
+      ],
+      "visa_information": "Student visa required for non-Azerbaijani residents",
+      "scholarship_opportunities": [
+        "Government scholarships for international students",
+        "Merit-based scholarships",
+        "Oil industry scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs schools",
+        "Inclusive education programs",
+        "Speech therapy",
+        "Physical therapy"
+      ],
+      "schools": [
+        "Baku Special Education School",
+        "Ganja Special Education Center"
+      ],
+      "legal_rights": "Limited access, improving with international influence"
+    },
+    "language_considerations": [
+      "Azerbaijani required for public schools",
+      "English available in international schools",
+      "Russian widely spoken in education",
+      "Language support available for expat children"
+    ],
+    "registration_process": [
+      "Contact school directly",
+      "Submit required documents",
+      "Complete entrance examination (if required)",
+      "Pay fees (for private schools)",
+      "Obtain student visa (for international students)"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: AZN 2,000-15,000 per year",
+        "International schools: AZN 5,000-20,000 per year",
+        "University: AZN 1,000-5,000 per year"
+      ],
+      "additional_costs": [
+        "Books and supplies: AZN 200-500 per year",
+        "Uniforms: AZN 100-300 per year",
+        "Transportation: AZN 50-200 per month",
+        "Meals: AZN 100-300 per month"
+      ],
+      "financial_aid_options": [
+        "Government scholarships for high-achieving students",
+        "Need-based assistance for low-income families",
+        "International student scholarships"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education accreditation required",
+      "International accreditation available for private schools",
+      "University programs accredited by national authorities"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education",
+        "content": [
+          "Education is compulsory for children aged 6-15",
+          "Parents can be fined for non-compliance"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024"
+      },
+      {
+        "title": "International Student Regulations",
+        "content": [
+          "Student visas required for non-citizens",
+          "Work restrictions apply to student visa holders"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Job market is growing, with opportunities in oil, gas, and tourism. Foreigners can work with proper permits and visas. The economy is diversifying beyond oil and gas.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Employer applies for work permit",
+        "Submit required documents",
+        "Pay application fee",
+        "Wait for approval (1-3 months)",
+        "Collect work permit"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Medical certificate",
+        "Criminal background check",
+        "Educational qualifications",
+        "Proof of professional experience"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "AZN 200-500",
+      "renewal_process": [
+        "Apply 30 days before expiration",
+        "Submit updated documents",
+        "Pay renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Requirements",
+          "content": [
+            "Work permits are employer-specific",
+            "Cannot change employers without new permit"
+          ],
+          "links": [],
+          "importance": "critical",
+          "last_updated": "2024"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Azerbaijan",
+        "eligibility": [
+          "Job offer from Azerbaijani employer",
+          "Valid work permit",
+          "Professional qualifications"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities and investment",
+        "eligibility": [
+          "Business invitation",
+          "Investment plans",
+          "Financial capacity"
+        ],
+        "duration": "6 months",
+        "extendable": true,
+        "extension_duration": "6 months",
+        "work_rights": "Limited to business activities",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Taxed on worldwide income if resident",
+        "Non-residents taxed only on Azerbaijani income"
+      ],
+      "income_tax_rates": "Progressive 14-25%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "March 31 for individual returns",
+        "March 15 for corporate returns"
+      ],
+      "tax_treaties": [
+        "Russia",
+        "Turkey",
+        "Georgia",
+        "Ukraine",
+        "Kazakhstan"
+      ],
+      "special_expat_provisions": [
+        "Foreign income exclusion for first 2 years",
+        "Special rates for oil and gas workers"
+      ],
+      "double_taxation_agreements": [
+        "Russia",
+        "Turkey",
+        "Georgia",
+        "Ukraine"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Residency",
+          "content": [
+            "Tax residency determined by physical presence",
+            "Worldwide income taxed for residents"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Pension contributions",
+        "Unemployment benefits",
+        "Disability benefits"
+      ],
+      "contribution_rates": "3% employee, 22% employer",
+      "exemptions": [
+        "Diplomatic personnel",
+        "Short-term workers (under 6 months)"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Contributions",
+          "content": [
+            "Mandatory for all workers",
+            "Benefits available after minimum contribution period"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business visa or work permit",
+        "Business registration required"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register as individual entrepreneur",
+        "Obtain tax identification number",
+        "Open business bank account",
+        "Register for social security"
+      ],
+      "taxation": "Self-employed tax rates apply (14-25%)",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Business registration mandatory",
+            "Regular tax reporting required"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "Standard tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa",
+            "Business visa required for remote work"
+          ],
+          "links": [],
+          "importance": "informational",
+          "last_updated": "2024"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "AZN 250/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime at 1.5x rate",
+      "paid_leave_entitlement": "21 days/year",
+      "maternity_paternity_leave": "126 days maternity, 14 days paternity",
+      "termination_rules": "Notice period required (2 weeks to 2 months)",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "Equal rights for foreign and local workers",
+            "Labor disputes resolved through courts"
+          ],
+          "links": [],
+          "importance": "important",
+          "last_updated": "2024"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors require local partnership",
+        "Real estate development restrictions",
+        "Media ownership limitations"
+      ],
+      "company_types": [
+        "Limited Liability Company (LLC)",
+        "Joint Stock Company",
+        "Sole Proprietorship",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "AZN 10,000 for Limited Liability Company",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Business registration required for all commercial activities",
+            "Tax registration mandatory"
+          ],
+          "links": [],
+          "importance": "critical",
+          "last_updated": "2024"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law",
+        "content": [
+          "Labor Code governs employment relationships",
+          "Foreign workers have same rights as locals"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Azerbaijan",
+    "summary": "Warm and hospitable culture with strong family values. Azerbaijani etiquette emphasizes respect for elders, hospitality, and maintaining harmony in social interactions.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes for same gender",
+          "Nodding and verbal greetings for opposite gender",
+          "Elders greeted first",
+          "Remove shoes when entering homes"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Always accept tea when offered",
+          "Compliment the host's home",
+          "Bring small gifts when visiting",
+          "Stay for at least one cup of tea"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family",
+        "practices": [
+          "Family is the center of social life",
+          "Respect for elders is paramount",
+          "Extended family gatherings are common",
+          "Children are highly valued"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with index finger",
+        "severity": "Mild",
+        "context": "General interaction",
+        "recommendation": "Use open hand or thumb to point"
+      },
+      {
+        "description": "Refusing food or drink",
+        "severity": "Moderate",
+        "context": "When offered by host",
+        "recommendation": "Accept graciously, even if just a small amount"
+      },
+      {
+        "description": "Discussing politics or religion",
+        "severity": "Moderate",
+        "context": "Initial meetings",
+        "recommendation": "Avoid until relationship is established"
+      },
+      {
+        "description": "Showing soles of feet",
+        "severity": "Mild",
+        "context": "When sitting",
+        "recommendation": "Keep feet flat on floor or crossed"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Dress formally for first meetings",
+        "Bring business cards",
+        "Allow senior person to speak first",
+        "Build personal relationships before business"
+      ],
+      "gift_giving": [
+        "Small gifts from your home country",
+        "Avoid alcohol unless you know preferences",
+        "Present gifts with both hands",
+        "Flowers are always appropriate"
+      ],
+      "negotiation_style": [
+        "Relationship-based approach",
+        "Patience is important",
+        "Avoid aggressive tactics",
+        "Build trust over time"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Include title and company",
+        "Accept with both hands",
+        "Study the card before putting away"
+      ],
+      "dress_code": "Business formal"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Use utensils for most dishes",
+        "Bread is used to scoop food",
+        "Finish everything on your plate",
+        "Compliment the cook"
+      ],
+      "common_dishes": [
+        "Plov (rice pilaf)",
+        "Dolma (stuffed grape leaves)",
+        "Kebabs",
+        "Shashlik",
+        "Bread (lavash)"
+      ],
+      "dining_customs": [
+        "Meals are social events",
+        "Tea is served throughout",
+        "Sharing food is common",
+        "Long conversations over meals"
+      ],
+      "tipping_practices": "Expected (10%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Salam",
+          "pronunciation": "Sah-lahm",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Təşəkkür edirəm",
+          "pronunciation": "Teh-sheh-kur eh-dee-rem",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "Zəhmət olmasa",
+          "pronunciation": "Zeh-met ol-mah-sah",
+          "meaning": "Please",
+          "context": "Making requests"
+        },
+        {
+          "phrase": "Xahiş edirəm",
+          "pronunciation": "Khah-heesh eh-dee-rem",
+          "meaning": "You're welcome",
+          "context": "Responding to thanks"
+        }
+      ],
+      "honorifics": [
+        "Use titles for elders",
+        "Add 'bəy' (Mr.) or 'xanım' (Ms.)",
+        "Use 'usta' for skilled workers",
+        "Respectful terms for teachers"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Politics (initially)",
+        "Religion (unless invited)",
+        "Personal finances",
+        "Criticism of Azerbaijan"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/approval",
+          "appropriate_use": "General approval",
+          "avoid": false
+        },
+        {
+          "description": "Open palm pointing",
+          "meaning": "Direction or emphasis",
+          "appropriate_use": "When giving directions",
+          "avoid": false
+        },
+        {
+          "description": "Hand on heart",
+          "meaning": "Sincerity or gratitude",
+          "appropriate_use": "Expressing thanks or sincerity",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Close",
+      "touching": "Common among same gender",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam (Shia majority)"
+      ],
+      "common_practices": [
+        "Friday prayers",
+        "Ramadan fasting",
+        "Religious holidays observed",
+        "Respect for religious sites"
+      ],
+      "holy_sites_etiquette": [
+        "Remove shoes before entering",
+        "Dress modestly",
+        "Maintain quiet behavior",
+        "Follow local customs"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Ramadan",
+          "date_or_period": "9th month of Islamic calendar",
+          "significance": "Month of fasting and prayer",
+          "public_observances": "Restaurants may have limited hours"
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "End of Ramadan",
+          "significance": "Festival of breaking fast",
+          "public_observances": "Public holiday, family celebrations"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest",
+      "business": "Business formal",
+      "religious_sites": "Modest (covered shoulders and knees)",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected (10%)",
+    "gift_giving": [
+      "Flowers for hosts",
+      "Small gifts from home country",
+      "Avoid alcohol unless certain",
+      "Present with both hands"
+    ],
+    "public_behavior": [
+      "Respectful of elders",
+      "Modest behavior in public",
+      "Avoid public displays of affection",
+      "Maintain harmony in groups"
+    ],
+    "home_visit_customs": [
+      "Remove shoes at entrance",
+      "Bring small gift for host",
+      "Accept tea when offered",
+      "Compliment the home",
+      "Stay for appropriate time"
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for local customs is important",
+          "Religious practices should be respected"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Azerbaijan",
+    "summary": "Improving internet access with increasing mobile usage. Digital infrastructure is developing rapidly, especially in urban areas.",
+    "introduction": "Developing digital landscape with growing internet penetration and mobile-first approach",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms used in Azerbaijan",
+        "apps_websites": [
+          {
+            "name": "Instagram",
+            "type": "app",
+            "description": "Photo and video sharing platform",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Azerbaijani",
+                "code": "az",
+                "support_level": "auto-translation"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Very popular among young people",
+            "links": {
+              "website": "https://instagram.com",
+              "app_store": "https://apps.apple.com/app/instagram",
+              "play_store": "https://play.google.com/store/apps/details?id=com.instagram.android"
+            }
+          },
+          {
+            "name": "WhatsApp",
+            "type": "app",
+            "description": "Messaging and voice calling app",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Azerbaijani",
+                "code": "az",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Most popular messaging app",
+            "links": {
+              "website": "https://whatsapp.com",
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Transportation and ride-hailing services",
+        "apps_websites": [
+          {
+            "name": "Bolt",
+            "type": "app",
+            "description": "Ride-hailing and food delivery service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Azerbaijani",
+                "code": "az",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 8,
+            "user_base_description": "Popular in Baku and major cities",
+            "links": {
+              "website": "https://bolt.eu",
+              "app_store": "https://apps.apple.com/app/bolt",
+              "play_store": "https://play.google.com/store/apps/details?id=ee.mtakso.client"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Food Delivery",
+        "description": "Food delivery and restaurant services",
+        "apps_websites": [
+          {
+            "name": "Wolt",
+            "type": "app",
+            "description": "Food delivery service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Azerbaijani",
+                "code": "az",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 7,
+            "user_base_description": "Popular in urban areas",
+            "links": {
+              "website": "https://wolt.com",
+              "app_store": "https://apps.apple.com/app/wolt",
+              "play_store": "https://play.google.com/store/apps/details?id=com.wolt"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Moderate",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "4G coverage in urban areas",
+        "Fiber internet available in major cities",
+        "Mobile data plans are affordable"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Some websites may be restricted",
+          "VPN usage is common"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ],
+    "cultural_notes": [
+      "Social media is very popular among young people",
+      "Mobile-first approach to internet usage",
+      "Digital payments are growing rapidly"
+    ],
+    "recent_trends": [
+      "Increased adoption of digital banking",
+      "Growth in e-commerce platforms",
+      "Rise in mobile payment usage"
+    ],
+    "expert_recommendations": [
+      "Use VPN for unrestricted internet access",
+      "Download offline maps for navigation",
+      "Use local payment apps for convenience"
+    ]
+  },
+  "language": {
+    "summary": "Azerbaijani is the official language, with Russian and English spoken widely. Azerbaijani is a Turkic language with significant Persian and Arabic influences.",
+    "official": true,
+    "name": {
+      "english": "Azerbaijani",
+      "native": "Azərbaycan dili",
+      "nativeScript": "Azərbaycan dili"
+    },
+    "iso639Code": "az",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Unique vocabulary with Persian and Arabic loanwords",
+      "Complex grammar with agglutinative structure",
+      "Different from Indo-European languages",
+      "Phonetic pronunciation is relatively straightforward"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Azerbaijani required for most jobs, English acceptable in international companies",
+    "useInTourism": "English and Russian spoken in tourist areas, basic Azerbaijani helpful",
+    "keyPhrases": [
+      {
+        "phrase": "Salam",
+        "pronunciation": "Sah-lahm",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Təşəkkür edirəm",
+        "pronunciation": "Teh-sheh-kur eh-dee-rem",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Zəhmət olmasa",
+        "pronunciation": "Zeh-met ol-mah-sah",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Bəli",
+        "pronunciation": "Beh-lee",
+        "meaning": "Yes"
+      },
+      {
+        "phrase": "Xeyr",
+        "pronunciation": "Khayr",
+        "meaning": "No"
+      },
+      {
+        "phrase": "Necəsən?",
+        "pronunciation": "Neh-jeh-sen",
+        "meaning": "How are you?"
+      },
+      {
+        "phrase": "Yaxşıyam",
+        "pronunciation": "Yahk-shah-yam",
+        "meaning": "I'm fine"
+      },
+      {
+        "phrase": "Görüşənədək",
+        "pronunciation": "Guh-ruh-sheh-neh-dek",
+        "meaning": "Goodbye"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Baku Dialect",
+        "regions": [
+          "Baku",
+          "Absheron Peninsula"
+        ],
+        "speakers": "Urban population",
+        "description": "Standard Azerbaijani with Russian and English influences"
+      },
+      {
+        "name": "Ganja Dialect",
+        "regions": [
+          "Ganja",
+          "Western Azerbaijan"
+        ],
+        "speakers": "Western regions",
+        "description": "Traditional dialect with fewer foreign influences"
+      },
+      {
+        "name": "Nakhchivan Dialect",
+        "regions": [
+          "Nakhchivan Autonomous Republic"
+        ],
+        "speakers": "Nakhchivan region",
+        "description": "Distinct dialect with unique vocabulary"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Russian",
+        "percentage": 30,
+        "regions": [
+          "Urban areas",
+          "Older generation"
+        ],
+        "usefulnessForExpats": "Very useful for communication with older people and in business"
+      },
+      {
+        "name": "English",
+        "percentage": 15,
+        "regions": [
+          "Baku",
+          "Tourist areas",
+          "International companies"
+        ],
+        "usefulnessForExpats": "Essential for international business and tourism"
+      },
+      {
+        "name": "Turkish",
+        "percentage": 5,
+        "regions": [
+          "Border areas",
+          "Turkish communities"
+        ],
+        "usefulnessForExpats": "Helpful due to linguistic similarities"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Azerbaijani language learning app",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Azerbaijani Language Learning",
+        "description": "Online resources for learning Azerbaijani",
+        "link": {
+          "url": "https://www.azerbaijani-language.com",
+          "title": "Azerbaijani Language Learning"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Grammar",
+          "Vocabulary"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Baku Language School",
+        "description": "Intensive Azerbaijani language courses",
+        "cost": "AZN 500-1000 per month",
+        "bestFor": [
+          "Intensive learning",
+          "Speaking practice"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language Exchange Groups",
+        "description": "Local language exchange meetups",
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Requirements",
+        "content": [
+          "Azerbaijani is the sole official language",
+          "Government documents must be in Azerbaijani"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil marriages are recognized and required for legal purposes. Religious ceremonies can be performed but civil registration is mandatory.",
+    "legal_notes": [
+      {
+        "title": "Marriage Registration",
+        "content": [
+          "Civil marriage registration is mandatory",
+          "Religious ceremonies are optional"
+        ],
+        "links": [],
+        "importance": "critical",
+        "last_updated": "2024"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence for 3 years",
+      "Basic knowledge of Azerbaijani language",
+      "No criminal record",
+      "Proof of income",
+      "Marriage to Azerbaijani citizen"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": true,
+        "expiration_period": "1 month"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "AZN 100-300",
+          "location": "Home country and Azerbaijan",
+          "documents_needed": [
+            "Birth certificate",
+            "Certificate of no impediment",
+            "Medical certificate"
+          ]
+        },
+        {
+          "name": "Civil Registration",
+          "description": "Register marriage at civil registry office",
+          "estimated_time": "1 day",
+          "estimated_cost": "AZN 50-100",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "All authenticated documents",
+            "Passport",
+            "Application form"
+          ]
+        },
+        {
+          "name": "Marriage Certificate",
+          "description": "Obtain official marriage certificate",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "AZN 20-50",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "Registration receipt",
+            "Identification"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "AZN 200-500"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islam",
+        "Christianity",
+        "Judaism"
+      ],
+      "notes": "Civil ceremony required first, religious ceremony optional"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Notarization required",
+        "Both parties must have legal representation",
+        "Full financial disclosure"
+      ],
+      "notes": "Must be notarized and registered with authorities"
+    },
+    "property_rights": {
+      "joint_property": "Default regime for marital property",
+      "separate_property": "Optional through prenuptial agreement",
+      "inheritance": "Azerbaijani inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [
+        "Annual extensions available",
+        "Can lead to permanent residency",
+        "Path to citizenship after 3 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of financial support",
+        "Medical certificate",
+        "Criminal background check"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court proceedings",
+      "grounds": [
+        "Mutual consent",
+        "Irretrievable breakdown",
+        "Adultery",
+        "Abuse",
+        "Abandonment"
+      ],
+      "property_division": "Equal division unless prenuptial agreement specifies otherwise",
+      "child_custody": "Best interests of child standard"
+    }
+  },
+  "media": {
+    "summary": "A mix of local and international media outlets. State-owned media dominates, with some private outlets. English-language options are limited but growing.",
+    "media_landscape_overview": "State-controlled media landscape with growing private sector and international influence",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media, limited press freedom",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "AzTV",
+        "type": "television",
+        "language": [
+          "Azerbaijani",
+          "Russian"
+        ],
+        "website": "https://aztv.az",
+        "description": "State-owned national television broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Terrestrial TV",
+          "Online streaming"
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "type": "newspaper",
+        "language": [
+          "Azerbaijani"
+        ],
+        "website": "https://azerbaycan.az",
+        "description": "State-owned daily newspaper",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      },
+      {
+        "name": "ANS TV",
+        "type": "television",
+        "language": [
+          "Azerbaijani",
+          "Russian"
+        ],
+        "website": "https://ans.az",
+        "description": "Private television channel",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Cable TV",
+          "Online streaming"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "AzerNews",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.azernews.az",
+        "description": "English-language news website",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Trend News Agency",
+        "type": "online",
+        "language": [
+          "English",
+          "Russian",
+          "Azerbaijani"
+        ],
+        "website": "https://en.trend.az",
+        "description": "International news agency with English content",
+        "coverage": "international",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Baku",
+        "description": "Capital city with diverse media options",
+        "local_outlets": [
+          {
+            "name": "Baku TV",
+            "type": "television",
+            "language": [
+              "Azerbaijani"
+            ],
+            "website": "https://bakutv.az",
+            "description": "Local Baku television channel",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Cable TV",
+              "Online"
+            ]
+          }
+        ]
+      },
+      {
+        "region_name": "Ganja",
+        "description": "Second largest city with regional media",
+        "local_outlets": [
+          {
+            "name": "Ganja Radio",
+            "type": "radio",
+            "language": [
+              "Azerbaijani"
+            ],
+            "website": "https://ganjaradio.az",
+            "description": "Local radio station in Ganja",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 3,
+            "available_platforms": [
+              "FM Radio",
+              "Online streaming"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Azerbaijan",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://expatazerbaijan.com",
+        "description": "Expat-focused news and information website",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Azerbaijan Government",
+          "type": "online",
+          "language": [
+            "Azerbaijani",
+            "English"
+          ],
+          "website": "https://www.gov.az",
+          "description": "Official government social media accounts",
+          "coverage": "national",
+          "ownership": "State-owned",
+          "political_leaning": "state-owned",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook",
+            "Twitter",
+            "Instagram"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Azerbaijan News Hub",
+          "type": "online",
+          "language": [
+            "Azerbaijani",
+            "English"
+          ],
+          "website": "https://aznews.az",
+          "description": "News aggregation platform",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Online",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?f=1",
+          "title": "Expat.com Azerbaijan Forum",
+          "description": "International expat community forum"
+        },
+        {
+          "url": "https://www.facebook.com/groups/azerbaijanexpats",
+          "title": "Azerbaijan Expats Facebook Group",
+          "description": "Facebook group for expats in Azerbaijan"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Use VPN for unrestricted access to international media",
+      "Follow multiple sources for balanced perspective",
+      "Learn basic Azerbaijani for local news",
+      "Use social media for real-time updates",
+      "Subscribe to English-language newsletters"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Some international media may be restricted",
+          "VPN usage is common for access"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities, particularly Baku. Networking opportunities are growing with both formal and informal groups available.",
+    "legal_notes": [
+      {
+        "title": "Assembly Regulations",
+        "content": [
+          "Public gatherings may require permits",
+          "Respect local customs in group activities"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat community organization",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Russian"
+        ],
+        "typical_demographics": "International expats and locals",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Direct messaging groups for expat communities",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Azerbaijani"
+        ],
+        "typical_demographics": "Close-knit expat groups",
+        "cost": "Free"
+      },
+      {
+        "name": "Telegram Channels",
+        "type": "online",
+        "description": "News and event sharing channels",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Russian",
+          "Azerbaijani"
+        ],
+        "typical_demographics": "Young professionals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "International Hotels",
+        "type": "offline",
+        "description": "Luxury hotels hosting expat events",
+        "popularity_score": 8,
+        "typical_demographics": "Business expats and professionals",
+        "cost": "Moderate to high"
+      },
+      {
+        "name": "Cafes and Restaurants",
+        "type": "offline",
+        "description": "Local cafes popular for informal meetups",
+        "popularity_score": 7,
+        "typical_demographics": "Casual expat groups",
+        "cost": "Low to moderate"
+      },
+      {
+        "name": "Coworking Spaces",
+        "type": "offline",
+        "description": "Modern workspaces with networking events",
+        "popularity_score": 6,
+        "typical_demographics": "Digital nomads and entrepreneurs",
+        "cost": "Moderate"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Baku Expat Meetup",
+        "frequency": "Monthly",
+        "description": "Regular social gathering for international expats",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Baku City Center",
+          "Narimanov District"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to AZN 20"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Weekly",
+        "description": "Azerbaijani-English language exchange",
+        "typical_attendance": "15-30 people",
+        "platforms": [
+          "Facebook",
+          "Telegram"
+        ],
+        "neighborhoods": [
+          "Baku"
+        ],
+        "entry_requirements": "Basic English or Azerbaijani",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Business Networking Breakfast",
+        "frequency": "Bi-weekly",
+        "description": "Professional networking for business expats",
+        "typical_attendance": "10-25 people",
+        "platforms": [
+          "LinkedIn",
+          "Email"
+        ],
+        "neighborhoods": [
+          "Baku Financial District"
+        ],
+        "entry_requirements": "Business professionals",
+        "cost_range": "AZN 30-50"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Baku International Community",
+        "focus": [
+          "Social networking",
+          "Cultural exchange",
+          "Support"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "Largest expat community in Azerbaijan",
+        "membership_requirements": "Open to all international residents",
+        "typical_activities": [
+          "Social events",
+          "Cultural activities",
+          "Support groups"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/bakuinternational",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Azerbaijan Expats",
+        "focus": [
+          "Professional networking",
+          "Business opportunities"
+        ],
+        "size": "200+ members",
+        "established": "2018",
+        "description": "Professional expat community",
+        "membership_requirements": "Professional background",
+        "typical_activities": [
+          "Business networking",
+          "Professional development",
+          "Mentoring"
+        ],
+        "links": [
+          {
+            "url": "https://www.linkedin.com/groups/azerbaijan-expats",
+            "title": "LinkedIn Group"
+          }
+        ],
+        "platforms": [
+          "LinkedIn",
+          "Email"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Young Professionals Baku",
+        "focus": [
+          "Career development",
+          "Networking",
+          "Social activities"
+        ],
+        "size": "300+ members",
+        "established": "2016",
+        "description": "Local young professionals network",
+        "membership_requirements": "Young professionals aged 25-40",
+        "typical_activities": [
+          "Career workshops",
+          "Social events",
+          "Skill sharing"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/youngprofessionalsbaku",
+            "title": "Facebook Page"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Instagram"
+        ],
+        "language_requirements": [
+          "Azerbaijani",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Oil and Gas Professionals",
+        "industry": "Energy",
+        "description": "Network for professionals in oil and gas industry",
+        "key_organizations": [
+          {
+            "name": "Azerbaijan Oil and Gas Association",
+            "type": "Professional Association",
+            "description": "Industry association for energy professionals"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Energy Industry Meetup",
+            "frequency": "Quarterly",
+            "description": "Industry-specific networking events",
+            "typical_attendance": "50-100 people",
+            "cost_range": "AZN 50-100"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      },
+      {
+        "name": "Tech Startups Azerbaijan",
+        "industry": "Technology",
+        "description": "Network for technology entrepreneurs and professionals",
+        "key_organizations": [
+          {
+            "name": "Azerbaijan Innovation Center",
+            "type": "Government Initiative",
+            "description": "Government-supported innovation hub"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Startup Pitch Night",
+            "frequency": "Monthly",
+            "description": "Startup pitch competitions and networking",
+            "typical_attendance": "30-60 people",
+            "cost_range": "Free to AZN 30"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal initial interactions",
+        "Personal relationships important in business",
+        "Family-oriented social structure",
+        "Respect for hierarchy and age"
+      ],
+      "etiquette_tips": [
+        "Dress appropriately for the occasion",
+        "Bring small gifts when visiting",
+        "Show respect for elders",
+        "Be patient with relationship building"
+      ],
+      "common_misconceptions": [
+        "All Azerbaijanis speak Russian",
+        "Business is always formal",
+        "Women have limited roles in society"
+      ],
+      "friendship_formation": "Through social activities and mutual interests",
+      "business_networking": "Formal and informal, relationship-based approach"
+    },
+    "city_specific_info": [
+      {
+        "city": "Baku",
+        "description": "Capital city with largest expat community",
+        "popular_areas": [
+          "City Center",
+          "Narimanov",
+          "Yasamal"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, standard urban precautions",
+        "transportation_tips": "Metro and buses available, taxis recommended for late night"
+      },
+      {
+        "city": "Ganja",
+        "description": "Second largest city with smaller expat community",
+        "popular_areas": [
+          "City Center",
+          "University District"
+        ],
+        "expat_density": "Low to moderate",
+        "safety_considerations": "Very safe, smaller city atmosphere",
+        "transportation_tips": "Walking and local buses sufficient"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available through various platforms",
+      "options": [
+        "Weekly language exchange meetups",
+        "Online language exchange platforms",
+        "University language programs",
+        "Private tutoring arrangements"
+      ],
+      "platforms": [
+        "Facebook Groups",
+        "Language Exchange Apps",
+        "University Programs",
+        "Private Tutors"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Azerbaijan",
+    "summary": "Foreigners can buy property with some restrictions. Real estate market is developing with opportunities in major cities, especially Baku.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leasehold common",
+        "Renewable lease terms",
+        "Transferable lease rights"
+      ],
+      "renewal_options": [
+        "Automatic renewal available",
+        "Negotiable terms",
+        "Government approval required"
+      ],
+      "notes": [
+        "Leasehold is common for foreign buyers",
+        "Terms are negotiable",
+        "Government approval may be required"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Property Ownership",
+        "content": [
+          "Foreigners can own property",
+          "Some restrictions on agricultural land"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "AZN 1,500-3,000 per sqm",
+        "notes": [
+          "Most common property type in cities",
+          "Good investment potential",
+          "Easy to rent out"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "AZN 2,000-5,000 per sqm",
+        "notes": [
+          "Popular in suburban areas",
+          "Higher maintenance costs",
+          "Good for families"
+        ],
+        "suitable_for": [
+          "Families",
+          "High-income expats"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Commercial Property",
+        "typical_size_range": "100-1000 sqm",
+        "average_price_range": "AZN 2,000-4,000 per sqm",
+        "notes": [
+          "Good investment opportunity",
+          "Higher rental yields",
+          "More complex regulations"
+        ],
+        "suitable_for": [
+          "Investors",
+          "Business owners"
+        ],
+        "restrictions_for_foreigners": [
+          "Some sectors restricted"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Baku City Center",
+        "description": "Prime location in capital city",
+        "average_price_per_sqm": 2500,
+        "currency": "AZN",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Public transportation",
+          "International schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Narimanov District",
+        "description": "Upscale residential area",
+        "average_price_per_sqm": 3000,
+        "currency": "AZN",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Luxury apartments",
+          "High-end restaurants",
+          "Shopping malls",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Ganja",
+        "description": "Second largest city",
+        "average_price_per_sqm": 1200,
+        "currency": "AZN",
+        "popular_with_expats": false,
+        "safety_rating": 7,
+        "amenities": [
+          "Local markets",
+          "Universities",
+          "Cultural sites",
+          "Public parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find property and negotiate price",
+        "Sign preliminary agreement",
+        "Conduct due diligence",
+        "Obtain necessary permits",
+        "Sign final purchase agreement",
+        "Register property with authorities",
+        "Pay taxes and fees"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Property valuation",
+        "Tax clearance certificate",
+        "Notarized purchase agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Property registration fee",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 4
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners",
+        "Higher down payment required for foreigners",
+        "Proof of income required"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1 year",
+        "requirements": [
+          "Property ownership",
+          "Proof of income",
+          "Medical certificate"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Property ownership can help obtain residence permit",
+          "Annual renewal required"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 20,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax is low",
+        "Capital gains tax applies to profits",
+        "Rental income is taxable"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Azerbaijan Real Estate Agency",
+        "website": "https://www.azrealestate.az",
+        "contact": "Main Office",
+        "email": "info@azrealestate.az",
+        "phone": "+994 12 123 4567",
+        "legal_notes": [],
+        "image_url": "https://example.com/agency1.jpg",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Investment"
+        ],
+        "languages_spoken": [
+          "Azerbaijani",
+          "English",
+          "Russian"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 150
+        }
+      },
+      {
+        "name": "Baku Property Group",
+        "website": "https://www.bakuproperty.az",
+        "contact": "Baku Office",
+        "email": "info@bakuproperty.az",
+        "phone": "+994 12 987 6543",
+        "legal_notes": [],
+        "image_url": "https://example.com/agency2.jpg",
+        "specializes_in": [
+          "Luxury",
+          "Expat Services",
+          "Property Management"
+        ],
+        "languages_spoken": [
+          "English",
+          "Azerbaijani",
+          "Turkish"
+        ],
+        "years_in_business": 8,
+        "client_reviews": {
+          "rating": 4.8,
+          "count": 75
+        }
+      }
+    ],
+    "currency": "AZN",
+    "language_barriers": {
+      "level": "moderate",
+      "common_challenges": [
+        "Legal documents in Azerbaijani",
+        "Complex property laws",
+        "Language barriers with agents"
+      ],
+      "tips": [
+        "Hire English-speaking lawyer",
+        "Use certified translators",
+        "Work with expat-friendly agencies"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.azerbaijan.gov.az/property",
+        "title": "Government Property Information",
+        "description": "Official government property regulations"
+      },
+      {
+        "url": "https://www.expatproperty.az",
+        "title": "Expat Property Guide",
+        "description": "Guide for expat property buyers"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Azerbaijan",
+    "summary": "Developing transportation infrastructure with increasing options. Public transportation is improving in major cities, with ride-hailing services available.",
+    "majorCities": [
+      {
+        "name": "Baku",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Metro system",
+          "Modern bus network",
+          "Ride-hailing services",
+          "International airport"
+        ]
+      },
+      {
+        "name": "Ganja",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Local bus system",
+          "Regional airport",
+          "Train connections"
+        ]
+      },
+      {
+        "name": "Sumgayit",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Bus connections to Baku",
+          "Industrial transport hub"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Baku Metro",
+        "type": "metro",
+        "coverage": [
+          "Baku City Center",
+          "Narimanov",
+          "Yasamal",
+          "Binagadi"
+        ],
+        "operatingHours": "6:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Metro card",
+          "Single tickets",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "AZN 0.30 per ride",
+          "daily": "AZN 1.00",
+          "monthly": "AZN 20.00"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.bakumetro",
+            "title": "Baku Metro App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://metro.gov.az",
+            "title": "Baku Metro Official Website"
+          }
+        ],
+        "tips": [
+          "Avoid rush hours (8-9 AM, 6-7 PM)",
+          "Keep metro card topped up",
+          "Be aware of pickpockets in crowded trains"
+        ]
+      },
+      {
+        "name": "Baku Bus Network",
+        "type": "bus",
+        "coverage": [
+          "Entire Baku metropolitan area"
+        ],
+        "operatingHours": "5:30 AM - 12:30 AM",
+        "paymentOptions": [
+          "Bus card",
+          "Cash",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "AZN 0.20 per ride",
+          "daily": "AZN 1.50",
+          "monthly": "AZN 25.00"
+        },
+        "accessibility": "Some buses have wheelchair access",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.bakubus",
+            "title": "Baku Bus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://bus.gov.az",
+            "title": "Baku Bus Official Website"
+          }
+        ],
+        "tips": [
+          "Use bus app for real-time schedules",
+          "Have exact change for cash payments",
+          "Buses can be crowded during peak hours"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Bolt",
+        "availability": [
+          "Baku",
+          "Ganja",
+          "Sumgayit"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card",
+          "Mobile payment"
+        ],
+        "averageCost": "AZN 3-8 for short trips",
+        "apps": [
+          {
+            "url": "https://apps.apple.com/app/bolt",
+            "title": "Bolt iOS App"
+          },
+          {
+            "url": "https://play.google.com/store/apps/details?id=ee.mtakso.client",
+            "title": "Bolt Android App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with app",
+          "Valid payment method",
+          "Basic English or Azerbaijani"
+        ],
+        "tips": [
+          "Confirm destination with driver",
+          "Use cash for shorter trips",
+          "Tip drivers in cash"
+        ]
+      },
+      {
+        "name": "Yandex.Taxi",
+        "availability": [
+          "Baku",
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card",
+          "Yandex.Money"
+        ],
+        "averageCost": "AZN 4-10 for short trips",
+        "apps": [
+          {
+            "url": "https://apps.apple.com/app/yandex-taxi",
+            "title": "Yandex.Taxi iOS App"
+          },
+          {
+            "url": "https://play.google.com/store/apps/details?id=ru.yandex.taxi",
+            "title": "Yandex.Taxi Android App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with app",
+          "Valid payment method",
+          "Russian or Azerbaijani helpful"
+        ],
+        "tips": [
+          "Popular with Russian speakers",
+          "Good for airport transfers",
+          "Can book in advance"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Local driving license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable - good in cities, poor in rural areas",
+      "trafficLevels": "Moderate to heavy in Baku",
+      "parkingAvailability": "Limited in city center, paid parking common",
+      "fuelCost": "AZN 0.80-1.20/liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Local rental companies"
+        ],
+        "averageCosts": "AZN 30-60/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Drive defensively",
+        "Be aware of aggressive drivers",
+        "Park in designated areas only",
+        "Keep documents with you"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train",
+          "routes": [
+            "Baku-Ganja",
+            "Baku-Sumgayit",
+            "Baku-Tbilisi"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.railway.gov.az",
+              "title": "Azerbaijan Railways"
+            }
+          ],
+          "averageCost": "AZN 5-15",
+          "comfort": "Basic but reliable",
+          "duration": "2-4 hours for domestic routes"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Baku to all major cities"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.bus.az",
+              "title": "Azerbaijan Bus Company"
+            }
+          ],
+          "averageCost": "AZN 3-8",
+          "comfort": "Basic",
+          "duration": "2-6 hours depending on destination"
+        },
+        {
+          "type": "Domestic Flights",
+          "routes": [
+            "Baku-Ganja",
+            "Baku-Nakhchivan"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.azal.az",
+              "title": "Azerbaijan Airlines"
+            }
+          ],
+          "averageCost": "AZN 50-150",
+          "comfort": "Good",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Book train tickets in advance",
+        "Buses are cheaper but slower",
+        "Domestic flights are limited",
+        "Check schedules before travel"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Metro in Baku",
+        "Ride-hailing for convenience",
+        "Rental car for flexibility"
+      ],
+      "costEfficiency": "Moderate - public transport is affordable",
+      "safetyTips": [
+        "Use official taxi services",
+        "Avoid unmarked taxis",
+        "Keep valuables secure",
+        "Be aware of surroundings"
+      ],
+      "accessibilityNotes": "Limited accessibility options, plan ahead"
+    },
+    "seasonalConsiderations": [
+      "Winter weather can affect road conditions",
+      "Summer heat may impact comfort",
+      "Rain can cause traffic delays",
+      "Snow is rare but can disrupt transport"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Regulations",
+        "content": [
+          "International driving permit required for tourists",
+          "Local license required for residents"
+        ],
+        "links": [],
+        "importance": "important",
+        "last_updated": "2024"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Continental climate with hot summers and mild winters. Regional variations exist with coastal areas being more moderate and mountainous areas experiencing more extreme temperatures.",
+    "climate_classification": "Continental",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with occasional rain. Spring is a pleasant time to visit with blooming flowers and moderate temperatures.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Light jacket recommended for evenings",
+          "Spring festivals and cultural events"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 40,
+          "morning_percent": 45,
+          "evening_percent": 35
+        },
+        "description": "Hot and dry with low humidity. Coastal areas are more moderate due to Caspian Sea influence.",
+        "expat_considerations": [
+          "Stay hydrated during hot months",
+          "Use air conditioning when available",
+          "Plan outdoor activities for early morning or evening",
+          "Beach activities popular on Caspian coast"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with increasing rainfall. Autumn brings beautiful fall colors and comfortable weather.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Light to medium layers recommended",
+          "Rain gear useful for occasional showers"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Cold temperatures with snow in some regions. Mountainous areas experience more severe winter conditions.",
+        "expat_considerations": [
+          "Dress warmly with proper winter clothing",
+          "Expect snow in mountainous areas",
+          "Heating systems important for comfort",
+          "Winter sports available in mountain regions"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "Ozone",
+            "Particulate matter"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Particulate matter",
+            "Carbon monoxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Some industrial areas may have higher pollution",
+        "Mountain areas have excellent air quality"
+      ],
+      "best_regions": [
+        "Baku",
+        "Ganja",
+        "Mountain regions"
+      ],
+      "worst_regions": [
+        "Industrial areas near Sumgayit"
+      ]
+    },
+    "humidity_overview": "Moderate humidity year-round with higher levels in coastal areas due to Caspian Sea influence.",
+    "natural_disasters": [
+      {
+        "type": "Earthquake",
+        "frequency": "Occasional",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Entire country"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Know emergency procedures",
+          "Keep emergency kit ready"
+        ],
+        "emergency_resources": []
+      },
+      {
+        "type": "Flooding",
+        "frequency": "Rare",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Coastal areas"
+        ],
+        "typical_season": [
+          "Spring",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Monitor weather forecasts",
+          "Avoid flood-prone areas"
+        ],
+        "emergency_resources": []
+      },
+      {
+        "type": "Drought",
+        "frequency": "Occasional",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Central plains"
+        ],
+        "typical_season": [
+          "Summer"
+        ],
+        "preparation_tips": [
+          "Conserve water",
+          "Monitor drought conditions"
+        ],
+        "emergency_resources": []
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Baku and Coastal Areas",
+        "cities": [
+          "Baku",
+          "Sumgayit"
+        ],
+        "climate_type": "Moderate coastal",
+        "description": "Moderate climate influenced by Caspian Sea",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Milder winters",
+          "Moderate summers",
+          "Higher humidity"
+        ]
+      },
+      {
+        "region": "Mountainous Areas",
+        "cities": [
+          "Ganja",
+          "Shaki"
+        ],
+        "climate_type": "Mountain",
+        "description": "More extreme temperature variations",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Colder winters",
+          "Cooler summers",
+          "More precipitation"
+        ]
+      },
+      {
+        "region": "Central Plains",
+        "cities": [
+          "Ganja",
+          "Mingachevir"
+        ],
+        "climate_type": "Continental",
+        "description": "Continental climate with extreme temperatures",
+        "expat_popularity": 4,
+        "notable_differences": [
+          "Hot summers",
+          "Cold winters",
+          "Less precipitation"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April to June for pleasant weather",
+      "September to October for comfortable temperatures",
+      "December to February for winter sports in mountains"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Baku"
+        ],
+        "why": "Major city with international communities and modern amenities"
+      },
+      {
+        "preference": "Moderate Climate",
+        "regions": [
+          "Baku",
+          "Ganja"
+        ],
+        "why": "Coastal influence provides more moderate temperatures"
+      },
+      {
+        "preference": "Outdoor Activities",
+        "regions": [
+          "Mountain regions"
+        ],
+        "why": "Beautiful landscapes and outdoor recreation opportunities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket or sweater",
+          "Comfortable walking shoes",
+          "Light rain jacket"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat",
+          "Light scarf"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light, breathable clothing",
+          "Sunscreen and hat",
+          "Comfortable sandals"
+        ],
+        "optional": [
+          "Swimming gear for Caspian coast",
+          "Light cotton clothing"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Scarf",
+          "Light sweater",
+          "Rain umbrella"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat or jacket",
+          "Waterproof shoes or boots",
+          "Warm hat, gloves, and scarf"
+        ],
+        "optional": [
+          "Thermal underwear",
+          "Warm socks",
+          "Winter boots"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot summer months",
+      "Use sunscreen year-round, especially in summer",
+      "Be prepared for temperature variations",
+      "Consider air quality in industrial areas",
+      "Altitude considerations in mountain regions"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Regulations",
+        "content": [
+          "No specific weather-related legal requirements",
+          "Standard safety precautions apply"
+        ],
+        "links": [],
+        "importance": "informational",
+        "last_updated": "2024"
+      }
+    ]
+  }
+}

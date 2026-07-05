@@ -1,0 +1,2886 @@
+{
+  "country_code": "UY",
+  "country": "Uruguay",
+  "banking": {
+    "country_code": "UY",
+    "country": "Uruguay",
+    "summary": "Uruguay's banking system is stable and offers a range of services suitable for expats. Most banks provide online banking and have English-speaking staff, especially in major cities. Foreigners can open accounts, but documentation requirements are strict.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of address in Uruguay"
+        ]
+      },
+      {
+        "visa_type": "Temporary Residency",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Proof of income"
+        ]
+      },
+      {
+        "visa_type": "Permanent Residency",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account",
+          "Investment Account"
+        ],
+        "additional_documents": []
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Uruguayan tax identification number",
+      "Proof of income"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Argentina",
+        "Brazil",
+        "Spain",
+        "United States"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Me gustaría abrir una cuenta bancaria.",
+          "pronunciation": "Me goo-sta-ree-a a-breer oo-na kwen-ta ban-ka-ree-a."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "¿Cuáles son las tarifas para transferencias internacionales?",
+          "pronunciation": "Koo-a-les son las ta-ree-fas pa-ra trans-fe-ren-see-as in-ter-na-see-o-na-les?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Uruguayan banks are generally open from 1:00 PM to 5:00 PM.",
+      "It is common to schedule an appointment for opening an account.",
+      "Most banks offer services in English, especially in Montevideo and Punta del Este."
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking regulations in Uruguay require all account holders to comply with local tax laws.",
+        "source": "Uruguayan Central Bank"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banco República",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.brou.com.uy",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 200,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Fixed Deposit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Uruguayan tax ID"
+        ],
+        "branches_in_expat_areas": [
+          "Montevideo",
+          "Punta del Este"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Montevideo",
+          "branch_locator_url": "https://www.brou.com.uy/sucursales"
+        },
+        "legal_notes": [
+          {
+            "title": "Account holders must comply with Uruguay's anti-money laundering regulations.",
+            "source": "Banco República"
+          }
+        ]
+      },
+      {
+        "name": "Santander Uruguay",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.santander.com.uy",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 150,
+          "checking": 250,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Investment Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Uruguayan tax ID"
+        ],
+        "branches_in_expat_areas": [
+          "Montevideo",
+          "Punta del Este"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 6,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 6,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Montevideo",
+          "branch_locator_url": "https://www.santander.com.uy/sucursales"
+        },
+        "legal_notes": [
+          {
+            "title": "Santander Uruguay complies with international banking standards.",
+            "source": "Santander Uruguay"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Uruguayan cuisine is heavily influenced by European, particularly Spanish and Italian, culinary traditions. It features a variety of meats, fresh produce, and a growing emphasis on organic and locally sourced ingredients. The food culture is centered around social gatherings, often involving barbecues known as 'asados'.",
+    "cost_of_living": {
+      "budget_meal": "USD 5-10",
+      "mid_range_meal": "USD 15-30",
+      "high_end_meal": "USD 50-100",
+      "grocery_comparison": "Grocery prices are generally lower than in North America and Europe, but imported goods can be expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Montevideo",
+        "description": "The capital city offers a diverse range of dining options, from traditional Uruguayan to international cuisines.",
+        "signature_dishes": [
+          {
+            "name": "Chivito",
+            "description": "A sandwich made with beef, ham, cheese, lettuce, tomato, and mayonnaise, often served with fries.",
+            "typical_price_range": "USD 8-12",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains dairy",
+              "Contains gluten"
+            ]
+          },
+          {
+            "name": "Asado",
+            "description": "A traditional barbecue featuring various cuts of beef, often served with chimichurri sauce.",
+            "typical_price_range": "USD 15-25",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Punta del Este",
+        "description": "Known for its upscale dining and seafood specialties, catering to both locals and tourists.",
+        "signature_dishes": [
+          {
+            "name": "Parrillada de Mariscos",
+            "description": "A mixed seafood grill including prawns, squid, and fish.",
+            "typical_price_range": "USD 20-35",
+            "dietary_notes": [
+              "Contains seafood"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Beef",
+      "Potatoes",
+      "Wheat",
+      "Dairy",
+      "Olive oil"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Roasting",
+      "Baking",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While meat is a staple, vegetarian options are increasingly available.",
+        "common_options": [
+          "Vegetable empanadas",
+          "Cheese pizza"
+        ],
+        "challenges": [
+          "Limited options in traditional restaurants"
+        ],
+        "tips": [
+          "Look for Italian and international restaurants for more variety."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Awareness of gluten-free diets is growing, but options can be limited.",
+        "common_options": [
+          "Grilled meats",
+          "Salads"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly to staff."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure meats are cooked thoroughly."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Avoid raw or undercooked foods."
+      ],
+      "water_safety": "Tap water is generally safe to drink in urban areas.",
+      "common_issues": [
+        "Occasional foodborne illnesses",
+        "Seasonal allergies"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Hospital Británico",
+          "Hospital de Clínicas"
+        ],
+        "poison_control": "1722"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "La Pasiva",
+            "location": "Montevideo",
+            "price_range": "USD 10-20",
+            "description": "Famous for its chivitos and Italian dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Limited but growing",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "SushiTrue",
+            "location": "Punta del Este",
+            "price_range": "USD 20-40",
+            "description": "Offers a variety of sushi and Japanese dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Tienda Inglesa",
+        "Disco",
+        "Devoto"
+      ],
+      "local_markets": [
+        {
+          "name": "Mercado del Puerto",
+          "location": "Montevideo",
+          "specialty": "Meats and local produce",
+          "operating_hours": "10 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Available but expensive",
+      "cost_comparison": "Local products are cheaper than imported goods.",
+      "online_options": [
+        "PedidosYa",
+        "MercadoLibre"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Dinner is usually served late, around 9 PM.",
+        "Sharing food is common during social gatherings."
+      ],
+      "tipping_practices": "Tipping is customary, around 10% of the bill.",
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Keep hands visible on the table."
+      ],
+      "cultural_notes": [
+        "Meals are often a social event.",
+        "It is polite to bring a small gift if invited to a home."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Summer",
+        "foods": [
+          "Grilled seafood",
+          "Fresh salads"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Stews",
+          "Roasted meats"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Uruguay Culinary School",
+        "location": "Montevideo",
+        "focus": "Traditional Uruguayan cuisine",
+        "price_range": "USD 50-100",
+        "languages_offered": [
+          "Spanish",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "PedidosYa",
+      "Uber Eats"
+    ]
+  },
+  "cultural": {
+    "country": "Uruguay",
+    "summary": "Uruguay is known for its vibrant cultural scene, with numerous festivals, public holidays, and social customs that reflect its rich history and diverse influences. Expats have ample opportunities to engage with local traditions and integrate into the community.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Carnival",
+        "local_name": "Carnaval",
+        "description": "A festive season that involves public celebrations, parades, and street parties.",
+        "date": {
+          "date_description": "Two days before Ash Wednesday"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Celebrates the beginning of Lent with vibrant festivities.",
+        "typical_activities": [
+          "Parades",
+          "Music and dance performances",
+          "Costume parties"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Montevideo"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local parades and events",
+            "Wear costumes to blend in"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Día de la Independencia",
+        "description": "Commemorates Uruguay's independence from Brazil in 1825.",
+        "date": {
+          "fixed_date": "August 25",
+          "date_description": "August 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the day Uruguay declared independence.",
+        "typical_activities": [
+          "Official ceremonies",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Attend public events and ceremonies",
+            "Respect national symbols"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Semana Criolla",
+        "local_name": "Semana Criolla",
+        "description": "A week-long festival celebrating gaucho culture with rodeos, music, and traditional foods.",
+        "date": {
+          "date_description": "During Holy Week"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Celebrates the rural and cowboy culture of Uruguay.",
+        "typical_activities": [
+          "Rodeos",
+          "Folk music and dance",
+          "Traditional food stalls"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Montevideo",
+            "Tacuarembó"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in rodeo events",
+            "Try traditional foods"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Patria Gaucha Festival",
+        "local_name": "Fiesta de la Patria Gaucha",
+        "description": "A celebration of gaucho heritage with parades, music, and traditional crafts.",
+        "date": {
+          "date_description": "March annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Highlights the traditions and lifestyle of the gauchos.",
+        "typical_activities": [
+          "Parades",
+          "Craft exhibitions",
+          "Live music"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Tacuarembó"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Engage with local artisans",
+            "Respect cultural practices"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Holy Week",
+        "local_name": "Semana Santa",
+        "description": "A significant religious observance with various ceremonies and traditions.",
+        "date": {
+          "lunar_date": "Varies",
+          "date_description": "Week leading up to Easter Sunday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Commemorates the Passion, Death, and Resurrection of Jesus Christ.",
+        "typical_activities": [
+          "Religious processions",
+          "Church services",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Attend church services",
+            "Respect religious customs"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Participation in public holidays and cultural events is encouraged, but expats should be mindful of local customs and traditions.",
+        "source": "Uruguayan Ministry of Culture"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Uruguay offers a comprehensive education system with both public and private options. The country is known for its high literacy rates and emphasis on education. Expats will find a variety of international schools and higher education opportunities, particularly in Montevideo.",
+    "structure": {
+      "levels": [
+        "Pre-primary",
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "Ages 6 to 14",
+      "progression_path": "Students progress from primary to secondary education, after which they can pursue vocational training or higher education."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools offering free education to residents.",
+        "curriculum": [
+          "National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Widely available across the country"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering diverse curricula.",
+        "curriculum": [
+          "National Curriculum",
+          "International Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 3,000-15,000 per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Available in urban areas",
+        "notable_examples": [
+          "The British Schools of Montevideo",
+          "Uruguayan American School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools catering to expat families with international curricula.",
+        "curriculum": [
+          "International Baccalaureate",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 5,000-20,000 per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview",
+          "Previous school records"
+        ],
+        "availability": "Primarily in Montevideo",
+        "notable_examples": [
+          "Uruguayan American School",
+          "The British Schools of Montevideo"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The national curriculum includes subjects such as mathematics, science, social studies, and languages, with a strong emphasis on civic education.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American Curriculum"
+      ],
+      "language_requirements": "Spanish is the primary language of instruction, but international schools offer instruction in English.",
+      "examination_systems": [
+        "National exams at the end of secondary education",
+        "International Baccalaureate exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "March to December",
+      "terms": [
+        "First Term: March to June",
+        "Second Term: July to December"
+      ],
+      "major_holidays": [
+        "Winter Break: July",
+        "Summer Break: December to March"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded universities offering a wide range of programs.",
+          "notable_examples": [
+            "University of the Republic"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions with diverse academic offerings.",
+          "notable_examples": [
+            "Universidad ORT Uruguay",
+            "Catholic University of Uruguay"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with European and American universities",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exam"
+      ],
+      "visa_information": "Student visas are required for international students, with proof of enrollment and financial means.",
+      "scholarship_opportunities": [
+        "Government scholarships for international students",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Specialized support in public schools",
+        "Private institutions for specific needs"
+      ],
+      "schools": [
+        "Centro Educativo Terapéutico"
+      ],
+      "legal_rights": "Children with disabilities have the right to inclusive education under Uruguayan law."
+    },
+    "language_considerations": [
+      "Spanish is the primary language of instruction.",
+      "English is widely used in international schools."
+    ],
+    "registration_process": [
+      "Contact the school directly for application forms.",
+      "Submit required documents such as birth certificate and previous school records.",
+      "Attend interviews or entrance exams if required."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: USD 3,000-15,000 per year",
+        "International schools: USD 5,000-20,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and materials",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for low-income families",
+        "Payment plans offered by some private schools"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as the International Baccalaureate Organization.",
+      "National accreditation is managed by the Uruguayan Ministry of Education and Culture."
+    ],
+    "legal_notes": [
+      {
+        "title": "Education is compulsory for children aged 6 to 14 in Uruguay.",
+        "source": "Uruguayan Ministry of Education and Culture"
+      }
+    ]
+  },
+  "employment": {
+    "country": "Uruguay",
+    "summary": "Uruguay offers a favorable environment for expats seeking employment, with a stable economy and a growing job market in sectors such as technology, agriculture, and renewable energy. The country provides various visa options for foreigners, and while work permits are required, the process is relatively straightforward.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Uruguayan employer",
+        "Submit application to the National Directorate of Migration",
+        "Provide necessary documentation including passport, employment contract, and police clearance"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Police clearance certificate",
+        "Proof of qualifications"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "USD 200",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract and documentation"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits are tied to the employer and job position.",
+          "source": "Uruguayan National Directorate of Migration"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Temporary Residency Visa",
+        "purpose": "For individuals seeking to work or live in Uruguay temporarily",
+        "eligibility": [
+          "Job offer from a Uruguayan company",
+          "Proof of sufficient financial means"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Full work rights with a valid work permit",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Holders can apply for permanent residency after two years.",
+            "source": "Uruguayan National Directorate of Migration"
+          }
+        ]
+      },
+      {
+        "name": "Permanent Residency Visa",
+        "purpose": "For individuals intending to reside permanently in Uruguay",
+        "eligibility": [
+          "Temporary residency for at least two years",
+          "Proof of integration into Uruguayan society"
+        ],
+        "duration": "Indefinite",
+        "extendable": false,
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Permanent residency grants full work rights without restrictions.",
+            "source": "Uruguayan National Directorate of Migration"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Uruguay for more than 183 days in a calendar year",
+        "Center of economic interests in Uruguay"
+      ],
+      "income_tax_rates": "Progressive rates from 0% to 36%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "Argentina",
+        "Brazil",
+        "Spain",
+        "United States"
+      ],
+      "special_expat_provisions": [
+        "Exemption on foreign income for the first five years of residency"
+      ],
+      "double_taxation_agreements": [
+        "Argentina",
+        "Brazil",
+        "Spain",
+        "United States"
+      ],
+      "legal_notes": [
+        {
+          "title": "Uruguay has a territorial tax system, taxing only local income.",
+          "source": "Uruguayan Tax Authority"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment insurance"
+      ],
+      "contribution_rates": "Employer: 12.5%, Employee: 15%",
+      "exemptions": [
+        "Diplomats",
+        "Certain international agreements"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social security contributions are mandatory for all employees.",
+          "source": "Uruguayan Social Security Institute"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Temporary Residency Visa",
+        "Permanent Residency Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Uruguayan Tax Authority",
+        "Obtain a business license"
+      ],
+      "taxation": "Subject to local income tax on Uruguayan-sourced income",
+      "legal_notes": [
+        {
+          "title": "Freelancers must comply with local tax and business regulations.",
+          "source": "Uruguayan Tax Authority"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Digital nomads can work remotely under a tourist visa but cannot engage in local employment.",
+          "source": "Uruguayan National Directorate of Migration"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "USD 500 per month",
+      "working_hours": "44 hours per week",
+      "overtime_regulations": "Overtime paid at 150% of regular wage",
+      "paid_leave_entitlement": "20 days per year",
+      "maternity_paternity_leave": "14 weeks maternity, 10 days paternity",
+      "termination_rules": "Severance pay required unless for just cause",
+      "legal_notes": [
+        {
+          "title": "Employment rights are protected under Uruguayan labor law.",
+          "source": "Uruguayan Ministry of Labor"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "No restrictions on foreign ownership",
+        "Must comply with local business laws"
+      ],
+      "company_types": [
+        "Limited Liability Company (SRL)",
+        "Corporation (SA)"
+      ],
+      "minimum_capital_requirements": "No minimum capital for SRL; USD 1,000 for SA",
+      "legal_notes": [
+        {
+          "title": "Foreigners can own 100% of a business in Uruguay.",
+          "source": "Uruguayan Ministry of Economy and Finance"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment and business activities in Uruguay are subject to local laws and regulations.",
+        "source": "Uruguayan Ministry of Labor"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Uruguay",
+    "summary": "Uruguay is known for its friendly and relaxed social atmosphere. Understanding local customs and etiquette is essential for expats to integrate smoothly into Uruguayan society. Social interactions are warm, and respect for personal relationships is highly valued.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "A single kiss on the right cheek is a common greeting.",
+          "Handshakes are used in formal settings.",
+          "Use first names once a relationship is established."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Social Gatherings",
+        "practices": [
+          "Arrive 15-30 minutes late for social events.",
+          "Bring a small gift, such as wine or dessert, when invited to someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing income or personal finances.",
+        "severity": "Moderate",
+        "context": "Social interactions",
+        "recommendation": "Avoid discussing financial matters unless necessary."
+      },
+      {
+        "description": "Criticizing Uruguayan culture or traditions.",
+        "severity": "Severe",
+        "context": "Social interactions",
+        "recommendation": "Show respect and appreciation for local customs."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but not strictly enforced.",
+        "Begin meetings with small talk to build rapport."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings.",
+        "If giving a gift, choose something modest and tasteful."
+      ],
+      "negotiation_style": [
+        "Direct communication is valued, but maintain politeness.",
+        "Decisions may take time due to a consensus-driven approach."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Offer your card with the Spanish side facing up."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Keep hands visible on the table, but do not rest elbows."
+      ],
+      "common_dishes": [
+        "Asado (barbecue)",
+        "Chivito (sandwich)"
+      ],
+      "dining_customs": [
+        "Meals are social events, often lasting several hours.",
+        "It is polite to try a bit of everything offered."
+      ],
+      "tipping_practices": "Tipping is customary, typically around 10% of the bill."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Hola",
+          "pronunciation": "OH-lah",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Gracias",
+          "pronunciation": "GRAH-see-ahs",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Señor",
+        "Señora",
+        "Señorita"
+      ],
+      "tone_and_volume": "Maintain a friendly and moderate tone; avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Personal finances"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use to show agreement or satisfaction."
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid using this gesture."
+        }
+      ],
+      "personal_space": "Personal space is closer than in North America; expect closer proximity during conversations.",
+      "touching": "Touching is common, such as a pat on the back or a light touch on the arm.",
+      "eye_contact": "Maintain eye contact to show interest and respect."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Roman Catholicism",
+        "Agnosticism/Atheism"
+      ],
+      "common_practices": [
+        "Attending church services",
+        "Celebrating religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Remain quiet and respectful during services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Family gatherings and church services."
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies",
+          "significance": "Commemorates the resurrection of Jesus Christ.",
+          "public_observances": "Religious processions and church services."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat; jeans and t-shirts are common.",
+      "business": "Formal, with suits for men and conservative dresses or suits for women.",
+      "religious_sites": "Modest clothing, covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is appropriate at beaches; casual wear for tourist areas."
+    },
+    "tipping_culture": "Tipping is appreciated in restaurants, taxis, and for service staff, typically around 10%.",
+    "gift_giving": [
+      "Bring a small gift when visiting someone's home.",
+      "Avoid overly expensive gifts, as they may cause discomfort."
+    ],
+    "public_behavior": [
+      "Maintain a friendly demeanor in public.",
+      "Avoid loud or disruptive behavior."
+    ],
+    "home_visit_customs": [
+      "Remove shoes if the host does so.",
+      "Offer to help with meal preparation or cleanup."
+    ],
+    "regional_differences": [
+      {
+        "region": "Montevideo",
+        "notable_differences": [
+          "More formal business attire compared to rural areas.",
+          "Greater diversity in dining options and social activities."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Respect for local customs and traditions is expected from all residents and visitors.",
+        "source": "Uruguayan Ministry of Culture"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Uruguay",
+    "summary": "Uruguay offers a well-developed internet infrastructure with widespread availability of high-speed internet and mobile coverage. The country is a favorable destination for digital nomads due to its reliable connectivity and growing digital services sector.",
+    "introduction": "Uruguay's internet landscape is characterized by its advanced infrastructure and high penetration rates. The country has made significant investments in fiber-optic networks, ensuring fast and reliable internet access across urban and rural areas. Mobile coverage is extensive, with multiple providers offering competitive plans.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Uruguay offer a range of plans suitable for different needs, from basic home use to high-speed business connections.",
+        "apps_websites": [
+          {
+            "name": "Antel",
+            "type": "both",
+            "description": "The state-owned telecommunications company offering a wide range of internet and mobile services.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at USD 30 per month for home internet.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across Uruguay, known for reliable service.",
+            "local_alternatives": [
+              {
+                "name": "Claro Uruguay",
+                "type": "both",
+                "description": "Offers competitive mobile and internet plans.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "web",
+                  "iOS",
+                  "Android"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Mobile plans start at USD 20 per month.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among urban users.",
+                "links": {
+                  "website": "https://www.claro.com.uy"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.antel.com.uy",
+              "app_store": "https://apps.apple.com/uy/app/antel/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.antel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Uruguay has a competitive mobile market with several operators offering extensive coverage and various plans.",
+        "apps_websites": [
+          {
+            "name": "Movistar Uruguay",
+            "type": "both",
+            "description": "A leading mobile network operator providing extensive coverage and competitive pricing.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Prepaid and postpaid plans available starting at USD 15 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by both locals and expats.",
+            "local_alternatives": [
+              {
+                "name": "Claro Uruguay",
+                "type": "both",
+                "description": "Offers competitive mobile and internet plans.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "web",
+                  "iOS",
+                  "Android"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Mobile plans start at USD 20 per month.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among urban users.",
+                "links": {
+                  "website": "https://www.claro.com.uy"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.movistar.com.uy",
+              "app_store": "https://apps.apple.com/uy/app/movistar/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.movistar"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 88% of the population has internet access.",
+      "mobile_usage": "Mobile phone penetration is over 150%, indicating widespread use of multiple devices.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Fiber-optic internet is available in most urban areas.",
+        "4G LTE coverage is extensive, with 5G being rolled out in major cities."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Uruguay has strong data protection laws in place, ensuring user privacy and security.",
+        "source": "Uruguayan Data Protection Authority"
+      }
+    ],
+    "cultural_notes": [
+      "Internet cafes are popular in urban areas, providing an alternative for those without home internet.",
+      "Social media usage is high, with platforms like Facebook and WhatsApp being widely used."
+    ],
+    "recent_trends": [
+      "Increased adoption of remote work tools and platforms.",
+      "Growing interest in digital payment systems and e-commerce."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for better mobile data rates.",
+      "Explore fiber-optic plans for the fastest home internet speeds."
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language of Uruguay, spoken by nearly the entire population. For expats, proficiency in Spanish is highly beneficial, especially outside major tourist areas. English is not widely spoken, except in international business settings and some tourist areas.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español",
+      "nativeScript": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Spanish grammar and pronunciation can be challenging for English speakers.",
+      "The use of the subjunctive mood and verb conjugations require practice."
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "Spanish is the primary language used in business. English may be used in international companies.",
+    "useInTourism": "Spanish is predominantly used, but English is understood in major tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "OH-lah",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "GRAH-see-ahs",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "¿Dónde está el baño?",
+        "pronunciation": "DON-deh es-TAH el BAH-nyo",
+        "meaning": "Where is the bathroom?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Rioplatense Spanish",
+        "regions": [
+          "Montevideo",
+          "Southern Uruguay"
+        ],
+        "speakers": "Majority of the population",
+        "description": "Characterized by the use of 'vos' instead of 'tú' and a distinct intonation influenced by Italian."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Portuguese",
+        "percentage": 3,
+        "regions": [
+          "Northern border regions"
+        ],
+        "usefulnessForExpats": "Useful for expats living near the Brazilian border."
+      },
+      {
+        "name": "English",
+        "percentage": 5,
+        "usefulnessForExpats": "Useful in business and tourist areas, but not widely spoken."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Spanish courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers free resources for learning Spanish, including audio and video.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages/spanish/",
+          "title": "BBC Languages - Spanish"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Intermediate learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Rosetta Stone",
+        "description": "Comprehensive language learning software with a focus on immersion.",
+        "link": {
+          "url": "https://www.rosettastone.com",
+          "title": "Rosetta Stone"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "All levels",
+          "Immersive learning"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Meetup",
+        "description": "Join local language exchange groups to practice Spanish with native speakers.",
+        "link": {
+          "url": "https://www.meetup.com",
+          "title": "Meetup"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "Conversational practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Spanish is the official language of Uruguay, and proficiency is required for most official documents and interactions.",
+        "source": "Uruguayan Ministry of Education and Culture"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Uruguay is a straightforward process for both locals and foreigners, with civil ceremonies being the only legally recognized form of marriage. Foreign marriages are recognized, and marrying a Uruguayan citizen can have implications for residency and property rights.",
+    "legal_notes": [
+      {
+        "title": "Civil marriage is the only legally recognized form of marriage in Uruguay.",
+        "source": "Uruguayan Civil Registry"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in Uruguay",
+      "Proof of integration into Uruguayan society"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Uruguayan marriages are recognized internationally, subject to the laws of the foreign country.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Single Status Affidavit",
+        "description": "A document proving that the individual is legally free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Residency Certificate",
+        "description": "Proof of residency in Uruguay if applicable.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Submission",
+          "description": "Submit all required documents to the Civil Registry.",
+          "estimated_time": "1 week",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Birth Certificate",
+            "Single Status Affidavit",
+            "Passport",
+            "Residency Certificate"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Attend the civil ceremony at the registry office.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "2 weeks",
+      "total_estimated_cost": "USD 100"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Jewish"
+      ],
+      "notes": "Religious ceremonies are not legally binding without a civil ceremony."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Legal consultation"
+      ],
+      "notes": "Prenuptial agreements must be signed before the marriage ceremony."
+    },
+    "property_rights": {
+      "joint_property": "Assets acquired during the marriage are considered joint property.",
+      "separate_property": "Assets owned before marriage remain separate property.",
+      "inheritance": "Spouses have inheritance rights under Uruguayan law."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "2 years",
+      "extension_options": [
+        "Renewable every 2 years",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of financial means"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be filed by mutual consent or on specific grounds.",
+      "grounds": [
+        "Mutual consent",
+        "Adultery",
+        "Abandonment"
+      ],
+      "property_division": "Equitable distribution of marital property.",
+      "child_custody": "Decided based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "Uruguay has a diverse media landscape with a strong tradition of press freedom. The country boasts a variety of national and local media outlets, including newspapers, television, radio, and online platforms. While most media content is in Spanish, there are options for English-language news, particularly for expats.",
+    "media_landscape_overview": "Uruguay's media landscape is characterized by a mix of public and private ownership. The country has a high level of media consumption, with newspapers, radio, and television being popular sources of information. Digital media is rapidly growing, with many outlets offering online content.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Uruguay is known for its strong commitment to press freedom, with minimal government interference in media operations. Journalists operate in a safe environment, and censorship is rare.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "El País",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.elpais.com.uy",
+        "description": "One of Uruguay's leading newspapers, offering comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "USD 10 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "web",
+          "print",
+          "mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "La Diaria",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://ladiaria.com.uy",
+        "description": "A progressive daily newspaper known for its in-depth analysis and investigative journalism.",
+        "coverage": "national",
+        "ownership": "Cooperative",
+        "political_leaning": "left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "USD 8 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "web",
+          "print",
+          "mobile app"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Uruguay News",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.theuruguaynews.com",
+        "description": "An online platform providing news and information relevant to the expat community in Uruguay.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Montevideo",
+        "description": "The capital city has a vibrant media scene with numerous local outlets.",
+        "local_outlets": [
+          {
+            "name": "Canal 10",
+            "type": "television",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.canal10.com.uy",
+            "description": "A popular TV channel offering news, entertainment, and cultural programming.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "television",
+              "web"
+            ],
+            "english_section": false
+          }
+        ]
+      },
+      {
+        "region_name": "Punta del Este",
+        "description": "A major tourist destination with media outlets catering to both locals and visitors.",
+        "local_outlets": [
+          {
+            "name": "FM Punta",
+            "type": "radio",
+            "language": [
+              "Spanish"
+            ],
+            "website": "http://www.fmpunta.com",
+            "description": "A local radio station known for its music and community news.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "radio",
+              "web"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Uruguay Expat Life",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.uruguayexpatlife.com",
+        "description": "A comprehensive resource for expats living in Uruguay, offering news, guides, and community forums.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "El Observador",
+          "type": "online",
+          "language": [
+            "Spanish"
+          ],
+          "website": "https://www.elobservador.com.uy",
+          "description": "A major news outlet with a strong social media presence.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "web",
+            "social media"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Uruguay",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "A popular news aggregator that compiles news from various sources.",
+          "coverage": "international",
+          "ownership": "Google",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "web",
+            "mobile app"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/network/south-america/uruguay/",
+          "title": "Expat.com Uruguay Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to a VPN service to access a wider range of international content.",
+      "Follow local media outlets on social media for real-time updates.",
+      "Utilize online translation tools to better understand Spanish-language content."
+    ],
+    "legal_notes": [
+      {
+        "title": "Uruguay's media laws support freedom of expression and prohibit censorship.",
+        "source": "Uruguayan Constitution"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Uruguay offers a vibrant social scene for expats, with numerous opportunities for networking, language exchange, and community building. Montevideo and Punta del Este are particularly popular for expat meetups, offering both online and offline platforms for social integration.",
+    "legal_notes": [
+      {
+        "title": "Participation in social groups and events is encouraged, but expats should be mindful of local customs and traditions.",
+        "source": "Uruguayan Ministry of Culture"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, offering a variety of groups focused on language exchange, hobbies, and professional networking.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange",
+        "cost": "Free to join, some events may have a fee"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Numerous expat and interest-based groups are available for networking and community building.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, and travelers",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Sinergia Cowork",
+        "type": "offline",
+        "description": "A popular coworking space in Montevideo that hosts networking events and workshops.",
+        "url": "https://www.sinergia.uy",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Entrepreneurs, freelancers, and digital nomads",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Mercado del Puerto",
+        "type": "offline",
+        "description": "A historic market in Montevideo known for its vibrant atmosphere and social gatherings.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "Spanish"
+        ],
+        "typical_demographics": "Locals and tourists",
+        "cost": "Free entry, cost of food and drinks"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Montevideo Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language enthusiasts to practice different languages in a social setting.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Montevideo-Language-Exchange/",
+            "title": "Montevideo Language Exchange Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Ciudad Vieja"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Expat Social Night",
+        "frequency": "Monthly",
+        "description": "A social gathering for expats to meet and network in Montevideo.",
+        "typical_attendance": "30-100 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/expatsinuruguay/",
+            "title": "Expats in Uruguay Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Pocitos"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free entry, pay for own drinks"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Expats in Uruguay",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Support"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A supportive community for expats living in Uruguay, offering regular meetups and online forums.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Meetups",
+          "Online discussions",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/expatsinuruguay/",
+            "title": "Expats in Uruguay Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Montevideo Cultural Exchange",
+        "focus": [
+          "Language Exchange",
+          "Cultural Activities"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A community focused on cultural exchange and language practice in Montevideo.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Language meetups",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Montevideo-Cultural-Exchange/",
+            "title": "Montevideo Cultural Exchange Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Uruguay Tech Network",
+        "industry": "Technology",
+        "description": "A network for professionals in the tech industry to connect and collaborate.",
+        "key_organizations": [
+          {
+            "name": "CUTI",
+            "type": "Industry Association",
+            "description": "The Uruguayan Chamber of Information Technology, supporting tech companies and professionals.",
+            "links": [
+              {
+                "url": "https://www.cuti.org.uy",
+                "title": "CUTI Official Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks Montevideo",
+            "frequency": "Monthly",
+            "description": "A series of talks and networking events for tech enthusiasts.",
+            "typical_attendance": "50-100 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/Tech-Talks-Montevideo/",
+                "title": "Tech Talks Montevideo Meetup"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Centro"
+            ],
+            "entry_requirements": "Open to all",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Uruguayans value personal relationships and often engage in long conversations.",
+        "Punctuality is not as strict as in some other cultures."
+      ],
+      "etiquette_tips": [
+        "Greet with a kiss on the cheek in social settings.",
+        "Bring a small gift when invited to someone's home."
+      ],
+      "common_misconceptions": [
+        "Uruguay is often mistaken for Paraguay due to similar names.",
+        "Some believe Uruguay is less developed than it actually is."
+      ],
+      "friendship_formation": "Friendships are often formed through shared activities and regular social interactions.",
+      "business_networking": "Networking is informal, with a focus on building personal relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Montevideo",
+        "description": "The capital city of Uruguay, known for its vibrant cultural scene and diverse expat community.",
+        "popular_areas": [
+          "Pocitos",
+          "Ciudad Vieja",
+          "Carrasco"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but exercise caution in less populated areas at night.",
+        "transportation_tips": "Public transportation is reliable and affordable; taxis and ride-sharing apps are widely available."
+      },
+      {
+        "city": "Punta del Este",
+        "description": "A popular beach resort town known for its upscale lifestyle and tourist attractions.",
+        "popular_areas": [
+          "La Barra",
+          "Peninsula",
+          "Beverly Hills"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe, but be mindful of pickpockets during peak tourist season.",
+        "transportation_tips": "Car rentals are popular for exploring the area; public buses are available but less frequent."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer (December to March) is peak tourist season, with many events and festivals.",
+      "Winter (June to August) is quieter, offering a more relaxed atmosphere."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange is popular in Uruguay, with many groups and events dedicated to practicing languages in a social setting.",
+      "options": [
+        "Language meetups",
+        "Tandem partners",
+        "Online language exchange platforms"
+      ],
+      "platforms": [
+        "Meetup",
+        "Tandem App",
+        "ConversationExchange.com"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Uruguay Retiree Network",
+          "focus": [
+            "Retirement",
+            "Social Activities",
+            "Support"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees living in Uruguay, offering social events and support.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Coffee mornings",
+            "Day trips",
+            "Support meetings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/uruguayretireenetwork/",
+              "title": "Uruguay Retiree Network Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural outings",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Uruguay",
+          "focus": [
+            "Family Activities",
+            "Support",
+            "Education"
+          ],
+          "size": "Medium",
+          "established": "2016",
+          "description": "A community for families living in Uruguay, providing support and organizing family-friendly events.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings",
+            "Educational workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/familiesinuruguay/",
+              "title": "Families in Uruguay Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Family picnics",
+        "Educational events"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Childcare availability"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Uruguay",
+    "summary": "Uruguay offers a stable and welcoming real estate market for expats, with a variety of housing options available in both urban and rural areas. Foreigners can easily purchase property, and the legal process is straightforward. Popular areas for expats include Montevideo, Punta del Este, and Colonia del Sacramento.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "1-5 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Lease agreements are generally straightforward and can be negotiated."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreigners have the same property rights as Uruguayan citizens.",
+        "source": "Uruguayan Ministry of Housing"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "USD 100,000-300,000",
+        "notes": [
+          "Condos are popular in urban areas.",
+          "Maintenance fees apply."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "USD 250,000-1,000,000",
+        "notes": [
+          "Villas often come with gardens and pools.",
+          "Located in suburban or rural areas."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "80-300 sqm",
+        "average_price_range": "USD 150,000-500,000",
+        "notes": [
+          "Houses are available in both urban and rural settings.",
+          "Yard space is common."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Montevideo",
+        "description": "The capital city offers a mix of historic charm and modern amenities.",
+        "average_price_per_sqm": 2500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Cultural venues"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Punta del Este",
+        "description": "A luxury beach resort town known for its vibrant lifestyle.",
+        "average_price_per_sqm": 3000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Golf courses",
+          "Fine dining"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Colonia del Sacramento",
+        "description": "A historic town with a relaxed atmosphere, ideal for retirees.",
+        "average_price_per_sqm": 1500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Historic sites",
+          "Parks",
+          "Cafes"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Hire a notary to handle the transaction.",
+        "Sign a preliminary purchase agreement.",
+        "Complete due diligence and obtain a mortgage if needed.",
+        "Sign the final purchase deed at the notary's office."
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Tax identification number"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 3
+        },
+        {
+          "description": "Real estate agent commission",
+          "approximate_percentage": 3
+        },
+        {
+          "description": "Taxes and registration fees",
+          "approximate_percentage": 2
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30%",
+      "interest_rates": "5-8%",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners with proof of income."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Investment in real estate",
+          "Proof of income"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Can lead to permanent residency."
+        ]
+      },
+      {
+        "visa_type": "Temporary Residency",
+        "duration": "2 years",
+        "requirements": [
+          "Proof of income",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Suitable for retirees and remote workers."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.25,
+      "capital_gains_tax": 12,
+      "rental_income_tax": 10.5,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "Uruguay has a territorial tax system, taxing only local income."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Uruguay Real Estate",
+        "website": "https://www.uruguayrealestate.com",
+        "contact": "John Doe",
+        "email": "contact@uruguayrealestate.com",
+        "phone": "+598 1234 5678",
+        "legal_notes": [
+          {
+            "title": "Uruguay Real Estate is a licensed agency under Uruguayan law.",
+            "source": "Uruguayan Real Estate Association"
+          }
+        ],
+        "image_url": "https://www.uruguayrealestate.com/logo.png",
+        "specializes_in": [
+          "Luxury properties",
+          "Beachfront properties",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Spanish"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Spanish",
+        "Limited English in rural areas"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent",
+        "Use translation apps for communication"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.uruguayxxi.gub.uy/en/",
+        "title": "Uruguay XXI - Investment and Export Promotion Agency"
+      },
+      {
+        "url": "https://www.montevideo.com.uy",
+        "title": "Montevideo Portal - Real Estate Section"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Uruguay",
+    "summary": "Uruguay offers a reliable and accessible transportation system, with a variety of options for both local and international travel. Public transportation is well-developed in urban areas, while driving is a popular choice for intercity travel. Expats will find it easy to navigate the country, with numerous options for mobility.",
+    "majorCities": [
+      {
+        "name": "Montevideo",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Extensive bus network",
+          "Bike-friendly initiatives"
+        ]
+      },
+      {
+        "name": "Punta del Este",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Seasonal tourist shuttles",
+          "Car rentals"
+        ]
+      },
+      {
+        "name": "Colonia del Sacramento",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Ferry connections to Buenos Aires"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Montevideo Bus System",
+        "type": "bus",
+        "coverage": [
+          "Montevideo",
+          "Suburban areas"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Smart Card"
+        ],
+        "fareEstimates": {
+          "basic": "USD 1",
+          "monthly": "USD 30"
+        },
+        "accessibility": "Most buses are wheelchair accessible",
+        "apps": [
+          {
+            "url": "https://www.montevideobus.com/app",
+            "title": "Montevideo Bus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.montevideobus.com",
+            "title": "Montevideo Bus Official Website"
+          }
+        ],
+        "tips": [
+          "Purchase a smart card for convenience",
+          "Check schedules online as they vary by route"
+        ]
+      },
+      {
+        "name": "Uruguay Intercity Buses",
+        "type": "bus",
+        "coverage": [
+          "Nationwide"
+        ],
+        "operatingHours": "24/7",
+        "paymentOptions": [
+          "Cash",
+          "Credit Card"
+        ],
+        "fareEstimates": {
+          "basic": "USD 10",
+          "premium": "USD 20"
+        },
+        "accessibility": "Limited accessibility options",
+        "apps": [
+          {
+            "url": "https://www.trescruces.com.uy",
+            "title": "Tres Cruces Bus Terminal App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.trescruces.com.uy",
+            "title": "Tres Cruces Bus Terminal"
+          }
+        ],
+        "tips": [
+          "Book tickets in advance during peak seasons",
+          "Consider premium services for longer trips"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Montevideo",
+          "Punta del Este"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "PayPal"
+        ],
+        "averageCost": "USD 5-15 per ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check for surge pricing during peak hours",
+          "Use the app to estimate fares before booking"
+        ]
+      },
+      {
+        "name": "Cabify",
+        "availability": [
+          "Montevideo"
+        ],
+        "paymentOptions": [
+          "Credit Card"
+        ],
+        "averageCost": "USD 5-15 per ride",
+        "apps": [
+          {
+            "url": "https://www.cabify.com",
+            "title": "Cabify App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Compare prices with Uber for the best deal",
+          "Use promo codes for discounts"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "Uruguayan driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "Moderate, with congestion in major cities during peak hours",
+      "parkingAvailability": "Limited in city centers, ample in suburban areas",
+      "fuelCost": "USD 1.50 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Localiza"
+        ],
+        "averageCosts": "USD 30-60 per day",
+        "insuranceRequirements": "Basic insurance included, additional coverage recommended"
+      },
+      "tips": [
+        "Use GPS for navigation",
+        "Avoid driving in city centers during rush hour"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Montevideo to Punta del Este",
+            "Montevideo to Colonia"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.trescruces.com.uy",
+              "title": "Tres Cruces Bus Terminal"
+            }
+          ],
+          "averageCost": "USD 10-20",
+          "comfort": "Comfortable with reclining seats",
+          "duration": "2-4 hours"
+        },
+        {
+          "type": "Ferry",
+          "routes": [
+            "Colonia to Buenos Aires"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.buquebus.com",
+              "title": "Buquebus"
+            }
+          ],
+          "averageCost": "USD 50-100",
+          "comfort": "High, with onboard amenities",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Book ferries in advance during holidays",
+        "Consider night buses for longer routes to save on accommodation"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public buses in Montevideo",
+        "Uber for short distances",
+        "Intercity buses for travel between cities"
+      ],
+      "costEfficiency": "Public transportation is affordable and efficient",
+      "safetyTips": [
+        "Keep an eye on personal belongings in crowded areas",
+        "Use official taxi services or ride-hailing apps"
+      ],
+      "accessibilityNotes": "Public transportation is generally accessible, but some areas may have limited options"
+    },
+    "seasonalConsiderations": [
+      "Traffic may increase during summer months due to tourism",
+      "Public transportation schedules may vary during holidays"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving in Uruguay requires a valid license and adherence to local traffic laws.",
+        "source": "Uruguayan Ministry of Transport"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Uruguay has a temperate climate with four distinct seasons, offering mild winters and warm summers. The country experiences regional variations, with the coastal areas being more humid and the interior regions experiencing more temperature extremes. Overall, Uruguay's climate is conducive to outdoor activities year-round, making it an attractive destination for expats.",
+    "climate_classification": "Cfa - Humid subtropical climate",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 90,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "Warm and humid, with occasional thunderstorms. Ideal for beach activities and outdoor events.",
+        "expat_considerations": [
+          "Ensure adequate sun protection.",
+          "Stay hydrated during outdoor activities.",
+          "Expect increased tourism in coastal areas."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 22,
+          "average_low_celsius": 13,
+          "average_high_fahrenheit": 72,
+          "average_low_fahrenheit": 55
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 9
+        },
+        "humidity": {
+          "average_percent": 78,
+          "morning_percent": 88,
+          "evening_percent": 68
+        },
+        "description": "Mild temperatures with increasing rainfall. A great time for cultural festivals and exploring the countryside.",
+        "expat_considerations": [
+          "Prepare for variable weather conditions.",
+          "Enjoy local harvest festivals and events.",
+          "Consider indoor activities on rainy days."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 7,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 45
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 90,
+          "evening_percent": 70
+        },
+        "description": "Cool and damp, with occasional cold fronts. Ideal for enjoying indoor cultural activities and local cuisine.",
+        "expat_considerations": [
+          "Ensure adequate heating in accommodation.",
+          "Dress in layers to adjust to changing temperatures.",
+          "Explore indoor cultural attractions."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 21,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 70,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 90,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 77,
+          "morning_percent": 87,
+          "evening_percent": 67
+        },
+        "description": "Pleasant temperatures with blooming flora. A perfect time for outdoor activities and exploring nature.",
+        "expat_considerations": [
+          "Enjoy outdoor activities and nature walks.",
+          "Be prepared for spring showers.",
+          "Participate in local spring festivals."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "Ozone",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with low health risks.",
+        "Sensitive groups should monitor air quality during high pollution days."
+      ],
+      "best_regions": [
+        "Coastal areas",
+        "Rural interior"
+      ],
+      "worst_regions": [
+        "Urban centers during peak traffic hours"
+      ]
+    },
+    "humidity_overview": "Uruguay experiences moderate to high humidity levels year-round, with coastal areas being more humid than inland regions. Humidity is generally higher in the mornings and decreases throughout the day.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "River basins",
+          "Low-lying areas"
+        ],
+        "typical_season": [
+          "Spring",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Have an emergency kit ready.",
+          "Know evacuation routes."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.sinae.gub.uy",
+            "title": "National Emergency System (SINAE)"
+          }
+        ]
+      },
+      {
+        "type": "Severe Storms",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Nationwide"
+        ],
+        "typical_season": [
+          "Summer",
+          "Spring"
+        ],
+        "preparation_tips": [
+          "Secure outdoor objects.",
+          "Avoid travel during severe weather.",
+          "Stay indoors and away from windows."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.inumet.gub.uy",
+            "title": "Uruguayan Institute of Meteorology (INUMET)"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Coastal",
+        "cities": [
+          "Montevideo",
+          "Punta del Este"
+        ],
+        "climate_type": "Humid subtropical",
+        "description": "Mild and humid with moderate rainfall. Coastal breezes provide relief during hot summer days.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher humidity levels",
+          "Milder winters compared to inland areas"
+        ]
+      },
+      {
+        "region": "Interior",
+        "cities": [
+          "Salto",
+          "Paysandú"
+        ],
+        "climate_type": "Humid subtropical",
+        "description": "More temperature extremes with hotter summers and cooler winters. Less humidity compared to the coast.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Greater temperature variation",
+          "Lower humidity levels"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring (September to November)",
+      "Autumn (March to May)"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Coastal living",
+        "regions": [
+          "Montevideo",
+          "Punta del Este"
+        ],
+        "why": "Access to beaches, vibrant cultural scene, and mild climate."
+      },
+      {
+        "preference": "Rural tranquility",
+        "regions": [
+          "Colonia del Sacramento",
+          "Carmelo"
+        ],
+        "why": "Peaceful environment, historic charm, and lower cost of living."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm clothing",
+          "Raincoat",
+          "Boots"
+        ],
+        "optional": [
+          "Scarf",
+          "Gloves"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated and use sunscreen during summer.",
+      "Be aware of seasonal allergies, especially in spring.",
+      "Ensure proper heating in homes during winter."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-related emergencies are managed by the National Emergency System (SINAE).",
+        "source": "Uruguayan National Emergency System"
+      }
+    ]
+  }
+}

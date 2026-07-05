@@ -1,0 +1,3492 @@
+{
+  "country_code": "BB",
+  "country": "Barbados",
+  "banking": {
+    "country_code": "BB",
+    "country": "Barbados",
+    "summary": "A well-established banking system with both local and international banks, offering comprehensive services to residents and non-residents.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist/Visitor",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Proof of accommodation",
+          "Return ticket"
+        ]
+      },
+      {
+        "visa_type": "Work Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Foreign Currency"
+        ],
+        "additional_documents": [
+          "Work permit",
+          "Employment letter"
+        ]
+      },
+      {
+        "visa_type": "Resident",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Foreign Currency",
+          "Investment",
+          "Business"
+        ],
+        "additional_documents": [
+          "Proof of residency"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Employment letter",
+      "Bank reference letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Canada",
+        "United Kingdom",
+        "United States",
+        "CARICOM countries"
+      ],
+      "reporting_requirements": [
+        "FATCA compliance for US persons",
+        "CRS reporting for tax residents"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": []
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 3:00 PM, Monday-Friday",
+      "English is the primary language used in banks",
+      "Professional dress code expected when visiting branches",
+      "Appointment recommended for account opening",
+      "Strong emphasis on compliance and documentation"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Exchange Controls",
+        "content": [
+          "Barbados has relaxed foreign exchange controls allowing residents to hold foreign currency accounts without restrictions as of 2019"
+        ],
+        "links": []
+      },
+      {
+        "title": "Banking Regulation",
+        "content": [
+          "All banks are regulated by the Central Bank of Barbados and must comply with international banking standards"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "CIBC FirstCaribbean International Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.cibcfcib.com",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 1000,
+          "currency": "BBD"
+        },
+        "account_types": [
+          "Personal Savings",
+          "Chequing",
+          "US Dollar Account",
+          "Fixed Deposits"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter",
+          "Bank reference"
+        ],
+        "branches_in_expat_areas": [
+          "Bridgetown",
+          "Holetown",
+          "Oistins"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "BBD"
+        },
+        "locations": {
+          "headquarters": "Bridgetown",
+          "branch_locator_url": "https://www.cibcfcib.com/locations"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "First Citizens Bank (Barbados) Limited",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.firstcitizensgroup.com/bb",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 1000,
+          "currency": "BBD"
+        },
+        "account_types": [
+          "Savings",
+          "Chequing",
+          "Platinum Banking",
+          "Business Accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment verification"
+        ],
+        "branches_in_expat_areas": [
+          "Bridgetown",
+          "Warrens",
+          "Sheraton"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 12,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "BBD"
+        },
+        "locations": {
+          "headquarters": "Bridgetown",
+          "branch_locator_url": "https://www.firstcitizensgroup.com/bb/locations"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Scotiabank (Barbados) Ltd.",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.scotiabank.com/bb",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 1500,
+          "currency": "BBD"
+        },
+        "account_types": [
+          "Scotia Savings",
+          "Scotia Chequing",
+          "US Dollar Account",
+          "Premium Banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Income verification",
+          "Bank reference"
+        ],
+        "branches_in_expat_areas": [
+          "Bridgetown",
+          "Holetown",
+          "Speightstown"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 18,
+          "international_transfer_outgoing": 35,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "BBD"
+        },
+        "locations": {
+          "headquarters": "Bridgetown",
+          "branch_locator_url": "https://www.scotiabank.com/bb/en/personal/bank-accounts.html"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Republic Bank (Barbados) Limited",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.republicbank.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 1000,
+          "currency": "BBD"
+        },
+        "account_types": [
+          "Personal Savings",
+          "Current Account",
+          "Foreign Currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Bridgetown",
+          "Sunset Crest"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 12,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 4,
+          "currency": "BBD"
+        },
+        "locations": {
+          "headquarters": "Bridgetown"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A vibrant cuisine influenced by African, Indian, Portuguese, Irish, Creole, Indigenous and British flavors, featuring fresh seafood, tropical fruits, and hearty comfort foods.",
+    "cost_of_living": {
+      "budget_meal": "BBD 20-40",
+      "mid_range_meal": "BBD 50-100",
+      "high_end_meal": "BBD 150+",
+      "grocery_comparison": "Moderate to expensive due to imports"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Bridgetown",
+        "description": "Urban dining with international influences and traditional Bajan dishes",
+        "signature_dishes": [
+          {
+            "name": "Cou-cou and Flying Fish",
+            "description": "National dish featuring cornmeal and okra porridge with steamed or fried flying fish",
+            "typical_price_range": "BBD 25-45",
+            "spice_level": "Mild to Medium",
+            "dietary_notes": [
+              "Gluten-free option available",
+              "Can be made pescatarian"
+            ]
+          },
+          {
+            "name": "Macaroni Pie",
+            "description": "Baked macaroni with cheese, eggs, and local seasonings - Barbados' version of mac and cheese",
+            "typical_price_range": "BBD 15-25",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian",
+              "Contains dairy and gluten"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Oistins",
+        "description": "Famous fishing village known for its Friday night fish fry and fresh seafood",
+        "signature_dishes": [
+          {
+            "name": "Fried Flying Fish",
+            "description": "Fresh flying fish seasoned with local herbs and spices, served with sides",
+            "typical_price_range": "BBD 20-35",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Pescatarian",
+              "Gluten-free if not breaded"
+            ]
+          },
+          {
+            "name": "Fish Cakes",
+            "description": "Deep-fried balls of salted cod mixed with flour and seasonings",
+            "typical_price_range": "BBD 8-15",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains gluten"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Flying fish",
+      "Saltfish (cod)",
+      "Rice",
+      "Cornmeal",
+      "Okra",
+      "Sweet potatoes",
+      "Breadfruit",
+      "Plantains",
+      "Scotch bonnet peppers",
+      "Coconut",
+      "Lime",
+      "Thyme",
+      "Bay leaves"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Steaming",
+      "Stewing",
+      "Baking",
+      "Barbecuing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited traditional vegetarian options, but increasing availability",
+        "common_options": [
+          "Rice and peas",
+          "Macaroni pie",
+          "Breadfruit",
+          "Sweet potato",
+          "Plantains"
+        ],
+        "challenges": [
+          "Many dishes contain fish or meat",
+          "Limited restaurant options"
+        ],
+        "tips": [
+          "Ask about ingredients",
+          "Visit Indian restaurants",
+          "Self-cater when possible"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Very limited traditional vegan options",
+        "common_options": [
+          "Rice and peas (without meat)",
+          "Breadfruit",
+          "Plantains",
+          "Fresh fruits"
+        ],
+        "challenges": [
+          "Dairy and eggs common in many dishes",
+          "Very few dedicated vegan restaurants"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly",
+          "Bring supplements",
+          "Shop at supermarkets"
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Some naturally gluten-free options available",
+        "common_options": [
+          "Grilled fish",
+          "Rice dishes",
+          "Fresh fruits and vegetables"
+        ],
+        "challenges": [
+          "Flour used in many traditional dishes",
+          "Limited awareness"
+        ],
+        "tips": [
+          "Avoid fried foods",
+          "Ask about ingredients",
+          "Stick to simple preparations"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink",
+        "High food safety standards in restaurants",
+        "Wash fruits and vegetables thoroughly",
+        "Choose busy restaurants with high turnover"
+      ],
+      "street_food_guidance": [
+        "Generally safe at popular locations like Oistins",
+        "Look for vendors with good hygiene practices",
+        "Avoid food that has been sitting out too long",
+        "Friday night fish fry at Oistins is very popular and safe"
+      ],
+      "water_safety": "Tap water is safe to drink, bottled water recommended in rural areas",
+      "common_issues": [
+        "Occasional stomach upset from spicy food",
+        "Dehydration from heat"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "American",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Various fast food chains",
+            "location": "Throughout the island",
+            "price_range": "BBD 15-30",
+            "description": "McDonald's, KFC, Subway available"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Common",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Various Chinese restaurants",
+            "location": "Main towns",
+            "price_range": "BBD 25-50",
+            "description": "Cantonese and American-Chinese style"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Available",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Indian restaurants",
+            "location": "Bridgetown and tourist areas",
+            "price_range": "BBD 30-60",
+            "description": "Good vegetarian options"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Available in tourist areas",
+        "price_comparison": "Higher than local",
+        "notable_restaurants": [
+          {
+            "name": "Resort restaurants",
+            "location": "West Coast",
+            "price_range": "BBD 50-120",
+            "description": "Upscale dining in hotels"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Massy Stores",
+        "Cost-U-Less",
+        "Super Centre",
+        "IGA",
+        "Emerald City"
+      ],
+      "local_markets": [
+        {
+          "name": "Cheapside Market",
+          "location": "Bridgetown",
+          "specialty": "Fresh produce, local vegetables and fruits",
+          "operating_hours": "Monday-Saturday 6:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Oistins Fish Market",
+          "location": "Oistins, Christ Church",
+          "specialty": "Fresh fish and seafood",
+          "operating_hours": "Daily, best selection in morning"
+        }
+      ],
+      "imported_goods_availability": "Widely available but expensive",
+      "cost_comparison": "Imported goods 30-50% more expensive than North America",
+      "online_options": [
+        "Some supermarkets offer delivery",
+        "Limited online grocery shopping"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common and appreciated",
+        "Tipping is appreciated (10-15%)",
+        "Dress modestly when dining out",
+        "Greet staff politely"
+      ],
+      "tipping_practices": "10-15% expected in restaurants, round up for casual dining",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Wait for everyone to be served before eating",
+        "Keep hands visible on the table",
+        "Finish what's on your plate"
+      ],
+      "cultural_notes": [
+        "Bajans are friendly and welcoming",
+        "Food is often a social experience",
+        "Don't be surprised if locals offer food recommendations",
+        "Friday night fish fry is a cultural experience"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Crop Over (July-August)",
+        "foods": [
+          "Conkies",
+          "Sugar cakes",
+          "Traditional festival foods"
+        ]
+      },
+      {
+        "season": "Christmas",
+        "foods": [
+          "Black cake (rum cake)",
+          "Ham",
+          "Jug-jug"
+        ]
+      },
+      {
+        "season": "Flying fish season (December-June)",
+        "foods": [
+          "Fresh flying fish",
+          "Flying fish roe"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Glovo",
+      "Local delivery services",
+      "Some restaurants offer direct delivery"
+    ]
+  },
+  "cultural": {
+    "country": "Barbados",
+    "summary": "A vibrant culture blending African, British, and Caribbean influences, known for its music, festivals, and warm hospitality. Barbados is famous for Crop Over festival, calypso and soca music, and strong community traditions.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "description": "Celebration of the new year with family gatherings and resolutions",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Special meals",
+          "Beach visits"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Shops and services closed",
+            "Public transport limited",
+            "Popular time for beach activities"
+          ]
+        }
+      },
+      {
+        "name": "Errol Barrow Day",
+        "description": "Honors the first Prime Minister of Barbados and Father of Independence",
+        "date": {
+          "fixed_date": "January 21",
+          "date_description": "January 21st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates Errol Barrow, first Prime Minister and architect of independence",
+        "typical_activities": [
+          "Political ceremonies",
+          "Educational events",
+          "Cultural programs"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Bridgetown",
+            "Parliament Buildings"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Good opportunity to learn about Barbadian history",
+            "Government offices closed"
+          ]
+        }
+      },
+      {
+        "name": "Good Friday",
+        "description": "Christian observance of the crucifixion of Jesus Christ",
+        "date": {
+          "date_description": "Friday before Easter Sunday (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Most solemn day in the Christian calendar",
+        "typical_activities": [
+          "Church services",
+          "Religious processions",
+          "Family gatherings",
+          "Hot cross buns"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Many businesses closed",
+            "Respectful behavior expected",
+            "Church services welcome visitors"
+          ]
+        }
+      },
+      {
+        "name": "Easter Monday",
+        "description": "Christian celebration following Easter Sunday",
+        "date": {
+          "date_description": "Monday after Easter Sunday (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Continuation of Easter celebrations",
+        "typical_activities": [
+          "Family outings",
+          "Beach activities",
+          "Kite flying",
+          "Picnics"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Popular day for outdoor activities",
+            "Beaches can be crowded",
+            "Good family day"
+          ]
+        }
+      },
+      {
+        "name": "National Heroes Day",
+        "description": "Honors Barbadian national heroes and their contributions to the nation",
+        "date": {
+          "fixed_date": "April 28",
+          "date_description": "April 28th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates ten national heroes including Bussa, Samuel Jackman Prescod, and others",
+        "typical_activities": [
+          "Wreath laying ceremonies",
+          "Cultural performances",
+          "Educational programs",
+          "Historical exhibitions"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Heroes Square",
+            "National monuments"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Excellent opportunity to learn about Barbadian history",
+            "Respectful participation encouraged",
+            "Educational value high"
+          ]
+        }
+      },
+      {
+        "name": "Labour Day / May Day",
+        "description": "Celebration of workers' rights and contributions",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International Workers' Day recognizing labor contributions",
+        "typical_activities": [
+          "Labor union parades",
+          "Workers' rallies",
+          "Cultural events",
+          "Family time"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Bridgetown",
+            "Queen's Park"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Labor-focused events",
+            "Some businesses closed",
+            "Good day for leisure activities"
+          ]
+        }
+      },
+      {
+        "name": "Whit Monday",
+        "description": "Christian holiday celebrating Pentecost",
+        "date": {
+          "date_description": "Monday after Pentecost Sunday (varies annually, usually May/June)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the descent of the Holy Spirit on the apostles",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Community events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Religious significance",
+            "Many businesses closed",
+            "Peaceful day for reflection"
+          ]
+        }
+      },
+      {
+        "name": "Emancipation Day",
+        "description": "Commemorates the abolition of slavery in the British Empire (1834)",
+        "date": {
+          "fixed_date": "August 1",
+          "date_description": "August 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the end of slavery in Barbados and the British Caribbean",
+        "typical_activities": [
+          "Cultural performances",
+          "Historical reenactments",
+          "Educational programs",
+          "Community celebrations"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Emancipation Statue",
+            "Cultural centers"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Deeply significant historical day",
+            "Educational opportunity",
+            "Respectful participation welcomed"
+          ]
+        }
+      },
+      {
+        "name": "Kadooment Day",
+        "description": "Grand finale of Crop Over festival with carnival parade",
+        "date": {
+          "fixed_date": "First Monday in August",
+          "date_description": "First Monday in August annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Culmination of Crop Over festival, Barbados' premier cultural celebration",
+        "typical_activities": [
+          "Carnival parade",
+          "Costume bands",
+          "Soca music",
+          "Street parties",
+          "Dancing"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "National Stadium to Spring Garden Highway"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major tourist attraction",
+            "Join a band or watch from sidelines",
+            "Very crowded and energetic",
+            "Bring sun protection and water"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "description": "Celebrates Barbados' independence from Britain in 1966",
+        "date": {
+          "fixed_date": "November 30",
+          "date_description": "November 30th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National day celebrating independence achieved on November 30, 1966",
+        "typical_activities": [
+          "Flag ceremonies",
+          "Military parades",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Heroes Square",
+            "Parliament Buildings",
+            "Garrison Savannah"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major national celebration",
+            "Patriotic atmosphere",
+            "Good opportunity to show respect for adopted country"
+          ]
+        }
+      },
+      {
+        "name": "Christmas Day",
+        "description": "Christian celebration of the birth of Jesus Christ",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Major Christian holiday and family celebration",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving",
+          "Special meals",
+          "Carol singing"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Most businesses closed",
+            "Family-oriented celebration",
+            "Beach activities popular",
+            "Hotel restaurants usually open"
+          ]
+        }
+      },
+      {
+        "name": "Boxing Day",
+        "description": "Traditional day for giving gifts to service workers and charity",
+        "date": {
+          "fixed_date": "December 26",
+          "date_description": "December 26th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Traditional British holiday for giving to those who provide services",
+        "typical_activities": [
+          "Beach activities",
+          "Sports events",
+          "Family time",
+          "Shopping sales"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Popular beach day",
+            "Sports events common",
+            "Good day for leisure activities",
+            "Some shops may have sales"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [],
+    "regional_celebrations": [],
+    "religious_observances": [],
+    "legal_notes": [
+      {
+        "title": "Cultural Heritage Protection",
+        "content": [
+          "The National Cultural Foundation oversees preservation of Barbadian cultural traditions and festivals",
+          "UNESCO World Heritage Site status for Historic Bridgetown and its Garrison protects cultural landmarks"
+        ],
+        "links": []
+      },
+      {
+        "title": "Music and Arts Regulation",
+        "content": [
+          "Calypso and soca competitions are regulated by the National Cultural Foundation",
+          "Copyright laws protect local musical compositions and cultural expressions"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Barbados has a well-developed education system based on the British model, with free compulsory education until age 16. The system includes public and private schools, with English as the language of instruction.",
+    "structure": {
+      "levels": [
+        "Primary (ages 4-11)",
+        "Secondary (ages 11-18)",
+        "Tertiary/Higher Education"
+      ],
+      "compulsory_education": "Ages 4-16",
+      "progression_path": "Primary → Secondary → CXC/CAPE examinations → University/Technical education"
+    },
+    "school_types": [
+      {
+        "name": "Government Primary Schools",
+        "description": "Free public primary education following the national curriculum",
+        "curriculum": [
+          "Barbadian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "4-11 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Birth certificate",
+          "Proof of residence",
+          "Immunization records"
+        ],
+        "availability": "Widely available throughout the island",
+        "notable_examples": [
+          "St. Gabriel's School",
+          "Ellerslie School"
+        ]
+      },
+      {
+        "name": "Government Secondary Schools",
+        "description": "Free public secondary education with academic and technical streams",
+        "curriculum": [
+          "CXC (Caribbean Examinations Council)",
+          "CAPE (Caribbean Advanced Proficiency Examination)"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "11-18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Common Entrance Examination",
+          "Primary school records"
+        ],
+        "availability": "Available island-wide",
+        "notable_examples": [
+          "Harrison College",
+          "Queen's College",
+          "Combermere School"
+        ]
+      },
+      {
+        "name": "Private Primary Schools",
+        "description": "Fee-paying primary schools often with smaller class sizes and enhanced facilities",
+        "curriculum": [
+          "Barbadian National Curriculum",
+          "International curricula"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-11 years",
+        "fees_range": "BBD 3,000-15,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Assessment test",
+          "Previous school records"
+        ],
+        "availability": "Limited, mainly in urban areas",
+        "notable_examples": [
+          "St. Winifred's School",
+          "Lester Vaughan School"
+        ]
+      },
+      {
+        "name": "Private Secondary Schools",
+        "description": "Fee-paying secondary schools with diverse curricula and smaller class sizes",
+        "curriculum": [
+          "CXC",
+          "CAPE",
+          "International Baccalaureate",
+          "A-Levels"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "11-18 years",
+        "fees_range": "BBD 8,000-25,000 per year",
+        "admission_requirements": [
+          "Entrance examination",
+          "Previous academic records",
+          "Interview"
+        ],
+        "availability": "Limited, concentrated in Bridgetown and St. Michael",
+        "notable_examples": [
+          "Codrington School",
+          "St. Michael School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools catering to expatriate families with international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "American curriculum",
+          "British curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BBD 15,000-35,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Academic records",
+          "English proficiency",
+          "Interview"
+        ],
+        "availability": "Very limited",
+        "notable_examples": [
+          "International School of Barbados"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Barbadian National Curriculum based on British educational standards",
+      "international_curricula": [
+        "International Baccalaureate (IB)",
+        "Cambridge International",
+        "Caribbean Examinations Council (CXC)"
+      ],
+      "language_requirements": "English proficiency required for all levels",
+      "examination_systems": [
+        "CXC CSEC (Caribbean Secondary Education Certificate)",
+        "CAPE (Caribbean Advanced Proficiency Examination)",
+        "Common Entrance Examination"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to July",
+      "terms": [
+        "First Term (September-December)",
+        "Second Term (January-April)",
+        "Third Term (April-July)"
+      ],
+      "major_holidays": [
+        "Christmas break (2 weeks)",
+        "Easter break (2 weeks)",
+        "Summer holidays (August-September)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering undergraduate and graduate programs",
+          "notable_examples": [
+            "University of the West Indies (UWI) Cave Hill Campus"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions offering specialized programs",
+          "notable_examples": [
+            "American University of Barbados",
+            "University of Technology Jamaica (Barbados campus)"
+          ]
+        },
+        {
+          "name": "Technical Institutes",
+          "description": "Vocational and technical education institutions",
+          "notable_examples": [
+            "Barbados Community College",
+            "Samuel Jackman Prescod Institute of Technology"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Study abroad partnerships with UK and US universities",
+        "Regional Caribbean university programs",
+        "Distance learning options"
+      ],
+      "admission_requirements": [
+        "CAPE or equivalent qualifications",
+        "English language proficiency",
+        "Application and transcripts",
+        "Personal statement"
+      ],
+      "visa_information": "Student visas required for non-Barbadian residents studying full-time",
+      "scholarship_opportunities": [
+        "Government scholarships for outstanding students",
+        "UWI scholarships",
+        "Private foundation scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support programs",
+        "Special needs assessments",
+        "Individualized education plans"
+      ],
+      "schools": [
+        "Irving Wilson School (special needs)",
+        "Mainstream schools with support units"
+      ],
+      "legal_rights": "Right to appropriate education under the Education Act, though services may be limited"
+    },
+    "language_considerations": [
+      "English is the primary language of instruction",
+      "Bajan Creole may be spoken informally but not in formal education",
+      "International students may need English language support"
+    ],
+    "registration_process": [
+      "Contact school directly for application forms",
+      "Submit required documents (birth certificate, immunization records, previous school records)",
+      "Complete entrance examinations if required",
+      "Attend interview if requested",
+      "Pay registration fees for private schools",
+      "Obtain student visa if non-resident"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Government schools: Free",
+        "Private primary: BBD 3,000-15,000/year",
+        "Private secondary: BBD 8,000-25,000/year",
+        "International schools: BBD 15,000-35,000/year",
+        "University: BBD 5,000-20,000/year"
+      ],
+      "additional_costs": [
+        "School uniforms: BBD 200-500",
+        "Books and supplies: BBD 500-1,500/year",
+        "Transportation: BBD 1,000-2,000/year",
+        "Meals: BBD 1,000-2,500/year",
+        "Extracurricular activities: BBD 200-1,000/year"
+      ],
+      "financial_aid_options": [
+        "Government bursaries for low-income families",
+        "Merit-based scholarships",
+        "Private foundation grants",
+        "Payment plans available at private schools"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education oversees all educational institutions",
+      "CXC examinations are regionally recognized",
+      "UWI degrees are internationally recognized",
+      "Private schools must be registered with Ministry of Education"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education",
+        "content": [
+          "Education is compulsory for all children aged 4-16 years",
+          "Parents can be prosecuted for non-attendance without valid reason"
+        ],
+        "links": []
+      },
+      {
+        "title": "Student Visa Requirements",
+        "content": [
+          "Non-resident students require student visas for full-time study",
+          "Student visa holders may work part-time with restrictions"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Barbados offers employment opportunities primarily in tourism, financial services, and international business. Foreign workers need work permits, and the job market is competitive but stable with good opportunities for skilled professionals.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years, renewable",
+      "application_process": [
+        "Employer must first advertise position locally for 2 weeks",
+        "Submit application to Immigration Department",
+        "Provide job offer letter and employment contract",
+        "Submit required documentation",
+        "Pay application fees",
+        "Attend interview if requested",
+        "Await approval decision"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from Barbadian employer",
+        "Proof of qualifications and experience",
+        "Police clearance certificate",
+        "Medical certificate",
+        "Proof of accommodation in Barbados",
+        "Evidence that no suitable local candidate available"
+      ],
+      "processing_time": "6-12 weeks",
+      "cost": "BBD 500-1,500 depending on permit type",
+      "renewal_process": [
+        "Apply 30 days before expiration",
+        "Submit renewal application with updated documents",
+        "Provide evidence of continued employment",
+        "Pay renewal fees"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Employer Obligations",
+          "content": [
+            "Employers must demonstrate that no suitable Barbadian candidate is available",
+            "Must provide evidence of advertising position locally"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Permit",
+        "purpose": "Employment in Barbados",
+        "eligibility": [
+          "Job offer from Barbadian employer",
+          "Relevant qualifications",
+          "Clean criminal record"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Authorized to work for sponsoring employer only",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Employer Restrictions",
+            "content": [
+              "Cannot change employers without new work permit application"
+            ],
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "Special Entry Permit",
+        "purpose": "Skilled professionals and investors",
+        "eligibility": [
+          "Significant investment in Barbados",
+          "Exceptional skills",
+          "Business ownership"
+        ],
+        "duration": "5 years",
+        "extendable": true,
+        "extension_duration": "5 years",
+        "work_rights": "Can work and establish business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "CARICOM Skilled Nationals",
+        "purpose": "Employment for CARICOM citizens in specific categories",
+        "eligibility": [
+          "CARICOM citizenship",
+          "University degree",
+          "Specific professional categories"
+        ],
+        "duration": "Indefinite with restrictions",
+        "extendable": false,
+        "work_rights": "Can work in approved categories without work permit",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Approved Categories",
+            "content": [
+              "Applies to specific professional categories only",
+              "Must meet CARICOM skilled nationals criteria"
+            ],
+            "links": []
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present in Barbados for 183+ days in tax year",
+        "Resident if domiciled in Barbados",
+        "Non-residents taxed only on Barbados-source income"
+      ],
+      "income_tax_rates": "Progressive: 12.5% (first BBD 25,000), 25% (BBD 25,001-75,000), 28% (over BBD 75,000)",
+      "tax_year": "January 1 - December 31",
+      "filing_deadlines": "April 30 for individuals, June 30 for businesses",
+      "tax_treaties": [
+        "Canada",
+        "United Kingdom",
+        "United States",
+        "CARICOM countries",
+        "China",
+        "Switzerland"
+      ],
+      "special_expat_provisions": [
+        "Foreign currency earnings may qualify for reduced tax rates",
+        "Certain international business companies qualify for preferential rates"
+      ],
+      "double_taxation_agreements": [
+        "Comprehensive agreements with major trading partners",
+        "Relief available for foreign taxes paid"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Compliance",
+          "content": [
+            "All residents must file annual tax returns",
+            "Employers must deduct PAYE (Pay As You Earn) tax"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Old age pension",
+        "Disability benefits",
+        "Survivor benefits",
+        "Employment injury benefits",
+        "Maternity benefits"
+      ],
+      "contribution_rates": "10.75% employee, 10.75% employer (total 21.5% of salary)",
+      "exemptions": [
+        "Temporary workers under 6 months may be exempt"
+      ],
+      "legal_notes": [
+        {
+          "title": "Contribution Requirements",
+          "content": [
+            "Contributions required for all employees earning over BBD 50 per week",
+            "Self-employed persons must contribute voluntarily"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Work permit or appropriate visa status",
+        "Business registration if operating as company"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business name with Corporate Affairs and Intellectual Property Office",
+        "Obtain business license from relevant authority",
+        "Register for VAT if turnover exceeds BBD 75,000",
+        "Register with National Insurance Scheme",
+        "Open business bank account"
+      ],
+      "taxation": "Same income tax rates as employees, plus potential VAT obligations",
+      "legal_notes": [
+        {
+          "title": "Freelance Restrictions",
+          "content": [
+            "Work permit holders may need employer permission for freelance work",
+            "Must comply with business licensing requirements"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Barbados Welcome Stamp",
+      "requirements": [
+        "Proof of employment or business ownership outside Barbados",
+        "Annual income of at least USD 50,000",
+        "Health insurance coverage",
+        "Clean criminal record",
+        "Proof of accommodation"
+      ],
+      "duration": "12 months, renewable",
+      "tax_implications": "No Barbados tax on foreign-sourced income for Welcome Stamp holders",
+      "legal_notes": [
+        {
+          "title": "Welcome Stamp Conditions",
+          "content": [
+            "Cannot work for Barbadian employers",
+            "Must work remotely for foreign employers/clients only"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "BBD 8.50 per hour (2024)",
+      "working_hours": "40 hours per week, 8 hours per day standard",
+      "overtime_regulations": "Time and a half for hours over 40 per week, double time for Sundays and holidays",
+      "paid_leave_entitlement": "3 weeks after 1 year, 4 weeks after 10 years of service",
+      "maternity_paternity_leave": "12 weeks paid maternity leave, 5 days paternity leave",
+      "termination_rules": "Notice periods: 1 week (under 1 year), 2 weeks (1-5 years), 4 weeks (5+ years)",
+      "legal_notes": [
+        {
+          "title": "Employment Standards",
+          "content": [
+            "Employment Rights Act governs working conditions",
+            "Severance pay required for termination without cause"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors reserved for Barbadians (retail trade under BBD 250,000)",
+        "Foreign ownership limits in certain industries",
+        "Work permit required to actively manage business"
+      ],
+      "company_types": [
+        "International Business Company (IBC)",
+        "Local Company",
+        "Partnership",
+        "Sole Proprietorship",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "No minimum for most company types, BBD 1,000 for local companies",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors, restrictions in retail and some services",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "All businesses must be registered with Corporate Affairs Office",
+            "Foreign investors may qualify for investment incentives"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Work Permit Compliance",
+        "content": [
+          "Working without proper authorization is illegal and can result in deportation",
+          "Employers hiring unauthorized workers face significant penalties"
+        ],
+        "links": []
+      },
+      {
+        "title": "Labor Relations",
+        "content": [
+          "Right to join trade unions protected by law",
+          "Collective bargaining agreements common in many sectors"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Barbados",
+    "summary": "Barbadian culture emphasizes politeness, respect, and warm hospitality. Known as 'Bajans,' locals are generally friendly and welcoming, with a relaxed Caribbean approach to life balanced with British-influenced formality in business settings.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Always greet people with 'Good morning,' 'Good afternoon,' or 'Good evening'",
+          "Handshakes are common for both men and women",
+          "Close friends may hug or kiss on the cheek",
+          "Address elders and authority figures with respect"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Social Interactions",
+        "practices": [
+          "Bajans value politeness and courtesy highly",
+          "Small talk is important before getting to business",
+          "Sharing food and drinks is a sign of friendship",
+          "Community events and festivals are important social gatherings"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Time and Punctuality",
+        "practices": [
+          "Business meetings should be punctual",
+          "Social events may operate on 'Caribbean time' (more relaxed)",
+          "Always call if you will be late",
+          "Respect others' time, especially in professional settings"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing slavery or colonial history insensitively",
+        "severity": "Severe",
+        "context": "Social and historical discussions",
+        "recommendation": "Approach historical topics with sensitivity and respect for local perspectives"
+      },
+      {
+        "description": "Wearing camouflage clothing",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Avoid camouflage patterns as they are associated with military and may be restricted"
+      },
+      {
+        "description": "Public displays of anger or loud arguments",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Maintain composure and handle disputes privately and calmly"
+      },
+      {
+        "description": "Refusing offered food or drink without explanation",
+        "severity": "Mild",
+        "context": "Social gatherings",
+        "recommendation": "Politely explain if you cannot accept, as sharing is important in Bajan culture"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for business meetings",
+        "Begin with small talk and personal inquiries",
+        "Dress professionally and conservatively",
+        "Bring business cards and exchange them formally",
+        "Allow senior members to speak first"
+      ],
+      "gift_giving": [
+        "Not expected in business settings",
+        "If giving gifts, choose quality items from your home country",
+        "Avoid expensive gifts which may be seen as inappropriate",
+        "Flowers or small tokens are appropriate for administrative staff"
+      ],
+      "negotiation_style": [
+        "Bajans prefer relationship-building before business",
+        "Direct but polite communication is appreciated",
+        "Allow time for decision-making; don't rush",
+        "Respect hierarchy and seniority",
+        "Maintain professionalism while being personable"
+      ],
+      "business_card_etiquette": [
+        "Present cards with both hands",
+        "Take time to read the card when received",
+        "Store cards respectfully, not in back pocket",
+        "Include your title and qualifications on your card"
+      ],
+      "dress_code": "Business formal: suits for men, professional attire for women, conservative colors"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to begin eating",
+        "Keep hands visible on the table",
+        "Use utensils properly; fork in left hand, knife in right",
+        "Finish everything on your plate as a sign of appreciation",
+        "Ask permission before leaving the table"
+      ],
+      "common_dishes": [
+        "Cou-cou and flying fish (national dish)",
+        "Rice and peas",
+        "Macaroni pie",
+        "Fish cakes",
+        "Breadfruit"
+      ],
+      "dining_customs": [
+        "Grace may be said before meals",
+        "Sharing food is common and appreciated",
+        "Compliment the cook on the meal",
+        "Offer to help with dishes, though it may be declined",
+        "Rum or local drinks may be offered"
+      ],
+      "tipping_practices": "10-15% in restaurants, round up for casual dining, tip hotel staff BBD 5-10 per service"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Wha' goin' on?",
+          "pronunciation": "wah go-in on",
+          "meaning": "What's happening? How are you?",
+          "context": "Casual greeting among friends"
+        },
+        {
+          "phrase": "De lime sweet",
+          "pronunciation": "deh lime sweet",
+          "meaning": "The party/gathering is good",
+          "context": "Describing a fun social event"
+        },
+        {
+          "phrase": "Tek time",
+          "pronunciation": "tek time",
+          "meaning": "Take your time, be careful",
+          "context": "Advice or farewell"
+        },
+        {
+          "phrase": "Bless up",
+          "pronunciation": "bless up",
+          "meaning": "Take care, goodbye",
+          "context": "Casual farewell"
+        }
+      ],
+      "honorifics": [
+        "Mr./Mrs./Ms. for formal situations",
+        "Sir/Madam for very formal or service situations",
+        "Uncle/Auntie for respected elders (not necessarily relatives)",
+        "Boss for informal respect"
+      ],
+      "tone_and_volume": "Generally moderate and friendly; avoid loud or aggressive tones",
+      "taboo_topics": [
+        "Personal finances",
+        "Criticism of local government without understanding",
+        "Comparisons that favor other Caribbean islands",
+        "Assumptions about poverty or development"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval, agreement",
+          "appropriate_use": "Casual situations to show approval"
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Direction or emphasis",
+          "appropriate_use": "Acceptable but pointing with full hand is more polite"
+        },
+        {
+          "description": "Kissing teeth (steups)",
+          "meaning": "Disapproval, annoyance",
+          "appropriate_use": "Avoid as a foreigner; can be considered rude",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Closer than North American standards but respectful; arm's length for acquaintances",
+      "touching": "Handshakes common, hugs among friends, avoid touching strangers",
+      "eye_contact": "Direct eye contact shows respect and sincerity; maintain during conversations"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity (Anglican, Methodist, Catholic)",
+        "Rastafarianism",
+        "Islam",
+        "Judaism"
+      ],
+      "common_practices": [
+        "Sunday church attendance is common",
+        "Grace before meals in many households",
+        "Religious holidays widely observed",
+        "Respect for religious diversity"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches",
+        "Remove hats when entering religious buildings",
+        "Maintain quiet, respectful behavior",
+        "Ask permission before taking photographs",
+        "Follow local customs during services"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Good Friday",
+          "date_or_period": "Friday before Easter",
+          "significance": "Christian observance of crucifixion",
+          "public_observances": "Church services, solemn atmosphere"
+        },
+        {
+          "name": "Easter Monday",
+          "date_or_period": "Monday after Easter",
+          "significance": "Christian celebration",
+          "public_observances": "Family gatherings, kite flying"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Christian celebration of Christ's birth",
+          "public_observances": "Church services, family meals, gift giving"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat; shorts and t-shirts acceptable, avoid overly revealing clothing",
+      "business": "Formal business attire; suits for men, conservative dresses/suits for women",
+      "religious_sites": "Conservative dress; cover shoulders and knees, remove hats",
+      "beaches_and_tourist_areas": "Beach wear acceptable at beaches, cover up when leaving beach areas",
+      "regional_variations": [
+        {
+          "region": "Bridgetown",
+          "specific_guidance": "More formal dress expected in business district"
+        },
+        {
+          "region": "Tourist areas",
+          "specific_guidance": "More relaxed dress codes, but still respectful"
+        }
+      ]
+    },
+    "tipping_culture": "Expected in restaurants (10-15%), hotels (BBD 5-10 per service), taxis (round up fare)",
+    "gift_giving": [
+      "Bring small gifts when invited to homes",
+      "Flowers, wine, or dessert appropriate for dinner invitations",
+      "Gifts from your home country are appreciated",
+      "Avoid expensive gifts which may cause embarrassment",
+      "Present gifts with both hands"
+    ],
+    "public_behavior": [
+      "Maintain polite and respectful demeanor",
+      "Queue properly and wait your turn",
+      "Keep noise levels moderate in public",
+      "Dress appropriately for the setting",
+      "Be patient with service; rushing is considered rude",
+      "Greet shopkeepers and service staff"
+    ],
+    "home_visit_customs": [
+      "Always call before visiting",
+      "Bring a small gift for the host",
+      "Remove shoes if others do",
+      "Compliment the home and any food offered",
+      "Stay for a reasonable time; don't rush away",
+      "Offer to help with cleanup",
+      "Send a thank you message after the visit"
+    ],
+    "regional_differences": [
+      {
+        "region": "Bridgetown",
+        "notable_differences": [
+          "More formal business atmosphere",
+          "Faster pace of life",
+          "More international influence"
+        ]
+      },
+      {
+        "region": "Rural areas",
+        "notable_differences": [
+          "More traditional customs",
+          "Stronger community bonds",
+          "More relaxed pace",
+          "Greater emphasis on family connections"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Behavior Laws",
+        "content": [
+          "Public intoxication and disorderly conduct are illegal",
+          "Respect local customs and laws regarding public behavior"
+        ],
+        "links": []
+      },
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for local culture and customs is expected",
+          "Discriminatory behavior or speech is not tolerated"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Barbados",
+    "summary": "Barbados has good internet infrastructure with widespread mobile internet usage and growing digital adoption across all sectors.",
+    "introduction": "Barbados has invested significantly in telecommunications infrastructure, offering reliable internet services across the island. Mobile internet is particularly popular, with high smartphone penetration rates.",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social media platforms used by Barbadians",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform in Barbados",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            }
+          },
+          {
+            "name": "Instagram",
+            "type": "both",
+            "description": "Popular for sharing photos and stories",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Popular among younger demographics and businesses",
+            "links": {
+              "website": "https://instagram.com",
+              "app_store": "https://apps.apple.com/app/instagram",
+              "play_store": "https://play.google.com/store/apps/details?id=com.instagram.android"
+            }
+          },
+          {
+            "name": "WhatsApp",
+            "type": "app",
+            "description": "Primary messaging app for personal and business communication",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Nearly universal usage for messaging",
+            "links": {
+              "website": "https://whatsapp.com",
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Apps for getting around Barbados",
+        "apps_websites": [
+          {
+            "name": "Uber",
+            "type": "app",
+            "description": "Ride-hailing service available in tourist areas",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "paid",
+            "pricing_details": "Per ride pricing",
+            "popularity_score": 6,
+            "user_base_description": "Used mainly by tourists and in urban areas",
+            "links": {
+              "app_store": "https://apps.apple.com/app/uber",
+              "play_store": "https://play.google.com/store/apps/details?id=com.ubercab"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Food Delivery",
+        "description": "Food delivery and restaurant apps",
+        "apps_websites": [
+          {
+            "name": "Glovo",
+            "type": "app",
+            "description": "Food delivery service covering major areas",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "pricing_details": "Delivery fees apply",
+            "popularity_score": 7,
+            "user_base_description": "Growing user base for food delivery",
+            "links": {
+              "app_store": "https://apps.apple.com/app/glovo",
+              "play_store": "https://play.google.com/store/apps/details?id=com.glovo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Banking",
+        "description": "Mobile banking apps from local banks",
+        "apps_websites": [
+          {
+            "name": "CIBC FirstCaribbean Mobile",
+            "type": "app",
+            "description": "Mobile banking for CIBC FirstCaribbean customers",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Used by bank customers for mobile banking",
+            "links": {
+              "website": "https://www.cibcfcib.com"
+            }
+          },
+          {
+            "name": "Scotiabank Mobile",
+            "type": "app",
+            "description": "Mobile banking for Scotiabank customers",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Used by bank customers for mobile banking",
+            "links": {
+              "website": "https://www.scotiabank.com/bb"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "85% of population with internet access",
+      "mobile_usage": "95% mobile phone penetration, 80% smartphone usage",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops",
+        "Desktop computers"
+      ],
+      "connectivity_notes": [
+        "4G LTE coverage across most of the island",
+        "Fiber optic infrastructure in urban areas",
+        "Free WiFi available in many hotels and restaurants",
+        "Internet cafes available but declining in popularity"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Freedom",
+        "content": [
+          "Barbados generally has good internet freedom",
+          "No significant government censorship of internet content"
+        ],
+        "links": []
+      },
+      {
+        "title": "Data Protection",
+        "content": [
+          "Data Protection Act governs personal data handling",
+          "Users should be aware of privacy settings on social media"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for community communication",
+      "WhatsApp is the preferred messaging platform for both personal and business use",
+      "Facebook is popular for local news and community groups",
+      "Instagram is growing in popularity, especially among younger users",
+      "Online shopping is growing but still limited compared to developed countries"
+    ],
+    "recent_trends": [
+      "Increased adoption of mobile banking apps",
+      "Growth in e-commerce and online shopping",
+      "Rising popularity of food delivery apps",
+      "Increased use of video calling during and after COVID-19",
+      "Growing digital nomad community using co-working spaces"
+    ],
+    "expert_recommendations": [
+      "Download WhatsApp for essential communication",
+      "Use local banking apps for convenient financial management",
+      "Join local Facebook groups for community information",
+      "Consider Glovo for food delivery in urban areas",
+      "Ensure good data plan for mobile internet usage"
+    ]
+  },
+  "language": {
+    "summary": "English is the official language of Barbados, spoken by virtually everyone. Bajan Creole (Bajan dialect) is widely spoken in informal settings and adds local flavor to communication.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Very Easy",
+    "difficultyReasoning": [
+      "English is widely spoken internationally",
+      "Familiar grammar structure for most Western learners",
+      "Extensive learning resources available",
+      "No complex writing system"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "English is required for all business activities, government services, and professional communication",
+    "useInTourism": "English is spoken in all tourist areas, hotels, restaurants, and attractions",
+    "keyPhrases": [
+      {
+        "phrase": "Good morning",
+        "pronunciation": "good MOR-ning",
+        "meaning": "Standard morning greeting"
+      },
+      {
+        "phrase": "Good afternoon",
+        "pronunciation": "good af-ter-NOON",
+        "meaning": "Standard afternoon greeting"
+      },
+      {
+        "phrase": "Good evening",
+        "pronunciation": "good EE-vning",
+        "meaning": "Standard evening greeting"
+      },
+      {
+        "phrase": "Thank you",
+        "pronunciation": "THANK you",
+        "meaning": "Expression of gratitude"
+      },
+      {
+        "phrase": "You're welcome",
+        "pronunciation": "your WEL-come",
+        "meaning": "Response to thank you"
+      },
+      {
+        "phrase": "Excuse me",
+        "pronunciation": "ex-CUSE me",
+        "meaning": "Polite way to get attention or apologize"
+      },
+      {
+        "phrase": "Please",
+        "pronunciation": "PLEASE",
+        "meaning": "Polite request word"
+      },
+      {
+        "phrase": "How much?",
+        "pronunciation": "HOW much",
+        "meaning": "Asking for price"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Bajan Creole (Bajan)",
+        "regions": [
+          "Throughout Barbados"
+        ],
+        "speakers": "Most of the population",
+        "description": "Local creole dialect mixing English with African linguistic influences, used in informal settings and among friends and family"
+      },
+      {
+        "name": "Standard Barbadian English",
+        "regions": [
+          "Throughout Barbados"
+        ],
+        "speakers": "All educated speakers",
+        "description": "Standard English with slight Caribbean pronunciation and some local vocabulary, used in formal settings"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Spanish",
+        "percentage": 5,
+        "regions": [
+          "Tourist areas",
+          "Business districts"
+        ],
+        "usefulnessForExpats": "Useful for communication with Spanish-speaking tourists and some business contexts"
+      },
+      {
+        "name": "French",
+        "percentage": 2,
+        "regions": [
+          "Tourist areas",
+          "Hospitality sector"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly in upscale tourism"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free language learning app with English courses",
+        "link": {
+          "url": "https://duolingo.com",
+          "title": "Duolingo English Course"
+        },
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Basic vocabulary",
+          "Grammar practice"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Learning English",
+        "description": "Comprehensive English learning resources",
+        "link": {
+          "url": "https://www.bbc.co.uk/learningenglish",
+          "title": "BBC Learning English"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "All levels",
+          "British English",
+          "Listening practice"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Local English Classes",
+        "description": "English classes offered by community centers and adult education programs",
+        "cost": "Varies",
+        "bestFor": [
+          "Structured learning",
+          "Local context",
+          "Speaking practice"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Caribbean English Dictionary",
+        "description": "Dictionary of Caribbean English terms and expressions",
+        "cost": "BBD 30-50",
+        "bestFor": [
+          "Understanding local expressions",
+          "Cultural context"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language Exchange Groups",
+        "description": "Informal groups where locals and expats practice languages together",
+        "cost": "Free",
+        "bestFor": [
+          "Conversational practice",
+          "Cultural exchange",
+          "Making friends"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Requirements",
+        "content": [
+          "All official documents must be in English",
+          "Court proceedings are conducted in English",
+          "Business registration and legal documents require English"
+        ],
+        "links": []
+      },
+      {
+        "title": "Education Language Policy",
+        "content": [
+          "English is the medium of instruction in all schools",
+          "Bajan Creole is not formally taught but is culturally significant"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Barbados recognizes both civil and religious marriages. Foreign nationals can marry in Barbados, and marriages are generally recognized internationally. The process is straightforward but requires proper documentation.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "content": [
+          "Marriage Act governs all marriages in Barbados",
+          "Minimum age for marriage is 18 years (16-17 with parental consent)",
+          "Same-sex marriage is not legally recognized"
+        ],
+        "links": []
+      },
+      {
+        "title": "Residency Requirements",
+        "content": [
+          "No residency requirement for marriage in Barbados",
+          "Visitors can marry during their stay"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years of continuous residence",
+    "naturalization_requirements": [
+      "5 years continuous residence in Barbados",
+      "Good character and conduct",
+      "Basic knowledge of English",
+      "Intention to reside permanently in Barbados",
+      "No serious criminal convictions"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Barbadian marriages are widely recognized internationally, especially in Commonwealth countries and those with reciprocal agreements",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate showing full name, date and place of birth",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": false,
+        "expiration_period": "No expiration"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false,
+        "expiration_period": "Must be valid"
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Certificate confirming single status or divorce decree if previously married",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": false,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Divorce Decree",
+        "description": "Final divorce decree if previously married",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": false,
+        "expiration_period": "No expiration"
+      },
+      {
+        "name": "Death Certificate",
+        "description": "Death certificate of former spouse if widowed",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": false,
+        "expiration_period": "No expiration"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "BBD 200-500",
+          "location": "Home country and Barbados",
+          "documents_needed": [
+            "Birth certificate",
+            "Single status certificate",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Marriage License Application",
+          "description": "Apply for marriage license at District A Magistrate's Court",
+          "estimated_time": "1 day",
+          "estimated_cost": "BBD 75",
+          "location": "District A Magistrate's Court, Bridgetown",
+          "documents_needed": [
+            "All required documents",
+            "Application form",
+            "Witness information"
+          ]
+        },
+        {
+          "name": "Publication of Banns",
+          "description": "Marriage intention published for 21 days (can be waived with special license)",
+          "estimated_time": "21 days",
+          "estimated_cost": "BBD 25",
+          "location": "Public notice board",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Civil or religious ceremony performed by authorized officiant",
+          "estimated_time": "1 day",
+          "estimated_cost": "BBD 100-500",
+          "location": "Registry office, church, or approved venue",
+          "documents_needed": [
+            "Marriage license",
+            "Identification",
+            "Witnesses"
+          ]
+        },
+        {
+          "name": "Marriage Certificate",
+          "description": "Obtain official marriage certificate",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "BBD 25",
+          "location": "Registry office",
+          "documents_needed": [
+            "Application for certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "6-8 weeks (or 2-3 weeks with special license)",
+      "total_estimated_cost": "BBD 425-1,125"
+    },
+    "religious_vs_civil": {
+      "civil_required": false,
+      "recognized_religious_ceremonies": [
+        "Anglican",
+        "Methodist",
+        "Catholic",
+        "Baptist",
+        "Seventh-day Adventist",
+        "Other Christian denominations"
+      ],
+      "notes": "Religious ceremonies are legally binding if performed by licensed clergy. Civil ceremonies can be performed by magistrates or marriage officers."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Both parties must have independent legal advice",
+        "Full financial disclosure required",
+        "Must be signed before marriage",
+        "Notarization recommended"
+      ],
+      "notes": "Prenuptial agreements are recognized but must be fair and reasonable. Courts may set aside unfair agreements."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is generally considered joint property unless specified otherwise",
+      "separate_property": "Property owned before marriage or inherited individually remains separate property",
+      "inheritance": "Surviving spouse has inheritance rights under Barbadian law, including family home protection"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse/Family Reunification Visa",
+      "duration": "Initially 1 year, renewable",
+      "extension_options": [
+        "Annual renewals available",
+        "Can apply for permanent residence after 5 years",
+        "Path to citizenship available"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of genuine relationship",
+        "Financial support evidence",
+        "Medical examination",
+        "Police clearance certificate",
+        "Proof of accommodation"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce proceedings through Family Court, can be contested or uncontested",
+      "grounds": [
+        "Irretrievable breakdown of marriage",
+        "Adultery",
+        "Unreasonable behavior",
+        "Desertion for 2+ years",
+        "Separation for 2+ years (with consent) or 5+ years (without consent)"
+      ],
+      "property_division": "Equitable distribution based on contributions, needs, and circumstances",
+      "child_custody": "Best interests of the child standard, joint custody preferred when appropriate"
+    }
+  },
+  "media": {
+    "summary": "Barbados has a diverse media landscape with several newspapers, radio stations, and television channels. English is the primary language for all major media outlets, making it accessible for expats.",
+    "media_landscape_overview": "The Barbadian media environment is relatively free with multiple independent outlets. Traditional print media remains important alongside growing digital platforms and social media news consumption.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Barbados has a generally free press with constitutional protections for media freedom, though some concerns exist about media concentration",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Barbados Today",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://barbadostoday.bb",
+        "description": "Leading online news platform covering national and international news",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Website",
+          "Mobile app",
+          "Social media"
+        ]
+      },
+      {
+        "name": "The Nation News",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.nationnews.com",
+        "description": "Established daily newspaper, one of the oldest in the Caribbean",
+        "coverage": "national",
+        "ownership": "Private (Nation Publishing Co. Limited)",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "BBD 2 per issue",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Website",
+          "Digital edition"
+        ]
+      },
+      {
+        "name": "Barbados Advocate",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.barbadosadvocate.com",
+        "description": "Daily newspaper providing local and international news coverage",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "BBD 1.50 per issue",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Website"
+        ]
+      },
+      {
+        "name": "CBC TV 8",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.cbc.bb",
+        "description": "Public television broadcaster providing news, entertainment, and educational programming",
+        "coverage": "national",
+        "ownership": "State-owned (Caribbean Broadcasting Corporation)",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Television",
+          "Online streaming"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Loop News Barbados",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://barbados.loopnews.com",
+        "description": "Digital news platform focusing on Caribbean news with local Barbados coverage",
+        "coverage": "national",
+        "ownership": "Private (Loop News Caribbean)",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Website",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Starcom Network",
+        "type": "radio",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.starcomnetwork.net",
+        "description": "Radio network with multiple stations including news, music, and talk shows",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Radio",
+          "Online streaming"
+        ]
+      },
+      {
+        "name": "VOB 92.9 FM",
+        "type": "radio",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.vob929.com",
+        "description": "Popular radio station with news, talk shows, and music programming",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Radio",
+          "Online streaming"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Bridgetown",
+        "description": "Capital city with concentration of major media outlets",
+        "local_outlets": [
+          {
+            "name": "Bridgetown Community News",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://bridgetownnews.bb",
+            "description": "Local news focusing on Bridgetown and surrounding areas",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Website",
+              "Social media"
+            ]
+          }
+        ]
+      },
+      {
+        "region_name": "West Coast",
+        "description": "Tourist areas with some expat-focused content",
+        "local_outlets": [
+          {
+            "name": "West Coast Life",
+            "type": "magazine",
+            "language": [
+              "English"
+            ],
+            "website": "https://westcoastlife.bb",
+            "description": "Lifestyle magazine covering west coast communities and tourism",
+            "coverage": "regional",
+            "ownership": "Private",
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Print",
+              "Website"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Network Barbados",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://expatnetwork.com/barbados",
+        "description": "Online platform specifically for expatriates living in Barbados",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Website",
+          "Newsletter"
+        ]
+      },
+      {
+        "name": "Caribbean Expat Life",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://caribbeanexpatlife.com",
+        "description": "Regional magazine covering expat life across the Caribbean including Barbados",
+        "coverage": "regional",
+        "ownership": "Private",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "USD 25/year",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Digital subscription"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Barbados Government Information Service",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://gisbarbados.gov.bb",
+          "description": "Official government news and information platform",
+          "coverage": "national",
+          "ownership": "State-owned",
+          "political_leaning": "state-owned",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Website",
+            "Facebook",
+            "Twitter"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Caribbean News Now",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.caribbeannewsnow.com",
+          "description": "Regional news aggregator covering Caribbean countries including Barbados",
+          "coverage": "regional",
+          "ownership": "Private",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Website"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.facebook.com/groups/expatsbarbados",
+          "title": "Expats in Barbados Facebook Group"
+        },
+        {
+          "url": "https://www.internations.org/barbados-expats",
+          "title": "InterNations Barbados"
+        },
+        {
+          "url": "https://www.expatica.com/bb",
+          "title": "Expatica Barbados"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow multiple sources for balanced news coverage",
+      "Join local Facebook groups for community news and updates",
+      "Subscribe to Barbados Today for comprehensive daily news",
+      "Listen to local radio for traffic updates and community information",
+      "Check government information service for official announcements",
+      "Use social media to follow local journalists and news personalities"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Freedom",
+        "content": [
+          "Constitution guarantees freedom of expression and press",
+          "Defamation laws exist but are rarely used to restrict media"
+        ],
+        "links": []
+      },
+      {
+        "title": "Broadcasting Regulations",
+        "content": [
+          "Broadcasting is regulated by the Telecommunications Unit",
+          "Foreign ownership of broadcast media has some restrictions"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Barbados has an active expat community with various networking opportunities, social groups, and professional organizations. The small island size makes it easy to connect with like-minded people.",
+    "legal_notes": [
+      {
+        "title": "Association Registration",
+        "content": [
+          "Formal associations must be registered with the Corporate Affairs Office",
+          "Informal social groups can operate without registration"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat communities and local groups",
+        "url": "https://facebook.com",
+        "popularity_score": 10,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "All ages, diverse backgrounds",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "hybrid",
+        "description": "Platform for organizing and finding local meetups and events",
+        "url": "https://meetup.com",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professionals, expats, hobby groups",
+        "cost": "Free to join, some events may charge"
+      },
+      {
+        "name": "InterNations",
+        "type": "hybrid",
+        "description": "Global expat network with Barbados chapter",
+        "url": "https://internations.org",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professional expats, 25-55 years",
+        "cost": "Free basic membership, premium available"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Informal communication groups for various communities",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "All demographics",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Barbados Yacht Club",
+        "type": "offline",
+        "description": "Social club hosting events and networking opportunities",
+        "popularity_score": 8,
+        "typical_demographics": "Professionals, yacht owners, expats",
+        "cost": "Membership required"
+      },
+      {
+        "name": "Sandy Lane Country Club",
+        "type": "offline",
+        "description": "Exclusive club with social and sporting events",
+        "popularity_score": 7,
+        "typical_demographics": "High-income professionals and retirees",
+        "cost": "High membership fees"
+      },
+      {
+        "name": "Barbados Golf Club",
+        "type": "offline",
+        "description": "Golf club with social events and networking",
+        "popularity_score": 7,
+        "typical_demographics": "Golf enthusiasts, professionals",
+        "cost": "Membership and green fees"
+      },
+      {
+        "name": "Local Restaurants and Bars",
+        "type": "offline",
+        "description": "Informal meeting places for various groups",
+        "popularity_score": 9,
+        "typical_demographics": "All demographics",
+        "cost": "Food and drink purchases"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Expat Happy Hour",
+        "frequency": "Weekly",
+        "description": "Informal gathering for expatriates to socialize and network",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "St. Lawrence Gap",
+          "Holetown"
+        ],
+        "cost_range": "BBD 20-50 for drinks"
+      },
+      {
+        "name": "Business Networking Breakfast",
+        "frequency": "Monthly",
+        "description": "Professional networking event for business community",
+        "typical_attendance": "30-80 people",
+        "platforms": [
+          "LinkedIn",
+          "Email"
+        ],
+        "neighborhoods": [
+          "Bridgetown",
+          "Warrens"
+        ],
+        "entry_requirements": "Business professionals",
+        "cost_range": "BBD 40-75"
+      },
+      {
+        "name": "Beach Cleanup Volunteer Days",
+        "frequency": "Monthly",
+        "description": "Community service events bringing together locals and expats",
+        "typical_attendance": "15-40 people",
+        "platforms": [
+          "Facebook",
+          "Environmental groups"
+        ],
+        "cost_range": "Free"
+      },
+      {
+        "name": "Cultural Heritage Tours",
+        "frequency": "Bi-weekly",
+        "description": "Educational tours exploring Barbadian history and culture",
+        "typical_attendance": "10-25 people",
+        "platforms": [
+          "Tourism groups",
+          "Facebook"
+        ],
+        "cost_range": "BBD 25-60"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Expats in Barbados",
+        "focus": [
+          "General expat support",
+          "Social networking",
+          "Information sharing"
+        ],
+        "size": "1,000+ members",
+        "established": "2015",
+        "description": "Largest Facebook group for expatriates living in Barbados",
+        "typical_activities": [
+          "Social meetups",
+          "Information sharing",
+          "Welcome events"
+        ],
+        "links": [
+          {
+            "url": "https://facebook.com/groups/expatsbarbados",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "British Expats Barbados",
+        "focus": [
+          "UK-specific issues",
+          "Cultural events",
+          "Support network"
+        ],
+        "size": "500+ members",
+        "established": "2018",
+        "description": "Community for British expatriates and those with UK connections",
+        "typical_activities": [
+          "Cultural celebrations",
+          "Support meetings",
+          "Social events"
+        ],
+        "links": [
+          {
+            "url": "https://facebook.com/groups/britishexpatsbarbados",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "American Expats Barbados",
+        "focus": [
+          "US tax issues",
+          "Cultural events",
+          "Networking"
+        ],
+        "size": "300+ members",
+        "established": "2019",
+        "description": "Community for American expatriates living in Barbados",
+        "typical_activities": [
+          "Tax workshops",
+          "Holiday celebrations",
+          "Networking events"
+        ],
+        "links": [
+          {
+            "url": "https://facebook.com/groups/americanexpatsbarbados",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Canadian Expats Caribbean",
+        "focus": [
+          "Canadian-specific issues",
+          "Regional networking",
+          "Support"
+        ],
+        "size": "200+ members",
+        "established": "2020",
+        "description": "Regional group for Canadian expatriates in the Caribbean",
+        "typical_activities": [
+          "Virtual meetups",
+          "Information sharing",
+          "Support network"
+        ],
+        "links": [
+          {
+            "url": "https://facebook.com/groups/canadianexpatscaribbean",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Zoom"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Barbados Chamber of Commerce",
+        "focus": [
+          "Business networking",
+          "Economic development",
+          "Professional growth"
+        ],
+        "size": "500+ members",
+        "established": "1825",
+        "description": "Premier business organization promoting commerce and industry",
+        "membership_requirements": "Business owners or professionals",
+        "typical_activities": [
+          "Networking events",
+          "Business seminars",
+          "Trade missions"
+        ],
+        "links": [
+          {
+            "url": "https://www.barbadoschamber.com",
+            "title": "Official Website"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Email"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Rotary Club of Barbados",
+        "focus": [
+          "Community service",
+          "Professional networking",
+          "International fellowship"
+        ],
+        "size": "Multiple clubs, 200+ total members",
+        "established": "1927",
+        "description": "International service organization with multiple local clubs",
+        "membership_requirements": "Professional background, invitation required",
+        "typical_activities": [
+          "Community projects",
+          "Fundraising",
+          "Networking"
+        ],
+        "links": [
+          {
+            "url": "https://rotarybarbados.org",
+            "title": "Official Website"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Email"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Barbados Environmental Society",
+        "focus": [
+          "Environmental conservation",
+          "Education",
+          "Community action"
+        ],
+        "size": "150+ members",
+        "established": "1995",
+        "description": "Non-profit organization focused on environmental protection",
+        "typical_activities": [
+          "Beach cleanups",
+          "Educational programs",
+          "Conservation projects"
+        ],
+        "links": [
+          {
+            "url": "https://barbadosenvironmentalsociety.org",
+            "title": "Official Website"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Financial Services",
+        "industry": "Banking and Finance",
+        "description": "Strong network of international financial services professionals",
+        "key_organizations": [
+          {
+            "name": "Barbados International Financial Services Association",
+            "type": "Professional Association",
+            "description": "Represents international financial services sector",
+            "links": [
+              {
+                "url": "https://www.bifsa.org",
+                "title": "BIFSA Website"
+              }
+            ]
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate to High"
+      },
+      {
+        "name": "Tourism and Hospitality",
+        "industry": "Tourism",
+        "description": "Large network covering hotels, restaurants, and tourism services",
+        "key_organizations": [
+          {
+            "name": "Barbados Hotel and Tourism Association",
+            "type": "Industry Association",
+            "description": "Represents tourism and hospitality sector",
+            "links": [
+              {
+                "url": "https://www.bhta.org",
+                "title": "BHTA Website"
+              }
+            ]
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Low to Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Smaller community means everyone knows everyone",
+        "More informal approach to networking than major cities",
+        "Strong emphasis on personal relationships before business",
+        "Caribbean time - events may start later than scheduled"
+      ],
+      "etiquette_tips": [
+        "Always greet people warmly before getting to business",
+        "Be patient with timing and scheduling",
+        "Show genuine interest in local culture and customs",
+        "Reciprocate invitations and social gestures",
+        "Dress appropriately for the setting"
+      ],
+      "common_misconceptions": [
+        "That all expats are wealthy retirees",
+        "That networking is only for business purposes",
+        "That locals are not interested in international perspectives",
+        "That formal events are always very formal"
+      ],
+      "friendship_formation": "Relationships develop through repeated social interactions and shared activities",
+      "business_networking": "Relationship-focused with emphasis on trust and personal connections before business"
+    },
+    "city_specific_info": [
+      {
+        "city": "Bridgetown",
+        "description": "Capital city with most business networking opportunities",
+        "popular_areas": [
+          "The City",
+          "Garrison",
+          "Fontabelle"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Generally safe during business hours",
+        "transportation_tips": "Limited parking, consider public transport or walking"
+      },
+      {
+        "city": "St. Lawrence Gap",
+        "description": "Tourist area with active nightlife and expat social scene",
+        "popular_areas": [
+          "Gap Strip",
+          "Dover Beach area"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Safe but be aware of tourist-focused crime",
+        "transportation_tips": "Taxis readily available, walking distance between venues"
+      },
+      {
+        "city": "Holetown",
+        "description": "Upscale area with luxury resorts and high-end social events",
+        "popular_areas": [
+          "Sunset Crest",
+          "Royal Westmoreland"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Very safe area",
+        "transportation_tips": "Car recommended for flexibility"
+      }
+    ],
+    "seasonal_considerations": [
+      "Hurricane season (June-November) may affect outdoor events",
+      "Crop Over festival (July-August) brings many cultural events",
+      "Tourist season (December-April) has more networking opportunities",
+      "Summer months may have fewer formal business events"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Limited formal language exchange due to English dominance, but cultural exchange is common",
+      "options": [
+        "Informal conversations with locals to learn Bajan dialect",
+        "Cultural exchange events",
+        "International community gatherings"
+      ],
+      "platforms": [
+        "Facebook groups",
+        "Community centers",
+        "Cultural organizations"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Barbados",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [],
+      "renewal_options": [],
+      "notes": []
+    },
+    "legal_notes": [],
+    "property_types": [],
+    "popular_locations": [],
+    "purchase_process": {
+      "steps": [],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [],
+      "closing_costs": []
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "5-7%",
+      "term_lengths": [],
+      "notes": []
+    },
+    "visa_requirements": [],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 10,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": []
+    },
+    "real_estate_partners": [],
+    "currency": "BBD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [],
+      "tips": []
+    },
+    "additional_resources": []
+  },
+  "transportation": {
+    "country": "Barbados",
+    "summary": "Well-developed transportation infrastructure with various options.",
+    "majorCities": [],
+    "publicTransportation": [],
+    "rideHailingServices": [],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Good",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Good",
+      "fuelCost": "BBD 3-4/liter",
+      "rentalOptions": {
+        "companies": [],
+        "averageCosts": "BBD 100-200/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": []
+    },
+    "intercityTravel": {
+      "options": [],
+      "tips": []
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "Tropical climate with warm temperatures year-round.",
+    "climate_classification": "Tropical",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Pleasant weather with low humidity.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and festivals"
+        ]
+      },
+      {
+        "name": "Wet Season",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 150,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Warm and humid with frequent rain.",
+        "expat_considerations": [
+          "Prepare for occasional flooding",
+          "Wear light, breathable clothing"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 30,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 50,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality"
+      ],
+      "best_regions": [
+        "Bridgetown",
+        "Holetown"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [],
+    "regional_variations": [],
+    "best_times_to_visit": [
+      "December to April for pleasant weather",
+      "Avoid hurricane season (June to November)"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Bridgetown",
+          "Holetown"
+        ],
+        "why": "Major cities with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Hat",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Light clothing",
+          "Waterproof jacket"
+        ],
+        "optional": [
+          "Waterproof shoes"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure"
+    ],
+    "legal_notes": []
+  }
+}

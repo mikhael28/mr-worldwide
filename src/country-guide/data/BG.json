@@ -1,0 +1,2873 @@
+{
+  "country_code": "BG",
+  "country": "Bulgaria",
+  "banking": {
+    "country_code": "BG",
+    "country": "Bulgaria",
+    "summary": "A stable banking system with both local and international banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of accommodation",
+          "Travel itinerary"
+        ]
+      },
+      {
+        "visa_type": "Work permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Multi-currency"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Work permit"
+        ]
+      },
+      {
+        "visa_type": "Student visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Student account"
+        ],
+        "additional_documents": [
+          "Enrollment certificate",
+          "Student ID"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Employment letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "Germany",
+        "United Kingdom",
+        "Canada",
+        "France"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration required for residents",
+        "Foreign income must be declared",
+        "FATCA reporting for US citizens"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "Искам да отворя банкова сметка",
+          "translation": "I want to open a bank account",
+          "pronunciation": "Ees-kam da ot-vo-rya ban-ko-va smet-ka"
+        },
+        {
+          "phrase": "Говорите ли английски?",
+          "translation": "Do you speak English?",
+          "pronunciation": "Go-vo-ree-te lee ang-lee-skee"
+        },
+        {
+          "phrase": "Какви документи са нужни?",
+          "translation": "What documents are needed?",
+          "pronunciation": "Kak-vee do-ku-men-tee sa nuzh-nee"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 5:30 PM, Monday-Friday",
+      "Bulgarian is the primary language used in banks.",
+      "Appointments are recommended for account opening",
+      "Cash is still widely used for smaller transactions",
+      "ATMs are widely available in urban areas"
+    ],
+    "legal_notes": [
+      {
+        "title": "EU Banking Regulations",
+        "content": [
+          "Bulgaria follows EU banking directives and regulations"
+        ],
+        "links": [],
+        "importance": "informational"
+      }
+    ],
+    "banks": [
+      {
+        "name": "UniCredit Bulbank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.unicreditbulbank.bg",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 20,
+          "checking": 50,
+          "currency": "BGN"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Multi-currency",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Sofia Center",
+          "Plovdiv Center",
+          "Varna"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 3,
+          "currency": "BGN"
+        },
+        "locations": {
+          "headquarters": "Sofia",
+          "branch_locator_url": "https://www.unicreditbulbank.bg/en/contacts/"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "DSK Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.dskbank.bg",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 10,
+          "checking": 30,
+          "currency": "BGN"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Sofia",
+          "Plovdiv"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 3,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0.5,
+          "atm_withdrawal_international": 5,
+          "currency": "BGN"
+        },
+        "locations": {
+          "headquarters": "Sofia",
+          "branch_locator_url": "https://www.dskbank.bg/en/branches/"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Raiffeisenbank Bulgaria",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.rbb.bg",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 50,
+          "checking": 100,
+          "currency": "BGN"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Premium",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Sofia",
+          "Plovdiv",
+          "Varna",
+          "Burgas"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 8,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 12,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 4,
+          "currency": "BGN"
+        },
+        "locations": {
+          "headquarters": "Sofia",
+          "branch_locator_url": "https://www.rbb.bg/en/offices/"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse cuisine influenced by Mediterranean, Turkish, and Eastern European flavors.",
+    "cost_of_living": {
+      "budget_meal": "BGN 10-20",
+      "mid_range_meal": "BGN 30-60",
+      "high_end_meal": "BGN 100+",
+      "grocery_comparison": "Low"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Thrace",
+        "description": "Known for spicy dishes and Ottoman influence",
+        "signature_dishes": [
+          {
+            "name": "Kapama",
+            "description": "Slow-cooked meat and vegetable stew with sauerkraut",
+            "typical_price_range": "BGN 15-25",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          },
+          {
+            "name": "Lukanka",
+            "description": "Spiced dry sausage, traditional charcuterie",
+            "typical_price_range": "BGN 8-15",
+            "dietary_notes": [
+              "Pork",
+              "High in sodium"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Rhodope Mountains",
+        "description": "Mountain cuisine with dairy specialties and preserved foods",
+        "signature_dishes": [
+          {
+            "name": "Katino Meze",
+            "description": "Grilled bacon with peppers and cheese",
+            "typical_price_range": "BGN 12-20",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains pork",
+              "High fat"
+            ]
+          },
+          {
+            "name": "Pamidkovo Sirene",
+            "description": "Fresh white cheese with tomatoes",
+            "typical_price_range": "BGN 8-12",
+            "dietary_notes": [
+              "Vegetarian",
+              "Contains dairy"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Yogurt",
+      "Cheese",
+      "Meat",
+      "Vegetables"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Grilling",
+      "Baking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian options in cities",
+        "common_options": [
+          "Shopska salad",
+          "Tarator",
+          "Banitsa with cheese"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Hidden meat products"
+        ],
+        "tips": [
+          "Learn key phrases in Bulgarian",
+          "Ask about ingredients"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Limited but increasing vegan options",
+        "common_options": [
+          "Bean soup",
+          "Grilled vegetables",
+          "Fruit"
+        ],
+        "challenges": [
+          "Dairy in many dishes",
+          "Limited restaurant options"
+        ],
+        "tips": [
+          "Shop at health food stores",
+          "Cook at home"
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Traditional dishes often wheat-based",
+        "common_options": [
+          "Grilled meats",
+          "Yogurt",
+          "Fresh vegetables"
+        ],
+        "challenges": [
+          "Bread is staple",
+          "Limited awareness"
+        ],
+        "tips": [
+          "Communicate clearly with restaurants",
+          "Bring translation cards"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink in urban areas.",
+        "High food safety standards in restaurants.",
+        "Check expiration dates on dairy products",
+        "Wash fruits and vegetables thoroughly"
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas",
+        "Choose busy vendors"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Mild stomach upset from rich foods"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "112 (Emergency)",
+          "Sofia Emergency: +359 2 9154 411"
+        ],
+        "poison_control": "+359 2 9154 409"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local",
+        "notable_restaurants": [
+          {
+            "name": "Osteria Italiana",
+            "location": "Sofia Center",
+            "price_range": "BGN 40-80",
+            "description": "Authentic Italian cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Good in major cities",
+        "price_comparison": "Slightly higher",
+        "notable_restaurants": [
+          {
+            "name": "Sushi Bar",
+            "location": "Sofia",
+            "price_range": "BGN 50-100",
+            "description": "Japanese and Asian fusion"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Middle Eastern",
+        "availability": "Limited",
+        "price_comparison": "Similar"
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Billa",
+        "Lidl"
+      ],
+      "local_markets": [
+        {
+          "name": "Women's Market (Zhenski Pazar)",
+          "location": "Sofia",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "7:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Plovdiv Central Market",
+          "location": "Plovdiv",
+          "specialty": "Traditional foods and crafts",
+          "operating_hours": "8:00 AM - 5:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Kaufland delivery",
+        "Metro delivery"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common",
+        "Tipping is appreciated (10%)"
+      ],
+      "tipping_practices": "Expected in restaurants",
+      "table_manners": [
+        "Use of utensils is standard"
+      ],
+      "cultural_notes": [
+        "Toasting is important at meals",
+        "Bread is sacred - don't waste it"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Fresh herbs",
+          "Young cheese",
+          "Rose products"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Tomatoes",
+          "Peppers",
+          "Fresh fruit"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Grapes",
+          "Nuts",
+          "Preserved vegetables"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Sauerkraut",
+          "Preserved meats",
+          "Root vegetables"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Bulgarian Cooking Academy",
+        "location": "Sofia",
+        "focus": "Traditional Bulgarian cuisine",
+        "price_range": "BGN 80-150",
+        "languages_offered": [
+          "Bulgarian",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Foodpanda",
+      "Glovo",
+      "Takeaway"
+    ]
+  },
+  "cultural": {
+    "country": "Bulgaria",
+    "summary": "A rich culture known for its folklore, music, and festivals.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Нова година",
+        "description": "Celebration of the beginning of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National celebration marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Special meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Family-oriented celebration",
+            "Public transport limited"
+          ]
+        }
+      },
+      {
+        "name": "Liberation Day",
+        "local_name": "Ден на Освобождението",
+        "description": "Celebrates Bulgaria's liberation from Ottoman rule",
+        "date": {
+          "fixed_date": "March 3",
+          "date_description": "March 3rd annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday commemorating independence",
+        "typical_activities": [
+          "Military parades",
+          "Official ceremonies",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Historical significance",
+            "Patriotic atmosphere"
+          ]
+        }
+      },
+      {
+        "name": "Labour Day",
+        "local_name": "Ден на труда",
+        "description": "International Workers' Day celebration",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of workers and labor movement",
+        "typical_activities": [
+          "Labor union events",
+          "Family outings",
+          "Rest day"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Similar to European traditions",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "Saints Cyril and Methodius Day",
+        "local_name": "Ден на Светите братя Кирил и Методий",
+        "description": "Day of Bulgarian Education and Culture",
+        "date": {
+          "fixed_date": "May 24",
+          "date_description": "May 24th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Honors the creators of the Cyrillic alphabet",
+        "typical_activities": [
+          "Educational events",
+          "Cultural performances",
+          "School celebrations"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Sofia",
+            "Plovdiv",
+            "Ohrid"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Educational focus",
+            "Cultural importance"
+          ]
+        }
+      },
+      {
+        "name": "Unification Day",
+        "local_name": "Ден на Съединението",
+        "description": "Commemorates the unification of Bulgaria",
+        "date": {
+          "fixed_date": "September 6",
+          "date_description": "September 6th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the unification of Eastern Rumelia with Bulgaria",
+        "typical_activities": [
+          "Historical exhibitions",
+          "Official ceremonies"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Historical significance",
+            "National pride"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Ден на Независимостта",
+        "description": "Celebrates Bulgaria's declaration of independence",
+        "date": {
+          "fixed_date": "September 22",
+          "date_description": "September 22nd annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates independence from Ottoman Empire",
+        "typical_activities": [
+          "Official ceremonies",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "National celebration",
+            "Cultural events open to all"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Rose Festival",
+        "local_name": "Фестивал на розата",
+        "description": "Celebration of Bulgaria's famous rose oil production",
+        "date": {
+          "date_description": "First weekend of June"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebrates Bulgaria's rose oil industry and traditions",
+        "typical_activities": [
+          "Rose picking",
+          "Folk dancing",
+          "Cultural performances",
+          "Rose product exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Kazanlak",
+            "Karlovo"
+          ],
+          "main_celebration_locations": [
+            "Kazanlak - Valley of Roses"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tourist-friendly",
+            "Cultural immersion opportunity"
+          ]
+        }
+      },
+      {
+        "name": "Kukeri Festival",
+        "local_name": "Кукерски игри",
+        "description": "Ancient ritual to chase away evil spirits",
+        "date": {
+          "date_description": "Various dates in winter (January-March)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Ancient pagan tradition for good harvest and health",
+        "typical_activities": [
+          "Masked processions",
+          "Traditional dances",
+          "Ritual performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Throughout Bulgaria"
+          ],
+          "main_celebration_locations": [
+            "Pernik",
+            "Bansko",
+            "Razlog"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Traditional costumes",
+            "Cultural significance",
+            "Photography welcome"
+          ]
+        }
+      },
+      {
+        "name": "Martenitsa",
+        "local_name": "Мартеница",
+        "description": "Spring celebration with red and white tassels",
+        "date": {
+          "fixed_date": "March 1",
+          "date_description": "March 1st annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Welcome spring and wish for health and happiness",
+        "typical_activities": [
+          "Exchanging martenitsa",
+          "Wearing red and white",
+          "Spring wishes"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Interactive tradition",
+            "Gift exchange",
+            "Easy to participate"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Surva International Festival",
+        "local_name": "Сурва",
+        "description": "International masquerade games festival",
+        "date": {
+          "date_description": "Last weekend of January"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "International celebration of masquerade traditions",
+        "typical_activities": [
+          "International competitions",
+          "Traditional costumes",
+          "Folk performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Pernik"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International event",
+            "Cultural exchange"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Easter",
+        "local_name": "Великден",
+        "description": "Orthodox Easter celebration",
+        "date": {
+          "lunar_date": "Orthodox calendar",
+          "date_description": "Varies annually (Orthodox calendar)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Most important Orthodox Christian holiday",
+        "typical_activities": [
+          "Church services",
+          "Easter egg dyeing",
+          "Family feasts",
+          "Blessing of food"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Religious significance",
+            "Family tradition",
+            "Different date from Western Easter"
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "local_name": "Коледа",
+        "description": "Orthodox Christmas celebration",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Orthodox Christmas celebration",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Carol singing",
+          "Traditional meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Religious tradition",
+            "Family-oriented",
+            "Cultural similarities to Western Christmas"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Religious Holidays",
+        "content": [
+          "Bulgaria recognizes Orthodox Christian holidays as public holidays",
+          "Other religious groups may observe their holidays privately"
+        ],
+        "links": [],
+        "importance": "informational"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 16.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-16",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Public schools",
+        "description": "State-funded schools following national curriculum",
+        "curriculum": [
+          "Bulgarian national curriculum"
+        ],
+        "language_of_instruction": [
+          "Bulgarian"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Birth certificate",
+          "Address proof"
+        ],
+        "availability": "Widely available"
+      },
+      {
+        "name": "Private schools",
+        "description": "Privately funded schools with flexible curricula",
+        "curriculum": [
+          "National curriculum",
+          "International curricula"
+        ],
+        "language_of_instruction": [
+          "Bulgarian",
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "BGN 5,000-15,000/year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Application form",
+          "Previous academic records"
+        ],
+        "availability": "Major cities",
+        "notable_examples": [
+          "Anglo-American School of Sofia",
+          "International School of Sofia"
+        ]
+      },
+      {
+        "name": "International schools",
+        "description": "Schools offering international curricula for expat families",
+        "curriculum": [
+          "IB",
+          "Cambridge International",
+          "American curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Other international languages"
+        ],
+        "age_range": "3-18",
+        "fees_range": "BGN 10,000-25,000/year",
+        "admission_requirements": [
+          "Application",
+          "Interview",
+          "Academic records"
+        ],
+        "availability": "Sofia, Plovdiv",
+        "notable_examples": [
+          "QSI International School",
+          "British School of Sofia"
+        ]
+      },
+      {
+        "name": "Vocational schools",
+        "description": "Technical and professional education schools",
+        "curriculum": [
+          "Technical specializations",
+          "Professional training"
+        ],
+        "language_of_instruction": [
+          "Bulgarian"
+        ],
+        "age_range": "14-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Completed basic education",
+          "Aptitude test"
+        ],
+        "availability": "Most cities"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Bulgarian national curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge International",
+        "American curriculum"
+      ],
+      "language_requirements": "Bulgarian required",
+      "examination_systems": [
+        "National External Evaluation (NEE)",
+        "State Matriculation Exam"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First",
+        "Second"
+      ],
+      "major_holidays": [
+        "Winter break (late December - early January)",
+        "Spring break (Easter week)",
+        "Summer vacation (June-August)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public universities",
+          "description": "State-funded universities with comprehensive programs",
+          "notable_examples": [
+            "Sofia University",
+            "Plovdiv University",
+            "Technical University of Sofia"
+          ]
+        },
+        {
+          "name": "Private universities",
+          "description": "Privately funded institutions with specialized programs",
+          "notable_examples": [
+            "New Bulgarian University",
+            "University of National and World Economy"
+          ]
+        },
+        {
+          "name": "Specialized institutes",
+          "description": "Focused institutions for specific fields",
+          "notable_examples": [
+            "National Academy of Arts",
+            "Medical University Sofia"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Exchange programs with EU universities",
+        "English-taught programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "State matriculation exam",
+        "University entrance exam",
+        "Language proficiency"
+      ],
+      "visa_information": "Student visa required for non-Bulgarian residents",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "EU funding",
+        "University scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special education schools",
+        "Integrated education",
+        "Support services"
+      ],
+      "schools": [
+        "Specialized schools for disabilities",
+        "Resource centers"
+      ],
+      "legal_rights": "Limited access"
+    },
+    "language_considerations": [
+      "Bulgarian required for public schools"
+    ],
+    "registration_process": [
+      "Contact local education authority",
+      "Submit required documents",
+      "Attend interview if required",
+      "Complete enrollment forms",
+      "Provide medical records"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools"
+      ],
+      "additional_costs": [
+        "Books",
+        "Uniforms"
+      ],
+      "financial_aid_options": [
+        "EU funding for eligible students",
+        "Scholarship programs",
+        "Student loans"
+      ]
+    },
+    "accreditation_information": [
+      "National Agency for Assessment and Accreditation",
+      "EU recognition through ENIC-NARIC"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Rights",
+        "content": [
+          "Education is a constitutional right in Bulgaria",
+          "Compulsory education applies to all children regardless of nationality"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Job market is growing, with opportunities in IT, tourism, and agriculture.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application to Employment Agency",
+        "Provide required documentation",
+        "Wait for processing",
+        "Receive permit decision",
+        "Collect work permit if approved"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Educational qualifications",
+        "Health insurance",
+        "Criminal background check"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "BGN 300-600",
+      "renewal_process": [
+        "Apply 30 days before expiry",
+        "Submit updated documentation",
+        "Pay renewal fees"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "EU Citizens",
+          "content": [
+            "EU citizens do not need work permits"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Type D Work Visa",
+        "purpose": "Long-term employment",
+        "eligibility": [
+          "Valid employment contract",
+          "Work permit approved"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights with approved employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Blue Card",
+        "purpose": "Highly qualified professionals",
+        "eligibility": [
+          "University degree",
+          "Job offer with salary 1.5x average",
+          "Professional experience"
+        ],
+        "duration": "1-4 years",
+        "extendable": true,
+        "extension_duration": "4 years",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Startup Visa",
+        "purpose": "Entrepreneurs and startup founders",
+        "eligibility": [
+          "Business plan",
+          "Sufficient funds",
+          "Innovation potential"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Self-employment only",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if staying more than 183 days per year",
+        "Residents taxed on worldwide income",
+        "Non-residents taxed on Bulgarian income only"
+      ],
+      "income_tax_rates": "Progressive 10-15%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "March 31 for individuals",
+      "tax_treaties": [
+        "United States",
+        "Germany",
+        "United Kingdom",
+        "Canada",
+        "France",
+        "Netherlands",
+        "Italy",
+        "Austria",
+        "Belgium",
+        "Switzerland"
+      ],
+      "special_expat_provisions": [
+        "Foreign tax credit available",
+        "Expatriate allowances may be exempt"
+      ],
+      "double_taxation_agreements": [
+        "Most EU countries",
+        "USA",
+        "Canada",
+        "Japan",
+        "China",
+        "India"
+      ],
+      "legal_notes": []
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Unemployment benefits",
+        "Pension contributions",
+        "Maternity/paternity leave",
+        "Disability benefits"
+      ],
+      "contribution_rates": "13.78% employee, 18.92% employer",
+      "exemptions": [
+        "EU citizens may use home country social security"
+      ],
+      "legal_notes": []
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Self-employment visa or residence permit"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register sole proprietorship",
+        "Obtain tax number",
+        "Register with social security",
+        "Open business bank account"
+      ],
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": []
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available",
+            "Must use standard work visa or tourist visa for short stays"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "BGN 1,000/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "20 days/year",
+      "maternity_paternity_leave": "410 days maternity, 15 days paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": []
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors restricted for non-EU citizens"
+      ],
+      "company_types": [
+        "Limited Liability",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "BGN 2,000 for Limited Liability",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": []
+    },
+    "legal_notes": [
+      {
+        "title": "EU Membership",
+        "content": [
+          "Bulgaria is an EU member",
+          "EU citizens have equal employment rights"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Bulgaria",
+    "summary": "Friendly and warm culture with strong community ties.",
+    "social_customs": [
+      {
+        "context": "Meeting people",
+        "practices": [
+          "Firm handshake",
+          "Direct eye contact",
+          "Use titles and formal address"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Invitations",
+        "practices": [
+          "Arrive on time or slightly late",
+          "Bring small gift for host",
+          "Remove shoes when entering homes"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Gift giving",
+        "practices": [
+          "Odd number of flowers",
+          "Avoid chrysanthemums",
+          "Open gifts immediately"
+        ],
+        "importance_level": "Good to know"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Refusing offered food or drink",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Always accept graciously, even if just a small portion"
+      },
+      {
+        "description": "Pointing with index finger",
+        "severity": "Mild",
+        "context": "Public settings",
+        "recommendation": "Use open hand to gesture or indicate direction"
+      },
+      {
+        "description": "Discussing sensitive historical topics inappropriately",
+        "severity": "Moderate",
+        "context": "Social and business",
+        "recommendation": "Avoid politics and recent history unless you know the person well"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive punctually",
+        "Formal dress code",
+        "Business cards exchanged at beginning",
+        "Meetings may start with small talk"
+      ],
+      "gift_giving": [
+        "Not expected in business",
+        "Small branded items acceptable",
+        "Avoid expensive gifts"
+      ],
+      "negotiation_style": [
+        "Direct but diplomatic",
+        "Relationship-building important",
+        "Decision-making can be slow",
+        "Hierarchy respected"
+      ],
+      "business_card_etiquette": [
+        "Exchange with both hands",
+        "Read carefully when received",
+        "Store respectfully"
+      ],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Keep hands visible on table",
+        "Finish everything on your plate",
+        "Use utensils European style"
+      ],
+      "common_dishes": [
+        "Shopska salad",
+        "Banitsa",
+        "Kebapche",
+        "Tarator",
+        "Kavarma"
+      ],
+      "dining_customs": [
+        "Multiple toasts common",
+        "Sharing food is normal",
+        "Bread is sacred - don't waste",
+        "Coffee or tea offered after meals"
+      ],
+      "tipping_practices": "Expected (10%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Здравейте",
+          "pronunciation": "Zdra-vey-te",
+          "meaning": "Hello (formal)",
+          "context": "Greeting strangers or in business"
+        },
+        {
+          "phrase": "Благодаря",
+          "pronunciation": "Bla-go-da-rya",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "Извинете",
+          "pronunciation": "Iz-vi-ne-te",
+          "meaning": "Excuse me/Sorry",
+          "context": "Apologizing or getting attention"
+        },
+        {
+          "phrase": "Наздраве",
+          "pronunciation": "Naz-dra-ve",
+          "meaning": "Cheers/To your health",
+          "context": "Toasting"
+        }
+      ],
+      "honorifics": [
+        "Господин (Mr.)",
+        "Госпожа (Mrs.)",
+        "Госпожица (Miss)"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Recent political history",
+        "Personal finances",
+        "Family problems"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding head up and down",
+          "meaning": "No (opposite of most cultures)",
+          "appropriate_use": "Be aware of this cultural difference",
+          "avoid": true
+        },
+        {
+          "description": "Shaking head side to side",
+          "meaning": "Yes (opposite of most cultures)",
+          "appropriate_use": "Understand this unique Bulgarian custom"
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/OK",
+          "appropriate_use": "Universal positive gesture"
+        }
+      ],
+      "personal_space": "Close",
+      "touching": "Common among same gender",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Orthodox Christianity"
+      ],
+      "common_practices": [
+        "Church attendance on major holidays",
+        "Blessing of homes",
+        "Religious icons in homes",
+        "Fasting periods observed"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Remove hats",
+        "Quiet behavior",
+        "No flash photography"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Easter",
+          "date_or_period": "Orthodox calendar (varies)",
+          "significance": "Most important Christian holiday",
+          "public_observances": "Church services, family gatherings"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Christ",
+          "public_observances": "Religious services, family meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Smart casual",
+      "business": "Formal",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected (10%)",
+    "gift_giving": [
+      "Flowers (odd numbers) for women",
+      "Wine or spirits for men",
+      "Small gifts for children",
+      "Avoid chrysanthemums (funeral flowers)"
+    ],
+    "public_behavior": [
+      "Quiet on public transport",
+      "Respect personal space in queues",
+      "Don't litter",
+      "Be polite to elderly"
+    ],
+    "home_visit_customs": [
+      "Remove shoes at entrance",
+      "Bring small gift for host",
+      "Accept offered refreshments",
+      "Stay for reasonable time"
+    ],
+    "legal_notes": []
+  },
+  "internet": {
+    "country": "Bulgaria",
+    "summary": "Well-developed digital infrastructure with high internet access.",
+    "introduction": "Growing digital landscape",
+    "categories": [
+      {
+        "name": "High-speed broadband",
+        "description": "Fiber optic and cable internet services",
+        "apps_websites": []
+      },
+      {
+        "name": "Mobile internet",
+        "description": "4G and 5G mobile network services",
+        "apps_websites": []
+      },
+      {
+        "name": "Public WiFi",
+        "description": "Free internet access in public places",
+        "apps_websites": []
+      },
+      {
+        "name": "Digital services",
+        "description": "Online government and banking services",
+        "apps_websites": []
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Fiber optic widely available in cities",
+        "4G coverage throughout country",
+        "5G rollout in progress in major cities",
+        "Good internet infrastructure in rural areas"
+      ]
+    },
+    "legal_notes": [],
+    "cultural_notes": [
+      "Free WiFi common in cafes and restaurants",
+      "Internet cafes still exist in some areas",
+      "Online shopping popular",
+      "Digital banking widely adopted"
+    ],
+    "recent_trends": [
+      "Increased remote work adoption",
+      "Growth in e-commerce",
+      "Digital government services expansion",
+      "Cryptocurrency interest growing"
+    ],
+    "expert_recommendations": [
+      "Get unlimited data plan for mobile",
+      "Most accommodations have good WiFi",
+      "Download offline maps for rural travel",
+      "Use VPN for accessing geo-restricted content"
+    ]
+  },
+  "language": {
+    "summary": "Bulgarian is the official language, with some minority languages spoken.",
+    "official": true,
+    "name": {
+      "english": "Bulgarian",
+      "native": "Български"
+    },
+    "iso639Code": "bg",
+    "scriptType": "Cyrillic",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Cyrillic script",
+      "Complex grammar"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Bulgarian required for most jobs",
+    "useInTourism": "Bulgarian spoken in tourist areas",
+    "keyPhrases": [],
+    "majorDialects": [],
+    "otherSpokenLanguages": [],
+    "learningResources": [],
+    "legal_notes": []
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized.",
+    "legal_notes": [],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [],
+    "marriage_registration_process": {
+      "steps": [],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "BGN 500-1,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Orthodox"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Bulgarian inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [],
+      "work_permission": true,
+      "requirements": []
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A mix of local and international media outlets.",
+    "media_landscape_overview": "Diverse media landscape",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Bulgarian National Television (BNT)",
+        "type": "television",
+        "language": [
+          "Bulgarian"
+        ],
+        "website": "https://bnt.bg",
+        "description": "Main state television broadcaster",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 5
+      },
+      {
+        "name": "bTV",
+        "type": "television",
+        "language": [
+          "Bulgarian"
+        ],
+        "website": "https://btvnovinite.bg",
+        "description": "Major commercial television network",
+        "coverage": "national",
+        "ownership": "private",
+        "expat_relevance": 6
+      },
+      {
+        "name": "Nova Television",
+        "type": "television",
+        "language": [
+          "Bulgarian"
+        ],
+        "website": "https://nova.bg",
+        "description": "Popular commercial television channel",
+        "coverage": "national",
+        "ownership": "private",
+        "expat_relevance": 5
+      },
+      {
+        "name": "24 Chasa",
+        "type": "newspaper",
+        "language": [
+          "Bulgarian"
+        ],
+        "website": "https://www.24chasa.bg",
+        "description": "Daily newspaper",
+        "coverage": "national",
+        "ownership": "private",
+        "expat_relevance": 4
+      },
+      {
+        "name": "Dnevnik",
+        "type": "newspaper",
+        "language": [
+          "Bulgarian"
+        ],
+        "website": "https://www.dnevnik.bg",
+        "description": "Business and general news daily",
+        "coverage": "national",
+        "ownership": "private",
+        "expat_relevance": 6
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Sofia Globe",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://sofiaglobe.com",
+        "description": "English-language news about Bulgaria",
+        "coverage": "national",
+        "ownership": "independent",
+        "expat_relevance": 10
+      },
+      {
+        "name": "Novinite.com",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.novinite.com",
+        "description": "Bulgaria news in English",
+        "coverage": "national",
+        "ownership": "private",
+        "expat_relevance": 9
+      },
+      {
+        "name": "Bulgaria Today",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://bulgariatoday.bg",
+        "description": "Daily news in English",
+        "coverage": "national",
+        "ownership": "private",
+        "expat_relevance": 8
+      },
+      {
+        "name": "InvestBulgaria Agency news",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.investbg.government.bg",
+        "description": "Investment and business news",
+        "coverage": "national",
+        "ownership": "government",
+        "expat_relevance": 7
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Sofia",
+        "description": "Capital city media outlets",
+        "local_outlets": [
+          {
+            "name": "Sofia Morning News",
+            "type": "online",
+            "language": [
+              "Bulgarian",
+              "English"
+            ],
+            "website": "https://sofiamorningnews.bg",
+            "description": "Local Sofia news",
+            "coverage": "local",
+            "ownership": "private",
+            "expat_relevance": 7
+          }
+        ]
+      },
+      {
+        "region_name": "Plovdiv",
+        "description": "Second largest city media",
+        "local_outlets": [
+          {
+            "name": "Maritsa daily",
+            "type": "newspaper",
+            "language": [
+              "Bulgarian"
+            ],
+            "website": "https://maritsa.bg",
+            "description": "Regional daily newspaper",
+            "coverage": "regional",
+            "ownership": "private",
+            "expat_relevance": 3
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Bulgaria Facebook groups",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://facebook.com",
+        "description": "Social media groups for expats",
+        "coverage": "national",
+        "ownership": "community",
+        "expat_relevance": 10
+      },
+      {
+        "name": "Sofia Expat Life blog",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://sofiaexpatlife.com",
+        "description": "Blog about expat life in Sofia",
+        "coverage": "local",
+        "ownership": "independent",
+        "expat_relevance": 9
+      },
+      {
+        "name": "Bulgaria Digital Nomads group",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://nomadlist.com",
+        "description": "Digital nomad community",
+        "coverage": "national",
+        "ownership": "community",
+        "expat_relevance": 8
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Facebook",
+          "type": "online",
+          "language": [
+            "Bulgarian",
+            "English"
+          ],
+          "website": "https://facebook.com",
+          "description": "Social media news sharing",
+          "coverage": "international",
+          "ownership": "private",
+          "expat_relevance": 8
+        },
+        {
+          "name": "Twitter",
+          "type": "online",
+          "language": [
+            "Bulgarian",
+            "English"
+          ],
+          "website": "https://twitter.com",
+          "description": "Real-time news updates",
+          "coverage": "international",
+          "ownership": "private",
+          "expat_relevance": 7
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Bulgaria",
+          "type": "online",
+          "language": [
+            "Bulgarian"
+          ],
+          "website": "https://news.google.com",
+          "description": "News aggregation service",
+          "coverage": "national",
+          "ownership": "private",
+          "expat_relevance": 6
+        },
+        {
+          "name": "Dir.bg",
+          "type": "online",
+          "language": [
+            "Bulgarian"
+          ],
+          "website": "https://dir.bg",
+          "description": "Bulgarian news portal",
+          "coverage": "national",
+          "ownership": "private",
+          "expat_relevance": 4
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "Reddit r/bulgaria",
+          "url": "https://reddit.com/r/bulgaria",
+          "description": "Reddit community for Bulgaria"
+        },
+        {
+          "label": "Expat.com Bulgaria",
+          "url": "https://expat.com/en/destination/europe/bulgaria/",
+          "description": "Expat community forum"
+        },
+        {
+          "label": "InterNations Sofia",
+          "url": "https://internations.org/sofia-expats",
+          "description": "Professional expat networking"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Learn basic Bulgarian for local news",
+      "Follow English-language Facebook groups",
+      "Use Google Translate for local news sites",
+      "Join expat WhatsApp groups for community news"
+    ],
+    "legal_notes": []
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Global platform for organizing local meetups",
+        "url": "https://meetup.com",
+        "popularity_score": 9,
+        "cost": "Free to join"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Social media groups for expats and locals",
+        "url": "https://facebook.com",
+        "popularity_score": 10,
+        "cost": "Free"
+      },
+      {
+        "name": "Eventbrite",
+        "type": "online",
+        "description": "Event discovery and ticketing platform",
+        "url": "https://eventbrite.com",
+        "popularity_score": 7,
+        "cost": "Free and paid events"
+      },
+      {
+        "name": "InterNations",
+        "type": "online",
+        "description": "Professional expat networking platform",
+        "url": "https://internations.org",
+        "popularity_score": 8,
+        "cost": "Free and premium membership"
+      },
+      {
+        "name": "Telegram groups",
+        "type": "online",
+        "description": "Messaging app groups for local communities",
+        "popularity_score": 6,
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Motto Bar (Sofia)",
+        "type": "offline",
+        "description": "Popular bar for expat gatherings in Sofia",
+        "cost": "Moderate pricing"
+      },
+      {
+        "name": "The Red House (Sofia)",
+        "type": "offline",
+        "description": "Cultural center hosting events",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Checkpoint Charlie (Sofia)",
+        "type": "offline",
+        "description": "International bar and meetup venue",
+        "cost": "Moderate pricing"
+      },
+      {
+        "name": "Fabric nightclub (Sofia)",
+        "type": "offline",
+        "description": "Nightlife venue for social events",
+        "cost": "Entry fees apply"
+      },
+      {
+        "name": "Art galleries and cultural centers",
+        "type": "offline",
+        "description": "Various cultural venues hosting events",
+        "cost": "Often free or low cost"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Sofia Language Exchange",
+        "frequency": "weekly",
+        "description": "Weekly language practice meetup",
+        "typical_attendance": "20-40 people",
+        "cost_range": "Free"
+      },
+      {
+        "name": "International Business Networking",
+        "frequency": "monthly",
+        "description": "Professional networking for expats",
+        "typical_attendance": "30-60 people",
+        "cost_range": "BGN 20-40"
+      },
+      {
+        "name": "Expat Happy Hours",
+        "frequency": "weekly",
+        "description": "Casual social gatherings for expats",
+        "typical_attendance": "15-30 people",
+        "cost_range": "Drinks at venue prices"
+      },
+      {
+        "name": "Digital Nomad meetups",
+        "frequency": "bi-weekly",
+        "description": "Networking for remote workers",
+        "typical_attendance": "10-25 people",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Cultural events at embassies",
+        "frequency": "monthly",
+        "description": "Cultural events hosted by various embassies",
+        "typical_attendance": "50-100 people",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "American expats",
+        "focus": [
+          "Networking",
+          "Cultural events"
+        ],
+        "size": "Medium",
+        "established": "2010s",
+        "description": "Community of American expatriates",
+        "links": []
+      },
+      {
+        "name": "British expats",
+        "focus": [
+          "Social gatherings",
+          "Business networking"
+        ],
+        "size": "Large",
+        "established": "2000s",
+        "description": "Active British expat community",
+        "links": []
+      },
+      {
+        "name": "German expats",
+        "focus": [
+          "Cultural exchange",
+          "Professional networking"
+        ],
+        "size": "Medium",
+        "established": "2000s",
+        "description": "German expat community",
+        "links": []
+      },
+      {
+        "name": "French expats",
+        "focus": [
+          "Cultural events",
+          "Language exchange"
+        ],
+        "size": "Small",
+        "established": "2010s",
+        "description": "French speaking expat group",
+        "links": []
+      },
+      {
+        "name": "Digital nomads",
+        "focus": [
+          "Remote work",
+          "Networking",
+          "Travel"
+        ],
+        "size": "Growing",
+        "established": "2020s",
+        "description": "Community of digital nomads and remote workers",
+        "links": []
+      },
+      {
+        "name": "IT professionals",
+        "focus": [
+          "Technology",
+          "Career development"
+        ],
+        "size": "Large",
+        "established": "2010s",
+        "description": "Tech industry professionals",
+        "links": []
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Sofia Photography Club",
+        "focus": [
+          "Photography",
+          "Art"
+        ],
+        "size": "Medium",
+        "established": "2005",
+        "description": "Local photography enthusiasts",
+        "links": []
+      },
+      {
+        "name": "Bulgarian Hiking Association",
+        "focus": [
+          "Hiking",
+          "Nature",
+          "Outdoor activities"
+        ],
+        "size": "Large",
+        "established": "1990s",
+        "description": "Mountain hiking and outdoor activities",
+        "links": []
+      },
+      {
+        "name": "Local sports clubs",
+        "focus": [
+          "Sports",
+          "Fitness"
+        ],
+        "size": "Various",
+        "established": "Various",
+        "description": "Multiple sports and fitness clubs",
+        "links": []
+      },
+      {
+        "name": "Art and culture groups",
+        "focus": [
+          "Arts",
+          "Culture",
+          "Creative activities"
+        ],
+        "size": "Medium",
+        "established": "Various",
+        "description": "Cultural and artistic communities",
+        "links": []
+      },
+      {
+        "name": "Volunteer organizations",
+        "focus": [
+          "Volunteering",
+          "Community service"
+        ],
+        "size": "Medium",
+        "established": "2000s",
+        "description": "NGOs and volunteer groups",
+        "links": []
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Sofia Tech Park events",
+        "industry": "Technology",
+        "description": "Tech industry networking and events",
+        "key_organizations": [
+          {
+            "name": "Sofia Tech Park",
+            "type": "Business incubator",
+            "description": "Technology and innovation hub"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Medium"
+      },
+      {
+        "name": "Bulgarian IT Chamber",
+        "industry": "Information Technology",
+        "description": "Professional IT association",
+        "key_organizations": [
+          {
+            "name": "BAIT",
+            "type": "Professional association",
+            "description": "Bulgarian Association of IT Companies"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Low"
+      },
+      {
+        "name": "Startup Grind Sofia",
+        "industry": "Entrepreneurship",
+        "description": "Startup and entrepreneur community",
+        "key_organizations": [
+          {
+            "name": "Startup Grind",
+            "type": "Global startup community",
+            "description": "International startup networking"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Low"
+      },
+      {
+        "name": "Business clubs",
+        "industry": "General business",
+        "description": "Various business networking groups",
+        "key_organizations": [
+          {
+            "name": "Local business chambers",
+            "type": "Business association",
+            "description": "Regional business chambers"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Medium"
+      },
+      {
+        "name": "Professional associations",
+        "industry": "Various professions",
+        "description": "Industry-specific professional groups",
+        "key_organizations": [
+          {
+            "name": "Various professional bodies",
+            "type": "Professional association",
+            "description": "Sector-specific associations"
+          }
+        ],
+        "employment_opportunities": false,
+        "entry_difficulty": "Medium"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Bulgarians are initially reserved but warm once you get to know them",
+        "Business networking is more formal",
+        "Social gatherings often involve food and drink"
+      ],
+      "etiquette_tips": [
+        "Bring small gifts to social gatherings",
+        "Respect personal space initially",
+        "Learn basic Bulgarian greetings"
+      ],
+      "common_misconceptions": [
+        "All Bulgarians speak Russian (they don't)",
+        "Bulgaria is unsafe (it's generally very safe)",
+        "Everyone is unfriendly (they're actually quite hospitable)"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Sofia",
+        "description": "Capital city with largest expat community",
+        "popular_areas": [
+          "City Center",
+          "Lozenets",
+          "Boyana"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, standard urban precautions",
+        "transportation_tips": "Metro system available, good public transport"
+      },
+      {
+        "city": "Plovdiv",
+        "description": "Cultural hub with growing expat presence",
+        "popular_areas": [
+          "Old Town",
+          "Kapana Creative District"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe, small city feel",
+        "transportation_tips": "Walkable city center, good public transport"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Weekly language exchange meetings",
+        "Tandem language partnerships",
+        "University exchange programs",
+        "Online language exchange apps"
+      ],
+      "platforms": [
+        "HelloTalk",
+        "Tandem",
+        "ConversationExchange",
+        "Local Facebook groups"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Bulgaria",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [],
+      "renewal_options": [],
+      "notes": []
+    },
+    "legal_notes": [],
+    "property_types": [],
+    "popular_locations": [],
+    "purchase_process": {
+      "steps": [],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [],
+      "closing_costs": []
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "5-7%",
+      "term_lengths": [],
+      "notes": []
+    },
+    "visa_requirements": [],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 10,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": []
+    },
+    "real_estate_partners": [],
+    "currency": "BGN",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [],
+      "tips": []
+    },
+    "additional_resources": []
+  },
+  "transportation": {
+    "country": "Bulgaria",
+    "summary": "Developing transportation infrastructure with various options.",
+    "majorCities": [
+      {
+        "name": "Sofia",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Metro system",
+          "Airport connections"
+        ]
+      },
+      {
+        "name": "Plovdiv",
+        "transportationQuality": "Adequate",
+        "uniqueFeatures": [
+          "Walkable center",
+          "Historic trams"
+        ]
+      },
+      {
+        "name": "Varna",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Coastal transport",
+          "Tourist routes"
+        ]
+      },
+      {
+        "name": "Burgas",
+        "transportationQuality": "Adequate",
+        "uniqueFeatures": [
+          "Airport access",
+          "Port connections"
+        ]
+      },
+      {
+        "name": "Ruse",
+        "transportationQuality": "Basic",
+        "uniqueFeatures": [
+          "Danube bridge access"
+        ]
+      },
+      {
+        "name": "Stara Zagora",
+        "transportationQuality": "Basic",
+        "uniqueFeatures": [
+          "Central location"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Sofia Metro",
+        "type": "metro",
+        "coverage": [
+          "City center",
+          "Airport",
+          "Suburbs"
+        ],
+        "operatingHours": "5:30 AM - 12:00 AM",
+        "paymentOptions": [
+          "Card",
+          "Cash",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "BGN 1.60",
+          "daily": "BGN 4.00",
+          "monthly": "BGN 42.00"
+        },
+        "accessibility": "Good",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buy day passes for tourists",
+          "Connects airport to city"
+        ]
+      },
+      {
+        "name": "Plovdiv Public Transport",
+        "type": "bus",
+        "coverage": [
+          "City center",
+          "Residential areas"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "BGN 1.20"
+        },
+        "accessibility": "Limited",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Compact city, walking often faster"
+        ]
+      },
+      {
+        "name": "Varna City Transport",
+        "type": "bus",
+        "coverage": [
+          "Beach areas",
+          "City center"
+        ],
+        "operatingHours": "5:30 AM - 11:30 PM",
+        "paymentOptions": [
+          "Cash",
+          "Card"
+        ],
+        "fareEstimates": {
+          "basic": "BGN 1.00"
+        },
+        "accessibility": "Basic",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Seasonal beach routes available"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Sofia only"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "BGN 15-25 for city rides",
+        "apps": [],
+        "requirementsForUse": [
+          "Smartphone",
+          "Payment method"
+        ],
+        "tips": [
+          "Limited to Sofia area"
+        ]
+      },
+      {
+        "name": "Bolt",
+        "availability": [
+          "Sofia",
+          "Plovdiv",
+          "Varna"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "BGN 12-20 for city rides",
+        "apps": [],
+        "requirementsForUse": [
+          "Smartphone",
+          "Payment method"
+        ],
+        "tips": [
+          "Most popular ride-hailing app"
+        ]
+      },
+      {
+        "name": "iTaxi",
+        "availability": [
+          "Sofia",
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "BGN 10-18 for city rides",
+        "apps": [],
+        "requirementsForUse": [
+          "Phone call or app"
+        ],
+        "tips": [
+          "Local alternative to international apps"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Limited",
+      "fuelCost": "BGN 2-3/liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Budget",
+          "Sixt",
+          "Local companies"
+        ],
+        "averageCosts": "BGN 50-100/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Tolls on some highways",
+        "Vignette required for highway use",
+        "Winter tires mandatory in winter",
+        "Be cautious on mountain roads"
+      ]
+    },
+    "intercityTravel": {
+      "options": [],
+      "tips": [
+        "Book bus tickets in advance for popular routes",
+        "Train schedules can be unreliable",
+        "Car rental good for exploring rural areas"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Avoid unlicensed taxis",
+        "Use official taxi apps",
+        "Be cautious driving in mountains in winter",
+        "Public transport is generally safe"
+      ],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [
+      "Winter: Snow and ice can affect mountain roads",
+      "Summer: Heavy tourist traffic on coast roads",
+      "Spring/Fall: Generally good conditions"
+    ],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "Continental climate with four distinct seasons.",
+    "climate_classification": "Continental",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 40,
+          "morning_percent": 45,
+          "evening_percent": 35
+        },
+        "description": "Hot and dry with low humidity.",
+        "expat_considerations": [
+          "Stay hydrated",
+          "Plan outdoor activities for early morning or late evening"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with increasing rainfall.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Cold temperatures with snow in some regions.",
+        "expat_considerations": [
+          "Dress warmly",
+          "Expect snow in mountainous areas"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality"
+      ],
+      "best_regions": [
+        "Sofia",
+        "Plovdiv"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [
+      {
+        "type": "Earthquakes",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "All regions"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Bulgarian Ministry of Interior",
+            "url": "https://www.mvr.bg/",
+            "description": "Official emergency information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Sofia",
+        "cities": [
+          "Sofia"
+        ],
+        "climate_type": "Continental",
+        "description": "Warm summers and cold winters with urban amenities",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher temperatures in summer",
+          "Cultural diversity"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April to June for pleasant weather",
+      "September to October for cultural experiences"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Sofia"
+        ],
+        "why": "Major city with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing"
+        ],
+        "optional": [
+          "Scarf",
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Gloves",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure"
+    ],
+    "legal_notes": []
+  }
+}

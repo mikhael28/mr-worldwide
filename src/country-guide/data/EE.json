@@ -1,0 +1,2875 @@
+{
+  "country_code": "EE",
+  "country": "Estonia",
+  "banking": {
+    "country_code": "EE",
+    "country": "Estonia",
+    "summary": "Estonia offers a modern and efficient banking system, highly accessible to expats. With a focus on digital services, many banks provide comprehensive online banking options and support in English. Expats can open accounts with relative ease, though documentation requirements must be met.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "additional_documents": [
+          "Residence permit card"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Employment contract"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address in Estonia",
+      "Visa or residence permit"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "USA",
+        "UK",
+        "Germany",
+        "Finland"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Ma sooviksin avada pangakonto.",
+          "pronunciation": "Ma soh-vik-sin ah-vah-dah pang-ah-kon-toh."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Millised on tasud?",
+          "pronunciation": "Mil-li-sed on tah-sud?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Estonia is known for its digital-first approach, with most banking services available online.",
+      "Cash is less commonly used, and card payments are widely accepted."
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking in Estonia is regulated by the Financial Supervision Authority.",
+        "source": "https://www.fi.ee/en"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Swedbank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.swedbank.ee",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Residence permit"
+        ],
+        "branches_in_expat_areas": [
+          "Tallinn",
+          "Tartu"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 1,
+          "international_transfer_outgoing": 5,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0.3,
+          "atm_withdrawal_international": 2,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Tallinn",
+          "branch_locator_url": "https://www.swedbank.ee/locations"
+        },
+        "legal_notes": [
+          {
+            "title": "Swedbank is subject to Estonian banking regulations.",
+            "source": "https://www.fi.ee/en"
+          }
+        ]
+      },
+      {
+        "name": "SEB Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.seb.ee",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Residence permit"
+        ],
+        "branches_in_expat_areas": [
+          "Tallinn",
+          "Tartu"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 1.5,
+          "international_transfer_outgoing": 6,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0.35,
+          "atm_withdrawal_international": 2.5,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Tallinn",
+          "branch_locator_url": "https://www.seb.ee/locations"
+        },
+        "legal_notes": [
+          {
+            "title": "SEB Bank operates under the regulations of the Estonian Financial Supervision Authority.",
+            "source": "https://www.fi.ee/en"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Estonian cuisine is characterized by its simplicity and use of local ingredients, reflecting the country's agricultural roots and seasonal changes. Traditional dishes often include meats, potatoes, and dairy, with a growing influence of international cuisine in urban areas.",
+    "cost_of_living": {
+      "budget_meal": "5-10 EUR",
+      "mid_range_meal": "15-25 EUR",
+      "high_end_meal": "50-100 EUR",
+      "grocery_comparison": "Grocery prices are generally lower than in Western Europe, with local produce being particularly affordable."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Northern Estonia",
+        "description": "Known for its coastal influences, Northern Estonia features a variety of fish dishes and hearty soups.",
+        "signature_dishes": [
+          {
+            "name": "Silgusoust",
+            "description": "A traditional Baltic herring stew with sour cream.",
+            "typical_price_range": "5-8 EUR",
+            "dietary_notes": [
+              "Contains fish",
+              "Dairy"
+            ]
+          },
+          {
+            "name": "Kama",
+            "description": "A traditional Estonian dessert made from a mixture of roasted barley, rye, oat, and pea flour, often mixed with sour milk or kefir.",
+            "typical_price_range": "3-5 EUR",
+            "dietary_notes": [
+              "Vegetarian",
+              "Contains gluten"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Southern Estonia",
+        "description": "This region is known for its rich agricultural produce and traditional smoked meats.",
+        "signature_dishes": [
+          {
+            "name": "Sült",
+            "description": "A jellied meat dish made from pork, often served cold.",
+            "typical_price_range": "4-7 EUR",
+            "dietary_notes": [
+              "Contains pork"
+            ]
+          },
+          {
+            "name": "Mulgikapsad",
+            "description": "A dish of sauerkraut and barley, often served with pork.",
+            "typical_price_range": "5-9 EUR",
+            "dietary_notes": [
+              "Contains pork",
+              "Gluten"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Potatoes",
+      "Rye",
+      "Pork",
+      "Fish",
+      "Dairy products",
+      "Berries"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Baking",
+      "Smoking",
+      "Fermenting"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are increasingly available, especially in urban areas.",
+        "common_options": [
+          "Salads",
+          "Vegetable soups",
+          "Kama"
+        ],
+        "challenges": [
+          "Traditional dishes often include meat or fish"
+        ],
+        "tips": [
+          "Look for vegetarian restaurants in larger cities like Tallinn and Tartu."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Veganism is less common but growing, with more options appearing in cities.",
+        "common_options": [
+          "Vegan versions of traditional soups",
+          "Salads"
+        ],
+        "challenges": [
+          "Limited options in rural areas"
+        ],
+        "tips": [
+          "Check for vegan-friendly restaurants and cafes in urban centers."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Gluten-free products are available in supermarkets and some restaurants.",
+        "common_options": [
+          "Potato-based dishes",
+          "Gluten-free breads"
+        ],
+        "challenges": [
+          "Traditional bread and pastries contain gluten"
+        ],
+        "tips": [
+          "Look for gluten-free labels in stores and ask for options in restaurants."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is cooked properly"
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but choose vendors with high turnover"
+      ],
+      "water_safety": "Tap water is safe to drink throughout Estonia.",
+      "common_issues": [
+        "Occasional food allergies due to unfamiliar ingredients"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "North Estonia Medical Centre, Tallinn",
+          "Tartu University Hospital"
+        ],
+        "poison_control": "112"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in cities",
+        "price_comparison": "Comparable to local mid-range dining",
+        "notable_restaurants": [
+          {
+            "name": "La Dolce Vita",
+            "location": "Tartu",
+            "price_range": "15-30 EUR",
+            "description": "Authentic Italian cuisine with a cozy atmosphere."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Increasingly available, especially in Tallinn",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Chedi",
+            "location": "Tallinn",
+            "price_range": "20-40 EUR",
+            "description": "Modern Asian cuisine with a focus on fresh ingredients."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Rimi",
+        "Selver",
+        "Maxima",
+        "Prisma"
+      ],
+      "local_markets": [
+        {
+          "name": "Balti Jaama Turg",
+          "location": "Tallinn",
+          "specialty": "Fresh produce and local delicacies",
+          "operating_hours": "Mon-Sun 9:00-19:00"
+        },
+        {
+          "name": "Tartu Market",
+          "location": "Tartu",
+          "specialty": "Local produce and crafts",
+          "operating_hours": "Mon-Sat 7:00-15:00"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are widely available, especially in larger supermarkets.",
+      "cost_comparison": "Local products are generally cheaper than imported goods.",
+      "online_options": [
+        "Barbora",
+        "Coop"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Wait to be seated by the host",
+        "Keep hands visible above the table"
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is common for good service.",
+      "table_manners": [
+        "Use utensils for most foods",
+        "Do not start eating until everyone is served"
+      ],
+      "cultural_notes": [
+        "Estonians value quiet dining environments",
+        "It is polite to try a bit of everything offered"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Winter",
+        "foods": [
+          "Blood sausage",
+          "Sauerkraut",
+          "Gingerbread"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Fresh berries",
+          "Grilled fish",
+          "New potatoes"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Estonian Flavours",
+        "location": "Tallinn",
+        "focus": "Traditional Estonian cooking",
+        "price_range": "40-60 EUR",
+        "languages_offered": [
+          "English",
+          "Estonian"
+        ]
+      },
+      {
+        "name": "Tartu Culinary School",
+        "location": "Tartu",
+        "focus": "Modern Estonian cuisine",
+        "price_range": "50-70 EUR",
+        "languages_offered": [
+          "English",
+          "Estonian"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Bolt Food",
+      "Wolt",
+      "Takeout.ee"
+    ]
+  },
+  "cultural": {
+    "country": "Estonia",
+    "summary": "Estonia has a rich cultural heritage with a blend of traditional and modern influences. The country celebrates a variety of cultural events and holidays that reflect its history, folklore, and national pride. Expats have numerous opportunities to participate in these events, fostering cultural integration and understanding.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Iseseisvuspäev",
+        "description": "Celebrates the declaration of independence from Russia in 1918.",
+        "date": {
+          "fixed_date": "02-24",
+          "date_description": "24th of February"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday celebrating Estonia's independence.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Concerts"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations and parades.",
+            "Attend public concerts and events."
+          ]
+        }
+      },
+      {
+        "name": "Victory Day",
+        "local_name": "Võidupüha",
+        "description": "Commemorates the victory in the War of Independence.",
+        "date": {
+          "fixed_date": "06-23",
+          "date_description": "23rd of June"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the victory in the Estonian War of Independence.",
+        "typical_activities": [
+          "Military parades",
+          "Public speeches",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Observe military parades and public ceremonies."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Tallinn Music Week",
+        "description": "An annual music and city culture festival.",
+        "date": {
+          "date_description": "Held in spring, dates vary annually."
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Showcases a diverse range of music and cultural events.",
+        "typical_activities": [
+          "Concerts",
+          "Workshops",
+          "Art exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Tallinn"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Purchase tickets in advance.",
+            "Participate in workshops and networking events."
+          ]
+        }
+      },
+      {
+        "name": "Viljandi Folk Music Festival",
+        "description": "A popular festival celebrating folk music from around the world.",
+        "date": {
+          "date_description": "Held in late July."
+        },
+        "is_public_holiday": false,
+        "duration_days": 4,
+        "significance": "Celebrates international and Estonian folk music traditions.",
+        "typical_activities": [
+          "Live music performances",
+          "Dance workshops",
+          "Cultural exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Viljandi"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Engage with local and international artists.",
+            "Explore cultural exhibitions and workshops."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Seto Kingdom Day",
+        "local_name": "Seto Kuningriigi Päev",
+        "description": "Celebrates the unique culture of the Seto people.",
+        "date": {
+          "date_description": "Held in August, date varies."
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Highlights the traditions and culture of the Seto community.",
+        "typical_activities": [
+          "Traditional singing and dancing",
+          "Cultural competitions",
+          "Local crafts and food"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Setomaa"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect local customs and traditions.",
+            "Participate in cultural activities and try local foods."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "local_name": "Jõulud",
+        "description": "Celebration of the birth of Jesus Christ, observed by Christians.",
+        "date": {
+          "fixed_date": "12-25",
+          "date_description": "25th of December"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Religious and cultural holiday celebrated by Christians.",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local church services.",
+            "Participate in community events and celebrations."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public holidays in Estonia are regulated by the Public Holidays Act.",
+        "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Estonia offers a robust education system with a strong emphasis on digital literacy and innovation. The system is known for its high quality and accessibility, making it an attractive option for expat families.",
+    "structure": {
+      "levels": [
+        "Pre-primary",
+        "Primary",
+        "Lower Secondary",
+        "Upper Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 7 to 16",
+      "progression_path": "Students typically progress from primary to lower secondary, then to upper secondary, and finally to higher education."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "State-funded schools following the national curriculum.",
+        "curriculum": [
+          "Estonian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Estonian"
+        ],
+        "age_range": "7-19",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence in Estonia"
+        ],
+        "availability": "Widely available across the country"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering various curricula.",
+        "curriculum": [
+          "Estonian National Curriculum",
+          "International Baccalaureate",
+          "Cambridge International"
+        ],
+        "language_of_instruction": [
+          "Estonian",
+          "English"
+        ],
+        "age_range": "7-19",
+        "fees_range": "3,000-15,000 EUR per year",
+        "admission_requirements": [
+          "Entrance exams",
+          "Interviews"
+        ],
+        "availability": "Limited, mostly in urban areas",
+        "notable_examples": [
+          "Tallinn International School",
+          "International School of Estonia"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools catering to expatriate communities with international curricula.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Cambridge International"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-19",
+        "fees_range": "5,000-20,000 EUR per year",
+        "admission_requirements": [
+          "Application form",
+          "Interviews"
+        ],
+        "availability": "Primarily in Tallinn",
+        "notable_examples": [
+          "International School of Estonia",
+          "Tallinn European School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Estonian National Curriculum emphasizes digital skills, critical thinking, and entrepreneurship.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge International"
+      ],
+      "language_requirements": "Estonian is the primary language of instruction in public schools, with English widely used in international schools.",
+      "examination_systems": [
+        "National exams at the end of basic and upper secondary education"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Autumn Term",
+        "Spring Term"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Spring Break",
+        "Summer Holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of programs.",
+          "notable_examples": [
+            "University of Tartu",
+            "Tallinn University of Technology"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions with specialized programs.",
+          "notable_examples": [
+            "Estonian Business School"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Nordplus"
+      ],
+      "admission_requirements": [
+        "Secondary education certificate",
+        "Entrance exams"
+      ],
+      "visa_information": "Non-EU students require a student visa, which can be obtained through the Estonian embassy.",
+      "scholarship_opportunities": [
+        "Estonian Government Scholarships",
+        "Erasmus+ Scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Individualized education plans",
+        "Special needs support"
+      ],
+      "schools": [
+        "Tallinn Helen School",
+        "Tartu Herbert Masing School"
+      ],
+      "legal_rights": "Children with special needs have the right to inclusive education under Estonian law."
+    },
+    "language_considerations": [
+      "Estonian is the official language, but English is widely spoken, especially in international schools.",
+      "Russian is also commonly spoken in some regions."
+    ],
+    "registration_process": [
+      "For public schools, registration is typically done through local municipalities.",
+      "Private and international schools require direct application to the school."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools are free",
+        "Private and international schools: 3,000-20,000 EUR per year"
+      ],
+      "additional_costs": [
+        "School supplies",
+        "Uniforms",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international students",
+        "Government grants"
+      ]
+    },
+    "accreditation_information": [
+      "Schools are accredited by the Estonian Ministry of Education and Research.",
+      "International schools may also have accreditation from international bodies such as the IB Organization."
+    ],
+    "legal_notes": [
+      {
+        "title": "Education in Estonia is governed by the Education Act.",
+        "source": "https://www.hm.ee/en/activities/education-system"
+      }
+    ]
+  },
+  "employment": {
+    "country": "Estonia",
+    "summary": "Estonia offers a dynamic job market with a strong focus on technology and innovation. The country is known for its e-residency program, making it attractive for digital entrepreneurs. Expats can find opportunities in IT, finance, and engineering sectors.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "Up to 2 years",
+      "application_process": [
+        "Submit application to the Estonian Police and Border Guard Board",
+        "Provide proof of employment or job offer",
+        "Submit biometric data"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications"
+      ],
+      "processing_time": "1-2 months",
+      "cost": "80-100 EUR",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment details"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits are regulated by the Aliens Act.",
+          "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "D-Visa",
+        "purpose": "Long-term stay for work or study",
+        "eligibility": [
+          "Employment offer",
+          "Enrollment in educational institution"
+        ],
+        "duration": "Up to 365 days",
+        "extendable": true,
+        "extension_duration": "Up to 6 months",
+        "work_rights": "Allowed with a valid work permit",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "D-Visa holders can apply for temporary residence permits.",
+            "source": "https://www.politsei.ee/en/instructions/long-stay-visa"
+          }
+        ]
+      },
+      {
+        "name": "EU Blue Card",
+        "purpose": "Highly skilled employment",
+        "eligibility": [
+          "Higher education degree",
+          "Employment contract with a salary threshold"
+        ],
+        "duration": "Up to 2 years",
+        "extendable": true,
+        "extension_duration": "Up to 3 years",
+        "work_rights": "Full work rights in Estonia",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "The EU Blue Card is part of the EU's effort to attract skilled workers.",
+            "source": "https://www.politsei.ee/en/instructions/eu-blue-card"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days rule",
+        "Permanent home in Estonia"
+      ],
+      "income_tax_rates": "20% flat rate",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 30th",
+      "tax_treaties": [
+        "USA",
+        "UK",
+        "Germany",
+        "Finland"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt under certain conditions"
+      ],
+      "double_taxation_agreements": [
+        "USA",
+        "UK",
+        "Germany",
+        "Finland"
+      ],
+      "legal_notes": [
+        {
+          "title": "Taxation is governed by the Income Tax Act.",
+          "source": "https://www.emta.ee/en/private-client/income-and-deductions/income-tax"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Pension",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "33% of gross salary",
+      "exemptions": [
+        "Certain short-term assignments"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social security contributions are mandatory for all employees.",
+          "source": "https://www.sotsiaalkindlustusamet.ee/en"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "D-Visa",
+        "Digital Nomad Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register as a sole proprietor",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "20% flat income tax",
+      "legal_notes": [
+        {
+          "title": "Freelancers must comply with local business registration laws.",
+          "source": "https://www.emta.ee/en/business-client/starting-business/sole-proprietor"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Digital Nomad Visa",
+      "requirements": [
+        "Proof of remote work",
+        "Minimum income threshold"
+      ],
+      "duration": "Up to 1 year",
+      "tax_implications": "Non-resident tax status may apply",
+      "legal_notes": [
+        {
+          "title": "The Digital Nomad Visa allows remote workers to live in Estonia while working for foreign employers.",
+          "source": "https://www.migration.ee/eng/digital-nomad-visa"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "725 EUR per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime paid at 1.5 times the regular rate",
+      "paid_leave_entitlement": "28 days per year",
+      "maternity_paternity_leave": "100 days maternity, 30 days paternity",
+      "termination_rules": "Notice period varies by length of service",
+      "legal_notes": [
+        {
+          "title": "Employment rights are protected under the Employment Contracts Act.",
+          "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "None for EU citizens",
+        "Non-EU citizens require a residence permit"
+      ],
+      "company_types": [
+        "Private Limited Company (OÜ)",
+        "Public Limited Company (AS)"
+      ],
+      "minimum_capital_requirements": "2,500 EUR for OÜ",
+      "foreign_ownership_limits": "None",
+      "legal_notes": [
+        {
+          "title": "Business startups are governed by the Commercial Code.",
+          "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment and business regulations in Estonia are governed by national laws and EU directives.",
+        "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Estonia",
+    "summary": "Estonian etiquette is characterized by a reserved and polite demeanor, with an emphasis on punctuality and respect for personal space. In social and business settings, direct communication is valued, and there is a strong appreciation for privacy and independence.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Greet with a firm handshake and maintain eye contact.",
+          "Use formal titles and last names unless invited to use first names.",
+          "Punctuality is important; being late is considered disrespectful."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public behavior",
+        "practices": [
+          "Speak in a moderate tone; loud conversations are frowned upon.",
+          "Respect personal space; Estonians prefer a distance of about an arm's length."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Interrupting someone while they are speaking",
+        "severity": "Moderate",
+        "context": "Conversations",
+        "recommendation": "Wait for the person to finish speaking before responding."
+      },
+      {
+        "description": "Discussing personal finances or asking about salary",
+        "severity": "Severe",
+        "context": "Social and business settings",
+        "recommendation": "Avoid discussing personal financial matters unless the topic is introduced by the other party."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for meetings.",
+        "Begin with a formal greeting and exchange of business cards.",
+        "Meetings often start with small talk but quickly move to the agenda."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings, but appreciated if given.",
+        "If giving a gift, choose something small and tasteful, such as a book or local specialty."
+      ],
+      "negotiation_style": [
+        "Direct and to the point.",
+        "Decisions are made after careful consideration; avoid pressuring for quick decisions."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of a meeting.",
+        "Present the card with both hands and take a moment to read the card you receive."
+      ],
+      "dress_code": "Business attire is formal, typically suits for men and equivalent attire for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal before eating.",
+        "Keep hands visible above the table, but do not rest elbows on it."
+      ],
+      "common_dishes": [
+        "Black bread",
+        "Herring",
+        "Pork dishes"
+      ],
+      "dining_customs": [
+        "It is polite to try a bit of everything offered.",
+        "Compliment the host on the meal."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 5-10% is common for good service."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Tere",
+          "pronunciation": "Teh-reh",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Aitäh",
+          "pronunciation": "Eye-tah",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Hära (Mr.)",
+        "Proua (Mrs.)",
+        "Preili (Miss)"
+      ],
+      "tone_and_volume": "Estonians typically speak in a calm and moderate tone.",
+      "taboo_topics": [
+        "Personal finances",
+        "Political opinions"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement",
+          "appropriate_use": "Use to show agreement or understanding."
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid using to point at people."
+        }
+      ],
+      "personal_space": "An arm's length is typically maintained in social settings.",
+      "touching": "Minimal touching; handshakes are common, but hugs are reserved for close friends.",
+      "eye_contact": "Direct eye contact is important and shows confidence and sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity (Lutheran and Orthodox)"
+      ],
+      "common_practices": [
+        "Church attendance on major religious holidays",
+        "Celebration of Christmas and Easter"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Remain quiet and respectful during services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25th",
+          "significance": "Celebration of the birth of Jesus Christ.",
+          "public_observances": "Family gatherings, church services, and gift-giving."
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies (March or April)",
+          "significance": "Commemoration of the resurrection of Jesus Christ.",
+          "public_observances": "Church services and family meals."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat; jeans and shirts are common.",
+      "business": "Formal business attire; suits for men and equivalent for women.",
+      "religious_sites": "Modest clothing; avoid shorts and sleeveless tops.",
+      "beaches_and_tourist_areas": "Swimwear is appropriate at beaches; casual wear for tourist areas."
+    },
+    "tipping_culture": "Tipping is appreciated but not obligatory; rounding up the bill or leaving 5-10% is common.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings, especially when visiting someone's home.",
+      "Flowers, chocolates, or wine are common gifts."
+    ],
+    "public_behavior": [
+      "Maintain a moderate tone in public spaces.",
+      "Respect queues and wait your turn."
+    ],
+    "home_visit_customs": [
+      "Remove shoes upon entering a home.",
+      "Bring a small gift for the host, such as flowers or chocolates."
+    ],
+    "regional_differences": [
+      {
+        "region": "Setomaa",
+        "notable_differences": [
+          "Unique cultural practices and festivals specific to the Seto people."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public behavior and social customs are guided by a respect for privacy and personal space.",
+        "source": "https://www.visitestonia.com/en/why-estonia/culture"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Estonia",
+    "summary": "Estonia is renowned for its advanced internet infrastructure, offering high-speed connectivity and extensive mobile coverage. The country's digital landscape is highly developed, making it an attractive destination for digital nomads and tech-savvy expats.",
+    "introduction": "Estonia, often dubbed the 'Digital Republic', boasts one of the most advanced internet infrastructures in the world. With widespread broadband access and comprehensive mobile network coverage, Estonia is a leader in digital innovation and connectivity.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Estonia offer a variety of plans catering to different needs, from high-speed fiber optics to mobile internet solutions.",
+        "apps_websites": [
+          {
+            "name": "Telia",
+            "type": "both",
+            "description": "Telia is one of the largest telecom providers in Estonia, offering a range of internet services including fiber, DSL, and mobile internet.",
+            "languages": [
+              {
+                "name": "Estonian",
+                "code": "et",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start from 20 EUR per month for home internet.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by both locals and expats for reliable internet services.",
+            "local_alternatives": [
+              {
+                "name": "Elisa",
+                "type": "both",
+                "description": "Elisa offers competitive internet packages with a focus on mobile and home broadband services.",
+                "languages": [
+                  {
+                    "name": "Estonian",
+                    "code": "et",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "partial"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android",
+                  "Web"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Home internet plans start from 18 EUR per month.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among urban residents for its flexible plans.",
+                "links": {
+                  "website": "https://www.elisa.ee"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.telia.ee",
+              "app_store": "https://apps.apple.com/ee/app/telia/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.telia"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Providers",
+        "description": "Estonia's mobile network providers offer extensive coverage and competitive data plans, making mobile internet accessible throughout the country.",
+        "apps_websites": [
+          {
+            "name": "Tele2",
+            "type": "both",
+            "description": "Tele2 is a major mobile network operator in Estonia, known for its affordable data plans and extensive coverage.",
+            "languages": [
+              {
+                "name": "Estonian",
+                "code": "et",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile data plans start from 10 EUR per month.",
+            "popularity_score": 8,
+            "user_base_description": "Preferred by budget-conscious users seeking reliable mobile services.",
+            "links": {
+              "website": "https://www.tele2.ee",
+              "app_store": "https://apps.apple.com/ee/app/tele2/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.tele2"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Estonia has an internet penetration rate of over 90%, with widespread access to high-speed broadband.",
+      "mobile_usage": "Mobile phone usage is ubiquitous, with a penetration rate exceeding 150%, indicating multiple subscriptions per person.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Public Wi-Fi is widely available in urban areas and is often free.",
+        "Estonia's e-Residency program facilitates digital entrepreneurship and remote work."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet services in Estonia are regulated by the Consumer Protection and Technical Regulatory Authority.",
+        "source": "https://www.ttja.ee/en"
+      }
+    ],
+    "cultural_notes": [
+      "Estonians value digital privacy and security, reflected in the country's robust cybersecurity measures.",
+      "The digital identity system is integral to daily life, enabling secure access to a wide range of services."
+    ],
+    "recent_trends": [
+      "Increasing adoption of 5G technology is enhancing mobile internet speeds and connectivity.",
+      "The rise of remote work has led to a growing demand for flexible internet solutions."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for cost-effective mobile data while in Estonia.",
+      "Take advantage of public Wi-Fi networks available in cafes and libraries for additional connectivity."
+    ]
+  },
+  "language": {
+    "summary": "Estonian is the official language of Estonia, spoken by the majority of the population. While Estonian is essential for full integration, English is widely spoken, especially in urban areas and among younger generations, making it easier for expats to communicate.",
+    "official": true,
+    "name": {
+      "english": "Estonian",
+      "native": "Eesti keel",
+      "nativeScript": "Eesti keel"
+    },
+    "iso639Code": "et",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Estonian is a Finno-Ugric language, which is structurally different from Indo-European languages.",
+      "It has 14 grammatical cases and a complex system of vowel harmony."
+    ],
+    "percentageOfSpeakers": 68.5,
+    "useInBusiness": "Estonian is used in most business settings, but English is also commonly used, especially in international companies.",
+    "useInTourism": "English is widely used in the tourism industry, with many signs and information available in English.",
+    "keyPhrases": [
+      {
+        "phrase": "Tere",
+        "pronunciation": "Teh-reh",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Aitäh",
+        "pronunciation": "Eye-tah",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Palun",
+        "pronunciation": "Pah-loon",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Kuidas läheb?",
+        "pronunciation": "Koo-dahs lah-hehb?",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Võro",
+        "regions": [
+          "Southeastern Estonia"
+        ],
+        "speakers": "Approximately 75,000",
+        "description": "Võro is a dialect of Estonian spoken in the southeastern part of the country, with distinct vocabulary and pronunciation."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Russian",
+        "percentage": 29.6,
+        "regions": [
+          "Northeastern Estonia",
+          "Tallinn"
+        ],
+        "usefulnessForExpats": "Russian is useful in regions with a significant Russian-speaking population."
+      },
+      {
+        "name": "English",
+        "percentage": 30,
+        "usefulnessForExpats": "English is widely spoken, especially in business and tourism sectors."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app that offers Estonian courses for beginners.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Keeleklikk",
+        "description": "An online platform offering free Estonian language courses with interactive exercises.",
+        "link": {
+          "url": "https://www.keeleklikk.ee",
+          "title": "Keeleklikk"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Self-paced learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Tallinn University Language Centre",
+        "description": "Offers comprehensive Estonian language courses for all levels.",
+        "link": {
+          "url": "https://www.tlu.ee/en/language-centre",
+          "title": "Tallinn University Language Centre"
+        },
+        "cost": "Varies by course",
+        "bestFor": [
+          "Serious learners",
+          "Academic study"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Expats in Estonia",
+        "description": "A community group for expats to practice Estonian and share learning resources.",
+        "link": {
+          "url": "https://www.facebook.com/groups/expatsinestonia",
+          "title": "Expats in Estonia"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Social learners",
+          "Networking"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "The Language Act regulates the use of Estonian as the official language.",
+        "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Estonia is a straightforward process, with both civil and religious ceremonies recognized. Foreign marriages are generally recognized, provided they meet Estonian legal standards. Marriage can have implications for residency and property rights, especially for expats.",
+    "legal_notes": [
+      {
+        "title": "Marriage in Estonia is governed by the Family Law Act.",
+        "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in Estonia",
+      "Basic knowledge of Estonian language"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Estonian marriages are recognized in most countries, provided they comply with local legal requirements.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Application",
+          "description": "Submit a marriage application to the local Vital Statistics Office.",
+          "estimated_time": "1 day",
+          "location": "Local Vital Statistics Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Attend Interview",
+          "description": "Attend a brief interview to verify the details of the marriage application.",
+          "estimated_time": "1 hour",
+          "location": "Local Vital Statistics Office",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony either at the Vital Statistics Office or a recognized religious institution.",
+          "estimated_time": "1 hour",
+          "location": "Vital Statistics Office or Church",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "1-2 weeks",
+      "total_estimated_cost": "50-100 EUR"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Lutheran",
+        "Orthodox",
+        "Catholic"
+      ],
+      "notes": "Religious ceremonies must be registered with the civil authorities to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Notarized"
+      ],
+      "notes": "Prenuptial agreements are legally binding and can cover property division and spousal support."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise agreed.",
+      "separate_property": "Property owned before marriage or received as a gift/inheritance remains separate.",
+      "inheritance": "Spouses have inheritance rights unless a will states otherwise."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Temporary Residence Permit",
+      "duration": "Up to 5 years",
+      "extension_options": [
+        "Renewable upon expiration"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial means",
+        "Health insurance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be obtained through mutual consent or court proceedings.",
+      "grounds": [
+        "Irreconcilable differences",
+        "Adultery",
+        "Abandonment"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "Estonia's media landscape is diverse and modern, with a strong emphasis on digital platforms. The country enjoys a high level of press freedom, and the media environment is conducive to both local and international news coverage. English-language media is accessible, catering to the expat community and international audiences.",
+    "media_landscape_overview": "Estonia's media landscape is characterized by a mix of public and private outlets, offering content across various platforms including print, television, radio, and online. The country is known for its digital innovation, with a significant portion of the population consuming news through online platforms.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Estonia ranks highly in global press freedom indices, with strong legal protections for journalists and a vibrant media environment.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "ERR (Eesti Rahvusringhääling)",
+        "type": "television",
+        "language": [
+          "Estonian"
+        ],
+        "website": "https://www.err.ee",
+        "description": "Estonia's public broadcasting organization, providing news and entertainment across television, radio, and online platforms.",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "TV",
+          "Radio",
+          "Online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Postimees",
+        "type": "newspaper",
+        "language": [
+          "Estonian"
+        ],
+        "website": "https://www.postimees.ee",
+        "description": "One of Estonia's largest daily newspapers, offering comprehensive news coverage.",
+        "coverage": "national",
+        "ownership": "private",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Baltic Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.baltictimes.com",
+        "description": "An English-language newspaper providing news and analysis from the Baltic region.",
+        "coverage": "international",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly and yearly subscriptions available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Estonian World",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://estonianworld.com",
+        "description": "An online magazine focusing on Estonian news, culture, and lifestyle, aimed at an international audience.",
+        "coverage": "international",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Tallinn",
+        "description": "The capital city, with a vibrant media scene including local newspapers and radio stations.",
+        "local_outlets": [
+          {
+            "name": "Tallinna TV",
+            "type": "television",
+            "language": [
+              "Estonian"
+            ],
+            "website": "https://www.tallinnatv.eu",
+            "description": "Local television channel providing news and entertainment specific to Tallinn.",
+            "coverage": "local",
+            "ownership": "municipal",
+            "political_leaning": "neutral",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "TV",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      },
+      {
+        "region_name": "Tartu",
+        "description": "Known for its academic environment, Tartu has several local media outlets focusing on regional news.",
+        "local_outlets": [
+          {
+            "name": "Tartu Postimees",
+            "type": "newspaper",
+            "language": [
+              "Estonian"
+            ],
+            "website": "https://tartu.postimees.ee",
+            "description": "A regional newspaper providing news and events coverage in Tartu.",
+            "coverage": "regional",
+            "ownership": "private",
+            "political_leaning": "center-right",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Print",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Life in Estonia",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.investinestonia.com/life-in-estonia-magazine",
+        "description": "A magazine aimed at expats and investors, covering business, culture, and lifestyle in Estonia.",
+        "coverage": "national",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Delfi",
+          "type": "online",
+          "language": [
+            "Estonian",
+            "Russian"
+          ],
+          "website": "https://www.delfi.ee",
+          "description": "A popular online news portal offering a wide range of news and commentary.",
+          "coverage": "national",
+          "ownership": "private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Online",
+            "Mobile App"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "NewsNow Estonia",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.newsnow.co.uk/h/World+News/Europe/Estonia",
+          "description": "An English-language news aggregator providing a comprehensive overview of Estonian news.",
+          "coverage": "international",
+          "ownership": "private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/network/europe/estonia/",
+          "title": "Expat.com Estonia Forum"
+        },
+        {
+          "url": "https://www.internations.org/estonia-expats",
+          "title": "InterNations Estonia"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to English-language news outlets to stay informed about local and international news.",
+      "Utilize online platforms and social media for real-time updates and community discussions.",
+      "Explore local media to gain insights into regional news and cultural events."
+    ],
+    "legal_notes": [
+      {
+        "title": "Media operations in Estonia are regulated by the Estonian Public Broadcasting Act and the Media Services Act.",
+        "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Estonia offers a vibrant expat community with numerous opportunities for social integration through meetups, language exchanges, and community events. The country's digital infrastructure supports both online and offline networking, making it easy for expats to connect and build communities.",
+    "legal_notes": [
+      {
+        "title": "Meetups and social gatherings in Estonia are subject to public health regulations and local laws.",
+        "source": "https://www.riigiteataja.ee/en"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, allowing users to organize and join groups based on interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, and international students",
+        "cost": "Free to join, some events may have a fee"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A social media platform with various groups dedicated to expats and language exchange in Estonia.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Estonian"
+        ],
+        "typical_demographics": "Expats, locals, and international students",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Telliskivi Creative City",
+        "type": "offline",
+        "description": "A popular cultural and creative hub in Tallinn, hosting various events and meetups.",
+        "url": "https://telliskivi.cc",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Estonian"
+        ],
+        "typical_demographics": "Expats, creatives, and locals",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Tartu Nature House",
+        "type": "offline",
+        "description": "A community center in Tartu offering workshops, language exchanges, and cultural events.",
+        "url": "https://www.tartuloodusmaja.ee",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Estonian"
+        ],
+        "typical_demographics": "Expats, students, and families",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Tallinn Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular gathering for expats in Tallinn to network and socialize.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Tallinn-Expat-Meetup",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Tallinn"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Tartu Language Exchange",
+        "frequency": "Weekly",
+        "description": "A weekly event for practicing languages and meeting new people in Tartu.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/TartuLanguageExchange",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "neighborhoods": [
+          "Tartu"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Expats in Estonia",
+        "focus": [
+          "Networking",
+          "Social Integration"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expats living in Estonia to connect, share experiences, and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Social events",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/expatsinestonia",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Estonian Language Learners",
+        "focus": [
+          "Language Exchange",
+          "Cultural Integration"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group for people interested in learning and practicing the Estonian language.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Language meetups",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Estonian-Language-Learners",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English",
+          "Estonian"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Startup Estonia",
+        "industry": "Technology",
+        "description": "A network supporting the startup ecosystem in Estonia, offering events and resources for entrepreneurs.",
+        "key_organizations": [
+          {
+            "name": "Startup Estonia",
+            "type": "Government Initiative",
+            "description": "A government initiative to support and promote startups in Estonia.",
+            "links": [
+              {
+                "url": "https://www.startupestonia.ee",
+                "title": "Official Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Startup Day",
+            "frequency": "Annually",
+            "description": "A major startup event in Tartu, featuring talks, workshops, and networking opportunities.",
+            "typical_attendance": "1000+ people",
+            "links": [
+              {
+                "url": "https://www.startupday.ee",
+                "title": "Event Website"
+              }
+            ],
+            "platforms": [
+              "Hybrid"
+            ],
+            "neighborhoods": [
+              "Tartu"
+            ],
+            "entry_requirements": "Registration required",
+            "cost_range": "Varies"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Estonians value privacy and personal space.",
+        "Direct communication style is common."
+      ],
+      "etiquette_tips": [
+        "Be punctual for social and business meetings.",
+        "Respect personal space and avoid interrupting."
+      ],
+      "common_misconceptions": [
+        "Estonians are often perceived as reserved, but they are friendly once you get to know them."
+      ],
+      "friendship_formation": "Friendships may take time to develop, but they are deep and lasting.",
+      "business_networking": "Networking is important in business, with a focus on building trust and long-term relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Tallinn",
+        "description": "The capital city, known for its vibrant tech scene and rich cultural heritage.",
+        "popular_areas": [
+          "Old Town",
+          "Kalamaja",
+          "Telliskivi"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but exercise usual caution in crowded areas.",
+        "transportation_tips": "Public transport is efficient, and the city is walkable."
+      },
+      {
+        "city": "Tartu",
+        "description": "A university town with a lively cultural scene and a strong focus on education.",
+        "popular_areas": [
+          "City Center",
+          "Karlova",
+          "Ülejõe"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe, with a friendly local community.",
+        "transportation_tips": "Biking is popular, and public transport is reliable."
+      }
+    ],
+    "seasonal_considerations": [
+      "Winter events often include indoor activities due to cold weather.",
+      "Summer is popular for outdoor festivals and gatherings."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Estonia offers various language exchange opportunities for expats and locals to practice languages and meet new people.",
+      "options": [
+        "Language cafes",
+        "Meetup groups",
+        "University language programs"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Estonia",
+          "focus": [
+            "Retirement",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees living in Estonia to connect and engage in social activities.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Coffee mornings",
+            "Cultural outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/retireesinestonia",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural events"
+      ],
+      "considerations": [
+        "Access to healthcare and social services"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Estonia",
+          "focus": [
+            "Family Activities",
+            "Parenting"
+          ],
+          "size": "Medium",
+          "established": "2015",
+          "description": "A group for families living in Estonia to share experiences and organize family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/familiesinestonia",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "Estonian"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Family events"
+      ],
+      "considerations": [
+        "Child-friendly facilities and services"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Estonia",
+    "summary": "Estonia's real estate market is characterized by a mix of modern and historical properties, with a growing interest from foreign buyers. The market is stable, with opportunities for both buying and renting, particularly in urban areas like Tallinn and Tartu.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "50 years",
+        "99 years"
+      ],
+      "renewal_options": [
+        "Renewable upon agreement"
+      ],
+      "notes": [
+        "Leasehold properties are common in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property transactions in Estonia are governed by the Law of Property Act.",
+        "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "40-120 sqm",
+        "average_price_range": "80,000-300,000 EUR",
+        "notes": [
+          "Popular in urban areas",
+          "Often include amenities like gyms and pools"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "80-250 sqm",
+        "average_price_range": "150,000-500,000 EUR",
+        "notes": [
+          "Common in suburban and rural areas",
+          "Often include gardens"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "300,000-1,000,000 EUR",
+        "notes": [
+          "Luxury properties",
+          "Located in prestigious areas"
+        ],
+        "suitable_for": [
+          "High-net-worth individuals",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Tallinn",
+        "description": "The capital city, known for its medieval Old Town and vibrant tech scene.",
+        "average_price_per_sqm": 2500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Tartu",
+        "description": "A university town with a lively cultural scene and historic architecture.",
+        "average_price_per_sqm": 1500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Universities",
+          "Parks",
+          "Museums"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Pärnu",
+        "description": "A coastal city known for its beaches and spa resorts.",
+        "average_price_per_sqm": 1200,
+        "currency": "EUR",
+        "popular_with_expats": false,
+        "safety_rating": 9,
+        "amenities": [
+          "Beaches",
+          "Spas",
+          "Golf courses"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Sign a preliminary contract and pay a deposit.",
+        "Conduct due diligence and property inspection.",
+        "Sign the final contract in front of a notary.",
+        "Register the property with the Land Register."
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Land registry fees",
+          "approximate_percentage": 0.25
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "30 years"
+      ],
+      "notes": [
+        "Mortgage availability depends on financial status and credit history."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Temporary Residence Permit",
+        "duration": "Up to 5 years",
+        "requirements": [
+          "Proof of property ownership",
+          "Proof of financial means"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Holders can apply for permanent residency after 5 years."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 20,
+      "stamp_duty": 0,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax is based on the assessed value of the land."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Baltic Sotheby's International Realty",
+        "website": "https://www.balticsothebysrealty.com",
+        "contact": "info@balticsothebysrealty.com",
+        "email": "info@balticsothebysrealty.com",
+        "phone": "+372 1234 5678",
+        "legal_notes": [
+          {
+            "title": "Baltic Sotheby's International Realty is a licensed real estate agency in Estonia.",
+            "source": "https://www.balticsothebysrealty.com"
+          }
+        ],
+        "image_url": "https://www.balticsothebysrealty.com/logo.png",
+        "specializes_in": [
+          "Luxury properties",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Estonian",
+          "Russian"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.8,
+          "count": 150
+        }
+      }
+    ],
+    "currency": "EUR",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Legal documents may be in Estonian"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent",
+        "Use translation services for documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.kv.ee",
+        "title": "Estonian Real Estate Portal"
+      },
+      {
+        "url": "https://www.city24.ee",
+        "title": "City24 Real Estate Listings"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Estonia",
+    "summary": "Estonia offers a well-developed transportation network that caters to both local and international travel needs. The public transportation system is efficient and affordable, while the road infrastructure supports easy driving across the country. Expats will find it convenient to navigate both urban and rural areas.",
+    "majorCities": [
+      {
+        "name": "Tallinn",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Free public transport for residents",
+          "Extensive tram network"
+        ]
+      },
+      {
+        "name": "Tartu",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Compact city center",
+          "Bicycle-friendly"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Tallinn Public Transport",
+        "type": "bus",
+        "coverage": [
+          "Tallinn"
+        ],
+        "operatingHours": "05:30 - 00:30",
+        "paymentOptions": [
+          "Contactless card",
+          "Mobile app",
+          "Paper ticket"
+        ],
+        "fareEstimates": {
+          "basic": "1.50 EUR",
+          "monthly": "30 EUR"
+        },
+        "accessibility": "Wheelchair accessible buses available",
+        "apps": [
+          {
+            "url": "https://www.tallinn.ee/eng/Transport",
+            "title": "Tallinn Transport App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.tallinn.ee/eng/Transport",
+            "title": "Official Website"
+          }
+        ],
+        "tips": [
+          "Residents can apply for a free public transport card.",
+          "Validate your ticket upon boarding."
+        ]
+      },
+      {
+        "name": "Elron",
+        "type": "train",
+        "coverage": [
+          "Nationwide"
+        ],
+        "operatingHours": "05:00 - 23:00",
+        "paymentOptions": [
+          "Online booking",
+          "Mobile app",
+          "Station kiosk"
+        ],
+        "fareEstimates": {
+          "basic": "2 EUR",
+          "monthly": "50 EUR"
+        },
+        "accessibility": "Most stations and trains are accessible",
+        "apps": [
+          {
+            "url": "https://elron.ee/en",
+            "title": "Elron App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://elron.ee/en",
+            "title": "Official Website"
+          }
+        ],
+        "tips": [
+          "Booking in advance can secure better prices.",
+          "Check the schedule as trains may be less frequent on weekends."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Bolt",
+        "availability": [
+          "Tallinn",
+          "Tartu",
+          "Pärnu"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Mobile payment"
+        ],
+        "averageCost": "5-15 EUR per ride",
+        "apps": [
+          {
+            "url": "https://bolt.eu",
+            "title": "Bolt App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use promo codes for discounts.",
+          "Check the app for estimated arrival times."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "Estonian driver's license after 12 months"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "Moderate in cities, low in rural areas",
+      "parkingAvailability": "Ample parking in most areas, paid parking in city centers",
+      "fuelCost": "1.60 EUR per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Europcar"
+        ],
+        "averageCosts": "30-60 EUR per day",
+        "insuranceRequirements": "Basic insurance included, additional coverage recommended"
+      },
+      "tips": [
+        "Winter tires are mandatory from December to March.",
+        "Watch for wildlife on rural roads."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "bus",
+          "routes": [
+            "Tallinn-Tartu",
+            "Tallinn-Pärnu"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.tpilet.ee/en",
+              "title": "TPilet"
+            }
+          ],
+          "averageCost": "10-15 EUR",
+          "comfort": "High",
+          "duration": "2-3 hours"
+        },
+        {
+          "type": "train",
+          "routes": [
+            "Tallinn-Tartu",
+            "Tallinn-Narva"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://elron.ee/en",
+              "title": "Elron"
+            }
+          ],
+          "averageCost": "8-12 EUR",
+          "comfort": "Moderate",
+          "duration": "2-3 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance during peak travel times.",
+        "Check for discounts for students and seniors."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport in Tallinn",
+        "Bolt for ride-hailing"
+      ],
+      "costEfficiency": "Public transport is very cost-effective, especially with monthly passes.",
+      "safetyTips": [
+        "Be cautious when crossing streets as pedestrian crossings are not always respected.",
+        "Keep an eye on personal belongings in crowded areas."
+      ],
+      "accessibilityNotes": "Most public transport options are accessible, but check specific routes for details."
+    },
+    "seasonalConsiderations": [
+      "Winter conditions can affect travel times and road safety.",
+      "Summer is ideal for cycling and walking in urban areas."
+    ],
+    "legal_notes": [
+      {
+        "title": "Transportation regulations in Estonia are governed by the Road Traffic Act.",
+        "source": "https://www.riigiteataja.ee/en/eli/ee/Riigikogu/act/530102013001/consolide"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Estonia experiences a temperate climate with distinct seasons, characterized by cold winters and mild summers. The country is influenced by its proximity to the Baltic Sea, which moderates temperatures and contributes to significant seasonal variations. Expats should prepare for a range of weather conditions throughout the year.",
+    "climate_classification": "Humid Continental",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": -1,
+          "average_low_celsius": -7,
+          "average_high_fahrenheit": 30,
+          "average_low_fahrenheit": 19
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Winters in Estonia are cold and snowy, with short daylight hours. The Baltic Sea can cause occasional milder spells.",
+        "expat_considerations": [
+          "Prepare for snow and icy conditions.",
+          "Ensure proper heating in accommodation.",
+          "Participate in winter sports and activities."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 10,
+          "average_low_celsius": 0,
+          "average_high_fahrenheit": 50,
+          "average_low_fahrenheit": 32
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Spring is a transitional season with increasing temperatures and longer days. Snow melts, leading to budding flora.",
+        "expat_considerations": [
+          "Dress in layers to adjust to changing temperatures.",
+          "Enjoy outdoor activities as nature awakens.",
+          "Be prepared for occasional rain showers."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 21,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 70,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 14
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Summers are mild and pleasant with long daylight hours. Occasional rain showers are common.",
+        "expat_considerations": [
+          "Take advantage of outdoor festivals and events.",
+          "Use sunscreen and insect repellent.",
+          "Explore Estonia's natural landscapes and beaches."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 10,
+          "average_low_celsius": 3,
+          "average_high_fahrenheit": 50,
+          "average_low_fahrenheit": 37
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 16
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Autumn is marked by cooler temperatures and colorful foliage. Rain becomes more frequent.",
+        "expat_considerations": [
+          "Prepare for cooler and wetter weather.",
+          "Enjoy autumnal festivals and harvest events.",
+          "Plan indoor activities as daylight decreases."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 30,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 25,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with occasional spikes in pollutants during winter due to heating.",
+        "Sensitive individuals should monitor air quality during winter."
+      ],
+      "best_regions": [
+        "Western Estonia",
+        "Islands"
+      ],
+      "worst_regions": [
+        "Tallinn",
+        "Northeastern Estonia"
+      ]
+    },
+    "humidity_overview": "Estonia experiences moderate to high humidity levels throughout the year, with higher levels in winter and lower in summer. Humidity can contribute to the perception of cold in winter and warmth in summer.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas",
+          "Riverbanks"
+        ],
+        "typical_season": [
+          "Spring",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Have an emergency kit ready.",
+          "Know evacuation routes if living in flood-prone areas."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.rescue.ee/en",
+            "title": "Estonian Rescue Board"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Northern Estonia",
+        "cities": [
+          "Tallinn",
+          "Rakvere"
+        ],
+        "climate_type": "Humid Continental",
+        "description": "Northern Estonia experiences slightly cooler temperatures and more precipitation compared to the south.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Cooler summers",
+          "More snowfall in winter"
+        ]
+      },
+      {
+        "region": "Southern Estonia",
+        "cities": [
+          "Tartu",
+          "Võru"
+        ],
+        "climate_type": "Humid Continental",
+        "description": "Southern Estonia is known for its slightly warmer summers and picturesque landscapes.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Warmer summers",
+          "Less wind"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May",
+      "June",
+      "September"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Western Estonia",
+          "Islands"
+        ],
+        "why": "These regions offer milder temperatures and scenic landscapes, ideal for those who prefer less extreme weather."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Thermal clothing",
+          "Winter coat",
+          "Boots"
+        ],
+        "optional": [
+          "Snow gear",
+          "Scarves"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Ensure adequate vitamin D intake during winter due to limited sunlight.",
+      "Be prepared for seasonal allergies in spring and autumn."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-related emergencies are managed by the Estonian Rescue Board.",
+        "source": "https://www.rescue.ee/en"
+      }
+    ]
+  }
+}

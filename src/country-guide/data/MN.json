@@ -1,0 +1,2601 @@
+{
+  "country_code": "MN",
+  "country": "Mongolia",
+  "banking": {
+    "country_code": "MN",
+    "country": "Mongolia",
+    "summary": "Mongolia's banking system is developing, with several local and international banks offering services to expatriates. While English is not widely spoken, some banks offer English support. Foreign currency accounts are available, and the banking culture is generally accommodating to foreigners.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Work permit",
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Enrollment confirmation",
+          "Student ID"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Visa"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "USA",
+        "UK",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open an account.",
+          "translation": "Би данс нээхийг хүсч байна.",
+          "pronunciation": "Bi dans neekh khüsch baina."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Төлбөрүүд нь юу вэ?",
+          "pronunciation": "Tölbörüüd ni yuu ve?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Mongolian banks typically require in-person visits for account opening.",
+      "ATMs are widely available in urban areas but may charge fees for foreign cards."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners must comply with local tax laws and may be subject to reporting requirements for foreign-held accounts."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Khan Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.khanbank.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100000,
+          "checking": 50000,
+          "currency": "MNT"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Ulaanbaatar",
+          "Darkhan"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5000,
+          "international_transfer_outgoing": 0.5,
+          "international_transfer_incoming": 0.3,
+          "atm_withdrawal_domestic": 300,
+          "atm_withdrawal_international": 500,
+          "currency": "MNT"
+        },
+        "locations": {
+          "headquarters": "Ulaanbaatar",
+          "branch_locator_url": "https://www.khanbank.com/en/branch"
+        },
+        "legal_notes": [
+          {
+            "note": "Khan Bank complies with international banking regulations and offers services to expatriates."
+          }
+        ]
+      },
+      {
+        "name": "Trade and Development Bank of Mongolia",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.tdbm.mn",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200000,
+          "checking": 100000,
+          "currency": "MNT"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Ulaanbaatar"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 4000,
+          "international_transfer_outgoing": 0.6,
+          "international_transfer_incoming": 0.4,
+          "atm_withdrawal_domestic": 250,
+          "atm_withdrawal_international": 450,
+          "currency": "MNT"
+        },
+        "locations": {
+          "headquarters": "Ulaanbaatar",
+          "branch_locator_url": "https://www.tdbm.mn/en/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "TDBM offers a range of services for expatriates, including foreign currency accounts."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Mongolian cuisine is heavily influenced by the country's nomadic culture, with a focus on meat and dairy products. Traditional dishes are hearty and designed to sustain through harsh winters. While traditional Mongolian food may be challenging for some expats due to its reliance on meat, there are increasingly diverse dining options available in urban areas.",
+    "cost_of_living": {
+      "budget_meal": "5,000-10,000 MNT",
+      "mid_range_meal": "15,000-30,000 MNT",
+      "high_end_meal": "50,000-100,000 MNT",
+      "grocery_comparison": "Grocery costs are generally lower than in Western countries, but imported goods can be expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Central Mongolia",
+        "description": "The heartland of Mongolia, known for its nomadic lifestyle and traditional dishes.",
+        "signature_dishes": [
+          {
+            "name": "Buuz",
+            "description": "Steamed dumplings filled with meat, typically mutton or beef.",
+            "typical_price_range": "2,000-5,000 MNT",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains gluten"
+            ],
+            "image_url": "https://example.com/buuz.jpg"
+          },
+          {
+            "name": "Khuushuur",
+            "description": "Fried meat pies, often served during festivals.",
+            "typical_price_range": "2,000-5,000 MNT",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains gluten"
+            ],
+            "image_url": "https://example.com/khuushuur.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Mutton",
+      "Beef",
+      "Dairy products",
+      "Flour",
+      "Rice"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Steaming",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are limited in traditional Mongolian cuisine.",
+        "common_options": [
+          "Vegetable soups",
+          "Salads"
+        ],
+        "challenges": [
+          "Limited availability of vegetarian dishes",
+          "Language barriers in explaining dietary needs"
+        ],
+        "tips": [
+          "Learn basic Mongolian phrases to explain dietary restrictions",
+          "Explore international restaurants in Ulaanbaatar"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Vegan options are rare in traditional Mongolian cuisine.",
+        "common_options": [
+          "Salads",
+          "Fruits"
+        ],
+        "challenges": [
+          "Dairy and meat are staples in many dishes",
+          "Limited vegan-specific restaurants"
+        ],
+        "tips": [
+          "Shop at local markets for fresh produce",
+          "Cook at home to ensure dietary needs are met"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is well-cooked"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Look for cleanliness"
+      ],
+      "water_safety": "Tap water is not safe to drink; use bottled or boiled water.",
+      "common_issues": [
+        "Stomach upset from unfamiliar foods",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Intermed Hospital: +976-7701-1111",
+          "SOS Medica Mongolia: +976-11-464325"
+        ]
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Western",
+        "availability": "Widely available in Ulaanbaatar",
+        "price_comparison": "More expensive than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "The Bull",
+            "location": "Ulaanbaatar",
+            "price_range": "30,000-50,000 MNT",
+            "description": "Popular for its steaks and burgers."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Common in urban areas",
+        "price_comparison": "Comparable to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Great Khan",
+            "location": "Ulaanbaatar",
+            "price_range": "20,000-40,000 MNT",
+            "description": "Known for authentic Chinese dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Nomin",
+        "Emart",
+        "Good Price"
+      ],
+      "local_markets": [
+        {
+          "name": "Narantuul Market",
+          "location": "Ulaanbaatar",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "9 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Available but can be expensive.",
+      "cost_comparison": "Local products are cheaper than imported goods.",
+      "online_options": [
+        "https://www.nomin.mn",
+        "https://www.emart.mn"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Guests are often served first",
+        "It is polite to try a little of everything offered"
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated.",
+      "table_manners": [
+        "Use the right hand to eat",
+        "Do not point your feet at others"
+      ],
+      "cultural_notes": [
+        "Hospitality is a key part of Mongolian culture",
+        "It is common to share food from a communal plate"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Winter",
+        "foods": [
+          "Boodog (goat cooked with hot stones)",
+          "Khorkhog (meat stew)"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Airag (fermented mare's milk)",
+          "Suutei tsai (milk tea)"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Mongolian Cooking Class",
+        "location": "Ulaanbaatar",
+        "focus": "Traditional Mongolian dishes",
+        "price_range": "50,000-100,000 MNT",
+        "languages_offered": [
+          "English",
+          "Mongolian"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Food Panda",
+      "Yandex Eats"
+    ]
+  },
+  "cultural": {
+    "country": "Mongolia",
+    "summary": "Mongolia's cultural landscape is rich with traditions rooted in its nomadic heritage. The country celebrates a variety of festivals and holidays that reflect its history, religion, and lifestyle. Expats have numerous opportunities to engage with local customs and participate in cultural events.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Naadam Festival",
+        "local_name": "Наадам",
+        "description": "Naadam is the largest and most famous festival in Mongolia, celebrating the 'Three Manly Games' of wrestling, horse racing, and archery.",
+        "date": {
+          "fixed_date": "July 11",
+          "date_description": "Annually on July 11-13"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Celebrates Mongolia's independence and traditional sports.",
+        "typical_activities": [
+          "Wrestling competitions",
+          "Horse racing",
+          "Archery contests",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Ulaanbaatar"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Crowds can be large, so plan accordingly.",
+            "Tickets may be required for certain events."
+          ]
+        }
+      },
+      {
+        "name": "Tsagaan Sar",
+        "local_name": "Цагаан сар",
+        "description": "Tsagaan Sar is the Mongolian Lunar New Year, a time for family gatherings and celebrating the end of winter.",
+        "date": {
+          "lunar_date": "First day of the first lunar month",
+          "date_description": "Varies based on the lunar calendar, usually in February"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Marks the beginning of the new year and the arrival of spring.",
+        "typical_activities": [
+          "Family visits",
+          "Traditional meals",
+          "Gift exchanges"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Invitations from local families may be required.",
+            "Understanding of customs and etiquette is important."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Golden Eagle Festival",
+        "local_name": "Бүргэдийн наадам",
+        "description": "A festival celebrating the tradition of eagle hunting, showcasing the skills of Kazakh hunters.",
+        "date": {
+          "fixed_date": "First weekend of October",
+          "date_description": "Annually in October"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Preserves and promotes the cultural heritage of the Kazakh minority in Mongolia.",
+        "typical_activities": [
+          "Eagle hunting demonstrations",
+          "Traditional Kazakh music and dance",
+          "Cultural exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Bayan-Ölgii Province"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Travel to remote areas may be required.",
+            "Respect for local traditions is essential."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Camel Festival",
+        "local_name": "Тэмээний баяр",
+        "description": "A festival dedicated to celebrating the Bactrian camel and the nomadic culture of the Gobi desert.",
+        "date": {
+          "fixed_date": "March 6-7",
+          "date_description": "Annually in March"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Highlights the importance of camels in Mongolian nomadic life.",
+        "typical_activities": [
+          "Camel races",
+          "Camel polo",
+          "Traditional music and dance"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Umnugovi Province"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Remote location may require special travel arrangements.",
+            "Opportunities to learn about nomadic lifestyle."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Buddha's Birthday",
+        "local_name": "Бурхан багшийн их дүйчин өдөр",
+        "description": "A day to commemorate the birth, enlightenment, and death of Buddha.",
+        "date": {
+          "lunar_date": "15th day of the fourth lunar month",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Important religious observance for Buddhists in Mongolia.",
+        "typical_activities": [
+          "Temple visits",
+          "Prayer ceremonies",
+          "Meditation"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect for religious practices is important.",
+            "Participation in temple activities may require prior arrangement."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Participation in cultural events may require adherence to local customs and dress codes."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Mongolia's education system is evolving, with a growing number of international schools and higher education opportunities. The system is structured to provide basic education to all children, with increasing options for expatriate families.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "9 years",
+      "progression_path": "Primary (6 years) -> Lower Secondary (3 years) -> Upper Secondary (3 years) -> Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, mainly located in Ulaanbaatar.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Cambridge International",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Mongolian"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "USD 5,000-20,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "Limited, mainly in urban areas",
+        "notable_examples": [
+          "International School of Ulaanbaatar",
+          "British School of Ulaanbaatar"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Mongolian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Mongolian"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Widely available across the country"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Mongolian National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge International"
+      ],
+      "language_requirements": "Mongolian is the primary language of instruction in public schools.",
+      "examination_systems": [
+        "National Examinations",
+        "International Baccalaureate Exams",
+        "Cambridge International Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "First Term: September to December",
+        "Second Term: January to March",
+        "Third Term: April to June"
+      ],
+      "major_holidays": [
+        "Winter Break: December to January",
+        "Spring Break: March",
+        "Summer Break: July to August"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "National University of Mongolia",
+            "Mongolian University of Science and Technology"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions with diverse program offerings.",
+          "notable_examples": [
+            "Mongolian University of Life Sciences"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with universities abroad",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination"
+      ],
+      "visa_information": "Student visa required for international students, with proof of enrollment."
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs education programs",
+        "Inclusive education initiatives"
+      ],
+      "schools": [
+        "School No. 29 in Ulaanbaatar"
+      ],
+      "legal_rights": "Children with disabilities have the right to education under Mongolian law."
+    },
+    "language_considerations": [
+      "Mongolian is the official language of instruction in public schools.",
+      "International schools primarily use English."
+    ],
+    "registration_process": [
+      "Submit application forms",
+      "Provide necessary documentation",
+      "Attend interviews or assessments if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "International schools: USD 5,000-20,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and supplies",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international students",
+        "Government grants for local students"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by global education bodies such as the IB or Cambridge."
+    ],
+    "legal_notes": [
+      {
+        "note": "Expatriate children may face challenges with language barriers in public schools."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Mongolia offers a developing job market with opportunities primarily in mining, agriculture, and tourism. Foreigners can work in Mongolia, but they must obtain the appropriate visas and work permits. The business environment is open to foreign investment, with certain restrictions in strategic sectors.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Mongolian employer",
+        "Submit application through the employer to the Immigration Agency of Mongolia",
+        "Provide necessary documentation including passport, employment contract, and health certificate"
+      ],
+      "requirements": [
+        "Job offer from a Mongolian employer",
+        "Valid passport",
+        "Health certificate",
+        "Proof of qualifications"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "USD 100-200",
+      "renewal_process": [
+        "Submit renewal application 30 days before expiration",
+        "Provide updated employment contract and health certificate"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are tied to specific employers, and changing jobs requires a new permit."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Mongolian employer",
+          "Valid work permit"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Work visas must be sponsored by a Mongolian employer."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Invitation from a Mongolian business entity",
+          "Proof of business activities"
+        ],
+        "duration": "30 days",
+        "extendable": true,
+        "extension_duration": "30 days",
+        "work_rights": "Limited to business meetings and negotiations",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not permit employment."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Mongolia for more than 183 days in a tax year",
+        "Permanent residence in Mongolia"
+      ],
+      "income_tax_rates": "10% flat rate",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 1",
+      "tax_treaties": [
+        "Russia",
+        "China",
+        "Germany"
+      ],
+      "special_expat_provisions": [
+        "Expatriates may be eligible for tax exemptions on foreign income"
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreigners must comply with Mongolian tax laws and may benefit from double taxation agreements."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension",
+        "Health insurance",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "Social insurance contributions are 10% of gross salary",
+      "exemptions": [
+        "Diplomats",
+        "Certain international organization employees"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreigners must contribute to social security unless exempted by specific agreements."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Work Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register as a sole proprietor with the General Authority for State Registration",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Subject to income tax at a flat rate of 10%",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax requirements."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Mongolia does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "420,000 MNT per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime is paid at 150% of the regular rate",
+      "paid_leave_entitlement": "15 days per year",
+      "maternity_paternity_leave": "Maternity leave: 120 days; Paternity leave: 5 days",
+      "termination_rules": "Notice period of 30 days required for termination",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with the Labor Law of Mongolia."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Prohibited from owning land",
+        "Restrictions in strategic sectors like mining"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Joint Stock Company",
+        "Representative Office"
+      ],
+      "minimum_capital_requirements": "USD 100,000 for foreign-invested companies",
+      "foreign_ownership_limits": "No limits except in strategic sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investors are encouraged, but certain sectors have restrictions."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreign workers must adhere to Mongolian labor and immigration laws."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Mongolia",
+    "summary": "Mongolia is a country with rich traditions and cultural norms that are deeply rooted in its nomadic heritage. Understanding and respecting these customs is essential for expats to integrate smoothly into Mongolian society.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet with a slight bow and a handshake.",
+          "Use both hands when giving or receiving items.",
+          "Remove shoes when entering a home."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Accept food and drink when offered, even if just a small amount.",
+          "It is polite to bring a small gift when visiting someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing feet at people or religious objects",
+        "severity": "Severe",
+        "context": "Social and religious settings",
+        "recommendation": "Avoid pointing your feet directly at others or religious symbols."
+      },
+      {
+        "description": "Touching someone's hat",
+        "severity": "Moderate",
+        "context": "Social interactions",
+        "recommendation": "Do not touch or handle another person's hat without permission."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for meetings.",
+        "Exchange business cards with both hands.",
+        "Start with small talk before getting into business discussions."
+      ],
+      "gift_giving": [
+        "Gifts are appreciated but not expected.",
+        "Avoid overly expensive gifts as they may cause embarrassment."
+      ],
+      "negotiation_style": [
+        "Direct communication is valued.",
+        "Building personal relationships is important before closing deals."
+      ],
+      "business_card_etiquette": [
+        "Present and receive cards with both hands.",
+        "Take a moment to look at the card before putting it away."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and equivalent attire for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start eating before you begin.",
+        "Use the right hand to eat and pass dishes."
+      ],
+      "common_dishes": [
+        "Buuz (steamed dumplings)",
+        "Khuushuur (fried meat pies)"
+      ],
+      "dining_customs": [
+        "Meals are often communal, and sharing is common.",
+        "It is polite to try a little of everything offered."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated, especially in urban restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Сайн байна уу?",
+          "pronunciation": "Sain baina uu?",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Баярлалаа",
+          "pronunciation": "Bayarlalaa",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Use 'Noyon' for Mr. and 'Khatag' for Mrs."
+      ],
+      "tone_and_volume": "Mongolians generally speak in a moderate tone and volume.",
+      "taboo_topics": [
+        "Politics",
+        "Personal wealth",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Use to show you understand or agree."
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude or disrespectful",
+          "appropriate_use": "Avoid using the index finger to point.",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Mongolians value personal space, but it may be less than in Western cultures.",
+      "touching": "Touching is generally reserved for close friends and family.",
+      "eye_contact": "Direct eye contact is acceptable and shows confidence."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Buddhism",
+        "Shamanism"
+      ],
+      "common_practices": [
+        "Visiting temples",
+        "Offering prayers"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly.",
+        "Remove hats and shoes before entering."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Tsagaan Sar",
+          "date_or_period": "Varies based on the lunar calendar",
+          "significance": "Mongolian Lunar New Year",
+          "public_observances": "Family gatherings and traditional meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual and comfortable, with modesty in mind.",
+      "business": "Formal business attire is expected in professional settings.",
+      "religious_sites": "Modest clothing covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Casual attire is acceptable, but modesty is appreciated."
+    },
+    "tipping_culture": "Tipping is not a traditional practice but is becoming more common in urban areas.",
+    "gift_giving": [
+      "Gifts are appreciated during visits.",
+      "Avoid giving gifts in sets of four, as the number is considered unlucky."
+    ],
+    "public_behavior": [
+      "Public displays of affection are uncommon.",
+      "Respect for elders is important."
+    ],
+    "home_visit_customs": [
+      "Remove shoes upon entering.",
+      "Bring a small gift for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Western Mongolia",
+        "notable_differences": [
+          "Stronger influence of Kazakh culture and traditions."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Expats should respect local customs and laws to avoid legal issues."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Mongolia",
+    "summary": "Mongolia's internet infrastructure is developing, with urban areas like Ulaanbaatar having better connectivity compared to rural regions. Mobile coverage is extensive, and digital services are expanding, making it feasible for digital nomads with some planning.",
+    "introduction": "Mongolia's internet landscape is characterized by a growing infrastructure that supports both fixed-line and mobile internet services. While urban areas enjoy relatively good connectivity, rural regions may experience slower speeds and less reliable service.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Mongolia offer a range of internet plans suitable for both personal and business use.",
+        "apps_websites": [
+          {
+            "name": "Mobicom",
+            "type": "both",
+            "description": "Mobicom is one of the leading telecommunications companies in Mongolia, offering a variety of internet and mobile services.",
+            "languages": [
+              {
+                "name": "Mongolian",
+                "code": "mn",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at 30,000 MNT per month.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by locals and expats in urban areas.",
+            "links": {
+              "website": "https://www.mobicom.mn",
+              "app_store": "https://apps.apple.com/mn/app/mobicom/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.mobicom"
+            }
+          },
+          {
+            "name": "Unitel",
+            "type": "both",
+            "description": "Unitel provides comprehensive telecommunications services, including high-speed internet and mobile coverage.",
+            "languages": [
+              {
+                "name": "Mongolian",
+                "code": "mn",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Internet packages start at 25,000 MNT per month.",
+            "popularity_score": 7,
+            "user_base_description": "Popular among urban residents and businesses.",
+            "links": {
+              "website": "https://www.unitel.mn",
+              "app_store": "https://apps.apple.com/mn/app/unitel/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.unitel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Internet",
+        "description": "Mobile internet is widely available in Mongolia, with major providers offering 4G services.",
+        "apps_websites": [
+          {
+            "name": "G-Mobile",
+            "type": "both",
+            "description": "G-Mobile offers mobile internet services with extensive coverage across Mongolia.",
+            "languages": [
+              {
+                "name": "Mongolian",
+                "code": "mn",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile data plans start at 20,000 MNT per month.",
+            "popularity_score": 6,
+            "user_base_description": "Preferred by users in both urban and rural areas.",
+            "links": {
+              "website": "https://www.gmobile.mn",
+              "app_store": "https://apps.apple.com/mn/app/gmobile/id1122334455",
+              "play_store": "https://play.google.com/store/apps/details?id=com.gmobile"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 60% of the population has internet access.",
+      "mobile_usage": "Mobile phone usage is widespread, with over 90% penetration.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Urban areas have better internet infrastructure compared to rural regions.",
+        "4G coverage is available in major cities, with 5G being tested."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet censorship is minimal, but users should be aware of local laws regarding online content."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is popular, with platforms like Facebook and Instagram widely used.",
+      "Online shopping is growing, with local and international platforms available."
+    ],
+    "recent_trends": [
+      "Increasing investment in fiber-optic networks to improve internet speeds.",
+      "Growth in e-commerce and digital payment solutions."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure and unrestricted internet access.",
+      "Choose a mobile provider with good coverage if planning to travel outside urban areas."
+    ]
+  },
+  "language": {
+    "summary": "Mongolian is the official language of Mongolia, spoken by the majority of the population. While English is not widely spoken, it is increasingly used in business and tourism sectors, especially in urban areas like Ulaanbaatar.",
+    "official": true,
+    "name": {
+      "english": "Mongolian",
+      "native": "Монгол хэл",
+      "nativeScript": "Монгол хэл"
+    },
+    "iso639Code": "mn",
+    "scriptType": "Cyrillic",
+    "writingDirection": "LTR",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Mongolian uses a Cyrillic script, which may be unfamiliar to speakers of Latin-based languages.",
+      "The language has complex grammar and pronunciation rules.",
+      "Limited resources and opportunities for immersive learning outside Mongolia."
+    ],
+    "percentageOfSpeakers": 95,
+    "useInBusiness": "Mongolian is the primary language used in business, but English is increasingly common in international companies.",
+    "useInTourism": "English is often used in the tourism industry, especially in popular tourist destinations and hotels.",
+    "keyPhrases": [
+      {
+        "phrase": "Сайн байна уу?",
+        "pronunciation": "Sain baina uu?",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Баярлалаа",
+        "pronunciation": "Bayarlalaa",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Уучлаарай",
+        "pronunciation": "Uuchlaarai",
+        "meaning": "Excuse me/Sorry"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Khalkha",
+        "regions": [
+          "Central Mongolia"
+        ],
+        "speakers": "3 million",
+        "description": "Khalkha is the standard dialect of Mongolian and is used in official communications and media."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Kazakh",
+        "percentage": 4,
+        "regions": [
+          "Bayan-Ölgii Province"
+        ],
+        "usefulnessForExpats": "Useful for communication in the western regions where the Kazakh minority resides."
+      },
+      {
+        "name": "Russian",
+        "percentage": 1,
+        "usefulnessForExpats": "Russian is understood by some older generations, especially those who studied during the Soviet era."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Mongolian Language App",
+        "description": "An app designed to teach basic Mongolian phrases and vocabulary.",
+        "link": {
+          "url": "https://example.com/mongolian-language-app",
+          "description": "Mongolian Language App"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Tourists"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Learn Mongolian Online",
+        "description": "A comprehensive online resource for learning Mongolian.",
+        "link": {
+          "url": "https://learnmongolian.com",
+          "description": "Learn Mongolian Online"
+        },
+        "cost": "Subscription",
+        "bestFor": [
+          "Intermediate learners",
+          "Long-term residents"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Mongolian Language Course",
+        "description": "In-person language courses offered in Ulaanbaatar.",
+        "cost": "Varies",
+        "bestFor": [
+          "Expats",
+          "Students"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Mongolian Phrasebook",
+        "description": "A handy phrasebook for travelers in Mongolia.",
+        "cost": "USD 10",
+        "bestFor": [
+          "Tourists",
+          "Short-term visitors"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Mongolian is the official language, and all legal documents must be in Mongolian."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Mongolia is governed by civil law, with specific requirements for both Mongolian citizens and foreigners. Foreign marriages are generally recognized, and marriage can have implications for visas and property rights.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Mongolia must be registered with the Civil Registration Office to be legally recognized."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Mongolia",
+      "Basic knowledge of Mongolian language and culture"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Mongolian marriages are recognized abroad if registered properly and documentation is authenticated.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of the foreigner",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving the foreigner is free to marry",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Application",
+          "description": "Submit marriage application at the Civil Registration Office",
+          "estimated_time": "1 day",
+          "location": "Civil Registration Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Verification Process",
+          "description": "Verification of documents and eligibility to marry",
+          "estimated_time": "7-10 days",
+          "location": "Civil Registration Office",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Official marriage ceremony conducted",
+          "estimated_time": "1 day",
+          "location": "Civil Registration Office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "2-3 weeks",
+      "total_estimated_cost": "50,000-100,000 MNT"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Buddhist",
+        "Christian"
+      ],
+      "notes": "Religious ceremonies are not legally binding unless registered with the civil authorities."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Notarized"
+      ],
+      "notes": "Prenuptial agreements are recognized and enforceable under Mongolian law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property.",
+      "separate_property": "Property owned before marriage or received as a gift or inheritance remains separate.",
+      "inheritance": "Spouses have inheritance rights under Mongolian law."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Dependent Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of financial support"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party and must be filed with the court.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "Mongolia's media landscape is diverse, with a mix of state-owned and private outlets. The media environment is evolving, with increasing digital presence and a growing number of English-language and expat-focused sources. Press freedom is a concern, with some restrictions on media operations.",
+    "media_landscape_overview": "Mongolia's media landscape includes a variety of newspapers, television channels, radio stations, and online platforms. While the majority of media is in Mongolian, there is a notable presence of English-language outlets catering to expatriates and international audiences. The media is a mix of state-owned and private entities, with varying degrees of editorial independence.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Mongolia has a relatively free press compared to its neighbors, but there are concerns about political influence and self-censorship. Journalists face challenges such as limited access to information and occasional legal pressures.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Mongolian National Broadcaster",
+        "type": "television",
+        "language": [
+          "Mongolian"
+        ],
+        "website": "http://www.mnb.mn",
+        "description": "The state-owned national broadcaster providing news and entertainment.",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "TV",
+          "Online"
+        ]
+      },
+      {
+        "name": "Unuudur",
+        "type": "newspaper",
+        "language": [
+          "Mongolian"
+        ],
+        "website": "http://www.unuudur.mn",
+        "description": "A leading daily newspaper covering national and international news.",
+        "coverage": "national",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The UB Post",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://theubpost.mn",
+        "description": "An English-language newspaper offering news and features relevant to expatriates and international readers.",
+        "coverage": "national",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Mongolia Weekly",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.mongoliaweekly.com",
+        "description": "An online platform providing weekly updates on Mongolian news and events in English.",
+        "coverage": "national",
+        "ownership": "private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "USD 5 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Ulaanbaatar",
+        "description": "The capital city with the highest concentration of media outlets, including both Mongolian and English-language sources.",
+        "local_outlets": [
+          {
+            "name": "Ulaanbaatar Broadcasting System",
+            "type": "television",
+            "language": [
+              "Mongolian"
+            ],
+            "website": "http://www.ubs.mn",
+            "description": "A major TV station in Ulaanbaatar offering local news and entertainment.",
+            "coverage": "local",
+            "ownership": "private",
+            "political_leaning": "neutral",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "TV",
+              "Online"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Mongolia",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.expatmongolia.com",
+        "description": "A dedicated platform for expatriates in Mongolia, providing news, guides, and community resources.",
+        "coverage": "national",
+        "ownership": "private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Mongolia Today",
+          "type": "online",
+          "language": [
+            "English",
+            "Mongolian"
+          ],
+          "website": "http://www.mongoliatoday.mn",
+          "description": "A digital news platform providing updates on Mongolian affairs.",
+          "coverage": "national",
+          "ownership": "private",
+          "political_leaning": "center",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Online",
+            "Social Media"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Mongol News",
+          "type": "online",
+          "language": [
+            "Mongolian"
+          ],
+          "website": "http://www.mongolnews.mn",
+          "description": "An aggregator that compiles news from various Mongolian sources.",
+          "coverage": "national",
+          "ownership": "private",
+          "political_leaning": "neutral",
+          "expat_relevance": 3,
+          "available_platforms": [
+            "Online"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "http://www.expatforum.com/mongolia",
+          "description": "A forum for expatriates living in Mongolia to share experiences and advice."
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Check multiple sources for a balanced view of news.",
+      "Use VPN services to access a wider range of international media.",
+      "Engage with local expat communities online for firsthand information."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media outlets in Mongolia must adhere to national laws regarding content and broadcasting."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Mongolia offers a variety of meetups and social groups for expatriates, focusing on community building, language exchange, and cultural integration. The capital city, Ulaanbaatar, is the hub for most activities, providing numerous opportunities for expats to connect and integrate into local society.",
+    "legal_notes": [
+      {
+        "note": "Participation in meetups and social groups should comply with local laws and regulations."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A popular platform for expats to connect and organize meetups in Mongolia.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Mongolian"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "An online platform where users can create and join groups for various activities and interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, travelers, and locals",
+        "cost": "Free to join, some events may have fees"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "UB Jazz Club",
+        "type": "offline",
+        "description": "A popular venue in Ulaanbaatar for live music and social gatherings.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "None"
+        ],
+        "typical_demographics": "Music enthusiasts, expats, and locals",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "The Green Zone",
+        "type": "offline",
+        "description": "A community space in Ulaanbaatar offering workshops, language exchanges, and cultural events.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Mongolian"
+        ],
+        "typical_demographics": "Expats, students, and locals",
+        "cost": "Free to low-cost"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Ulaanbaatar Language Exchange",
+        "frequency": "Weekly",
+        "description": "A weekly meetup for language enthusiasts to practice and learn new languages.",
+        "typical_attendance": "20-30 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Ulaanbaatar-Language-Exchange",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup",
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Sukhbaatar District"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Expat Networking Night",
+        "frequency": "Monthly",
+        "description": "A monthly networking event for expatriates to connect and share experiences.",
+        "typical_attendance": "50-70 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/expatsinmongolia",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Downtown Ulaanbaatar"
+        ],
+        "entry_requirements": "Open to expatriates",
+        "cost_range": "Free to low-cost"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Expats in Mongolia",
+        "focus": [
+          "Networking",
+          "Cultural Exchange"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expatriates living in Mongolia to connect, share resources, and organize events.",
+        "membership_requirements": "Open to expatriates",
+        "typical_activities": [
+          "Social events",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/expatsinmongolia",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Mongolian Cultural Exchange",
+        "focus": [
+          "Cultural Exchange",
+          "Language Learning"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group dedicated to promoting cultural understanding and language learning between locals and expats.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Language classes",
+          "Cultural workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Mongolian-Cultural-Exchange",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English",
+          "Mongolian"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Mongolia Business Network",
+        "industry": "Business",
+        "description": "A network for professionals and entrepreneurs to connect and explore business opportunities in Mongolia.",
+        "key_organizations": [
+          {
+            "name": "Mongolian Chamber of Commerce",
+            "type": "Business Organization",
+            "description": "A leading organization supporting business development and networking in Mongolia.",
+            "links": [
+              {
+                "url": "https://www.mongolchamber.mn",
+                "description": "Official website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Mixer",
+            "frequency": "Monthly",
+            "description": "A networking event for business professionals to connect and discuss industry trends.",
+            "typical_attendance": "30-50 people",
+            "links": [
+              {
+                "url": "https://www.mongolchamber.mn/events",
+                "description": "Event page"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Business District"
+            ],
+            "entry_requirements": "Open to professionals",
+            "cost_range": "Free to low-cost"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Mongolian culture places a strong emphasis on hospitality and community.",
+        "Social gatherings often involve sharing food and drinks."
+      ],
+      "etiquette_tips": [
+        "Always remove your shoes when entering a home.",
+        "It is polite to accept food and drink when offered."
+      ],
+      "common_misconceptions": [
+        "Mongolia is often thought to be a part of China, but it is an independent nation.",
+        "The climate is not always cold; summers can be quite warm."
+      ],
+      "friendship_formation": "Friendships are often formed through shared experiences and mutual respect.",
+      "business_networking": "Building personal relationships is key to successful business networking in Mongolia."
+    },
+    "city_specific_info": [
+      {
+        "city": "Ulaanbaatar",
+        "description": "The capital and largest city of Mongolia, Ulaanbaatar is the cultural, economic, and political center of the country.",
+        "popular_areas": [
+          "Sukhbaatar District",
+          "Bayangol District"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious of pickpocketing in crowded areas.",
+        "transportation_tips": "Public transportation is available, but taxis and ride-sharing apps are more convenient."
+      }
+    ],
+    "seasonal_considerations": [
+      "Winter meetups may be affected by harsh weather conditions; plan indoor activities.",
+      "Summer offers more opportunities for outdoor events and gatherings."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange programs are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "Language cafes",
+        "Formal language exchange programs"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Mongolia",
+          "focus": [
+            "Retirement",
+            "Leisure Activities"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees living in Mongolia to connect and share experiences.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Social gatherings",
+            "Travel excursions"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/retireesinmongolia",
+              "description": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural tours",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Access to healthcare facilities",
+        "Community support networks"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Mongolia",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "Medium",
+          "established": "2016",
+          "description": "A group for families living in Mongolia to share resources and organize family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/familiesinmongolia",
+              "description": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "Mongolian"
+          ]
+        }
+      ],
+      "activities": [
+        "Outdoor adventures",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Childcare options",
+        "Education resources"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Mongolia",
+    "summary": "Mongolia's real estate market is developing, with opportunities for both renting and buying properties. Ulaanbaatar is the primary location for expats, offering a range of housing options. Foreigners face restrictions on land ownership but can purchase apartments and lease land.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "15-99 years"
+      ],
+      "renewal_options": [
+        "Negotiable"
+      ],
+      "notes": [
+        "Lease agreements must be registered with local authorities."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners cannot own land directly but can lease land for extended periods."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "100,000-300,000 USD",
+        "notes": [
+          "Apartments are the most common property type for expats."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "150,000-500,000 USD",
+        "notes": [
+          "Houses are available in suburban areas."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "Cannot own the land"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Ulaanbaatar",
+        "description": "The capital city with the most developed infrastructure and amenities.",
+        "average_price_per_sqm": 1500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "International schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Darkhan",
+        "description": "A smaller city with a growing expat community, known for its industrial base.",
+        "average_price_per_sqm": 800,
+        "currency": "USD",
+        "popular_with_expats": false,
+        "safety_rating": 8,
+        "amenities": [
+          "Local markets",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Sign a preliminary contract and pay a deposit.",
+        "Conduct due diligence and finalize financing.",
+        "Sign the final contract and register the property."
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30%",
+      "interest_rates": "6-10%",
+      "term_lengths": [
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners with certain conditions."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of investment",
+          "Clean criminal record"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Renewable upon maintaining investment."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.6,
+      "capital_gains_tax": 2,
+      "rental_income_tax": 10,
+      "stamp_duty": 0.5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Tax rates are subject to change based on government policy."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Mongolia Real Estate",
+        "website": "https://www.mongoliarealestate.mn",
+        "contact": "info@mongoliarealestate.mn",
+        "email": "info@mongoliarealestate.mn",
+        "phone": "+976-11-123456",
+        "legal_notes": [
+          {
+            "note": "Mongolia Real Estate complies with local real estate laws and offers services to expatriates."
+          }
+        ],
+        "image_url": "https://example.com/logo.jpg",
+        "specializes_in": [
+          "Residential",
+          "Commercial"
+        ],
+        "languages_spoken": [
+          "English",
+          "Mongolian"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 150
+        }
+      }
+    ],
+    "currency": "MNT",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in Mongolian",
+        "Limited English-speaking real estate agents"
+      ],
+      "tips": [
+        "Hire a translator",
+        "Use bilingual contracts"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.mongoliarealestateguide.com",
+        "description": "Comprehensive guide to real estate in Mongolia."
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Molia",
+    "summary": "Mongolia's transportation system is developing, with a focus on improving infrastructure in urban areas like Ulaanbaatar. Public transport options are limited outside major cities, and driving is a common mode of transport for expats. Ride-hailing services are available in urban areas, providing a convenient option for local mobility.",
+    "majorCities": [
+      {
+        "name": "Ulaanbaatar",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Limited public transport options",
+          "High reliance on taxis and ride-hailing services"
+        ]
+      },
+      {
+        "name": "Darkhan",
+        "transportationQuality": "Basic",
+        "uniqueFeatures": [
+          "Limited public transport",
+          "Growing infrastructure"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Ulaanbaatar Bus System",
+        "type": "bus",
+        "coverage": [
+          "Ulaanbaatar"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Smart card"
+        ],
+        "fareEstimates": {
+          "basic": "500 MNT",
+          "monthly": "20,000 MNT"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://www.ubbus.mn",
+            "description": "Ulaanbaatar Bus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.ubbus.mn",
+            "description": "Ulaanbaatar Bus Website"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during peak hours",
+          "Keep small change for cash payments"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yandex Taxi",
+        "availability": [
+          "Ulaanbaatar"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card"
+        ],
+        "averageCost": "2,000-5,000 MNT per ride",
+        "apps": [
+          {
+            "url": "https://taxi.yandex.com",
+            "description": "Yandex Taxi App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check fare estimate before booking",
+          "Ensure your phone is charged"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Mongolian driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varied, with well-maintained roads in cities and rougher roads in rural areas",
+      "trafficLevels": "High in Ulaanbaatar, moderate in other areas",
+      "parkingAvailability": "Limited in city centers, more available in suburban areas",
+      "fuelCost": "2,500 MNT per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Local providers"
+        ],
+        "averageCosts": "50,000-100,000 MNT per day",
+        "insuranceRequirements": "Mandatory third-party insurance"
+      },
+      "tips": [
+        "Avoid driving during rush hours in Ulaanbaatar",
+        "Be cautious of livestock on rural roads"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train",
+          "routes": [
+            "Ulaanbaatar to Sainshand",
+            "Ulaanbaatar to Erdenet"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.mtz.mn",
+              "description": "Mongolian Railways"
+            }
+          ],
+          "averageCost": "20,000-50,000 MNT",
+          "comfort": "Basic",
+          "duration": "5-12 hours"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Ulaanbaatar to Darkhan",
+            "Ulaanbaatar to Kharkhorin"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.bus.mn",
+              "description": "Mongolian Bus Services"
+            }
+          ],
+          "averageCost": "10,000-30,000 MNT",
+          "comfort": "Basic",
+          "duration": "4-8 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance during holidays",
+        "Carry snacks and water for long journeys"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Moderate, with ride-hailing being more economical for short distances",
+      "safetyTips": [
+        "Use seat belts",
+        "Avoid traveling at night in rural areas"
+      ],
+      "accessibilityNotes": "Limited options for disabled travelers"
+    },
+    "seasonalConsiderations": [
+      "Winter travel may be affected by snow and ice",
+      "Road conditions can deteriorate during the rainy season"
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving without a valid license can result in fines and legal issues."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Mongolia experiences an extreme continental climate characterized by long, harsh winters and short, warm summers. The country is known for its significant temperature variations between seasons and regions. Expats should be prepared for cold winters and potential air quality issues in urban areas.",
+    "climate_classification": "Continental",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": -10,
+          "average_low_celsius": -25,
+          "average_high_fahrenheit": 14,
+          "average_low_fahrenheit": -13
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Winters are extremely cold with temperatures often dropping below -30°C (-22°F) in some regions. Snowfall is light but persistent.",
+        "expat_considerations": [
+          "Ensure proper winter clothing and heating arrangements.",
+          "Be aware of potential air quality issues due to coal burning."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 10,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 50,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 15,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 55,
+          "morning_percent": 60,
+          "evening_percent": 50
+        },
+        "description": "Spring is a transitional season with fluctuating temperatures and occasional dust storms.",
+        "expat_considerations": [
+          "Prepare for dust storms, especially in the Gobi region.",
+          "Layer clothing to adjust to temperature changes."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Summers are warm and relatively short, with most of the annual rainfall occurring during this time.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and travel.",
+          "Be prepared for sudden rain showers."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 0,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 32
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 55,
+          "evening_percent": 45
+        },
+        "description": "Autumn is marked by cooler temperatures and clear skies, offering picturesque landscapes.",
+        "expat_considerations": [
+          "A good time for cultural festivals and events.",
+          "Prepare for cooler evenings."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 80,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 120,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Respiratory issues during high pollution periods.",
+        "Increased risk for individuals with pre-existing conditions."
+      ],
+      "best_regions": [
+        "Khovsgol",
+        "Arkhangai"
+      ],
+      "worst_regions": [
+        "Ulaanbaatar",
+        "Darkhan"
+      ]
+    },
+    "humidity_overview": "Humidity levels are generally low, with slightly higher levels during the summer months.",
+    "natural_disasters": [
+      {
+        "type": "Dzud",
+        "frequency": "Occasional",
+        "risk_level": "High",
+        "affected_regions": [
+          "Central Mongolia",
+          "Western Mongolia"
+        ],
+        "typical_season": [
+          "Winter"
+        ],
+        "preparation_tips": [
+          "Stock up on essential supplies.",
+          "Ensure adequate heating and insulation."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.nema.gov.mn",
+            "description": "National Emergency Management Agency"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Gobi Desert",
+        "cities": [
+          "Dalanzadgad"
+        ],
+        "climate_type": "Arid",
+        "description": "The Gobi Desert is characterized by extreme temperature variations and low precipitation.",
+        "expat_popularity": 5,
+        "notable_differences": [
+          "Hotter summers and colder winters compared to other regions.",
+          "Frequent dust storms in spring."
+        ]
+      },
+      {
+        "region": "Khangai Mountains",
+        "cities": [
+          "Tsetserleg"
+        ],
+        "climate_type": "Mountain",
+        "description": "The Khangai region experiences cooler temperatures and more precipitation than the rest of the country.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "More lush and green landscapes.",
+          "Popular for outdoor activities like hiking."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "June",
+      "July",
+      "August"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Khangai Mountains"
+        ],
+        "why": "Cooler temperatures and scenic landscapes make it ideal for those seeking a milder climate."
+      },
+      {
+        "preference": "Cultural experiences",
+        "regions": [
+          "Ulaanbaatar"
+        ],
+        "why": "The capital offers a rich cultural scene and more amenities for expats."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Thermal wear",
+          "Heavy coat",
+          "Insulated boots"
+        ],
+        "optional": [
+          "Face mask for air quality",
+          "Hand warmers"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Rain jacket",
+          "Sunglasses"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Air quality can be poor in urban areas during winter.",
+      "Ensure vaccinations are up to date, especially for rural travel."
+    ],
+    "legal_notes": [
+      {
+        "note": "Expats should be aware of air quality advisories and take necessary precautions during high pollution periods."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2641 @@
+{
+  "country_code": "ZM",
+  "country": "Zambia",
+  "banking": {
+    "country_code": "ZM",
+    "country": "Zambia",
+    "summary": "Zambia's banking system is relatively developed, with several local and international banks offering services to expats. While English is widely spoken in banks, expats should be aware of the documentation requirements and potential fees associated with banking services.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of employment",
+          "Work permit"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [],
+        "additional_documents": []
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of residence",
+      "Visa or work permit"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United Kingdom",
+        "South Africa"
+      ],
+      "reporting_requirements": [
+        "Annual tax return"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Ningependa kufungua akaunti ya benki.",
+          "pronunciation": "Nin-ge-pen-da ku-fu-ngua a-ka-un-ti ya ben-ki."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Gharama ni zipi?",
+          "pronunciation": "Gha-ra-ma ni zi-pi?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Zambia's banking hours are typically from 8:30 AM to 3:30 PM on weekdays, with limited hours on Saturdays.",
+      "Cash is still widely used, but card payments are becoming more common, especially in urban areas."
+    ],
+    "legal_notes": [
+      {
+        "note": "All financial transactions are subject to the regulations of the Bank of Zambia.",
+        "source": "Bank of Zambia"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Zanaco Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.zanaco.co.zm",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 200,
+          "currency": "ZMW"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Fixed Deposit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of residence",
+          "Visa or work permit"
+        ],
+        "branches_in_expat_areas": [
+          "Lusaka",
+          "Livingstone"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 2,
+          "atm_withdrawal_international": 5,
+          "currency": "ZMW"
+        },
+        "locations": {
+          "headquarters": "Lusaka",
+          "branch_locator_url": "https://www.zanaco.co.zm/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Zanaco Bank is regulated by the Bank of Zambia.",
+            "source": "Bank of Zambia"
+          }
+        ]
+      },
+      {
+        "name": "Standard Chartered Bank Zambia",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.sc.com/zm",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 1000,
+          "currency": "ZMW"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of residence",
+          "Visa or work permit"
+        ],
+        "branches_in_expat_areas": [
+          "Lusaka",
+          "Ndola"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 20,
+          "atm_withdrawal_domestic": 3,
+          "atm_withdrawal_international": 6,
+          "currency": "ZMW"
+        },
+        "locations": {
+          "headquarters": "Lusaka",
+          "branch_locator_url": "https://www.sc.com/zm/branch-locator/"
+        },
+        "legal_notes": [
+          {
+            "note": "Standard Chartered Bank Zambia is a member of the Deposit Protection Scheme.",
+            "source": "Bank of Zambia"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Zambian cuisine is a reflection of its diverse cultures and abundant natural resources. The staple food is nshima, a thick porridge made from maize meal, often served with a variety of relishes such as vegetables, fish, or meat. The dining culture is communal, with meals often shared among family and friends.",
+    "cost_of_living": {
+      "budget_meal": "20-50 ZMW",
+      "mid_range_meal": "50-150 ZMW",
+      "high_end_meal": "150-400 ZMW",
+      "grocery_comparison": "Grocery prices are generally lower than in Western countries, but imported goods can be more expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Lusaka",
+        "description": "Lusaka, the capital city, offers a mix of traditional Zambian dishes and international cuisine.",
+        "signature_dishes": [
+          {
+            "name": "Nshima",
+            "description": "A staple food made from ground maize, served with various relishes.",
+            "typical_price_range": "10-30 ZMW",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Chikanda",
+            "description": "Known as African polony, made from wild orchids and groundnuts.",
+            "typical_price_range": "15-40 ZMW",
+            "dietary_notes": [
+              "Vegan"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Livingstone",
+        "description": "Known for its proximity to Victoria Falls, Livingstone offers both local and tourist-friendly dining options.",
+        "signature_dishes": [
+          {
+            "name": "Kapenta",
+            "description": "Small dried fish, often fried and served with nshima.",
+            "typical_price_range": "20-50 ZMW",
+            "dietary_notes": [
+              "High protein"
+            ]
+          },
+          {
+            "name": "Ifinkubala",
+            "description": "Caterpillars that are boiled or fried, considered a delicacy.",
+            "typical_price_range": "25-60 ZMW",
+            "dietary_notes": [
+              "High protein"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Maize",
+      "Cassava",
+      "Groundnuts",
+      "Beans",
+      "Pumpkin leaves"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Frying",
+      "Grilling",
+      "Steaming"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While traditional Zambian cuisine is meat-heavy, vegetarian options are available.",
+        "common_options": [
+          "Nshima with vegetable relish",
+          "Chikanda"
+        ],
+        "challenges": [
+          "Limited variety in rural areas"
+        ],
+        "tips": [
+          "Explore local markets for fresh vegetables and legumes."
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Nshima, a staple food, is naturally gluten-free.",
+        "common_options": [
+          "Nshima",
+          "Grilled meats"
+        ],
+        "challenges": [
+          "Cross-contamination in shared kitchens"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly when dining out."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly before consumption.",
+        "Ensure meat is well-cooked."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid raw or undercooked street food."
+      ],
+      "water_safety": "Tap water is not always safe to drink. Use bottled or boiled water.",
+      "common_issues": [
+        "Foodborne illnesses",
+        "Contaminated water"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "University Teaching Hospital, Lusaka",
+          "Livingstone General Hospital"
+        ],
+        "poison_control": "260-211-251-647"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Indian",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Taj Pamodzi",
+            "location": "Lusaka",
+            "price_range": "100-300 ZMW",
+            "description": "Offers a variety of Indian dishes with a Zambian twist."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in urban areas",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Dong Fang",
+            "location": "Lusaka",
+            "price_range": "80-250 ZMW"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Shoprite",
+        "Pick n Pay",
+        "Spar"
+      ],
+      "local_markets": [
+        {
+          "name": "Soweto Market",
+          "location": "Lusaka",
+          "specialty": "Fresh produce",
+          "operating_hours": "6 AM - 6 PM"
+        },
+        {
+          "name": "Maramba Market",
+          "location": "Livingstone",
+          "specialty": "Local crafts and food",
+          "operating_hours": "7 AM - 5 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are more affordable than imported goods.",
+      "online_options": [
+        "Zambezi Groceries",
+        "Freshpikt"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared from a communal dish.",
+        "Eating with the right hand is customary."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory. 5-10% is standard in restaurants.",
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "It is polite to finish all the food on your plate."
+      ],
+      "cultural_notes": [
+        "Hospitality is highly valued, and guests are often offered the best portions."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season (November to April)",
+        "foods": [
+          "Fresh maize",
+          "Mangoes",
+          "Wild mushrooms"
+        ]
+      },
+      {
+        "season": "Dry Season (May to October)",
+        "foods": [
+          "Groundnuts",
+          "Sweet potatoes"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Zambian Traditional Cooking Class",
+        "location": "Lusaka",
+        "focus": "Traditional Zambian dishes",
+        "price_range": "200-400 ZMW",
+        "languages_offered": [
+          "English",
+          "Bemba"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "AfriDelivery",
+      "HelloFood"
+    ]
+  },
+  "cultural": {
+    "country": "Zambia",
+    "summary": "Zambia is a culturally rich country with a diverse range of ethnic groups, each contributing to the nation's vibrant cultural tapestry. Traditional music, dance, and art play a significant role in Zambian culture, and expats have numerous opportunities to engage with and learn from these traditions.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Diku Lya Zambia",
+        "description": "Celebrates Zambia's independence from British colonial rule in 1964.",
+        "date": {
+          "fixed_date": "10-24",
+          "date_description": "October 24th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the day Zambia gained independence.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations and parades.",
+            "Respect the significance of the day."
+          ]
+        }
+      },
+      {
+        "name": "Africa Freedom Day",
+        "local_name": "Siku Ya Uhuru Wa Afrika",
+        "description": "Commemorates the founding of the Organization of African Unity.",
+        "date": {
+          "fixed_date": "05-25",
+          "date_description": "May 25th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates African unity and progress.",
+        "typical_activities": [
+          "Political speeches",
+          "Cultural events",
+          "Community gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Attend public events and discussions.",
+            "Engage with local communities."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Kuomboka",
+        "local_name": "Kuomboka",
+        "description": "A traditional ceremony of the Lozi people marking the movement of the king from the floodplains to higher ground.",
+        "date": {
+          "date_description": "End of rainy season, usually March or April"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Symbolizes the resilience and adaptability of the Lozi people.",
+        "typical_activities": [
+          "Procession of the king in a royal barge",
+          "Traditional music and dance",
+          "Cultural displays"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Western Province"
+          ],
+          "main_celebration_locations": [
+            "Mongu"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect local customs and traditions.",
+            "Photography may be restricted."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Nc'wala Ceremony",
+        "local_name": "Nc'wala",
+        "description": "A harvest festival celebrated by the Ngoni people.",
+        "date": {
+          "date_description": "February, after the first harvest"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Celebrates the first fruits of the harvest.",
+        "typical_activities": [
+          "Traditional dances",
+          "Rituals",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Eastern Province"
+          ],
+          "main_celebration_locations": [
+            "Mutenguleni"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Seek permission to attend.",
+            "Dress modestly and respectfully."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "local_name": "Krismasi",
+        "description": "Celebration of the birth of Jesus Christ, observed by Christians.",
+        "date": {
+          "fixed_date": "12-25",
+          "date_description": "December 25th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Religious and cultural celebration among Christians.",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift exchanges"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local church services.",
+            "Participate in community events."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays are regulated by the Public Holidays Act, Chapter 272 of the Laws of Zambia.",
+        "source": "Government of Zambia"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Zambia's education system is structured into primary, secondary, and higher education. While the national curriculum is followed in most schools, international schools offer various curricula to accommodate expat families. English is the primary language of instruction, making it accessible for many expatriates.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "7 years",
+      "progression_path": "Primary (Grades 1-7) -> Junior Secondary (Grades 8-9) -> Senior Secondary (Grades 10-12) -> Tertiary"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate communities.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Cambridge International",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "USD 5,000 - 20,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "International School of Lusaka",
+          "American International School of Lusaka"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Locally managed schools offering a mix of national and international curricula.",
+        "curriculum": [
+          "Zambian National Curriculum",
+          "Cambridge International"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "USD 1,000 - 10,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Interview"
+        ],
+        "availability": "Available in urban areas"
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Zambian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Local languages"
+        ],
+        "age_range": "7-18 years",
+        "fees_range": "Free or minimal fees",
+        "admission_requirements": [
+          "Birth certificate",
+          "Proof of residence"
+        ],
+        "availability": "Widespread across the country"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Zambian National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge International",
+        "American Curriculum"
+      ],
+      "language_requirements": "Proficiency in English is required for most international schools.",
+      "examination_systems": [
+        "Zambia Grade 7 Composite Examination",
+        "Zambia Junior Secondary School Examination",
+        "Cambridge IGCSE",
+        "International Baccalaureate Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January to December",
+      "terms": [
+        "Term 1: January - April",
+        "Term 2: May - August",
+        "Term 3: September - December"
+      ],
+      "major_holidays": [
+        "April (Easter Break)",
+        "August (Mid-year Break)",
+        "December (Christmas Break)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Zambia",
+            "Copperbelt University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions offering specialized and international programs.",
+          "notable_examples": [
+            "Zambia Catholic University",
+            "Cavendish University Zambia"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with foreign universities",
+        "Joint degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination",
+        "English proficiency test"
+      ],
+      "visa_information": "Student visa required for international students, obtainable from Zambian embassies.",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "University-specific scholarships",
+        "International scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs education",
+        "Inclusive education programs",
+        "Speech therapy"
+      ],
+      "schools": [
+        "Bauleni Special Needs Project",
+        "Cheshire Homes Society of Zambia"
+      ],
+      "legal_rights": "The Zambian government mandates inclusive education policies to support students with disabilities."
+    },
+    "language_considerations": [
+      "English is the primary language of instruction in most schools.",
+      "Local languages may be used in early primary education in public schools."
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide previous school records",
+      "Attend an interview or assessment"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "USD 1,000 - 20,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "School-based scholarships",
+        "Government bursaries"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies like the Council of International Schools (CIS) or the International Baccalaureate Organization (IBO).",
+      "Local schools follow accreditation by the Ministry of Education of Zambia."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education in Zambia is governed by the Education Act of 2011, which outlines the rights and responsibilities of educational institutions.",
+        "source": "Ministry of Education, Zambia"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Zambia offers a range of employment opportunities for expats, particularly in sectors like mining, agriculture, and tourism. While the job market can be competitive, skilled professionals may find opportunities in these growing industries. Understanding the work permit and visa requirements is crucial for legal employment.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "2 years",
+      "application_process": [
+        "Submit application to the Department of Immigration",
+        "Provide proof of employment offer",
+        "Submit supporting documentation (e.g., qualifications, passport)",
+        "Pay application fee"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Zambian employer",
+        "Proof of qualifications",
+        "Police clearance certificate"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "USD 500",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract",
+        "Pay renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed if changing employers.",
+          "source": "Department of Immigration, Zambia"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Individuals with a job offer from a Zambian company"
+        ],
+        "duration": "3 months",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Full work rights with a valid work permit",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "A work visa is required to apply for a work permit.",
+            "source": "Zambian Immigration Authority"
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Businesspersons attending meetings or conferences"
+        ],
+        "duration": "30 days",
+        "extendable": false,
+        "work_rights": "No work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not permit employment.",
+            "source": "Zambian Immigration Authority"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Reside in Zambia for 183 days or more in a tax year"
+      ],
+      "income_tax_rates": "10% to 37.5% based on income brackets",
+      "tax_year": "April 1 to March 31",
+      "filing_deadlines": "June 30",
+      "tax_treaties": [
+        "United Kingdom",
+        "South Africa",
+        "China"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt under certain conditions"
+      ],
+      "double_taxation_agreements": [
+        "United Kingdom",
+        "South Africa"
+      ],
+      "legal_notes": [
+        {
+          "note": "Zambia has double taxation agreements with several countries to prevent double taxation of income.",
+          "source": "Zambia Revenue Authority"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension",
+        "Health insurance"
+      ],
+      "contribution_rates": "5% of gross salary",
+      "exemptions": [
+        "Short-term contracts under 6 months"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees, including expatriates.",
+          "source": "National Pension Scheme Authority"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Work Permit"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Patents and Companies Registration Agency (PACRA)",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Subject to standard income tax rates",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax laws.",
+          "source": "PACRA"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Zambia does not currently offer a specific visa for digital nomads.",
+          "source": "Zambian Immigration Authority"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "2,650 ZMW per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "1.5 times the regular pay rate",
+      "paid_leave_entitlement": "24 days per year",
+      "maternity_paternity_leave": "12 weeks maternity leave",
+      "termination_rules": "Notice period of 1 month required",
+      "legal_notes": [
+        {
+          "note": "Employment rights are governed by the Employment Act, Chapter 268 of the Laws of Zambia.",
+          "source": "Ministry of Labour and Social Security"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors reserved for Zambian nationals"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Partnership",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "No minimum capital requirement",
+      "foreign_ownership_limits": "Up to 100% foreign ownership allowed",
+      "legal_notes": [
+        {
+          "note": "Foreign investors are encouraged, with incentives available in priority sectors.",
+          "source": "Zambia Development Agency"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "All employment and business activities must comply with Zambian laws and regulations.",
+        "source": "Government of Zambia"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Zambia",
+    "summary": "Zambia is known for its warm hospitality and diverse cultural heritage. Understanding local customs and etiquette is essential for expats to integrate smoothly into Zambian society. Respect for elders, polite greetings, and modesty are highly valued.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Use a handshake when greeting, often accompanied by a slight nod or bow.",
+          "It is polite to ask about someone's health or family as part of the greeting."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Respect for Elders",
+        "practices": [
+          "Elders are highly respected, and it is customary to greet them first.",
+          "Use titles such as 'Ba' before the first name to show respect."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Community Involvement",
+        "practices": [
+          "Participate in community events and gatherings.",
+          "Offer help and be willing to share with neighbors."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with the index finger",
+        "severity": "Mild",
+        "context": "General interactions",
+        "recommendation": "Use an open hand or nod to indicate direction."
+      },
+      {
+        "description": "Discussing politics or criticizing the government",
+        "severity": "Severe",
+        "context": "Public discussions",
+        "recommendation": "Avoid political discussions unless you are familiar with the views of those present."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may start late.",
+        "Begin with informal conversation before discussing business."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but appreciated.",
+        "If giving a gift, choose something modest and avoid overly expensive items."
+      ],
+      "negotiation_style": [
+        "Zambians prefer a collaborative approach to negotiations.",
+        "Building a personal relationship is important before closing deals."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Take a moment to read the card before putting it away."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "It is customary to eat with the right hand."
+      ],
+      "common_dishes": [
+        "Nshima",
+        "Kapenta",
+        "Chikanda"
+      ],
+      "dining_customs": [
+        "Meals are often communal, and sharing is common.",
+        "Compliment the host on the food."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory. A 5-10% tip is standard in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Muli bwanji?",
+          "pronunciation": "Moo-lee bwahn-jee",
+          "meaning": "How are you?",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Zikomo",
+          "pronunciation": "Zee-ko-mo",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Ba",
+        "Bwana"
+      ],
+      "tone_and_volume": "Maintain a polite and moderate tone. Loud or aggressive speech is considered rude.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal finances"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Use in informal settings to show agreement."
+        },
+        {
+          "description": "Waving hand",
+          "meaning": "Greeting or farewell",
+          "appropriate_use": "Use when meeting or leaving someone."
+        }
+      ],
+      "personal_space": "Zambians are comfortable with close personal space, especially among friends and family.",
+      "touching": "Handshakes are common; hugs are reserved for close friends.",
+      "eye_contact": "Maintain eye contact during conversations, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "Islam",
+        "Traditional African religions"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays",
+        "Prayer before meals"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting religious sites.",
+        "Remove shoes when entering certain places of worship."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25th",
+          "significance": "Celebration of the birth of Jesus Christ.",
+          "public_observances": "Church services and family gatherings."
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "Varies based on lunar calendar",
+          "significance": "Marks the end of Ramadan, the Islamic holy month of fasting.",
+          "public_observances": "Prayers, feasting, and giving to charity."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest clothing is recommended.",
+      "business": "Formal attire such as suits and dresses.",
+      "religious_sites": "Modest clothing that covers shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches, but cover up when leaving the beach area."
+    },
+    "tipping_culture": "Tipping is not obligatory but appreciated. A 5-10% tip is common in restaurants and for services.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings, especially when visiting someone's home.",
+      "Avoid overly expensive gifts; a small token is sufficient."
+    ],
+    "public_behavior": [
+      "Public displays of affection are generally frowned upon.",
+      "It is polite to greet people when entering a room or joining a group."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as food or drink, when visiting someone's home.",
+      "Remove shoes if requested by the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Western Province",
+        "notable_differences": [
+          "The Lozi people have distinct cultural practices, including the Kuomboka ceremony."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Cultural practices and customs are protected under Zambian law, and respect for these is expected from all residents.",
+        "source": "Government of Zambia"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Zambia",
+    "summary": "Zambia's internet infrastructure is developing, with improvements in broadband and mobile connectivity. While urban areas have better access, rural regions still face challenges. Expats and digital nomads should consider mobile data plans and local ISPs for reliable internet access.",
+    "introduction": "Zambia's internet landscape is characterized by a growing mobile internet market and expanding broadband services. The government and private sector are working to improve connectivity across the country, making it more accessible for residents and expats alike.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering broadband and mobile internet services in Zambia.",
+        "apps_websites": [
+          {
+            "name": "Zamtel",
+            "type": "both",
+            "description": "A major telecommunications provider in Zambia offering mobile and fixed internet services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various data plans available starting from ZMW 50 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by locals and expats for reliable mobile and broadband services.",
+            "local_alternatives": [],
+            "international_alternatives": [
+              {
+                "name": "MTN Zambia",
+                "type": "both",
+                "description": "Another leading provider offering competitive mobile and internet services.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android",
+                  "Web"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Data plans starting from ZMW 30 per month.",
+                "popularity_score": 9,
+                "user_base_description": "Popular among both locals and expats for extensive coverage.",
+                "links": {
+                  "website": "https://www.mtn.zm",
+                  "app_store": "https://apps.apple.com/app/mtn-zambia/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.mtn.zambia"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.zamtel.zm",
+              "app_store": "https://apps.apple.com/app/zamtel/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.zamtel"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 20% of the population has internet access.",
+      "mobile_usage": "Mobile phones are the primary means of accessing the internet, with over 90% mobile penetration.",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Urban areas like Lusaka and Ndola have better internet infrastructure.",
+        "Rural areas may experience slower speeds and less reliable connections."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet services are regulated by the Zambia Information and Communications Technology Authority (ZICTA).",
+        "source": "ZICTA"
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for communication and news.",
+      "WhatsApp and Facebook are the most popular platforms."
+    ],
+    "recent_trends": [
+      "Increasing investment in fiber optic networks.",
+      "Growing popularity of mobile money services."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for better mobile internet rates.",
+      "Check with multiple ISPs for the best broadband deals in your area."
+    ]
+  },
+  "language": {
+    "summary": "Zambia is a multilingual country with English as the official language, widely used in government, business, and education. However, local languages are commonly spoken in daily life, with Bemba, Nyanja, Tonga, and Lozi being the most prevalent. Expats will find English sufficient for most interactions, but learning a local language can enhance cultural integration.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "English is the primary language of instruction and business.",
+      "Most Zambians are fluent in English, especially in urban areas."
+    ],
+    "percentageOfSpeakers": 2,
+    "useInBusiness": "English is the dominant language in business settings, facilitating communication for expats.",
+    "useInTourism": "English is widely used in the tourism industry, making it easy for expats and tourists to navigate.",
+    "keyPhrases": [
+      {
+        "phrase": "Hello",
+        "pronunciation": "He-lo",
+        "meaning": "A common greeting"
+      },
+      {
+        "phrase": "Thank you",
+        "pronunciation": "Thank yoo",
+        "meaning": "Expression of gratitude"
+      }
+    ],
+    "majorDialects": [],
+    "otherSpokenLanguages": [
+      {
+        "name": "Bemba",
+        "percentage": 33,
+        "regions": [
+          "Northern Province",
+          "Copperbelt Province"
+        ],
+        "usefulnessForExpats": "Useful for social interactions in the northern regions."
+      },
+      {
+        "name": "Nyanja",
+        "percentage": 15,
+        "regions": [
+          "Lusaka",
+          "Eastern Province"
+        ],
+        "usefulnessForExpats": "Helpful in Lusaka and surrounding areas."
+      },
+      {
+        "name": "Tonga",
+        "percentage": 11,
+        "regions": [
+          "Southern Province"
+        ],
+        "usefulnessForExpats": "Useful for communication in the southern regions."
+      },
+      {
+        "name": "Lozi",
+        "percentage": 6,
+        "regions": [
+          "Western Province"
+        ],
+        "usefulnessForExpats": "Beneficial for cultural integration in the west."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A language learning app that offers courses in English and some local languages.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers resources for learning English and understanding local languages.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages",
+          "title": "BBC Languages"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-study",
+          "Cultural insights"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Local Language Classes",
+        "description": "In-person classes offered in major cities for learning local languages.",
+        "cost": "Varies",
+        "bestFor": [
+          "In-depth learning",
+          "Cultural immersion"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "English is the official language of Zambia, as per the Constitution of Zambia.",
+        "source": "Government of Zambia"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Zambia is governed by both civil and customary laws. Civil marriages are registered under the Marriage Act, while customary marriages follow traditional practices. Foreign marriages are recognized if they comply with Zambian law.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Zambia is regulated by the Marriage Act and the Local Courts Act for customary marriages.",
+        "source": "Government of Zambia"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Zambia",
+      "Good character",
+      "Basic knowledge of English or a local language"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Zambian marriages are generally recognized abroad if they comply with the legal requirements of the foreign country.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Proof of birth and age.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Proof that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Notice of Marriage",
+          "description": "Submit a notice of marriage at the local civic center.",
+          "estimated_time": "21 days",
+          "location": "Local Civic Center",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony in the presence of a registrar and witnesses.",
+          "estimated_time": "1 day",
+          "estimated_cost": "ZMW 500",
+          "location": "Registrar's Office or approved venue",
+          "documents_needed": [
+            "Notice of Marriage",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Marriage Certificate Issuance",
+          "description": "Obtain the official marriage certificate from the registrar.",
+          "estimated_time": "1 week",
+          "location": "Registrar's Office",
+          "documents_needed": [
+            "Marriage Ceremony Documentation"
+          ]
+        }
+      ],
+      "total_estimated_time": "4 weeks",
+      "total_estimated_cost": "ZMW 500"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Islamic",
+        "Hindu"
+      ],
+      "notes": "Religious marriages must be registered with the civil authorities to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Legal advice for both parties",
+        "Registration with the local court"
+      ],
+      "notes": "Prenuptial agreements are recognized under Zambian law if they comply with legal standards."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise agreed.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Inheritance laws follow customary or statutory laws, depending on the marriage type."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Permit",
+      "duration": "2 years",
+      "extension_options": [
+        "Renewable upon application"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Financial support evidence",
+        "Police clearance"
+      ]
+    },
+    "divorce_information": {
+      "process": "File a petition for divorce at the High Court or Local Court for customary marriages.",
+      "grounds": [
+        "Adultery",
+        "Desertion",
+        "Irretrievable breakdown of marriage"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "Zambia's media landscape is diverse, with a mix of state-owned and private outlets providing news and entertainment. English is the primary language for most media, making it accessible to expats. While press freedom is constitutionally guaranteed, there are occasional reports of government influence over media content.",
+    "media_landscape_overview": "Zambia's media is characterized by a combination of traditional and digital platforms. State-owned media outlets dominate the landscape, but private newspapers, radio, and online platforms also play a significant role. English-language media is prevalent, catering to both locals and the expatriate community.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "While Zambia has a relatively open media environment, there are concerns about government interference and self-censorship among journalists.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Zambia Daily Mail",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.daily-mail.co.zm",
+        "description": "A state-owned daily newspaper providing national news coverage.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "print",
+          "online"
+        ]
+      },
+      {
+        "name": "Zambia National Broadcasting Corporation (ZNBC)",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.znbc.co.zm",
+        "description": "The national broadcaster offering television and radio services.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "television",
+          "radio",
+          "online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Mast",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.themastonline.com",
+        "description": "An independent newspaper known for its critical stance on government issues.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "print",
+          "online"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Lusaka",
+        "description": "The capital city with a vibrant media scene, including several radio stations and newspapers.",
+        "local_outlets": [
+          {
+            "name": "Radio Phoenix",
+            "type": "radio",
+            "language": [
+              "English"
+            ],
+            "website": "http://www.radiophoenix.co.zm",
+            "description": "A popular radio station offering news, talk shows, and music.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 8,
+            "available_platforms": [
+              "radio",
+              "online"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Lusaka Times",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.lusakatimes.com",
+        "description": "An online news platform providing coverage of national and international news, with a focus on issues relevant to expats.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "online"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Mwebantu",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.mwebantu.com",
+          "description": "A popular social media-based news outlet providing updates on Zambian news and events.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online",
+            "social media"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Zambia Reports",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.zambiareports.com",
+          "description": "An online news aggregator offering a wide range of news articles from various sources.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "online"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/network/africa/zambia/",
+          "title": "Expat.com Zambia Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to online news platforms for the most up-to-date information.",
+      "Follow local social media pages for real-time updates and community news.",
+      "Be aware of potential biases in state-owned media outlets."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Zambia is regulated by the Independent Broadcasting Authority and the Zambia Information and Communications Technology Authority.",
+        "source": "Zambia Information and Communications Technology Authority"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Zambia offers a variety of meetups and social groups for expats, focusing on community building, language exchange, and social integration. Expats can find opportunities to connect with locals and other expatriates through various platforms and events.",
+    "legal_notes": [
+      {
+        "note": "All social gatherings and events must comply with local laws and regulations, including any health and safety guidelines.",
+        "source": "Government of Zambia"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities. Expats can join groups related to their interests and attend events.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, professionals",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various Facebook groups cater to expats in Zambia, offering a space to share information and organize meetups.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "The Lusaka Club",
+        "type": "offline",
+        "description": "A social club in Lusaka offering sports facilities, dining, and event spaces for members and guests.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, families",
+        "cost": "Membership fees apply"
+      },
+      {
+        "name": "The Misty Jazz Restaurant & Café",
+        "type": "offline",
+        "description": "A popular venue in Lusaka for live music and social gatherings, often hosting expat meetups.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, music enthusiasts",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Lusaka Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular meetup for expats in Lusaka to network, share experiences, and socialize.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Lusaka-Expat-Meetup",
+            "title": "Lusaka Expat Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Lusaka"
+        ],
+        "entry_requirements": "Open to all expats and locals",
+        "cost_range": "Free to low-cost"
+      },
+      {
+        "name": "Zambia Language Exchange",
+        "frequency": "Bi-weekly",
+        "description": "An event for language enthusiasts to practice English and local languages in a friendly environment.",
+        "typical_attendance": "15-30 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/ZambiaLanguageExchange",
+            "title": "Zambia Language Exchange"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Lusaka",
+          "Ndola"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Lusaka International Community",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "500+ members",
+        "established": "2010",
+        "description": "A community for expats living in Lusaka to connect, share resources, and organize social events.",
+        "membership_requirements": "Open to all expats and interested locals",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural events",
+          "Family gatherings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/LusakaInternationalCommunity",
+            "title": "Lusaka International Community"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Zambian Cultural Society",
+        "focus": [
+          "Cultural Exchange",
+          "Traditional Events"
+        ],
+        "size": "300+ members",
+        "established": "2005",
+        "description": "A group dedicated to promoting Zambian culture and traditions through events and workshops.",
+        "membership_requirements": "Open to all interested in Zambian culture",
+        "typical_activities": [
+          "Cultural workshops",
+          "Traditional dance events"
+        ],
+        "links": [
+          {
+            "url": "https://www.zambianculturalsociety.org",
+            "title": "Zambian Cultural Society"
+          }
+        ],
+        "platforms": [
+          "Website"
+        ],
+        "language_requirements": [
+          "English",
+          "Local languages"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Zambia Business Network",
+        "industry": "Business",
+        "description": "A network for professionals in Zambia to connect, share opportunities, and collaborate on projects.",
+        "key_organizations": [
+          {
+            "name": "Zambia Chamber of Commerce",
+            "type": "Business Association",
+            "description": "A leading organization promoting business interests in Zambia.",
+            "links": [
+              {
+                "url": "https://www.zacci.co.zm",
+                "title": "Zambia Chamber of Commerce"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Breakfast",
+            "frequency": "Monthly",
+            "description": "A networking event for business professionals to discuss industry trends and opportunities.",
+            "typical_attendance": "30-60 people",
+            "links": [
+              {
+                "url": "https://www.zacci.co.zm/events",
+                "title": "Zambia Chamber of Commerce Events"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Lusaka"
+            ],
+            "entry_requirements": "Open to business professionals",
+            "cost_range": "Moderate"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social gatherings in Zambia often include both locals and expats, fostering a diverse environment.",
+        "Community involvement is highly valued, with many events focusing on cultural exchange."
+      ],
+      "etiquette_tips": [
+        "Be open to participating in local customs and traditions.",
+        "Respect cultural differences and engage with locals to learn more about Zambian culture."
+      ],
+      "common_misconceptions": [
+        "Expats often assume English is the only language spoken, but local languages are widely used."
+      ],
+      "friendship_formation": "Building friendships often involves participating in community events and showing genuine interest in local culture.",
+      "business_networking": "Networking is essential in Zambia, with many opportunities available through industry events and social gatherings."
+    },
+    "city_specific_info": [
+      {
+        "city": "Lusaka",
+        "description": "The capital city of Zambia, offering a vibrant mix of cultural, social, and business opportunities for expats.",
+        "popular_areas": [
+          "Longacres",
+          "Woodlands",
+          "Roma"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but exercise caution in crowded areas.",
+        "transportation_tips": "Taxis and minibuses are common; consider using ride-hailing apps for convenience."
+      },
+      {
+        "city": "Ndola",
+        "description": "A major city in the Copperbelt Province, known for its industrial activities and expat community.",
+        "popular_areas": [
+          "Itawa",
+          "Kansenshi"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Relatively safe, but be aware of petty crime.",
+        "transportation_tips": "Local buses and taxis are available; car rentals can be a convenient option."
+      }
+    ],
+    "seasonal_considerations": [
+      "During the rainy season (November to April), some outdoor events may be affected by weather conditions."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events provide a platform for expats and locals to practice languages and learn about each other's cultures.",
+      "options": [
+        "Informal meetups",
+        "Structured language classes"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Zambia Retirees Club",
+          "focus": [
+            "Retirement Planning",
+            "Social Activities"
+          ],
+          "size": "100+ members",
+          "established": "2015",
+          "description": "A community for retirees to connect, share experiences, and participate in social activities.",
+          "membership_requirements": "Open to retirees and those planning retirement",
+          "typical_activities": [
+            "Monthly luncheons",
+            "Travel excursions"
+          ],
+          "links": [
+            {
+              "url": "https://www.zambiaretireesclub.org",
+              "title": "Zambia Retirees Club"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Travel and leisure activities"
+      ],
+      "considerations": [
+        "Access to healthcare and social services is important for retirees."
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Zambia Family Network",
+          "focus": [
+            "Family Activities",
+            "Child-friendly Events"
+          ],
+          "size": "200+ families",
+          "established": "2012",
+          "description": "A network for families in Zambia to connect and participate in child-friendly activities.",
+          "membership_requirements": "Open to families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.zambiafamilynetwork.org",
+              "title": "Zambia Family Network"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Safety and accessibility of venues are key for family events."
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Zambia",
+    "summary": "Zambia's real estate market offers a range of options for expats, from modern apartments in urban areas to spacious houses in suburban settings. While foreigners face restrictions on land ownership, they can purchase property on a leasehold basis. Popular expat areas include Lusaka and Livingstone, known for their amenities and international communities.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year lease"
+      ],
+      "renewal_options": [
+        "Renewable upon application"
+      ],
+      "notes": [
+        "Leasehold agreements require government approval."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can purchase property on a leasehold basis but cannot own freehold land.",
+        "source": "Zambian Ministry of Lands"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "USD 50,000 - 150,000",
+        "notes": [
+          "Condos are popular in urban areas like Lusaka."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "USD 200,000 - 500,000",
+        "notes": [
+          "Villas offer more privacy and are often located in gated communities."
+        ],
+        "suitable_for": [
+          "Families",
+          "Executives"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "USD 100,000 - 300,000",
+        "notes": [
+          "Houses are available in both urban and suburban areas."
+        ],
+        "suitable_for": [
+          "Families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Lusaka",
+        "description": "The capital city, offering a mix of modern amenities and cultural experiences.",
+        "average_price_per_sqm": 1500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "International schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Livingstone",
+        "description": "Known for its proximity to Victoria Falls and a vibrant expat community.",
+        "average_price_per_sqm": 1200,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Tourist attractions",
+          "Outdoor activities",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Conduct due diligence and property inspection.",
+        "Sign a sale agreement and pay a deposit.",
+        "Obtain government approval for leasehold.",
+        "Complete the transaction and register the property."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Sale agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "8-12%",
+      "term_lengths": [
+        "10 years",
+        "20 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners with stable income."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Investor Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Investment in property",
+          "Proof of funds",
+          "Police clearance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Investor visa holders can purchase property on a leasehold basis."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 10,
+      "stamp_duty": 5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are based on the assessed value of the property."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Zambia Property Centre",
+        "website": "https://www.zambiapropertycentre.com",
+        "contact": "info@zambiapropertycentre.com",
+        "email": "info@zambiapropertycentre.com",
+        "phone": "+260 211 123456",
+        "legal_notes": [
+          {
+            "note": "Registered with the Zambian Real Estate Association.",
+            "source": "Zambian Real Estate Association"
+          }
+        ],
+        "image_url": "https://www.zambiapropertycentre.com/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Understanding legal terminology"
+      ],
+      "tips": [
+        "Hire a local lawyer for legal assistance."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.zambianrealestate.org",
+        "title": "Zambian Real Estate Association"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Zambia",
+    "summary": "Zambia's transportation system is developing, with a mix of public transport options, ride-hailing services, and road networks. While major cities like Lusaka have better infrastructure, rural areas may face challenges. Expats should consider local driving conditions and public transport availability when planning their mobility.",
+    "majorCities": [
+      {
+        "name": "Lusaka",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Central bus station",
+          "Ride-hailing services available"
+        ]
+      },
+      {
+        "name": "Ndola",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Proximity to Copperbelt region",
+          "Local bus services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Zambia Railways",
+        "type": "train",
+        "coverage": [
+          "Lusaka",
+          "Livingstone",
+          "Copperbelt"
+        ],
+        "operatingHours": "6 AM - 8 PM",
+        "paymentOptions": [
+          "Cash",
+          "Mobile Money"
+        ],
+        "fareEstimates": {
+          "basic": "ZMW 50",
+          "premium": "ZMW 150"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "url": "http://www.zamrail.org",
+            "title": "Zambia Railways"
+          }
+        ],
+        "tips": [
+          "Book tickets in advance for long-distance travel.",
+          "Trains may experience delays, so plan accordingly."
+        ]
+      },
+      {
+        "name": "Lusaka Bus Services",
+        "type": "bus",
+        "coverage": [
+          "Lusaka",
+          "Ndola",
+          "Kitwe"
+        ],
+        "operatingHours": "5 AM - 10 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "ZMW 5",
+          "daily": "ZMW 20",
+          "monthly": "ZMW 300"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Keep an eye on personal belongings."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Ulendo",
+        "availability": [
+          "Lusaka",
+          "Ndola"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Mobile Money"
+        ],
+        "averageCost": "ZMW 30 for a 10 km ride",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.ulendo",
+            "title": "Ulendo App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check fare estimates before booking.",
+          "Ensure your phone is charged for navigation."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid international driving permit",
+          "Home country license"
+        ],
+        "residents": [
+          "Zambian driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies; good in urban areas, poor in rural regions",
+      "trafficLevels": "Moderate to heavy in cities",
+      "parkingAvailability": "Limited in city centers, more available in suburbs",
+      "fuelCost": "ZMW 20 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Europcar"
+        ],
+        "averageCosts": "ZMW 500 per day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Drive cautiously, especially at night.",
+        "Be aware of pedestrians and livestock on rural roads."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Lusaka to Livingstone",
+            "Lusaka to Ndola"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.busbookings.com",
+              "title": "Bus Bookings"
+            }
+          ],
+          "averageCost": "ZMW 150",
+          "comfort": "Basic",
+          "duration": "6-8 hours"
+        },
+        {
+          "type": "Domestic Flight",
+          "routes": [
+            "Lusaka to Livingstone",
+            "Lusaka to Ndola"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.proflight-zambia.com",
+              "title": "Proflight Zambia"
+            }
+          ],
+          "averageCost": "ZMW 1,500",
+          "comfort": "Comfortable",
+          "duration": "1 hour"
+        }
+      ],
+      "tips": [
+        "Book flights in advance for better rates.",
+        "Check bus schedules as they may change."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Public buses are the most cost-effective option.",
+      "safetyTips": [
+        "Avoid traveling alone at night.",
+        "Keep valuables secure and out of sight."
+      ],
+      "accessibilityNotes": "Public transport may not be fully accessible for those with mobility issues."
+    },
+    "seasonalConsiderations": [
+      "Roads can be challenging during the rainy season (November to April).",
+      "Plan for potential delays in public transport during heavy rains."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving laws are enforced by the Road Transport and Safety Agency (RTSA).",
+        "source": "RTSA"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Zambia experiences a tropical climate with distinct wet and dry seasons. The country generally enjoys warm temperatures throughout the year, with significant regional variations influenced by altitude. Expats should be prepared for seasonal changes and consider health precautions related to weather conditions.",
+    "climate_classification": "Tropical Savanna Climate (Aw)",
+    "seasons": [
+      {
+        "name": "Rainy Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 90,
+          "evening_percent": 70
+        },
+        "description": "The rainy season is characterized by heavy rainfall and high humidity, with thunderstorms common in the afternoons.",
+        "expat_considerations": [
+          "Flooding can occur in low-lying areas.",
+          "Mosquito-borne diseases are more prevalent; take precautions."
+        ]
+      },
+      {
+        "name": "Cool Dry Season",
+        "months": [
+          "May",
+          "June",
+          "July"
+        ],
+        "temperature": {
+          "average_high_celsius": 24,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 75,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 10,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "This season is cooler and drier, with clear skies and lower humidity, making it a popular time for outdoor activities.",
+        "expat_considerations": [
+          "Nights can be chilly; warm clothing is recommended.",
+          "Ideal time for safaris and outdoor exploration."
+        ]
+      },
+      {
+        "name": "Hot Dry Season",
+        "months": [
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 40,
+          "morning_percent": 50,
+          "evening_percent": 30
+        },
+        "description": "The hot dry season is marked by high temperatures and low humidity, with little to no rainfall.",
+        "expat_considerations": [
+          "Stay hydrated and use sun protection.",
+          "Air conditioning is recommended for comfort."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 60,
+      "seasonal_variations": [
+        {
+          "season": "Rainy Season",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Cool Dry Season",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM10",
+            "Dust"
+          ]
+        },
+        {
+          "season": "Hot Dry Season",
+          "average_aqi": 75,
+          "primary_pollutants": [
+            "PM10",
+            "Smoke"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups may experience mild respiratory issues.",
+        "Prolonged exposure to high AQI levels can affect lung health."
+      ],
+      "best_regions": [
+        "Lusaka",
+        "Livingstone"
+      ],
+      "worst_regions": [
+        "Copperbelt Province"
+      ]
+    },
+    "humidity_overview": "Humidity levels in Zambia vary significantly between the rainy and dry seasons, with the highest levels occurring during the rainy season. Expats should be prepared for high humidity and potential discomfort during these months.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Lusaka",
+          "Western Province"
+        ],
+        "typical_season": [
+          "Rainy Season"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.dmmu.gov.zm",
+            "title": "Disaster Management and Mitigation Unit"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Lusaka",
+        "cities": [
+          "Lusaka"
+        ],
+        "climate_type": "Tropical Savanna",
+        "description": "Lusaka experiences warm temperatures year-round with a distinct rainy season.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher rainfall during the rainy season compared to other regions."
+        ]
+      },
+      {
+        "region": "Copperbelt",
+        "cities": [
+          "Ndola",
+          "Kitwe"
+        ],
+        "climate_type": "Tropical Savanna",
+        "description": "The Copperbelt region has a similar climate to Lusaka but with slightly cooler temperatures.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Cooler temperatures due to higher altitude."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Lusaka",
+          "Livingstone"
+        ],
+        "why": "These regions offer a comfortable climate with less extreme temperatures."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Light sweater for cooler evenings"
+        ]
+      },
+      {
+        "season": "Cool Dry Season",
+        "essentials": [
+          "Warm jacket",
+          "Long pants",
+          "Closed shoes"
+        ],
+        "optional": [
+          "Scarf for chilly mornings"
+        ]
+      },
+      {
+        "season": "Hot Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Hat",
+          "Sunglasses"
+        ],
+        "optional": [
+          "Sunscreen"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Ensure vaccinations are up to date, especially for mosquito-borne diseases.",
+      "Stay hydrated and protect against sun exposure during the hot dry season."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related advisories are issued by the Zambia Meteorological Department.",
+        "source": "Zambia Meteorological Department"
+      }
+    ]
+  }
+}

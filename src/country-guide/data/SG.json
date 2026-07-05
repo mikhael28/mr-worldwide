@@ -1,0 +1,5400 @@
+{
+  "country_code": "SG",
+  "country": "Singapore",
+  "banking": {
+    "country_code": "SG",
+    "country": "Singapore",
+    "summary": "World-class banking system with strong international presence. English primary business language.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1 week",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Employment Pass",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Employment Pass",
+          "NRIC/FIN"
+        ]
+      },
+      {
+        "visa_type": "S Pass",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current"
+        ],
+        "additional_documents": [
+          "S Pass",
+          "NRIC/FIN",
+          "Employment letter"
+        ]
+      },
+      {
+        "visa_type": "Work Permit",
+        "eligible_for_accounts": [
+          "Basic savings"
+        ],
+        "additional_documents": [
+          "Work Permit",
+          "NRIC/FIN",
+          "Employer letter"
+        ]
+      },
+      {
+        "visa_type": "Student Pass",
+        "eligible_for_accounts": [
+          "Student savings"
+        ],
+        "additional_documents": [
+          "Student Pass",
+          "NRIC/FIN",
+          "School enrollment letter"
+        ]
+      },
+      {
+        "visa_type": "Dependent Pass",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current"
+        ],
+        "additional_documents": [
+          "Dependent Pass",
+          "NRIC/FIN",
+          "Sponsor's employment details"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Employment Pass/Valid visa",
+      "Proof of address in Singapore",
+      "Proof of income/employment letter",
+      "NRIC/FIN number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "US tax treaty",
+        "EU tax agreements",
+        "ASEAN agreements"
+      ],
+      "reporting_requirements": [
+        "FATCA for US citizens",
+        "CRS reporting",
+        "Annual tax filing if tax resident"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "I would like to open a bank account",
+          "pronunciation": "Standard English"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "What documents do I need?",
+          "pronunciation": "Standard English"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:30 AM - 3:00 PM, Monday-Friday",
+      "Some branches open on Saturdays until 1:00 PM",
+      "Digital banking widely used and encouraged",
+      "English primary business language",
+      "Queue numbers system in most branches",
+      "Appointment booking recommended for account opening",
+      "Very efficient and professional service"
+    ],
+    "legal_notes": [
+      {
+        "title": "Monetary Authority of Singapore (MAS) Regulations",
+        "content": [
+          "All banks regulated by MAS",
+          "Deposit insurance up to SGD 75,000 per depositor per bank",
+          "Know Your Customer (KYC) requirements strictly enforced"
+        ],
+        "links": [
+          {
+            "title": "MAS Official Website",
+            "url": "https://www.mas.gov.sg/",
+            "description": "Official banking regulations and guidelines"
+          }
+        ]
+      }
+    ],
+    "banks": [
+      {
+        "name": "DBS Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.dbs.com.sg/",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 3000,
+          "checking": 3000,
+          "currency": "SGD"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment Pass",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Orchard Road",
+          "Marina Bay",
+          "Raffles Place",
+          "Tanjong Pagar"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 2,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "SGD"
+        },
+        "locations": {
+          "headquarters": "Singapore",
+          "branch_locator_url": "https://www.dbs.com.sg/index/locator.page"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "OCBC Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.ocbc.com/",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 3000,
+          "currency": "SGD"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "Premier Banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment Pass",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Orchard Road",
+          "CBD",
+          "Holland Village",
+          "East Coast"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 2,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "SGD"
+        },
+        "locations": {
+          "headquarters": "Singapore",
+          "branch_locator_url": "https://www.ocbc.com/personal-banking/locate-us"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "UOB Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.uob.com.sg/",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 3000,
+          "currency": "SGD"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "Privilege Banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment Pass",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Orchard Road",
+          "Raffles Place",
+          "Bugis",
+          "Jurong East"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 2,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "SGD"
+        },
+        "locations": {
+          "headquarters": "Singapore",
+          "branch_locator_url": "https://www.uob.com.sg/personal/locate-us/index.page"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Standard Chartered Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.sc.com/sg/",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 3000,
+          "currency": "SGD"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Priority Banking",
+          "Private Banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment Pass",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Orchard Road",
+          "Marina Bay",
+          "Changi Airport",
+          "Sentosa"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "SGD"
+        },
+        "locations": {
+          "headquarters": "London, UK",
+          "branch_locator_url": "https://www.sc.com/sg/locate-us/"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Citibank Singapore",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.citibank.com.sg/",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 15000,
+          "checking": 15000,
+          "currency": "SGD"
+        },
+        "account_types": [
+          "Citigold",
+          "Citigold Private Client",
+          "Priority Banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment Pass",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Orchard Road",
+          "Raffles Place",
+          "Marina Bay"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "SGD"
+        },
+        "locations": {
+          "headquarters": "New York, USA",
+          "branch_locator_url": "https://www.citibank.com.sg/locate-us"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Diverse cuisine reflecting multicultural society. Strong Chinese, Malay, and Indian influences.",
+    "cost_of_living": {
+      "budget_meal": "SGD 5-10",
+      "mid_range_meal": "SGD 20-40",
+      "high_end_meal": "SGD 80+",
+      "grocery_comparison": "High"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Chinese Singaporean",
+        "description": "Hokkien, Teochew, Cantonese, and Hainanese influences with local adaptations",
+        "signature_dishes": [
+          {
+            "name": "Hainanese Chicken Rice",
+            "description": "Poached chicken served with fragrant rice cooked in chicken stock",
+            "typical_price_range": "SGD 4-8",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains chicken",
+              "Gluten-free rice"
+            ]
+          },
+          {
+            "name": "Char Kway Teow",
+            "description": "Stir-fried flat rice noodles with dark soy sauce, prawns, and Chinese sausage",
+            "typical_price_range": "SGD 4-7",
+            "spice_level": "Mild to Medium",
+            "dietary_notes": [
+              "Contains seafood",
+              "Contains pork"
+            ]
+          },
+          {
+            "name": "Bak Kut Teh",
+            "description": "Pork rib soup with herbs and spices",
+            "typical_price_range": "SGD 8-15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains pork",
+              "Not halal"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Malay Singaporean",
+        "description": "Traditional Malay cuisine with Indonesian influences",
+        "signature_dishes": [
+          {
+            "name": "Nasi Lemak",
+            "description": "Coconut rice served with fried chicken, sambal, and various sides",
+            "typical_price_range": "SGD 3-6",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Halal",
+              "Contains coconut"
+            ]
+          },
+          {
+            "name": "Mee Rebus",
+            "description": "Yellow noodles in spicy gravy with boiled egg and bean sprouts",
+            "typical_price_range": "SGD 3-5",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Halal",
+              "Contains egg"
+            ]
+          },
+          {
+            "name": "Rendang",
+            "description": "Slow-cooked beef in coconut milk and spices",
+            "typical_price_range": "SGD 8-12",
+            "spice_level": "Medium to Hot",
+            "dietary_notes": [
+              "Halal",
+              "Contains coconut"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Indian Singaporean",
+        "description": "South Indian Tamil cuisine with North Indian influences",
+        "signature_dishes": [
+          {
+            "name": "Fish Head Curry",
+            "description": "Large fish head cooked in spicy curry with vegetables",
+            "typical_price_range": "SGD 15-25",
+            "spice_level": "Medium to Hot",
+            "dietary_notes": [
+              "Contains fish",
+              "Vegetarian versions available"
+            ]
+          },
+          {
+            "name": "Roti Prata",
+            "description": "Flaky flatbread served with curry for dipping",
+            "typical_price_range": "SGD 1-3",
+            "spice_level": "Mild to Medium",
+            "dietary_notes": [
+              "Vegetarian",
+              "Contains wheat"
+            ]
+          },
+          {
+            "name": "Biryani",
+            "description": "Fragrant rice dish with meat or vegetables and spices",
+            "typical_price_range": "SGD 8-15",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Halal versions available",
+              "Vegetarian versions available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Peranakan",
+        "description": "Unique fusion of Chinese and Malay culinary traditions",
+        "signature_dishes": [
+          {
+            "name": "Laksa",
+            "description": "Spicy coconut curry noodle soup with prawns and cockles",
+            "typical_price_range": "SGD 4-8",
+            "spice_level": "Medium to Hot",
+            "dietary_notes": [
+              "Contains seafood",
+              "Contains coconut"
+            ]
+          },
+          {
+            "name": "Ayam Buah Keluak",
+            "description": "Chicken stewed with black nuts in rich spicy gravy",
+            "typical_price_range": "SGD 15-25",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains chicken",
+              "Traditional preparation"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Noodles",
+      "Seafood",
+      "Coconut milk",
+      "Chili",
+      "Garlic",
+      "Ginger",
+      "Lemongrass",
+      "Pandan leaves"
+    ],
+    "common_cooking_methods": [
+      "Stir-frying",
+      "Steaming",
+      "Braising",
+      "Grilling",
+      "Deep-frying",
+      "Slow-cooking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Halal",
+        "description": "Islamic dietary laws strictly followed in Muslim establishments",
+        "common_options": [
+          "Halal-certified restaurants",
+          "Malay cuisine",
+          "Middle Eastern food"
+        ],
+        "challenges": [
+          "Limited pork-free Chinese options",
+          "Alcohol restrictions"
+        ],
+        "tips": [
+          "Look for halal certification",
+          "Many hawker stalls are halal",
+          "Ask about ingredients"
+        ]
+      },
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian scene with Buddhist and Hindu influences",
+        "common_options": [
+          "Buddhist vegetarian restaurants",
+          "Indian vegetarian food",
+          "Modern plant-based cafes"
+        ],
+        "challenges": [
+          "Hidden fish sauce in some dishes",
+          "Limited options in traditional hawker centers"
+        ],
+        "tips": [
+          "Specify 'no fish sauce'",
+          "Look for Buddhist restaurants",
+          "Check ingredients carefully"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Increasing vegan options in modern restaurants and cafes",
+        "common_options": [
+          "Dedicated vegan restaurants",
+          "Plant-based cafes",
+          "Some Buddhist establishments"
+        ],
+        "challenges": [
+          "Traditional dishes often contain animal products",
+          "Limited hawker center options"
+        ],
+        "tips": [
+          "Use vegan apps",
+          "Communicate dietary needs clearly",
+          "Bring translation cards"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Limited awareness but growing options in international restaurants",
+        "common_options": [
+          "Rice-based dishes",
+          "Some Thai and Vietnamese restaurants",
+          "International chains"
+        ],
+        "challenges": [
+          "Soy sauce contains gluten",
+          "Limited labeling",
+          "Cross-contamination risks"
+        ],
+        "tips": [
+          "Stick to rice dishes",
+          "Avoid noodles and bread",
+          "Communicate clearly with staff"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water safe to drink",
+        "High food safety standards",
+        "Regular health inspections"
+      ],
+      "street_food_guidance": [
+        "Hawker centers are safe and regulated",
+        "Look for busy stalls with high turnover",
+        "Food is prepared fresh throughout the day",
+        "All hawker centers have health grades displayed"
+      ],
+      "water_safety": "Safe to drink from tap",
+      "common_issues": [
+        "Rare food poisoning cases",
+        "Spicy food may cause stomach upset for newcomers"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Singapore General Hospital: +65 6222 3322",
+          "Mount Elizabeth Hospital: +65 6737 2666"
+        ],
+        "poison_control": "+65 6423 9119"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Western",
+        "availability": "Widely available",
+        "price_comparison": "Expensive",
+        "notable_restaurants": [
+          {
+            "name": "Cut by Wolfgang Puck",
+            "location": "Marina Bay Sands",
+            "price_range": "SGD 100-200",
+            "description": "High-end steakhouse"
+          },
+          {
+            "name": "PS.Cafe",
+            "location": "Multiple locations",
+            "price_range": "SGD 25-50",
+            "description": "Casual Western dining"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Japanese",
+        "availability": "Very common",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Shinji by Kanesaka",
+            "location": "Raffles Hotel",
+            "price_range": "SGD 200-400",
+            "description": "Premium sushi omakase"
+          },
+          {
+            "name": "Ichiban Sushi",
+            "location": "Multiple locations",
+            "price_range": "SGD 15-30",
+            "description": "Casual Japanese dining"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Korean",
+        "availability": "Common",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Jang Su Jang",
+            "location": "Tanjong Pagar",
+            "price_range": "SGD 30-60",
+            "description": "Authentic Korean BBQ"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Thai",
+        "availability": "Very common",
+        "price_comparison": "Affordable to moderate",
+        "notable_restaurants": [
+          {
+            "name": "Nahm",
+            "location": "COMO Metropolitan",
+            "price_range": "SGD 80-150",
+            "description": "Fine dining Thai"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Common",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Osteria Mozza",
+            "location": "Marina Bay Sands",
+            "price_range": "SGD 60-120",
+            "description": "Contemporary Italian"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "NTUC FairPrice",
+        "Cold Storage",
+        "Sheng Siong",
+        "Giant",
+        "Redmart (online)"
+      ],
+      "local_markets": [
+        {
+          "name": "Tekka Centre",
+          "location": "Little India",
+          "specialty": "Indian spices and ingredients",
+          "operating_hours": "6:00 AM - 10:00 PM"
+        },
+        {
+          "name": "Chinatown Complex",
+          "location": "Chinatown",
+          "specialty": "Chinese ingredients and dried goods",
+          "operating_hours": "6:00 AM - 10:00 PM"
+        },
+        {
+          "name": "Geylang Serai Market",
+          "location": "Geylang",
+          "specialty": "Malay ingredients and halal products",
+          "operating_hours": "6:00 AM - 10:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Widely available but expensive",
+      "cost_comparison": "High - 20-30% more expensive than regional average",
+      "online_options": [
+        "Redmart",
+        "Amazon Fresh",
+        "NTUC FairPrice Online",
+        "HonestBee"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing dishes is common",
+        "Use serving spoons for shared dishes",
+        "Wait for elders to start eating"
+      ],
+      "tipping_practices": "Not expected or required",
+      "table_manners": [
+        "Chopsticks and spoon commonly used",
+        "Slurping soup is acceptable",
+        "Finish your food to show appreciation"
+      ],
+      "cultural_notes": [
+        "Hawker centers have tissue packet 'chope' system to reserve seats",
+        "Return trays at food courts",
+        "Respect religious dietary restrictions",
+        "Business lunches are common"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Chinese New Year (Jan-Feb)",
+        "foods": [
+          "Yusheng (prosperity toss)",
+          "Pineapple tarts",
+          "Bak kwa (barbecued pork)"
+        ]
+      },
+      {
+        "season": "Hari Raya (varies)",
+        "foods": [
+          "Ketupat",
+          "Rendang",
+          "Lemang"
+        ]
+      },
+      {
+        "season": "Deepavali (Oct-Nov)",
+        "foods": [
+          "Murukku",
+          "Laddu",
+          "Gulab jamun"
+        ]
+      },
+      {
+        "season": "Durian Season (Jun-Aug)",
+        "foods": [
+          "Fresh durian",
+          "Durian ice cream",
+          "Durian pastries"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Cookery Magic",
+        "location": "Chinatown",
+        "focus": "Local Singaporean dishes",
+        "price_range": "SGD 80-120",
+        "languages_offered": [
+          "English",
+          "Mandarin"
+        ]
+      },
+      {
+        "name": "Shermay's Cooking School",
+        "location": "Chip Bee Gardens",
+        "focus": "Asian and international cuisine",
+        "price_range": "SGD 100-180",
+        "languages_offered": [
+          "English"
+        ]
+      },
+      {
+        "name": "Palate Sensations",
+        "location": "Dempsey Hill",
+        "focus": "International cuisine",
+        "price_range": "SGD 120-200",
+        "languages_offered": [
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "GrabFood",
+      "Foodpanda",
+      "Deliveroo",
+      "WhyQ"
+    ]
+  },
+  "cultural": {
+    "country": "Singapore",
+    "summary": "Multicultural society with strong emphasis on harmony and efficiency. Celebrates diverse religious and cultural festivals.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar calendar for Chinese festivals"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "description": "International New Year celebration",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Start of the Gregorian calendar year",
+        "typical_activities": [
+          "Fireworks at Marina Bay",
+          "Family gatherings",
+          "Shopping sales"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Marina Bay",
+            "Orchard Road"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major celebration for international community"
+          ]
+        }
+      },
+      {
+        "name": "Chinese New Year",
+        "local_name": "春节",
+        "description": "Most important festival for Chinese Singaporeans",
+        "date": {
+          "lunar_date": "1st day of 1st lunar month",
+          "date_description": "Late January to mid-February (2 days)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Lunar New Year celebration, family reunion, prosperity wishes",
+        "typical_activities": [
+          "Lion and dragon dances",
+          "Reunion dinners",
+          "Red packet giving",
+          "Temple visits"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Chinatown",
+            "Chinese temples",
+            "Shopping malls"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Open to all",
+            "Learn about red packet customs",
+            "Respect family time"
+          ]
+        }
+      },
+      {
+        "name": "Good Friday",
+        "description": "Christian commemoration of Jesus Christ's crucifixion",
+        "date": {
+          "date_description": "Friday before Easter Sunday (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Important Christian religious observance",
+        "typical_activities": [
+          "Church services",
+          "Prayer",
+          "Reflection"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Churches",
+            "St. Andrew's Cathedral"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observance",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "Labour Day",
+        "description": "International Workers' Day",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of workers and labor movement",
+        "typical_activities": [
+          "Labor union events",
+          "Family time",
+          "Recreation"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Day off for most workers"
+          ]
+        }
+      },
+      {
+        "name": "Vesak Day",
+        "description": "Buddhist celebration of Buddha's birth, enlightenment, and death",
+        "date": {
+          "lunar_date": "15th day of 4th lunar month",
+          "date_description": "May (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Most important Buddhist festival",
+        "typical_activities": [
+          "Temple visits",
+          "Meditation",
+          "Charitable acts",
+          "Vegetarian meals"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Buddhist temples",
+            "Buddha Tooth Relic Temple"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Temple visits welcome",
+            "Dress modestly",
+            "Remove shoes"
+          ]
+        }
+      },
+      {
+        "name": "Hari Raya Puasa",
+        "local_name": "Eid al-Fitr",
+        "description": "Muslim celebration marking the end of Ramadan",
+        "date": {
+          "lunar_date": "1st day of Shawwal",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "End of fasting month, spiritual renewal, community bonding",
+        "typical_activities": [
+          "Morning prayers",
+          "Family feasts",
+          "Visiting relatives",
+          "Charity giving"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Mosques",
+            "Geylang Serai",
+            "Kampong Glam"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Open houses common",
+            "Dress modestly",
+            "Respect prayer times"
+          ]
+        }
+      },
+      {
+        "name": "National Day",
+        "description": "Singapore's independence celebration",
+        "date": {
+          "fixed_date": "August 9",
+          "date_description": "August 9th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemoration of Singapore's independence in 1965",
+        "typical_activities": [
+          "National Day Parade",
+          "Fireworks",
+          "Flag displays",
+          "Community events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Marina Bay",
+            "Padang",
+            "Heartland areas"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major national celebration",
+            "Tickets needed for parade",
+            "Patriotic atmosphere"
+          ]
+        }
+      },
+      {
+        "name": "Deepavali",
+        "local_name": "Diwali",
+        "description": "Hindu festival of lights",
+        "date": {
+          "lunar_date": "New moon day in Hindu month of Kartik",
+          "date_description": "October or November (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Victory of light over darkness, good over evil",
+        "typical_activities": [
+          "Oil lamp lighting",
+          "Rangoli decorations",
+          "Sweet sharing",
+          "Temple visits"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Little India",
+            "Hindu temples",
+            "Indian community centers"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Open houses common",
+            "Colorful decorations",
+            "Sweet exchanges"
+          ]
+        }
+      },
+      {
+        "name": "Christmas Day",
+        "description": "Christian celebration of Jesus Christ's birth",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian religious celebration, also secular holiday",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving",
+          "Christmas markets"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Orchard Road",
+            "Churches",
+            "Shopping districts"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major celebration for Western expats",
+            "Elaborate decorations",
+            "Shopping season"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Singapore Food Festival",
+        "description": "Annual celebration of Singapore's diverse culinary heritage",
+        "date": {
+          "date_description": "July (varies annually)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Showcase of local and international cuisine",
+        "typical_activities": [
+          "Food tastings",
+          "Cooking demonstrations",
+          "Restaurant promotions",
+          "Street food tours"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Various restaurants",
+            "Hawker centers",
+            "Hotels"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great introduction to local food",
+            "Special menus available",
+            "Food tours popular"
+          ]
+        }
+      },
+      {
+        "name": "Singapore Arts Festival",
+        "description": "International arts and culture festival",
+        "date": {
+          "date_description": "May-June (varies annually)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Celebration of performing and visual arts",
+        "typical_activities": [
+          "Theater performances",
+          "Concerts",
+          "Art exhibitions",
+          "Dance shows"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Esplanade",
+            "Various theaters",
+            "Art galleries"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International performances",
+            "English language shows available",
+            "Advance booking recommended"
+          ]
+        }
+      },
+      {
+        "name": "Great Singapore Sale",
+        "description": "Annual shopping festival",
+        "date": {
+          "date_description": "June-August (varies annually)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 60,
+        "significance": "Major shopping and tourism promotion",
+        "typical_activities": [
+          "Shopping discounts",
+          "Fashion shows",
+          "Product launches",
+          "Tourist promotions"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Orchard Road",
+            "Marina Bay Sands",
+            "Shopping malls"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major shopping opportunity",
+            "Tourist-friendly",
+            "Extended store hours"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Chinatown Chinese New Year Celebrations",
+        "description": "Elaborate Chinese New Year festivities in Chinatown",
+        "date": {
+          "date_description": "January-February (Chinese New Year period)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 45,
+        "significance": "Major Chinese cultural celebration",
+        "typical_activities": [
+          "Street decorations",
+          "Cultural performances",
+          "Traditional markets",
+          "Light displays"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Chinatown"
+          ],
+          "main_celebration_locations": [
+            "Chinatown Street Market",
+            "Buddha Tooth Relic Temple"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tourist-friendly",
+            "Cultural learning opportunity",
+            "Crowded during peak times"
+          ]
+        }
+      },
+      {
+        "name": "Little India Deepavali Celebrations",
+        "description": "Vibrant Deepavali festivities in Little India",
+        "date": {
+          "date_description": "October-November (Deepavali period)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Major Hindu cultural celebration",
+        "typical_activities": [
+          "Street decorations",
+          "Cultural performances",
+          "Traditional shopping",
+          "Food festivals"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Little India"
+          ],
+          "main_celebration_locations": [
+            "Serangoon Road",
+            "Sri Veeramakaliamman Temple"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Colorful celebrations",
+            "Traditional shopping",
+            "Cultural performances"
+          ]
+        }
+      },
+      {
+        "name": "Geylang Serai Hari Raya Bazaar",
+        "description": "Traditional Malay market and festivities for Hari Raya",
+        "date": {
+          "date_description": "Month before Hari Raya Puasa"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Major Malay cultural celebration and preparation",
+        "typical_activities": [
+          "Traditional shopping",
+          "Food stalls",
+          "Cultural performances",
+          "Craft demonstrations"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Geylang Serai"
+          ],
+          "main_celebration_locations": [
+            "Geylang Serai Market",
+            "Malay Heritage Centre"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Traditional crafts available",
+            "Halal food options",
+            "Cultural learning"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "description": "Islamic month of fasting and spiritual reflection",
+        "date": {
+          "lunar_date": "9th month of Islamic calendar",
+          "date_description": "Varies annually (29-30 days)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Holy month of fasting, prayer, and community",
+        "typical_activities": [
+          "Daily fasting",
+          "Evening prayers",
+          "Community iftars",
+          "Charity giving"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Mosques",
+            "Muslim communities"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect fasting hours",
+            "Iftar invitations common",
+            "Reduced business hours"
+          ]
+        }
+      },
+      {
+        "name": "Hungry Ghost Festival",
+        "local_name": "中元节",
+        "description": "Chinese traditional festival honoring deceased ancestors",
+        "date": {
+          "lunar_date": "15th day of 7th lunar month",
+          "date_description": "August-September (varies annually)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Honoring ancestors and appeasing wandering spirits",
+        "typical_activities": [
+          "Burning incense and paper offerings",
+          "Food offerings",
+          "Opera performances",
+          "Temple visits"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Chinese temples",
+            "Void decks",
+            "Chinese communities"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Cultural learning opportunity",
+            "Respect burning ceremonies",
+            "Avoid disturbing offerings"
+          ]
+        }
+      },
+      {
+        "name": "Thaipusam",
+        "description": "Hindu festival honoring Lord Murugan",
+        "date": {
+          "lunar_date": "Full moon in Tamil month of Thai",
+          "date_description": "January-February (varies annually)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Devotion and penance to Lord Murugan",
+        "typical_activities": [
+          "Kavadi processions",
+          "Body piercing rituals",
+          "Temple prayers",
+          "Milk offerings"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Sri Thendayuthapani Temple",
+            "Tank Road"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Intense religious ceremony",
+            "Respectful observation only",
+            "Early morning start"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Racial and Religious Harmony",
+        "content": [
+          "Racial and Religious Harmony Act protects against hate speech",
+          "Mutual respect for all cultures encouraged",
+          "Government promotes multicultural integration"
+        ],
+        "links": [
+          {
+            "title": "Ministry of National Development",
+            "url": "https://www.mnd.gov.sg/",
+            "description": "Information on cultural policies and integration"
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "summary": "High-quality education system with strong emphasis on academic excellence.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Pre-University",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-15",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Government Schools",
+        "description": "Subsidized schools following Singapore national curriculum",
+        "curriculum": [
+          "Singapore national curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Mother tongue (Mandarin/Malay/Tamil)"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "SGD 5-25/month for citizens, SGD 750-1,600/month for foreigners",
+        "admission_requirements": [
+          "Singapore citizenship/PR",
+          "Age-appropriate placement",
+          "School registration"
+        ],
+        "availability": "Limited for foreigners",
+        "notable_examples": [
+          "Raffles Institution",
+          "Hwa Chong Institution",
+          "Nanyang Girls' High School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Private schools offering international curricula",
+        "curriculum": [
+          "IB",
+          "British",
+          "American",
+          "Australian"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Some bilingual programs"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "SGD 20,000-45,000/year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Assessment/interview",
+          "English proficiency"
+        ],
+        "availability": "Open to all nationalities",
+        "notable_examples": [
+          "United World College",
+          "Tanglin Trust School",
+          "Singapore American School",
+          "Australian International School"
+        ]
+      },
+      {
+        "name": "Local Private Schools",
+        "description": "Private schools following local or adapted curricula",
+        "curriculum": [
+          "Singapore curriculum",
+          "Modified international programs"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Bilingual options"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "SGD 8,000-25,000/year",
+        "admission_requirements": [
+          "Application",
+          "Assessment",
+          "Interview"
+        ],
+        "availability": "Open to all",
+        "notable_examples": [
+          "Methodist Girls' School",
+          "CHIJ schools",
+          "Anglo-Chinese School"
+        ]
+      },
+      {
+        "name": "Specialized Schools",
+        "description": "Schools focusing on specific talents or needs",
+        "curriculum": [
+          "Specialized programs",
+          "Arts",
+          "Sports",
+          "STEM"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "Varies by program",
+        "fees_range": "Varies",
+        "admission_requirements": [
+          "Talent assessment",
+          "Portfolio",
+          "Audition/trial"
+        ],
+        "availability": "Competitive admission",
+        "notable_examples": [
+          "School of the Arts",
+          "Singapore Sports School",
+          "NUS High School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Singapore national curriculum",
+      "international_curricula": [
+        "IB",
+        "British",
+        "American"
+      ],
+      "language_requirements": "English primary language",
+      "examination_systems": [
+        "PSLE",
+        "O-Level",
+        "A-Level"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January-December",
+      "terms": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "major_holidays": [
+        "Chinese New Year",
+        "Eid",
+        "Deepavali",
+        "Christmas"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Autonomous Universities",
+          "description": "Top-tier research universities with global recognition",
+          "notable_examples": [
+            "National University of Singapore (NUS)",
+            "Nanyang Technological University (NTU)",
+            "Singapore Management University (SMU)"
+          ]
+        },
+        {
+          "name": "Polytechnics",
+          "description": "Applied learning institutions offering diplomas",
+          "notable_examples": [
+            "Singapore Polytechnic",
+            "Ngee Ann Polytechnic",
+            "Temasek Polytechnic"
+          ]
+        },
+        {
+          "name": "Institute of Technical Education (ITE)",
+          "description": "Vocational and technical education",
+          "notable_examples": [
+            "ITE College Central",
+            "ITE College East",
+            "ITE College West"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions and foreign university campuses",
+          "notable_examples": [
+            "Singapore Institute of Technology",
+            "James Cook University Singapore",
+            "INSEAD"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Joint degree programs",
+        "Exchange programs",
+        "Study abroad opportunities",
+        "International research collaborations"
+      ],
+      "admission_requirements": [
+        "A-Level/IB results",
+        "SAT/ACT scores",
+        "English proficiency (IELTS/TOEFL)",
+        "Personal statement",
+        "Letters of recommendation"
+      ],
+      "visa_information": "Student Pass required for international students studying full-time programs",
+      "scholarship_opportunities": [
+        "Singapore Government Scholarships",
+        "University scholarships",
+        "Corporate sponsorships",
+        "Merit-based awards"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support",
+        "Special needs programs",
+        "Therapy services",
+        "Inclusive education"
+      ],
+      "schools": [
+        "Pathlight School (autism)",
+        "Rainbow Centre schools",
+        "APSN schools",
+        "Metta School"
+      ],
+      "legal_rights": "Equal access to education guaranteed under Singapore Constitution"
+    },
+    "language_considerations": [
+      "English is primary language of instruction",
+      "Mother tongue (Mandarin/Malay/Tamil) required in local schools",
+      "International schools may offer additional language programs",
+      "Bilingual education strongly emphasized"
+    ],
+    "registration_process": [
+      "Research and shortlist schools",
+      "Submit applications (typically 6-12 months in advance)",
+      "Attend school visits and interviews",
+      "Complete assessment tests if required",
+      "Submit required documents and fees",
+      "Await admission decision",
+      "Complete enrollment procedures"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Government schools: SGD 750-1,600/month (foreigners)",
+        "Local private schools: SGD 8,000-25,000/year",
+        "International schools: SGD 20,000-45,000/year",
+        "Universities: SGD 30,000-60,000/year (international students)"
+      ],
+      "additional_costs": [
+        "School uniforms and supplies",
+        "Transportation",
+        "Meals and snacks",
+        "Extracurricular activities",
+        "Textbooks and materials",
+        "School trips and camps"
+      ],
+      "financial_aid_options": [
+        "School-based scholarships",
+        "Government bursaries (for eligible students)",
+        "Corporate sponsorships",
+        "Educational loans"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education (MOE) registration required",
+      "International schools often hold multiple accreditations",
+      "Council of International Schools (CIS) accreditation",
+      "International Baccalaureate Organization authorization",
+      "Cambridge International Examinations recognition"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education",
+        "content": [
+          "Education is compulsory for children aged 6-15",
+          "Parents must ensure regular school attendance",
+          "Homeschooling is not legally recognized"
+        ],
+        "links": [
+          {
+            "title": "Ministry of Education Singapore",
+            "url": "https://www.moe.gov.sg/",
+            "description": "Official education policies and school information"
+          }
+        ]
+      },
+      {
+        "title": "Foreign Student Regulations",
+        "content": [
+          "Student Pass required for international students",
+          "Dependant Pass holders may attend local schools",
+          "School fees significantly higher for non-citizens"
+        ],
+        "links": [
+          {
+            "title": "Immigration & Checkpoints Authority",
+            "url": "https://www.ica.gov.sg/",
+            "description": "Student Pass application and requirements"
+          }
+        ]
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Strong job market with emphasis on skilled workers. Work pass required for foreigners. Competitive salaries and excellent career opportunities.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years (renewable)",
+      "application_process": [
+        "Employer applies for work pass quota",
+        "Submit online application via MOM website",
+        "Provide required documents",
+        "Pay application fees",
+        "Await approval (2-3 weeks)",
+        "Employee applies for entry visa if approved",
+        "Complete medical examination upon arrival",
+        "Collect work pass card"
+      ],
+      "requirements": [
+        "Job offer from Singapore employer",
+        "Relevant qualifications and experience",
+        "Salary meeting minimum requirements",
+        "Medical examination",
+        "Security clearance"
+      ],
+      "processing_time": "2-3 weeks",
+      "cost": "SGD 105-225 (application fee) + SGD 60 (issuance fee)",
+      "renewal_process": [
+        "Apply 6 months before expiry",
+        "Submit updated documents",
+        "Pay renewal fees",
+        "Medical examination if required"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Pass Conditions",
+          "content": [
+            "Cannot change employers without new application",
+            "Must maintain valid employment",
+            "Subject to quota limitations"
+          ],
+          "links": [
+            {
+              "title": "Ministry of Manpower",
+              "url": "https://www.mom.gov.sg/",
+              "description": "Official work pass information and applications"
+            }
+          ]
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Employment Pass (EP)",
+        "purpose": "Skilled professionals and managers",
+        "eligibility": [
+          "University degree or equivalent",
+          "Minimum salary SGD 5,000/month",
+          "Relevant work experience"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "Up to 3 years",
+        "work_rights": "Full work rights in approved occupation",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "S Pass",
+        "purpose": "Mid-skilled workers",
+        "eligibility": [
+          "Diploma or equivalent",
+          "Minimum salary SGD 3,000/month",
+          "Relevant work experience"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "Up to 3 years",
+        "work_rights": "Work rights in approved occupation",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Work Permit",
+        "purpose": "Semi-skilled workers in specific sectors",
+        "eligibility": [
+          "Secondary education",
+          "Sector-specific requirements",
+          "Age restrictions apply"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "Subject to regulations",
+        "work_rights": "Limited to specific sectors",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Tech.Pass",
+        "purpose": "Tech entrepreneurs and leaders",
+        "eligibility": [
+          "Tech industry experience",
+          "Leadership role in tech company",
+          "Minimum salary SGD 25,000/month"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Multiple employers allowed",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Personalised Employment Pass (PEP)",
+        "purpose": "High-earning professionals",
+        "eligibility": [
+          "Current EP holder",
+          "Minimum salary SGD 12,000/month",
+          "Employment history in Singapore"
+        ],
+        "duration": "3 years",
+        "extendable": true,
+        "extension_duration": "3 years",
+        "work_rights": "Not tied to specific employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days or more in Singapore in a calendar year",
+        "Permanent home in Singapore",
+        "Employment exercised in Singapore"
+      ],
+      "income_tax_rates": "Progressive rates: 0% to 22% (residents), 15% to 22% (non-residents)",
+      "tax_year": "Calendar year (January 1 - December 31)",
+      "filing_deadlines": "April 15th (following year)",
+      "tax_treaties": [
+        "Extensive network of 80+ tax treaties",
+        "US tax treaty",
+        "UK tax treaty",
+        "EU member states",
+        "ASEAN countries"
+      ],
+      "special_expat_provisions": [
+        "Tax exemption for short-term employment (up to 60 days)",
+        "Not Ordinarily Resident (NOR) scheme for new residents",
+        "Foreign-sourced income exemptions"
+      ],
+      "double_taxation_agreements": [
+        "Comprehensive network prevents double taxation",
+        "Credit method for foreign taxes paid",
+        "Exemption method for certain income types"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Obligations",
+          "content": [
+            "All residents must file annual tax returns",
+            "IRAS (tax authority) requires accurate reporting",
+            "Penalties for late filing or non-compliance"
+          ],
+          "links": [
+            {
+              "title": "Inland Revenue Authority of Singapore",
+              "url": "https://www.iras.gov.sg/",
+              "description": "Official tax information and filing"
+            }
+          ]
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": false,
+      "benefits_available": [
+        "Work Injury Compensation (mandatory)",
+        "Medical benefits (employer-provided)",
+        "No unemployment benefits for foreigners"
+      ],
+      "contribution_rates": "CPF: 20% employee + 17% employer (Singapore citizens/PRs only)",
+      "exemptions": [
+        "Foreign workers not required to contribute to CPF",
+        "Work Injury Compensation mandatory for all workers"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security for Foreigners",
+          "content": [
+            "CPF contributions not required for work pass holders",
+            "Employers must provide medical insurance",
+            "Work injury compensation mandatory"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Employment Pass for professional services",
+        "Business registration required",
+        "Cannot freelance on dependent passes"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with ACRA",
+        "Obtain necessary licenses",
+        "Apply for appropriate work pass",
+        "Register for GST if applicable"
+      ],
+      "taxation": "Self-employed tax rates apply (0-22% progressive)",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Must have appropriate work authorization",
+            "Business registration mandatory",
+            "Tax obligations same as employees"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Tech.Pass",
+      "requirements": [
+        "Tech industry background",
+        "Leadership role in qualifying company",
+        "Minimum monthly salary SGD 25,000",
+        "Company valuation or funding criteria"
+      ],
+      "duration": "2 years (renewable)",
+      "tax_implications": "Standard Singapore tax rates apply for residents",
+      "legal_notes": [
+        {
+          "title": "Tech.Pass Program",
+          "content": [
+            "Designed for tech entrepreneurs and leaders",
+            "Allows work with multiple employers",
+            "Path to permanent residency available"
+          ],
+          "links": [
+            {
+              "title": "Tech.Pass Information",
+              "url": "https://www.edb.gov.sg/techpass",
+              "description": "Official Tech.Pass program details"
+            }
+          ]
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "No statutory minimum wage (market-determined)",
+      "working_hours": "44 hours per week maximum (8 hours per day)",
+      "overtime_regulations": "1.5x pay for overtime beyond 44 hours/week",
+      "paid_leave_entitlement": "Minimum 14 days annual leave (increases with service)",
+      "maternity_paternity_leave": "16 weeks maternity leave, 2 weeks paternity leave",
+      "termination_rules": "Notice period required (1 week to 1 month based on service)",
+      "legal_notes": [
+        {
+          "title": "Employment Standards",
+          "content": [
+            "Employment Act protects all workers",
+            "Rest day mandatory (1 day per week)",
+            "Public holiday entitlements"
+          ],
+          "links": [
+            {
+              "title": "Ministry of Manpower - Employment Standards",
+              "url": "https://www.mom.gov.sg/employment-practices",
+              "description": "Official employment rights and standards"
+            }
+          ]
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors require local partnership",
+        "Professional services may require local qualifications",
+        "Media and telecommunications have ownership restrictions"
+      ],
+      "company_types": [
+        "Private Limited Company (most common)",
+        "Sole Proprietorship",
+        "Partnership",
+        "Limited Liability Partnership (LLP)",
+        "Branch Office",
+        "Representative Office"
+      ],
+      "minimum_capital_requirements": "SGD 1 for Private Limited Company",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "ACRA registration required for all businesses",
+            "Corporate secretary must be Singapore resident",
+            "At least one local director required"
+          ],
+          "links": [
+            {
+              "title": "ACRA Business Registration",
+              "url": "https://www.acra.gov.sg/",
+              "description": "Official business registration portal"
+            }
+          ]
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Work Pass Compliance",
+        "content": [
+          "Employers and employees must comply with MOM regulations",
+          "Regular quota reviews may affect renewals",
+          "Salary requirements subject to periodic updates"
+        ],
+        "links": [
+          {
+            "title": "Ministry of Manpower",
+            "url": "https://www.mom.gov.sg/",
+            "description": "Comprehensive employment and work pass information"
+          }
+        ]
+      },
+      {
+        "title": "Employment Disputes",
+        "content": [
+          "Tripartite Alliance for Dispute Management (TADM)",
+          "Employment Claims Tribunals for unresolved disputes",
+          "Mediation services available"
+        ],
+        "links": [
+          {
+            "title": "TADM Services",
+            "url": "https://www.tadm.sg/",
+            "description": "Employment dispute resolution services"
+          }
+        ]
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Singapore",
+    "summary": "Multicultural society with emphasis on respect, harmony, and efficiency. Blend of Eastern and Western etiquette practices.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes are common in business settings",
+          "Slight bow or nod shows respect",
+          "Use both hands when giving/receiving items",
+          "Address people by title and surname initially"
+        ],
+        "importance_level": "Important",
+        "regional_variations": [
+          {
+            "region": "Chinese community",
+            "variation": "Slight bow with hands together"
+          },
+          {
+            "region": "Malay community",
+            "variation": "Light handshake, avoid opposite gender contact"
+          },
+          {
+            "region": "Indian community",
+            "variation": "Namaste gesture or handshake"
+          }
+        ]
+      },
+      {
+        "context": "Queue culture",
+        "practices": [
+          "Always queue in orderly fashion",
+          "No cutting in line",
+          "Respect personal space in queues",
+          "Use tissue packets to 'chope' (reserve) seats in hawker centers"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public transport",
+        "practices": [
+          "Give up priority seats to elderly, pregnant, disabled",
+          "Move to center of train/bus",
+          "Keep voices low",
+          "No eating or drinking (except water)"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Face-saving",
+        "practices": [
+          "Avoid public criticism or embarrassment",
+          "Give people opportunity to save face",
+          "Use indirect communication when correcting",
+          "Praise publicly, criticize privately"
+        ],
+        "importance_level": "Essential"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with index finger",
+        "severity": "Moderate",
+        "context": "Social and business interactions",
+        "recommendation": "Use open hand or thumb to point"
+      },
+      {
+        "description": "Showing sole of foot",
+        "severity": "Moderate",
+        "context": "Sitting or religious sites",
+        "recommendation": "Keep feet flat on floor, remove shoes when required"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Mild",
+        "context": "Public spaces",
+        "recommendation": "Keep physical affection minimal in public"
+      },
+      {
+        "description": "Discussing sensitive political topics",
+        "severity": "Severe",
+        "context": "All social situations",
+        "recommendation": "Avoid political criticism, focus on positive aspects"
+      },
+      {
+        "description": "Disrespecting religious practices",
+        "severity": "Severe",
+        "context": "Religious sites and communities",
+        "recommendation": "Learn basic etiquette for each religion, dress modestly"
+      },
+      {
+        "description": "Littering or chewing gum",
+        "severity": "Severe",
+        "context": "Public spaces",
+        "recommendation": "Dispose of waste properly, gum is banned"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Exchange business cards with both hands",
+        "Wait to be seated",
+        "Senior person speaks first",
+        "Allow for silence and reflection time",
+        "Follow up meetings with written summary"
+      ],
+      "gift_giving": [
+        "Not expected in business settings",
+        "If giving, choose modest, quality items",
+        "Avoid leather products for Muslim colleagues",
+        "Present and receive gifts with both hands",
+        "Open gifts when received unless told otherwise"
+      ],
+      "negotiation_style": [
+        "Relationship-building comes first",
+        "Indirect communication style",
+        "Patience and persistence important",
+        "Avoid high-pressure tactics",
+        "Consensus-building preferred",
+        "Face-saving crucial in negotiations"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Receive with both hands and study briefly",
+        "Never write on someone's business card",
+        "Store cards respectfully",
+        "Have cards translated into local languages if possible"
+      ],
+      "dress_code": "Conservative business attire, suits for formal meetings, smart casual for some tech companies"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Use chopsticks and spoon appropriately",
+        "Don't stick chopsticks upright in rice",
+        "Try all dishes offered",
+        "Finish food on your plate",
+        "Compliment the food"
+      ],
+      "common_dishes": [
+        "Chicken rice (national dish)",
+        "Laksa (spicy noodle soup)",
+        "Satay (grilled meat skewers)",
+        "Char kway teow (fried noodles)",
+        "Roti prata (flatbread)"
+      ],
+      "dining_customs": [
+        "Sharing dishes is common",
+        "Use serving spoons for shared dishes",
+        "Tea culture important in Chinese settings",
+        "Halal considerations for Muslim colleagues",
+        "Business lunches are relationship-building opportunities"
+      ],
+      "tipping_practices": "Not expected or required, service charge included"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Lah",
+          "pronunciation": "lah",
+          "meaning": "Emphasis particle",
+          "context": "Casual conversation, adds emphasis or friendliness"
+        },
+        {
+          "phrase": "Can or not?",
+          "pronunciation": "kan or not",
+          "meaning": "Is it possible?",
+          "context": "Asking if something is feasible"
+        },
+        {
+          "phrase": "Chope",
+          "pronunciation": "chop",
+          "meaning": "Reserve/save",
+          "context": "Reserving seats with tissue packets"
+        },
+        {
+          "phrase": "Kiasu",
+          "pronunciation": "kee-ah-soo",
+          "meaning": "Fear of losing out",
+          "context": "Describing competitive behavior"
+        },
+        {
+          "phrase": "Shiok",
+          "pronunciation": "she-ok",
+          "meaning": "Great/fantastic",
+          "context": "Expressing satisfaction, especially with food"
+        }
+      ],
+      "honorifics": [
+        "Uncle/Auntie for older people (respectful)",
+        "Sir/Madam in formal settings",
+        "Mr./Ms./Dr. with surnames",
+        "Boss for supervisors (casual)"
+      ],
+      "tone_and_volume": "Moderate volume, avoid loud conversations in public",
+      "taboo_topics": [
+        "Government criticism",
+        "Racial tensions",
+        "Religious conflicts",
+        "Personal income details",
+        "Family problems"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/okay",
+          "appropriate_use": "Casual approval",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude gesture",
+          "appropriate_use": "Never",
+          "avoid": true
+        },
+        {
+          "description": "Open palm pointing",
+          "meaning": "Polite way to indicate direction",
+          "appropriate_use": "When giving directions",
+          "avoid": false
+        },
+        {
+          "description": "Bowing slightly",
+          "meaning": "Respect and acknowledgment",
+          "appropriate_use": "Formal greetings, showing respect",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Arm's length in casual settings, closer acceptable in crowded areas",
+      "touching": "Minimal touching, handshakes acceptable, avoid opposite gender touching in conservative communities",
+      "eye_contact": "Direct but not prolonged, shows respect and attention"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Buddhism (33%)",
+        "Christianity (18%)",
+        "Islam (14%)",
+        "Taoism (10%)",
+        "Hinduism (5%)",
+        "No religion (20%)"
+      ],
+      "common_practices": [
+        "Remove shoes before entering temples/mosques",
+        "Dress modestly at religious sites",
+        "Respect prayer times",
+        "Don't point feet toward altars",
+        "Photography restrictions at some sites"
+      ],
+      "holy_sites_etiquette": [
+        "Cover shoulders and knees",
+        "Remove hats and sunglasses",
+        "Turn off mobile phones",
+        "Follow designated paths",
+        "Respect worshippers",
+        "Ask permission before photographing"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Chinese New Year",
+          "date_or_period": "January/February",
+          "significance": "Most important Chinese festival",
+          "public_observances": "2 days public holiday, family reunions"
+        },
+        {
+          "name": "Hari Raya Puasa",
+          "date_or_period": "Varies (end of Ramadan)",
+          "significance": "End of fasting month",
+          "public_observances": "Public holiday, open houses"
+        },
+        {
+          "name": "Deepavali",
+          "date_or_period": "October/November",
+          "significance": "Hindu festival of lights",
+          "public_observances": "Public holiday, light decorations"
+        },
+        {
+          "name": "Vesak Day",
+          "date_or_period": "May",
+          "significance": "Buddha's birthday",
+          "public_observances": "Public holiday, temple activities"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Smart casual, modest clothing, comfortable for hot weather",
+      "business": "Conservative suits, long sleeves, closed-toe shoes",
+      "religious_sites": "Modest dress covering shoulders and knees, remove shoes",
+      "beaches_and_tourist_areas": "Casual beachwear acceptable at beaches, cover up elsewhere",
+      "regional_variations": [
+        {
+          "region": "Central Business District",
+          "specific_guidance": "Formal business attire required"
+        },
+        {
+          "region": "Hawker centers",
+          "specific_guidance": "Very casual, focus on comfort"
+        }
+      ]
+    },
+    "tipping_culture": "Not expected, service charge included in bills, rounding up acceptable",
+    "gift_giving": [
+      "Not common in casual social settings",
+      "Bring small gift when invited to homes",
+      "Avoid alcohol for Muslim families",
+      "Flowers or fruit baskets appropriate",
+      "Present gifts with both hands",
+      "Open gifts when received"
+    ],
+    "public_behavior": [
+      "Keep voices low in public transport",
+      "Queue orderly and patiently",
+      "Don't litter (heavy fines)",
+      "Respect personal space",
+      "Help elderly and disabled",
+      "Follow rules and regulations strictly",
+      "Be punctual for appointments"
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering",
+      "Bring small gift for host",
+      "Greet elders first",
+      "Accept offered food and drinks",
+      "Compliment the home",
+      "Don't point feet toward people",
+      "Ask before using bathroom"
+    ],
+    "regional_differences": [
+      {
+        "region": "Chinatown",
+        "notable_differences": [
+          "More traditional Chinese customs",
+          "Mandarin more commonly spoken",
+          "Traditional festivals more prominent"
+        ]
+      },
+      {
+        "region": "Little India",
+        "notable_differences": [
+          "Indian customs and traditions",
+          "Tamil widely spoken",
+          "Hindu practices more visible"
+        ]
+      },
+      {
+        "region": "Kampong Glam",
+        "notable_differences": [
+          "Malay and Arab cultural influences",
+          "Islamic practices prominent",
+          "More conservative dress expectations"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Order and Safety",
+        "content": [
+          "Strict laws against public disturbances",
+          "Heavy fines for littering and vandalism",
+          "Chewing gum banned (except medical)"
+        ],
+        "links": [
+          {
+            "title": "Singapore Police Force",
+            "url": "https://www.police.gov.sg/",
+            "description": "Public safety and legal information"
+          }
+        ]
+      },
+      {
+        "title": "Racial and Religious Harmony",
+        "content": [
+          "Laws against hate speech and religious insensitivity",
+          "Mutual respect for all cultures required",
+          "Sedition Act protects racial harmony"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Singapore",
+    "summary": "Advanced digital infrastructure with high-speed internet widely available. Strong government digitalization initiatives and tech-savvy population.",
+    "introduction": "Singapore boasts world-class digital infrastructure with excellent connectivity, widespread 5G coverage, and a highly connected population. The government's Smart Nation initiative drives digital adoption across all sectors.",
+    "categories": [
+      {
+        "name": "Transportation",
+        "description": "Apps and services for getting around Singapore",
+        "apps_websites": [
+          {
+            "name": "Grab",
+            "type": "app",
+            "description": "Ride-hailing, food delivery, and digital payments",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              },
+              {
+                "name": "Malay",
+                "code": "ms",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Free app, pay per ride/service",
+            "popularity_score": 10,
+            "user_base_description": "Dominant ride-hailing platform, used by majority of population",
+            "links": {
+              "website": "https://www.grab.com/sg/",
+              "app_store": "https://apps.apple.com/sg/app/grab/id647268330",
+              "play_store": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger"
+            }
+          },
+          {
+            "name": "MyTransport.SG",
+            "type": "app",
+            "description": "Official public transport app with real-time information",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              },
+              {
+                "name": "Malay",
+                "code": "ms",
+                "support_level": "full"
+              },
+              {
+                "name": "Tamil",
+                "code": "ta",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by public transport users",
+            "links": {
+              "website": "https://www.mytransport.sg/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Food Delivery",
+        "description": "Popular food delivery platforms",
+        "apps_websites": [
+          {
+            "name": "GrabFood",
+            "type": "app",
+            "description": "Leading food delivery service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Free app, delivery fees apply",
+            "popularity_score": 9,
+            "user_base_description": "Most popular food delivery platform",
+            "links": {
+              "website": "https://food.grab.com/sg/"
+            }
+          },
+          {
+            "name": "Foodpanda",
+            "type": "app",
+            "description": "International food delivery platform",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Free app, delivery fees apply",
+            "popularity_score": 8,
+            "user_base_description": "Second largest food delivery platform",
+            "links": {
+              "website": "https://www.foodpanda.sg/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Digital Payments",
+        "description": "Mobile payment and digital wallet solutions",
+        "apps_websites": [
+          {
+            "name": "PayNow",
+            "type": "both",
+            "description": "Instant bank transfer service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "Integrated in banking apps"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Universal payment system used by all banks",
+            "links": {
+              "website": "https://www.paynow.gov.sg/"
+            }
+          },
+          {
+            "name": "GrabPay",
+            "type": "app",
+            "description": "Digital wallet integrated with Grab services",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used for daily transactions",
+            "links": {
+              "website": "https://www.grab.com/sg/pay/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Government Services",
+        "description": "Digital government services and platforms",
+        "apps_websites": [
+          {
+            "name": "SingPass",
+            "type": "app",
+            "description": "Digital identity for government services",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              },
+              {
+                "name": "Malay",
+                "code": "ms",
+                "support_level": "full"
+              },
+              {
+                "name": "Tamil",
+                "code": "ta",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Essential for all residents and citizens",
+            "links": {
+              "website": "https://www.singpass.gov.sg/"
+            }
+          },
+          {
+            "name": "OneService",
+            "type": "app",
+            "description": "Report municipal issues and feedback",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              },
+              {
+                "name": "Malay",
+                "code": "ms",
+                "support_level": "full"
+              },
+              {
+                "name": "Tamil",
+                "code": "ta",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 7,
+            "user_base_description": "Used by residents for municipal feedback",
+            "links": {
+              "website": "https://www.oneservice.sg/"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shopping",
+        "description": "E-commerce and online shopping platforms",
+        "apps_websites": [
+          {
+            "name": "Shopee",
+            "type": "both",
+            "description": "Leading e-commerce platform",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Chinese",
+                "code": "zh",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Free to browse, seller fees apply",
+            "popularity_score": 9,
+            "user_base_description": "Most popular e-commerce platform",
+            "links": {
+              "website": "https://shopee.sg/"
+            }
+          },
+          {
+            "name": "Lazada",
+            "type": "both",
+            "description": "Major e-commerce platform",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Free to browse, seller fees apply",
+            "popularity_score": 8,
+            "user_base_description": "Second largest e-commerce platform",
+            "links": {
+              "website": "https://www.lazada.sg/"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Very high (88% of population)",
+      "mobile_usage": "Very high (mobile-first society)",
+      "popular_devices": [
+        "Smartphones (iOS and Android)",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Nationwide 5G coverage available",
+        "Free WiFi in most public areas",
+        "Fiber broadband widely available",
+        "Average internet speed among world's fastest",
+        "Government push for digital adoption"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Cybersecurity Laws",
+        "content": [
+          "Cybersecurity Act regulates critical information infrastructure",
+          "Personal Data Protection Act (PDPA) governs data privacy",
+          "Computer Misuse Act criminalizes cyber offenses"
+        ],
+        "links": [
+          {
+            "title": "Cyber Security Agency of Singapore",
+            "url": "https://www.csa.gov.sg/",
+            "description": "Official cybersecurity information and guidelines"
+          }
+        ]
+      },
+      {
+        "title": "Content Regulations",
+        "content": [
+          "Broadcasting Act regulates online content",
+          "Some websites and content may be blocked",
+          "Social media platforms must comply with local laws"
+        ],
+        "links": [
+          {
+            "title": "Media Development Authority",
+            "url": "https://www.imda.gov.sg/",
+            "description": "Media and content regulation information"
+          }
+        ]
+      }
+    ],
+    "cultural_notes": [
+      "High digital literacy across all age groups",
+      "Strong preference for mobile apps over websites",
+      "QR code payments widely adopted",
+      "Government services increasingly digital-first",
+      "Tech-savvy population embraces new digital services quickly",
+      "English is primary language for most digital services"
+    ],
+    "recent_trends": [
+      "Increased adoption of contactless payments post-COVID",
+      "Growth in food delivery and e-commerce",
+      "Government digitalization of services accelerated",
+      "5G rollout completed nationwide",
+      "Smart Nation initiatives expanding",
+      "Fintech innovation hub development"
+    ],
+    "expert_recommendations": [
+      "Download SingPass app immediately upon arrival",
+      "Set up PayNow for easy money transfers",
+      "Use Grab for transportation and food delivery",
+      "Take advantage of free public WiFi networks",
+      "Consider local mobile plans for better data rates",
+      "Explore government digital services for efficiency",
+      "Use QR code payments for convenience"
+    ]
+  },
+  "language": {
+    "summary": "English is the primary language and lingua franca. Singapore is officially multilingual with English, Mandarin, Malay, and Tamil as official languages.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "English is the primary working language",
+      "Most Singaporeans speak English fluently",
+      "All official documents and signs in English",
+      "Education conducted primarily in English"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "English is the primary business language across all sectors",
+    "useInTourism": "English widely spoken in all tourist areas and services",
+    "keyPhrases": [
+      {
+        "phrase": "Can or not?",
+        "pronunciation": "kan or not",
+        "meaning": "Is it possible? / Can you do it?"
+      },
+      {
+        "phrase": "Lah",
+        "pronunciation": "lah",
+        "meaning": "Emphasis particle (adds friendliness or emphasis)"
+      },
+      {
+        "phrase": "Chope",
+        "pronunciation": "chop",
+        "meaning": "To reserve or save (especially seats)"
+      },
+      {
+        "phrase": "Shiok",
+        "pronunciation": "she-ok",
+        "meaning": "Great, fantastic, delicious"
+      },
+      {
+        "phrase": "Kiasu",
+        "pronunciation": "kee-ah-soo",
+        "meaning": "Fear of losing out, competitive"
+      },
+      {
+        "phrase": "Alamak",
+        "pronunciation": "ah-lah-mak",
+        "meaning": "Oh no! / Expression of surprise or dismay"
+      },
+      {
+        "phrase": "Steady lah",
+        "pronunciation": "sted-dee lah",
+        "meaning": "Well done! / Good job!"
+      },
+      {
+        "phrase": "Bojio",
+        "pronunciation": "bo-jee-oh",
+        "meaning": "Why didn't you invite me?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Singlish",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "Majority of population",
+        "description": "Colloquial variety of English with influences from Chinese, Malay, and Tamil languages"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Mandarin Chinese",
+        "percentage": 35,
+        "regions": [
+          "Nationwide, concentrated in Chinese communities"
+        ],
+        "usefulnessForExpats": "Very useful for business and daily interactions in Chinese communities"
+      },
+      {
+        "name": "Malay",
+        "percentage": 13,
+        "regions": [
+          "Nationwide, concentrated in Malay communities"
+        ],
+        "usefulnessForExpats": "Useful for cultural understanding and some business contexts"
+      },
+      {
+        "name": "Tamil",
+        "percentage": 3,
+        "regions": [
+          "Little India and Indian communities"
+        ],
+        "usefulnessForExpats": "Useful for interactions in Indian communities"
+      },
+      {
+        "name": "Hokkien",
+        "percentage": 8,
+        "regions": [
+          "Chinese communities"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly for cultural understanding"
+      },
+      {
+        "name": "Teochew",
+        "percentage": 4,
+        "regions": [
+          "Chinese communities"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly for cultural understanding"
+      },
+      {
+        "name": "Cantonese",
+        "percentage": 3,
+        "regions": [
+          "Chinese communities"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly for cultural understanding"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free language learning app with Mandarin courses",
+        "link": {
+          "title": "Duolingo",
+          "url": "https://www.duolingo.com/",
+          "description": "Popular language learning platform"
+        },
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Self-study"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Singapore Institute of Management (SIM)",
+        "description": "Professional language courses for adults",
+        "link": {
+          "title": "SIM Language Courses",
+          "url": "https://www.sim.edu.sg/",
+          "description": "Professional development courses"
+        },
+        "cost": "SGD 300-800 per course",
+        "bestFor": [
+          "Professional development",
+          "Structured learning"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language Exchange Meetups",
+        "description": "Regular meetups for language practice",
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Cultural exchange"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "National University of Singapore (NUS) Extension",
+        "description": "University-level language courses",
+        "link": {
+          "title": "NUS Extension",
+          "url": "https://www.nus.edu.sg/",
+          "description": "University extension programs"
+        },
+        "cost": "SGD 500-1200 per course",
+        "bestFor": [
+          "Academic approach",
+          "Comprehensive learning"
+        ]
+      },
+      {
+        "type": "App",
+        "name": "HelloTalk",
+        "description": "Language exchange app connecting with native speakers",
+        "link": {
+          "title": "HelloTalk",
+          "url": "https://www.hellotalk.com/",
+          "description": "Language exchange platform"
+        },
+        "cost": "Free with premium features",
+        "bestFor": [
+          "Conversation practice",
+          "Cultural exchange"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Learn Singlish",
+        "description": "Online resources for understanding Singaporean English",
+        "cost": "Free",
+        "bestFor": [
+          "Understanding local culture",
+          "Casual learning"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Policy",
+        "content": [
+          "English, Mandarin, Malay, and Tamil are official languages",
+          "English is the working language of government",
+          "All official documents available in English",
+          "Bilingual education policy in schools"
+        ],
+        "links": [
+          {
+            "title": "Ministry of Education Language Policy",
+            "url": "https://www.moe.gov.sg/",
+            "description": "Official information on language education policy"
+          }
+        ]
+      },
+      {
+        "title": "Language Requirements for Employment",
+        "content": [
+          "English proficiency required for most professional jobs",
+          "Some positions may require additional languages",
+          "Language requirements must be job-relevant"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized. Straightforward process for foreigners with proper documentation. Marriage can lead to permanent residency.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "content": [
+          "Women's Charter governs marriage and divorce",
+          "Minimum age 18 for both parties (21 without parental consent)",
+          "Monogamous marriages only",
+          "Same-sex marriage not recognized"
+        ],
+        "links": [
+          {
+            "title": "Registry of Marriages",
+            "url": "https://www.rom.gov.sg/",
+            "description": "Official marriage registration information"
+          }
+        ]
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "2 years",
+    "naturalization_requirements": [
+      "Married to Singapore citizen for at least 2 years",
+      "Resided in Singapore for at least 2 years",
+      "Good character and conduct",
+      "Basic knowledge of Singapore",
+      "Intention to reside permanently in Singapore"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Widely recognized internationally",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of both parties",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "No expiration"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Proof of legal capacity to marry",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Divorce Certificate",
+        "description": "If previously married and divorced",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "No expiration"
+      },
+      {
+        "name": "Death Certificate of Former Spouse",
+        "description": "If previously married and widowed",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "No expiration"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Notice of Marriage",
+          "description": "Submit notice of intention to marry",
+          "estimated_time": "1 day",
+          "estimated_cost": "SGD 42",
+          "location": "Registry of Marriages",
+          "documents_needed": [
+            "Passports",
+            "Birth certificates",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Waiting Period",
+          "description": "Mandatory 21-day waiting period",
+          "estimated_time": "21 days",
+          "estimated_cost": "No cost",
+          "location": "N/A",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Civil ceremony at ROM or licensed venue",
+          "estimated_time": "1 hour",
+          "estimated_cost": "SGD 32 (ROM) or SGD 200+ (licensed venue)",
+          "location": "Registry of Marriages or licensed venue",
+          "documents_needed": [
+            "Identity documents",
+            "Two witnesses"
+          ]
+        },
+        {
+          "name": "Marriage Certificate",
+          "description": "Obtain official marriage certificate",
+          "estimated_time": "Same day",
+          "estimated_cost": "SGD 10 per copy",
+          "location": "Registry of Marriages",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "SGD 100-300"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Muslim",
+        "Hindu",
+        "Buddhist",
+        "Jewish",
+        "Sikh"
+      ],
+      "notes": "Civil registration required first, religious ceremony can follow"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Both parties must have independent legal advice",
+        "Full disclosure of assets required",
+        "Must be executed before marriage"
+      ],
+      "notes": "Prenuptial agreements are enforceable but subject to court review"
+    },
+    "property_rights": {
+      "joint_property": "Default regime for matrimonial assets",
+      "separate_property": "Pre-marital assets generally remain separate",
+      "inheritance": "Surviving spouse entitled to share of estate"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Long Term Visit Pass (LTVP)",
+      "duration": "1 year (renewable)",
+      "extension_options": [
+        "Annual renewal possible",
+        "Can apply for permanent residency after 2 years"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Valid marriage certificate",
+        "Sponsor's employment details",
+        "Financial support evidence",
+        "Medical examination",
+        "Security clearance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family Justice Courts",
+      "grounds": [
+        "Adultery",
+        "Unreasonable behavior",
+        "Desertion for 2 years",
+        "Separation for 3 years (with consent)",
+        "Separation for 4 years (without consent)"
+      ],
+      "property_division": "Just and equitable division of matrimonial assets",
+      "child_custody": "Best interests of child principle"
+    }
+  },
+  "media": {
+    "summary": "Well-developed media landscape with government influence. Strong English-language media presence serves international community.",
+    "media_landscape_overview": "Singapore has a sophisticated media ecosystem with both state-linked and private outlets. English is widely used, making it accessible for expats. Digital platforms are increasingly important.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Government maintains significant influence over media through ownership and regulation",
+      "source": "Freedom House 2023"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The Straits Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.straitstimes.com/",
+        "description": "Singapore's flagship English-language newspaper",
+        "coverage": "national",
+        "ownership": "Singapore Press Holdings",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "SGD 28/month digital",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Print",
+          "Website",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Channel NewsAsia (CNA)",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.channelnewsasia.com/",
+        "description": "International news channel and website",
+        "coverage": "international",
+        "ownership": "Mediacorp",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "TV",
+          "Website",
+          "Mobile app",
+          "YouTube"
+        ]
+      },
+      {
+        "name": "Lianhe Zaobao",
+        "type": "newspaper",
+        "language": [
+          "Chinese"
+        ],
+        "website": "https://www.zaobao.com.sg/",
+        "description": "Leading Chinese-language newspaper",
+        "coverage": "national",
+        "ownership": "Singapore Press Holdings",
+        "political_leaning": "center",
+        "expat_relevance": 6,
+        "english_section": false
+      },
+      {
+        "name": "Berita Harian",
+        "type": "newspaper",
+        "language": [
+          "Malay"
+        ],
+        "website": "https://www.beritaharian.sg/",
+        "description": "Main Malay-language newspaper",
+        "coverage": "national",
+        "ownership": "Singapore Press Holdings",
+        "political_leaning": "center",
+        "expat_relevance": 4,
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "TODAY",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.todayonline.com/",
+        "description": "Free daily newspaper and online portal",
+        "coverage": "national",
+        "ownership": "Mediacorp",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Website",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "The Business Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.businesstimes.com.sg/",
+        "description": "Business and financial news",
+        "coverage": "national",
+        "ownership": "Singapore Press Holdings",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "SGD 35/month digital"
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Website",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Channel 5",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.mewatch.sg/",
+        "description": "English-language television channel",
+        "coverage": "national",
+        "ownership": "Mediacorp",
+        "political_leaning": "center",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "TV",
+          "Streaming"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Central Singapore",
+        "description": "Main media hub with most major outlets based here",
+        "local_outlets": [
+          {
+            "name": "8Days",
+            "type": "magazine",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.8days.sg/",
+            "description": "Entertainment and lifestyle magazine",
+            "coverage": "national",
+            "ownership": "Mediacorp",
+            "expat_relevance": 6
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Living",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatliving.sg/",
+        "description": "Lifestyle magazine for expatriates",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Print",
+          "Website",
+          "Digital magazine"
+        ]
+      },
+      {
+        "name": "Singapore Expats",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.singaporeexpats.com/",
+        "description": "Online community and information portal for expats",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Website",
+          "Forums"
+        ]
+      },
+      {
+        "name": "Time Out Singapore",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.timeout.com/singapore",
+        "description": "Entertainment and lifestyle guide",
+        "coverage": "national",
+        "ownership": "Time Out Group",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Website",
+          "Mobile app"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "CNA Facebook",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/ChannelNewsAsia",
+          "description": "CNA's official Facebook page",
+          "coverage": "international",
+          "ownership": "Mediacorp",
+          "expat_relevance": 8
+        },
+        {
+          "name": "The Straits Times Facebook",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/TheStraitsTimes",
+          "description": "ST's official Facebook page",
+          "coverage": "national",
+          "ownership": "Singapore Press Holdings",
+          "expat_relevance": 9
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Singapore",
+          "type": "online",
+          "language": [
+            "English",
+            "Chinese",
+            "Malay",
+            "Tamil"
+          ],
+          "website": "https://news.google.com/topstories?hl=en-SG&gl=SG&ceid=SG:en",
+          "description": "Aggregated news from various Singapore sources",
+          "coverage": "national",
+          "ownership": "Google",
+          "expat_relevance": 8
+        }
+      ],
+      "expat_forums": [
+        {
+          "title": "Singapore Expats Forum",
+          "url": "https://forum.singaporeexpats.com/",
+          "description": "Active community forum for expatriates"
+        },
+        {
+          "title": "Reddit Singapore",
+          "url": "https://www.reddit.com/r/singapore/",
+          "description": "Singapore community on Reddit"
+        },
+        {
+          "title": "HardwareZone Forums",
+          "url": "https://forums.hardwarezone.com.sg/",
+          "description": "Popular local forum with expat participation"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "The Straits Times and CNA are most reliable for local news",
+      "TODAY is free and good for daily updates",
+      "Follow CNA and ST on social media for breaking news",
+      "Expat Living magazine helpful for lifestyle information",
+      "Use VPN if accessing international news sites with restrictions",
+      "Local forums provide practical expat advice",
+      "Government websites (gov.sg) for official information"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Broadcasting Act regulates media content",
+          "Newspapers and Printing Presses Act requires licensing",
+          "Online content subject to local laws",
+          "Some international news sites may be restricted"
+        ],
+        "links": [
+          {
+            "title": "Info-communications Media Development Authority",
+            "url": "https://www.imda.gov.sg/",
+            "description": "Media regulation and licensing authority"
+          }
+        ]
+      },
+      {
+        "title": "Press Freedom",
+        "content": [
+          "Media ownership concentrated among few companies",
+          "Government maintains influence through regulation",
+          "Self-censorship common on sensitive topics",
+          "International media generally available"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Vibrant expat and local communities with diverse networking and social opportunities. Strong digital presence and regular events.",
+    "legal_notes": [
+      {
+        "title": "Public Assembly Regulations",
+        "content": [
+          "Public gatherings require permits for groups over 5 people",
+          "Indoor private events generally unrestricted",
+          "Commercial venues handle permits for organized events"
+        ],
+        "links": [
+          {
+            "title": "Singapore Police Force",
+            "url": "https://www.police.gov.sg/",
+            "description": "Information on public assembly regulations"
+          }
+        ]
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Most popular platform for organizing meetups and events",
+        "url": "https://www.meetup.com/cities/sg/singapore/",
+        "popularity_score": 10,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals, professionals, hobbyists",
+        "cost": "Free to join, some events may charge"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Numerous expat and interest-based groups",
+        "url": "https://www.facebook.com/",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Various"
+        ],
+        "typical_demographics": "All demographics",
+        "cost": "Free"
+      },
+      {
+        "name": "Eventbrite",
+        "type": "online",
+        "description": "Professional and social events platform",
+        "url": "https://www.eventbrite.sg/",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professionals, event organizers",
+        "cost": "Free to browse, event-specific pricing"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Informal community groups and coordination",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Various"
+        ],
+        "typical_demographics": "All demographics",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Co-working Spaces",
+        "type": "offline",
+        "description": "WeWork, The Working Capitol, and other spaces host networking events",
+        "popularity_score": 8,
+        "typical_demographics": "Professionals, entrepreneurs",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Bars and Pubs",
+        "type": "offline",
+        "description": "Clarke Quay, Boat Quay, and Orchard Road venues",
+        "popularity_score": 9,
+        "typical_demographics": "Young professionals, expats",
+        "cost": "Drink purchases required"
+      },
+      {
+        "name": "Community Centers",
+        "type": "offline",
+        "description": "Government community centers host various activities",
+        "popularity_score": 7,
+        "typical_demographics": "Local residents, families",
+        "cost": "Usually free or low cost"
+      },
+      {
+        "name": "Hotels and Event Spaces",
+        "type": "offline",
+        "description": "Marina Bay Sands, Raffles Hotel, and other venues",
+        "popularity_score": 8,
+        "typical_demographics": "Business professionals, formal events",
+        "cost": "Higher-end pricing"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Singapore Expat Networking",
+        "frequency": "Weekly",
+        "description": "Regular networking events for expatriates",
+        "typical_attendance": "50-100 people",
+        "platforms": [
+          "Meetup.com",
+          "Facebook"
+        ],
+        "neighborhoods": [
+          "CBD",
+          "Orchard",
+          "Clarke Quay"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "SGD 20-40"
+      },
+      {
+        "name": "Tech Meetups",
+        "frequency": "Bi-weekly",
+        "description": "Technology and startup community events",
+        "typical_attendance": "30-80 people",
+        "platforms": [
+          "Meetup.com",
+          "Eventbrite"
+        ],
+        "neighborhoods": [
+          "CBD",
+          "One-North"
+        ],
+        "entry_requirements": "Tech interest",
+        "cost_range": "Free to SGD 30"
+      },
+      {
+        "name": "Language Exchange",
+        "frequency": "Weekly",
+        "description": "Practice English, Mandarin, and other languages",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Meetup.com",
+          "Facebook"
+        ],
+        "neighborhoods": [
+          "Chinatown",
+          "Little India",
+          "CBD"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free to SGD 15"
+      },
+      {
+        "name": "Sports and Fitness Groups",
+        "frequency": "Multiple times per week",
+        "description": "Running, cycling, football, and other sports",
+        "typical_attendance": "10-30 people",
+        "platforms": [
+          "Meetup.com",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "East Coast",
+          "Marina Bay",
+          "Various parks"
+        ],
+        "entry_requirements": "Fitness level varies",
+        "cost_range": "Free to SGD 25"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "American Association of Singapore",
+        "focus": [
+          "Networking",
+          "Cultural events",
+          "Business"
+        ],
+        "size": "1000+ members",
+        "established": "1973",
+        "description": "Largest American expat organization in Singapore",
+        "membership_requirements": "American citizens and friends",
+        "typical_activities": [
+          "Networking events",
+          "Cultural celebrations",
+          "Business seminars"
+        ],
+        "links": [
+          {
+            "title": "AAS Website",
+            "url": "https://www.aas.org.sg/",
+            "description": "Official American Association website"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Email newsletters"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "British Association Singapore",
+        "focus": [
+          "Networking",
+          "Cultural events",
+          "Charity"
+        ],
+        "size": "800+ members",
+        "established": "1960s",
+        "description": "British expat community organization",
+        "membership_requirements": "British citizens and Commonwealth",
+        "typical_activities": [
+          "Social events",
+          "Charity fundraising",
+          "Cultural activities"
+        ],
+        "links": [
+          {
+            "title": "BAS Website",
+            "url": "https://www.britishassociation.org.sg/",
+            "description": "Official British Association website"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Australian and New Zealand Association",
+        "focus": [
+          "Networking",
+          "Sports",
+          "Social events"
+        ],
+        "size": "600+ members",
+        "established": "1960s",
+        "description": "ANZAC community in Singapore",
+        "membership_requirements": "Australian/NZ citizens and friends",
+        "typical_activities": [
+          "ANZAC Day events",
+          "Sports competitions",
+          "Social gatherings"
+        ],
+        "links": [
+          {
+            "title": "ANZA Website",
+            "url": "https://www.anza.org.sg/",
+            "description": "Official ANZA website"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "German European School Association",
+        "focus": [
+          "Education",
+          "Cultural events",
+          "Networking"
+        ],
+        "size": "400+ members",
+        "established": "1970s",
+        "description": "German and European expat community",
+        "membership_requirements": "German/European citizens and friends",
+        "typical_activities": [
+          "Cultural events",
+          "Educational support",
+          "Networking"
+        ],
+        "links": [],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "German",
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Singapore Hiking and Nature Groups",
+        "focus": [
+          "Outdoor activities",
+          "Nature conservation",
+          "Fitness"
+        ],
+        "size": "500+ members",
+        "established": "2000s",
+        "description": "Local and expat outdoor enthusiasts",
+        "typical_activities": [
+          "Weekend hikes",
+          "Nature photography",
+          "Conservation activities"
+        ],
+        "links": [
+          {
+            "title": "Nature Society Singapore",
+            "url": "https://www.nss.org.sg/",
+            "description": "Nature conservation organization"
+          }
+        ],
+        "platforms": [
+          "Meetup.com",
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Singapore Photography Community",
+        "focus": [
+          "Photography",
+          "Art",
+          "Networking"
+        ],
+        "size": "1000+ members",
+        "established": "2010s",
+        "description": "Photography enthusiasts and professionals",
+        "typical_activities": [
+          "Photo walks",
+          "Workshops",
+          "Exhibitions"
+        ],
+        "links": [],
+        "platforms": [
+          "Facebook",
+          "Instagram"
+        ],
+        "language_requirements": [
+          "English",
+          "Mandarin"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Singapore Fintech Association",
+        "industry": "Financial Technology",
+        "description": "Leading fintech community in Asia",
+        "key_organizations": [
+          {
+            "name": "SFA",
+            "type": "Industry Association",
+            "description": "Main fintech industry body",
+            "links": [
+              {
+                "title": "SFA Website",
+                "url": "https://singaporefintech.org/",
+                "description": "Official fintech association"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Fintech Meetups",
+            "frequency": "Monthly",
+            "description": "Industry networking and knowledge sharing",
+            "typical_attendance": "100-200 people",
+            "cost_range": "Free to SGD 50"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      },
+      {
+        "name": "Singapore Tech Community",
+        "industry": "Technology",
+        "description": "Broad technology and startup ecosystem",
+        "key_organizations": [
+          {
+            "name": "SGTech",
+            "type": "Industry Association",
+            "description": "Singapore's tech industry association",
+            "links": [
+              {
+                "title": "SGTech Website",
+                "url": "https://www.sgtech.org.sg/",
+                "description": "Official tech industry body"
+              }
+            ]
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal networking culture compared to Western countries",
+        "Business cards exchanged frequently",
+        "Relationship-building takes time",
+        "Multicultural environment requires cultural sensitivity"
+      ],
+      "etiquette_tips": [
+        "Arrive on time for events",
+        "Dress appropriately (smart casual minimum)",
+        "Bring business cards",
+        "Be respectful of cultural differences",
+        "Follow up with new connections"
+      ],
+      "common_misconceptions": [
+        "That all expats stick to their own nationality groups",
+        "That locals are not welcoming to foreigners",
+        "That networking is only for business purposes"
+      ],
+      "friendship_formation": "Through shared activities and regular meetup attendance",
+      "business_networking": "Formal events, industry associations, and co-working spaces"
+    },
+    "city_specific_info": [
+      {
+        "city": "Central Singapore",
+        "description": "Main business and expat hub",
+        "popular_areas": [
+          "CBD",
+          "Marina Bay",
+          "Orchard Road"
+        ],
+        "expat_density": "Very high",
+        "safety_considerations": "Very safe, well-lit areas",
+        "transportation_tips": "Excellent MRT connectivity"
+      },
+      {
+        "city": "East Coast",
+        "description": "Popular residential area for expat families",
+        "popular_areas": [
+          "East Coast Park",
+          "Marine Parade",
+          "Katong"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Very safe, family-friendly",
+        "transportation_tips": "Bus connections, some MRT access"
+      }
+    ],
+    "seasonal_considerations": [
+      "Chinese New Year period (Jan-Feb) - many events pause",
+      "School holidays affect family-oriented events",
+      "Ramadan period - respect for Muslim community events",
+      "Year-end holidays - increased social activities"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Very active language exchange scene",
+      "options": [
+        "English-Mandarin exchanges",
+        "English-Malay exchanges",
+        "English-Tamil exchanges",
+        "Multi-language conversation groups"
+      ],
+      "platforms": [
+        "Meetup.com",
+        "HelloTalk app",
+        "Language exchange cafes"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Expat Parent Groups",
+          "focus": [
+            "Parenting",
+            "Education",
+            "Family activities"
+          ],
+          "size": "500+ members",
+          "established": "2000s",
+          "description": "Support network for expat parents",
+          "typical_activities": [
+            "Playdates",
+            "School information sharing",
+            "Family outings"
+          ],
+          "links": [],
+          "platforms": [
+            "Facebook",
+            "WhatsApp"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Family-friendly hiking groups",
+        "International school parent networks",
+        "Children's activity groups",
+        "Family sports clubs"
+      ],
+      "considerations": [
+        "Many events welcome children",
+        "Weekend timing preferred for families",
+        "School holiday activities available"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Singapore",
+    "summary": "High property prices with restrictions for foreigners. Strong rental market and excellent property management standards.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leasehold",
+        "999-year leasehold",
+        "Freehold"
+      ],
+      "renewal_options": [
+        "Government may offer lease extensions",
+        "Subject to state land policy"
+      ],
+      "notes": [
+        "Most HDB flats are 99-year leasehold",
+        "Private condos can be freehold or leasehold",
+        "Landed properties often freehold"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "content": [
+          "Additional Buyer's Stamp Duty (ABSD) of 60% for foreigners",
+          "Restricted from buying landed properties",
+          "Cannot buy HDB flats",
+          "Some condos have foreign ownership quotas"
+        ],
+        "links": [
+          {
+            "title": "Urban Redevelopment Authority",
+            "url": "https://www.ura.gov.sg/",
+            "description": "Property regulations and planning information"
+          }
+        ]
+      },
+      {
+        "title": "Property Taxes",
+        "content": [
+          "Property tax based on Annual Value",
+          "Stamp duty applies to all transactions",
+          "ABSD for foreign buyers and multiple properties",
+          "Seller's Stamp Duty (SSD) for quick resales"
+        ],
+        "links": [
+          {
+            "title": "Inland Revenue Authority of Singapore",
+            "url": "https://www.iras.gov.sg/",
+            "description": "Property tax and stamp duty information"
+          }
+        ]
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condominium",
+        "typical_size_range": "500-2000 sqft",
+        "average_price_range": "SGD 1.2M - 5M+",
+        "notes": [
+          "Most popular choice for expats",
+          "Facilities like pools, gyms, security",
+          "Foreign ownership allowed"
+        ],
+        "suitable_for": [
+          "Expats",
+          "Professionals",
+          "Families"
+        ],
+        "restrictions_for_foreigners": [
+          "60% ABSD applies",
+          "Some developments have foreign quotas"
+        ]
+      },
+      {
+        "type": "Apartment",
+        "typical_size_range": "400-1200 sqft",
+        "average_price_range": "SGD 800K - 2.5M",
+        "notes": [
+          "Older developments, fewer facilities",
+          "More affordable than condos",
+          "Good rental yields"
+        ],
+        "suitable_for": [
+          "Young professionals",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "60% ABSD applies"
+        ]
+      },
+      {
+        "type": "Landed Property",
+        "typical_size_range": "1500-5000+ sqft",
+        "average_price_range": "SGD 2M - 20M+",
+        "notes": [
+          "Terrace houses, semi-detached, bungalows",
+          "Most prestigious housing type",
+          "Limited supply"
+        ],
+        "suitable_for": [
+          "Wealthy families",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "Generally not allowed for foreigners",
+          "Sentosa Cove exception"
+        ]
+      },
+      {
+        "type": "HDB Flat",
+        "typical_size_range": "600-1400 sqft",
+        "average_price_range": "SGD 300K - 1.2M",
+        "notes": [
+          "Government subsidized housing",
+          "85% of population lives in HDB",
+          "Resale market available"
+        ],
+        "suitable_for": [
+          "Citizens",
+          "Permanent residents"
+        ],
+        "restrictions_for_foreigners": [
+          "Not available to foreigners"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Orchard Road",
+        "description": "Prime shopping and business district",
+        "average_price_per_sqm": 25000,
+        "currency": "SGD",
+        "popular_with_expats": true,
+        "safety_rating": 10,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Hotels",
+          "Medical centers"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Marina Bay",
+        "description": "Iconic waterfront district with luxury developments",
+        "average_price_per_sqm": 30000,
+        "currency": "SGD",
+        "popular_with_expats": true,
+        "safety_rating": 10,
+        "amenities": [
+          "Marina Bay Sands",
+          "Financial district",
+          "Gardens by the Bay"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Sentosa Cove",
+        "description": "Exclusive island resort living",
+        "average_price_per_sqm": 35000,
+        "currency": "SGD",
+        "popular_with_expats": true,
+        "safety_rating": 10,
+        "amenities": [
+          "Beaches",
+          "Golf courses",
+          "Marinas",
+          "Resorts"
+        ],
+        "proximity_to_services": {
+          "hospitals": false,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      },
+      {
+        "name": "East Coast",
+        "description": "Popular family area with beach access",
+        "average_price_per_sqm": 18000,
+        "currency": "SGD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "East Coast Park",
+          "Beaches",
+          "Cycling paths",
+          "Food centers"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Holland Village",
+        "description": "Expat-friendly neighborhood with international feel",
+        "average_price_per_sqm": 20000,
+        "currency": "SGD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "International restaurants",
+          "Bars",
+          "Boutiques",
+          "Wet market"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Obtain In-Principle Approval (IPA) for loan",
+        "Engage property agent and lawyer",
+        "Submit Option to Purchase (OTP)",
+        "Exercise option within 21 days",
+        "Complete legal documentation",
+        "Arrange property inspection",
+        "Complete purchase and transfer ownership"
+      ],
+      "typical_timeframe": "8-12 weeks",
+      "required_documents": [
+        "Passport and visa documents",
+        "Income statements and tax returns",
+        "Bank statements",
+        "Employment letter",
+        "Credit report",
+        "Property valuation report"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Stamp duty (BSD)",
+          "approximate_percentage": 4
+        },
+        {
+          "description": "Additional Buyer's Stamp Duty (ABSD) for foreigners",
+          "approximate_percentage": 60
+        },
+        {
+          "description": "Property agent commission",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Property valuation",
+          "approximate_percentage": 0.1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "25-30% for foreigners",
+      "interest_rates": "3.5-5.5% per annum",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years",
+        "30 years"
+      ],
+      "notes": [
+        "Loan-to-Value ratio capped at 75% for foreigners",
+        "Total Debt Servicing Ratio (TDSR) of 60% applies",
+        "Income documentation required",
+        "Some banks offer preferential rates for high-income earners"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Employment Pass",
+        "duration": "1-3 years",
+        "requirements": [
+          "Valid employment",
+          "Minimum salary SGD 5,000"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Most common visa for property buyers"
+        ]
+      },
+      {
+        "visa_type": "Investor Visa",
+        "duration": "5 years",
+        "requirements": [
+          "Significant investment in Singapore",
+          "Business plan"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "For high-net-worth individuals"
+        ]
+      },
+      {
+        "visa_type": "Student Pass",
+        "duration": "Duration of studies",
+        "requirements": [
+          "Enrollment in approved institution"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Limited property purchase rights"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 20,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax based on Annual Value",
+        "No capital gains tax for individuals",
+        "Rental income taxed as personal income",
+        "ABSD of 60% for foreign buyers",
+        "SSD applies for properties sold within 3 years"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "PropNex",
+        "website": "https://www.propnex.com/",
+        "contact": "Customer Service",
+        "email": "enquiry@propnex.com",
+        "phone": "+65 6100 3838",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Condominiums",
+          "Landed properties",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Mandarin",
+          "Malay"
+        ],
+        "years_in_business": 20,
+        "client_reviews": {
+          "rating": 4.2,
+          "count": 1500
+        }
+      },
+      {
+        "name": "ERA Singapore",
+        "website": "https://www.era.com.sg/",
+        "contact": "Customer Service",
+        "email": "enquiry@era.com.sg",
+        "phone": "+65 6226 2111",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties",
+          "Expat services"
+        ],
+        "languages_spoken": [
+          "English",
+          "Mandarin",
+          "Malay",
+          "Tamil"
+        ],
+        "years_in_business": 45,
+        "client_reviews": {
+          "rating": 4.1,
+          "count": 2000
+        }
+      },
+      {
+        "name": "Huttons Asia",
+        "website": "https://www.huttonsgroup.com/",
+        "contact": "Customer Service",
+        "email": "enquiry@huttonsgroup.com",
+        "phone": "+65 6253 8833",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Luxury properties",
+          "International clients",
+          "Investment advisory"
+        ],
+        "languages_spoken": [
+          "English",
+          "Mandarin",
+          "Japanese",
+          "Korean"
+        ],
+        "years_in_business": 40,
+        "client_reviews": {
+          "rating": 4.3,
+          "count": 800
+        }
+      }
+    ],
+    "currency": "SGD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Technical legal terms in contracts",
+        "Understanding local property jargon",
+        "Complex government regulations"
+      ],
+      "tips": [
+        "Engage English-speaking agents",
+        "Use qualified lawyers familiar with foreign buyers",
+        "Ask for explanations of local terms",
+        "Get all documents translated if needed"
+      ]
+    },
+    "additional_resources": [
+      {
+        "title": "Singapore Real Estate Exchange (SRX)",
+        "url": "https://www.srx.com.sg/",
+        "description": "Property search and market data platform"
+      },
+      {
+        "title": "PropertyGuru Singapore",
+        "url": "https://www.propertyguru.com.sg/",
+        "description": "Leading property portal for listings and market insights"
+      },
+      {
+        "title": "Urban Redevelopment Authority (URA)",
+        "url": "https://www.ura.gov.sg/",
+        "description": "Official property regulations and planning information"
+      },
+      {
+        "title": "Housing & Development Board (HDB)",
+        "url": "https://www.hdb.gov.sg/",
+        "description": "Information on public housing and regulations"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Singapore",
+    "summary": "World-class public transportation system with excellent connectivity. Car ownership expensive due to government policies. Highly efficient and expat-friendly.",
+    "majorCities": [
+      {
+        "name": "Singapore City",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Comprehensive MRT network",
+          "Integrated transport hubs",
+          "Cashless payment systems",
+          "Real-time information displays"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Mass Rapid Transit (MRT)",
+        "type": "metro",
+        "coverage": [
+          "Island-wide coverage",
+          "6 main lines",
+          "130+ stations",
+          "Connects all major areas"
+        ],
+        "operatingHours": "5:30 AM - 12:30 AM (extended on weekends)",
+        "paymentOptions": [
+          "EZ-Link card",
+          "NETS FlashPay",
+          "SimplyGo (contactless)",
+          "Mobile payments"
+        ],
+        "fareEstimates": {
+          "basic": "SGD 0.93 - 2.15 per trip",
+          "daily": "SGD 20 (unlimited daily pass)",
+          "monthly": "SGD 120 (monthly concession pass)"
+        },
+        "accessibility": "Fully wheelchair accessible",
+        "apps": [
+          {
+            "title": "MyTransport.SG",
+            "url": "https://www.mytransport.sg/",
+            "description": "Official transport app with real-time information"
+          },
+          {
+            "title": "Citymapper",
+            "url": "https://citymapper.com/singapore",
+            "description": "Third-party navigation app"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "title": "SMRT Corporation",
+            "url": "https://www.smrt.com.sg/",
+            "description": "Main MRT operator"
+          },
+          {
+            "title": "SBS Transit",
+            "url": "https://www.sbstransit.com.sg/",
+            "description": "Alternative MRT operator"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours (7-9 AM, 6-8 PM)",
+          "Stand on left side of escalators",
+          "Remove backpack in crowded trains",
+          "Use SimplyGo for contactless payments"
+        ]
+      },
+      {
+        "name": "Public Buses",
+        "type": "bus",
+        "coverage": [
+          "Comprehensive island coverage",
+          "Express services",
+          "Night services",
+          "Feeder services to MRT"
+        ],
+        "operatingHours": "5:30 AM - 12:00 AM (24-hour services available)",
+        "paymentOptions": [
+          "EZ-Link card",
+          "NETS FlashPay",
+          "SimplyGo",
+          "Mobile payments"
+        ],
+        "fareEstimates": {
+          "basic": "SGD 0.83 - 2.06 per trip",
+          "daily": "SGD 20 (unlimited daily pass)"
+        },
+        "accessibility": "Most buses wheelchair accessible",
+        "apps": [
+          {
+            "title": "SG BusLeh",
+            "url": "https://www.sgbusleh.com/",
+            "description": "Real-time bus arrival information"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "title": "Land Transport Authority",
+            "url": "https://www.lta.gov.sg/",
+            "description": "Official transport authority"
+          }
+        ],
+        "tips": [
+          "Check bus arrival times on apps",
+          "Have exact change or use card",
+          "Priority seats for elderly and pregnant",
+          "Press bell to signal stop"
+        ]
+      },
+      {
+        "name": "Light Rail Transit (LRT)",
+        "type": "train",
+        "coverage": [
+          "Bukit Panjang",
+          "Sengkang",
+          "Punggol",
+          "Feeder to MRT stations"
+        ],
+        "operatingHours": "5:30 AM - 12:30 AM",
+        "paymentOptions": [
+          "EZ-Link card",
+          "NETS FlashPay",
+          "SimplyGo"
+        ],
+        "fareEstimates": {
+          "basic": "SGD 0.77 - 1.40 per trip"
+        },
+        "accessibility": "Fully wheelchair accessible",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Mainly serves residential areas",
+          "Connects to MRT network",
+          "Automated driverless trains"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Grab",
+        "availability": [
+          "Island-wide",
+          "24/7 service"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "GrabPay",
+          "Cash",
+          "PayNow"
+        ],
+        "averageCost": "SGD 8-25 for typical city trips",
+        "apps": [
+          {
+            "title": "Grab App",
+            "url": "https://www.grab.com/sg/",
+            "description": "Main ride-hailing app in Singapore"
+          }
+        ],
+        "requirementsForUse": [
+          "Mobile phone",
+          "Payment method",
+          "Singapore phone number"
+        ],
+        "tips": [
+          "Book in advance during peak hours",
+          "Use GrabShare for cheaper rides",
+          "Check surge pricing",
+          "Rate your driver"
+        ]
+      },
+      {
+        "name": "Gojek",
+        "availability": [
+          "Island-wide",
+          "Limited hours"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "GoPay",
+          "Cash"
+        ],
+        "averageCost": "SGD 7-20 for typical city trips",
+        "apps": [
+          {
+            "title": "Gojek App",
+            "url": "https://www.gojek.com/sg/",
+            "description": "Alternative ride-hailing service"
+          }
+        ],
+        "requirementsForUse": [
+          "Mobile phone",
+          "Payment method"
+        ],
+        "tips": [
+          "Often cheaper than Grab",
+          "Limited availability compared to Grab",
+          "Good for short trips"
+        ]
+      },
+      {
+        "name": "ComfortDelGro Taxi",
+        "availability": [
+          "Island-wide",
+          "24/7 service"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card",
+          "NETS",
+          "Mobile payments"
+        ],
+        "averageCost": "SGD 10-30 for typical city trips",
+        "apps": [
+          {
+            "title": "ComfortRide",
+            "url": "https://www.comfortdelgro.com.sg/",
+            "description": "Traditional taxi booking app"
+          }
+        ],
+        "requirementsForUse": [
+          "None for street hailing",
+          "App for booking"
+        ],
+        "tips": [
+          "Can be hailed on street",
+          "Metered fares",
+          "Surcharges during peak hours",
+          "Airport surcharge applies"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Singapore driving license",
+          "Conversion from foreign license possible"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Excellent road infrastructure and maintenance",
+      "trafficLevels": "Heavy during peak hours, manageable otherwise",
+      "parkingAvailability": "Limited and expensive in city center",
+      "fuelCost": "SGD 2.50-3.00 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Budget",
+          "Sixt",
+          "Local operators"
+        ],
+        "averageCosts": "SGD 80-200 per day",
+        "insuranceRequirements": "Comprehensive insurance mandatory"
+      },
+      "tips": [
+        "Certificate of Entitlement (COE) makes car ownership expensive",
+        "Electronic Road Pricing (ERP) charges for city driving",
+        "Parking fees range from SGD 1-8 per hour",
+        "Consider car-sharing services like BlueSG",
+        "Strict traffic enforcement with heavy fines"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus to Malaysia",
+          "routes": [
+            "Singapore-Kuala Lumpur",
+            "Singapore-Johor Bahru",
+            "Singapore-Malacca"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Easybook",
+              "url": "https://www.easybook.com/",
+              "description": "Online bus booking platform"
+            }
+          ],
+          "averageCost": "SGD 15-50",
+          "comfort": "Comfortable coaches with AC",
+          "duration": "1-5 hours depending on destination"
+        },
+        {
+          "type": "Ferry to Indonesia",
+          "routes": [
+            "Singapore-Batam",
+            "Singapore-Bintan"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Batam Fast Ferry",
+              "url": "https://www.batamfast.com/",
+              "description": "Ferry service to Indonesian islands"
+            }
+          ],
+          "averageCost": "SGD 25-45",
+          "comfort": "Modern ferries with amenities",
+          "duration": "45 minutes to 1.5 hours"
+        },
+        {
+          "type": "Flight",
+          "routes": [
+            "Regional and international destinations"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Changi Airport",
+              "url": "https://www.changiairport.com/",
+              "description": "World-class international airport"
+            }
+          ],
+          "averageCost": "Varies by destination",
+          "comfort": "Excellent airport facilities",
+          "duration": "Varies by destination"
+        }
+      ],
+      "tips": [
+        "Book cross-border transport in advance",
+        "Bring passport for all international travel",
+        "Check visa requirements for destinations",
+        "Allow extra time for immigration clearance"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "MRT and buses for daily commute",
+        "Grab for convenience",
+        "Walking for short distances"
+      ],
+      "costEfficiency": "Public transport highly cost-effective, car ownership expensive",
+      "safetyTips": [
+        "Public transport very safe at all hours",
+        "Keep belongings secure in crowded areas",
+        "Use official taxi services",
+        "Avoid unlicensed transport operators"
+      ],
+      "accessibilityNotes": "Excellent accessibility for disabled users across all transport modes"
+    },
+    "seasonalConsiderations": [
+      "Heavy rain during monsoon season may cause delays",
+      "Chinese New Year period has reduced services",
+      "School holidays affect peak hour patterns",
+      "Year-end festivities increase demand for ride-hailing"
+    ],
+    "legal_notes": [
+      {
+        "title": "Transport Regulations",
+        "content": [
+          "EZ-Link card or mobile payment required for public transport",
+          "International Driving Permit valid for tourists up to 12 months",
+          "Residents must convert to Singapore license",
+          "Strict penalties for traffic violations"
+        ],
+        "links": [
+          {
+            "title": "Land Transport Authority",
+            "url": "https://www.lta.gov.sg/",
+            "description": "Official transport regulations and licensing"
+          }
+        ]
+      },
+      {
+        "title": "Vehicle Ownership",
+        "content": [
+          "Certificate of Entitlement (COE) required to own vehicle",
+          "COE prices fluctuate based on demand",
+          "Additional Registration Fee (ARF) applies",
+          "Electronic Road Pricing (ERP) for congestion management"
+        ],
+        "links": [
+          {
+            "title": "One Motoring",
+            "url": "https://www.onemotoring.com.sg/",
+            "description": "Vehicle registration and licensing portal"
+          }
+        ]
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Tropical equatorial climate with high humidity and temperatures year-round. Two main monsoon seasons with frequent rainfall.",
+    "climate_classification": "Tropical Rainforest Climate (Af)",
+    "seasons": [
+      {
+        "name": "Northeast Monsoon",
+        "months": [
+          "December",
+          "January",
+          "February",
+          "March"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 250,
+          "rainy_days": 18
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Wettest period with frequent heavy rainfall and thunderstorms",
+        "expat_considerations": [
+          "Carry umbrella daily",
+          "Plan indoor activities",
+          "Expect flooding in low-lying areas",
+          "Higher humidity levels"
+        ]
+      },
+      {
+        "name": "Inter-monsoon (First)",
+        "months": [
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 180,
+          "rainy_days": 14
+        },
+        "humidity": {
+          "average_percent": 82,
+          "morning_percent": 87,
+          "evening_percent": 77
+        },
+        "description": "Transition period with hot weather and afternoon thunderstorms",
+        "expat_considerations": [
+          "Hottest temperatures of the year",
+          "Afternoon rain showers common",
+          "Good for morning outdoor activities",
+          "Stay hydrated"
+        ]
+      },
+      {
+        "name": "Southwest Monsoon",
+        "months": [
+          "June",
+          "July",
+          "August",
+          "September"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 25,
+          "average_low_fahrenheit": 77,
+          "average_high_fahrenheit": 88
+        },
+        "precipitation": {
+          "average_mm": 160,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Drier period with less rainfall and occasional haze from Indonesia",
+        "expat_considerations": [
+          "Relatively drier weather",
+          "Possible haze from forest fires",
+          "Good for outdoor activities",
+          "Monitor air quality"
+        ]
+      },
+      {
+        "name": "Inter-monsoon (Second)",
+        "months": [
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 88,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 16
+        },
+        "humidity": {
+          "average_percent": 83,
+          "morning_percent": 88,
+          "evening_percent": 78
+        },
+        "description": "Second transition period with increasing rainfall",
+        "expat_considerations": [
+          "Increasing rainfall frequency",
+          "Variable weather patterns",
+          "Prepare for wet season",
+          "Good time for indoor activities"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 45,
+      "seasonal_variations": [
+        {
+          "season": "Southwest Monsoon",
+          "average_aqi": 65,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Northeast Monsoon",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM10",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Inter-monsoon",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality year-round",
+        "Occasional haze from Indonesian forest fires",
+        "Sensitive individuals may be affected during haze periods",
+        "Excellent for outdoor activities most of the year"
+      ],
+      "best_regions": [
+        "All regions generally have similar air quality"
+      ],
+      "worst_regions": [
+        "Industrial areas during haze periods"
+      ]
+    },
+    "humidity_overview": "Consistently high humidity (75-90%) year-round due to tropical maritime climate and abundant rainfall",
+    "natural_disasters": [
+      {
+        "type": "Flash Floods",
+        "frequency": "Occasional",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Low-lying areas",
+          "Orchard Road",
+          "Marina area"
+        ],
+        "typical_season": [
+          "Northeast Monsoon",
+          "Heavy rainfall periods"
+        ],
+        "preparation_tips": [
+          "Monitor weather alerts",
+          "Avoid driving through flooded roads",
+          "Keep emergency supplies",
+          "Know alternative routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Singapore Civil Defence Force",
+            "url": "https://www.scdf.gov.sg/",
+            "description": "Emergency services and flood warnings"
+          },
+          {
+            "title": "PUB Water Agency",
+            "url": "https://www.pub.gov.sg/",
+            "description": "Flood monitoring and drainage information"
+          }
+        ]
+      },
+      {
+        "type": "Air Pollution",
+        "frequency": "Annual",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Island-wide"
+        ],
+        "typical_season": [
+          "Southwest Monsoon",
+          "Dry periods"
+        ],
+        "preparation_tips": [
+          "Monitor PSI readings",
+          "Stay indoors during severe haze",
+          "Use air purifiers",
+          "Wear N95 masks if necessary"
+        ],
+        "emergency_resources": [
+          {
+            "title": "National Environment Agency",
+            "url": "https://www.nea.gov.sg/",
+            "description": "Air quality monitoring and haze updates"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Central Singapore",
+        "cities": [
+          "CBD",
+          "Orchard",
+          "Marina Bay"
+        ],
+        "climate_type": "Urban tropical",
+        "description": "Urban heat island effect with slightly higher temperatures",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "1-2°C warmer than other areas",
+          "Less rainfall due to urban effect",
+          "Better drainage systems",
+          "More air conditioning availability"
+        ]
+      },
+      {
+        "region": "East Coast",
+        "cities": [
+          "Changi",
+          "Bedok",
+          "Tampines"
+        ],
+        "climate_type": "Coastal tropical",
+        "description": "Coastal location with sea breezes and slightly cooler temperatures",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Sea breeze provides cooling effect",
+          "Higher humidity near coast",
+          "More exposed to storms",
+          "Better air circulation"
+        ]
+      },
+      {
+        "region": "West Singapore",
+        "cities": [
+          "Jurong",
+          "Clementi",
+          "Bukit Batok"
+        ],
+        "climate_type": "Inland tropical",
+        "description": "More inland location with typical tropical climate",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Standard tropical temperatures",
+          "Less sea breeze influence",
+          "Industrial areas may affect air quality",
+          "Good drainage infrastructure"
+        ]
+      },
+      {
+        "region": "North Singapore",
+        "cities": [
+          "Woodlands",
+          "Yishun",
+          "Sembawang"
+        ],
+        "climate_type": "Tropical with Malaysian influence",
+        "description": "Northern location with influence from Malaysian weather patterns",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Slightly more rainfall",
+          "Closer to Malaysian weather systems",
+          "More residential and green areas",
+          "Good air quality"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April-May for hottest weather (if preferred)",
+      "June-September for relatively drier conditions",
+      "February-March for cooler temperatures",
+      "Any time for indoor activities and shopping"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban convenience",
+        "regions": [
+          "Central Singapore",
+          "Orchard",
+          "Marina Bay"
+        ],
+        "why": "Best infrastructure, shopping, dining, and business access"
+      },
+      {
+        "preference": "Family living",
+        "regions": [
+          "East Coast",
+          "Holland Village",
+          "Bukit Timah"
+        ],
+        "why": "Family-friendly amenities, international schools, and recreational facilities"
+      },
+      {
+        "preference": "Coastal lifestyle",
+        "regions": [
+          "East Coast",
+          "Sentosa",
+          "Marine Parade"
+        ],
+        "why": "Beach access, sea breeze, and water sports activities"
+      },
+      {
+        "preference": "Budget-conscious",
+        "regions": [
+          "North Singapore",
+          "West Singapore"
+        ],
+        "why": "More affordable housing options while maintaining good connectivity"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Year-round",
+        "essentials": [
+          "Lightweight, breathable fabrics",
+          "Cotton and linen clothing",
+          "Umbrella or rain jacket",
+          "Comfortable walking shoes",
+          "Sandals for casual wear"
+        ],
+        "optional": [
+          "Light sweater for air-conditioned spaces",
+          "Sun hat and sunglasses",
+          "Waterproof bag",
+          "Quick-dry clothing for outdoor activities"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated - drink water frequently",
+      "Use sunscreen with high SPF",
+      "Take breaks in air-conditioned spaces",
+      "Monitor air quality during haze periods",
+      "Be prepared for sudden weather changes",
+      "Consider dehumidifiers for homes",
+      "Watch for heat exhaustion symptoms"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Regulations",
+        "content": [
+          "Building codes require proper drainage systems",
+          "Air quality monitoring is mandatory",
+          "Emergency procedures for severe weather",
+          "Public health advisories during haze periods"
+        ],
+        "links": [
+          {
+            "title": "National Environment Agency",
+            "url": "https://www.nea.gov.sg/",
+            "description": "Weather monitoring and environmental regulations"
+          },
+          {
+            "title": "Meteorological Service Singapore",
+            "url": "https://www.weather.gov.sg/",
+            "description": "Official weather forecasts and climate information"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2680 @@
+{
+  "country_code": "IS",
+  "country": "Iceland",
+  "banking": {
+    "country_code": "IS",
+    "country": "Iceland",
+    "summary": "Iceland's banking system is modern and offers a range of services suitable for expats. While there are limited foreign banks, local banks provide comprehensive services including online banking and multi-currency accounts.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of employment"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student Account"
+        ],
+        "additional_documents": [
+          "Proof of enrollment"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Residence Permit",
+      "Proof of Address",
+      "Icelandic ID Number (Kennitala)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual tax return"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Ég vil opna bankareikning.",
+          "pronunciation": "Yehg vil opna bankareikning."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "Hver eru gjöldin fyrir millifærslur til útlanda?",
+          "pronunciation": "Khver eru gjöldin fyrir millifærslur til útlanda?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Most banking services are available online, and digital banking is highly encouraged.",
+      "Cash usage is low, with most transactions conducted via cards or mobile payments."
+    ],
+    "legal_notes": [
+      {
+        "note": "All banks in Iceland are regulated by the Financial Supervisory Authority of Iceland."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Landsbankinn",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.landsbankinn.is",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "ISK"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence Permit",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Reykjavik",
+          "Akureyri"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 1500,
+          "international_transfer_incoming": 1000,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 500,
+          "currency": "ISK"
+        },
+        "locations": {
+          "headquarters": "Reykjavik",
+          "branch_locator_url": "https://www.landsbankinn.is/en/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Arion Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.arionbanki.is",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "ISK"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence Permit",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Reykjavik",
+          "Kopavogur"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 2000,
+          "international_transfer_incoming": 1200,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 600,
+          "currency": "ISK"
+        },
+        "locations": {
+          "headquarters": "Reykjavik",
+          "branch_locator_url": "https://www.arionbanki.is/en/locations"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Icelandic cuisine is characterized by its reliance on fresh, local ingredients, including seafood, lamb, and dairy products. Traditional dishes often reflect the country's history and geography, with a focus on preservation methods such as smoking, drying, and fermenting. Expats will find a growing number of international dining options, especially in Reykjavik.",
+    "cost_of_living": {
+      "budget_meal": "1500-2500 ISK",
+      "mid_range_meal": "3500-6000 ISK",
+      "high_end_meal": "8000-15000 ISK",
+      "grocery_comparison": "Grocery prices in Iceland are generally higher than in many other countries due to import costs and the small market size."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Reykjavik",
+        "description": "The capital city offers a diverse culinary scene with both traditional Icelandic and international cuisines.",
+        "signature_dishes": [
+          {
+            "name": "Plokkfiskur",
+            "description": "A traditional fish stew made with boiled fish, potatoes, onions, and béchamel sauce.",
+            "typical_price_range": "2000-3500 ISK",
+            "dietary_notes": [
+              "Contains dairy",
+              "Contains fish"
+            ]
+          },
+          {
+            "name": "Skyr",
+            "description": "A thick, creamy dairy product similar to yogurt, often served with berries or honey.",
+            "typical_price_range": "200-500 ISK",
+            "dietary_notes": [
+              "Contains dairy"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Fish",
+      "Lamb",
+      "Potatoes",
+      "Dairy",
+      "Rye"
+    ],
+    "common_cooking_methods": [
+      "Smoking",
+      "Drying",
+      "Boiling",
+      "Fermenting"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While traditional Icelandic cuisine is meat-heavy, vegetarian options are increasingly available, especially in urban areas.",
+        "common_options": [
+          "Vegetable soups",
+          "Salads",
+          "Vegetarian burgers"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "High cost of imported vegetables"
+        ],
+        "tips": [
+          "Seek out vegetarian-friendly restaurants in Reykjavik",
+          "Consider cooking at home with locally available produce"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Veganism is gaining popularity, though options can be limited outside major cities.",
+        "common_options": [
+          "Vegan stews",
+          "Plant-based milk alternatives"
+        ],
+        "challenges": [
+          "Limited vegan-specific products",
+          "High cost of imported goods"
+        ],
+        "tips": [
+          "Visit health food stores for specialty items",
+          "Check restaurant menus online for vegan options"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is cooked thoroughly"
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but ensure it is freshly prepared"
+      ],
+      "water_safety": "Tap water in Iceland is safe to drink and of high quality.",
+      "common_issues": [
+        "High cost of dining out",
+        "Limited availability of certain ingredients"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Landspítali University Hospital",
+          "Akureyri Hospital"
+        ],
+        "poison_control": "112"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Asian",
+        "availability": "Widely available in Reykjavik with a variety of restaurants offering Chinese, Japanese, and Thai cuisine.",
+        "price_comparison": "Generally more expensive than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Sushi Social",
+            "location": "Reykjavik",
+            "price_range": "5000-10000 ISK",
+            "description": "A popular spot for sushi and fusion dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Common in urban areas with several pizzerias and Italian restaurants.",
+        "price_comparison": "Comparable to local mid-range dining",
+        "notable_restaurants": [
+          {
+            "name": "La Primavera",
+            "location": "Reykjavik",
+            "price_range": "4000-8000 ISK",
+            "description": "Known for its authentic Italian dishes and fresh ingredients."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Bónus",
+        "Krónan",
+        "Hagkaup"
+      ],
+      "local_markets": [
+        {
+          "name": "Kolaportið",
+          "location": "Reykjavik",
+          "specialty": "Seafood and local delicacies",
+          "operating_hours": "Weekends 11:00-17:00"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive due to shipping costs.",
+      "cost_comparison": "Grocery shopping is generally more expensive than in many other countries.",
+      "online_options": [
+        "Heimkaup",
+        "Netto"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "It is common to make reservations for dinner, especially in popular restaurants."
+      ],
+      "tipping_practices": "Tipping is not expected as service charges are included, but rounding up the bill is appreciated.",
+      "table_manners": [
+        "Wait for the host to start eating",
+        "Keep hands visible on the table"
+      ],
+      "cultural_notes": [
+        "Icelanders value punctuality, so arriving on time for reservations is important."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Winter",
+        "foods": [
+          "Hangikjöt (smoked lamb)",
+          "Jólagrautur (Christmas rice pudding)"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Fresh berries",
+          "Grilled lamb"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Salt Eldhús",
+        "location": "Reykjavik",
+        "focus": "Traditional Icelandic cooking",
+        "price_range": "10000-15000 ISK",
+        "languages_offered": [
+          "English",
+          "Icelandic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Eldum Rétt",
+      "Domino's"
+    ]
+  },
+  "cultural": {
+    "country": "Iceland",
+    "summary": "Iceland is known for its rich cultural heritage, vibrant arts scene, and unique traditions. The country celebrates a variety of cultural events and holidays that reflect its history and natural environment. Expats in Iceland have numerous opportunities to participate in these events and integrate into the local culture.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": null,
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "National Day",
+        "local_name": "Þjóðhátíðardagurinn",
+        "description": "Celebrates the founding of the Republic of Iceland in 1944.",
+        "date": {
+          "fixed_date": "June 17",
+          "lunar_date": null,
+          "date_description": "Fixed"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks Iceland's independence from Denmark.",
+        "typical_activities": [
+          "Parades",
+          "Speeches",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true,
+          "specific_regions": [],
+          "main_celebration_locations": [
+            "Reykjavik"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local parades and festivities",
+            "Participate in community events"
+          ]
+        }
+      },
+      {
+        "name": "Christmas Day",
+        "local_name": "Jóladagur",
+        "description": "A major holiday celebrating the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "December 25",
+          "lunar_date": null,
+          "date_description": "Fixed"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Religious and cultural significance.",
+        "typical_activities": [
+          "Family gatherings",
+          "Church services",
+          "Traditional meals"
+        ],
+        "locations": {
+          "nationwide": true,
+          "specific_regions": [],
+          "main_celebration_locations": []
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local church services",
+            "Experience Icelandic Christmas traditions"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Reykjavik Arts Festival",
+        "local_name": "Listahátíð í Reykjavík",
+        "description": "A biennial multidisciplinary festival with a focus on Icelandic and international art.",
+        "date": {
+          "fixed_date": null,
+          "lunar_date": null,
+          "date_description": "May (biennial)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 14,
+        "significance": "Promotes arts and culture in Iceland.",
+        "typical_activities": [
+          "Art exhibitions",
+          "Concerts",
+          "Theater performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [],
+          "main_celebration_locations": [
+            "Reykjavik"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Attend exhibitions and performances",
+            "Volunteer for festival events"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Verslunarmannahelgi",
+        "local_name": "Commerce Day Weekend",
+        "description": "A long weekend celebrated with festivals and outdoor activities.",
+        "date": {
+          "fixed_date": null,
+          "lunar_date": null,
+          "date_description": "First weekend of August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebrates the end of summer holidays.",
+        "typical_activities": [
+          "Camping",
+          "Music festivals",
+          "Community gatherings"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Westman Islands",
+            "Akureyri"
+          ],
+          "main_celebration_locations": []
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local camping trips",
+            "Participate in music festivals"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Þorrablót",
+        "local_name": "Þorrablót",
+        "description": "A midwinter festival celebrating traditional Icelandic food.",
+        "date": {
+          "fixed_date": null,
+          "lunar_date": null,
+          "date_description": "January to February"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Celebrates Icelandic heritage and cuisine.",
+        "typical_activities": [
+          "Feasting on traditional foods",
+          "Cultural storytelling",
+          "Music and dance"
+        ],
+        "locations": {
+          "nationwide": true,
+          "specific_regions": [],
+          "main_celebration_locations": []
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Try traditional dishes",
+            "Attend local Þorrablót events"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in Iceland are regulated by law, and businesses may close or operate on reduced hours during these times."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Iceland's education system is known for its high quality and inclusivity, offering free education at all levels for residents. The system is structured to provide a comprehensive education from early childhood to higher education, with a strong emphasis on literacy, numeracy, and scientific skills.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Compulsory School",
+        "Upper Secondary School",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 16",
+      "progression_path": "Students typically progress from compulsory school to upper secondary school, and then to higher education or vocational training."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Public schools in Iceland are funded by the government and provide free education to all residents.",
+        "curriculum": [
+          "National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Icelandic"
+        ],
+        "age_range": "6-16",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence in Iceland"
+        ],
+        "availability": "Widely available across the country"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Private schools offer alternative curricula and may have different language options.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Other International Curricula"
+        ],
+        "language_of_instruction": [
+          "Icelandic",
+          "English"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Varies by school",
+        "admission_requirements": [
+          "Application process",
+          "Entrance exams"
+        ],
+        "availability": "Limited, mostly in urban areas",
+        "notable_examples": [
+          "Reykjavik International School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "International schools cater to expatriate families and offer curricula in English.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "High",
+        "admission_requirements": [
+          "Application process",
+          "Previous school records"
+        ],
+        "availability": "Limited, primarily in Reykjavik",
+        "notable_examples": [
+          "International School of Iceland"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The national curriculum emphasizes literacy, numeracy, sciences, and social studies, with a focus on creativity and critical thinking.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum"
+      ],
+      "language_requirements": "Icelandic is the primary language of instruction in public schools, with English taught as a second language.",
+      "examination_systems": [
+        "National standardized tests",
+        "International Baccalaureate exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "August to June",
+      "terms": [
+        "Autumn Term",
+        "Spring Term"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Public universities offer a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Iceland",
+            "Reykjavik University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions that offer specialized programs, often with a focus on business and technology.",
+          "notable_examples": [
+            "Bifröst University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Nordplus"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Proficiency in Icelandic or English"
+      ],
+      "visa_information": "Non-EU/EEA students require a student visa to study in Iceland.",
+      "scholarship_opportunities": [
+        "Icelandic Government Scholarships",
+        "Nordic Council Scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Individualized education plans",
+        "Specialized support staff",
+        "Inclusive classrooms"
+      ],
+      "schools": [
+        "Specialized units within public schools"
+      ],
+      "legal_rights": "All children have the right to appropriate education, and schools are required to accommodate special needs."
+    },
+    "language_considerations": [
+      "While Icelandic is the primary language of instruction, English is widely spoken and used in international schools.",
+      "Expat families may consider language immersion programs to help children adapt."
+    ],
+    "registration_process": [
+      "Contact the chosen school directly for application procedures.",
+      "Submit required documents such as previous school records and identification.",
+      "Attend interviews or assessments if required."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public education is free",
+        "Private and international schools charge tuition fees"
+      ],
+      "additional_costs": [
+        "School supplies",
+        "Extracurricular activities",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for higher education",
+        "Government grants for residents"
+      ]
+    },
+    "accreditation_information": [
+      "Schools and universities are accredited by the Ministry of Education, Science and Culture.",
+      "International schools may also have accreditation from international bodies like the International Baccalaureate Organization."
+    ],
+    "legal_notes": [
+      {
+        "note": "Compulsory education laws ensure that all children in Iceland have access to free education from ages 6 to 16."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Iceland offers a dynamic job market with opportunities in various sectors such as tourism, renewable energy, and technology. The country is known for its high standard of living and strong labor rights, making it an attractive destination for expats.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "Up to 2 years",
+      "application_process": [
+        "Secure a job offer from an Icelandic employer",
+        "Submit application to the Directorate of Immigration",
+        "Provide necessary documentation including employment contract and proof of qualifications"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications",
+        "Health insurance"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "12,000 ISK",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are typically tied to a specific employer and job position."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Non-EU/EEA nationals with a job offer in Iceland"
+        ],
+        "duration": "Up to 2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Full employment rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Work visas are contingent upon maintaining employment with the sponsoring employer."
+          }
+        ]
+      },
+      {
+        "name": "Family Reunification Visa",
+        "purpose": "Join family members",
+        "eligibility": [
+          "Spouses and dependents of Icelandic residents"
+        ],
+        "duration": "Up to 2 years",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Eligible to work",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Family members must meet residency requirements to maintain visa status."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals residing in Iceland for more than 183 days in a 12-month period are considered tax residents."
+      ],
+      "income_tax_rates": "22% to 31.8%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 1st",
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany",
+        "Canada"
+      ],
+      "special_expat_provisions": [
+        "Tax deductions for foreign experts in certain fields"
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom",
+        "Germany",
+        "Canada"
+      ],
+      "legal_notes": [
+        {
+          "note": "Iceland has agreements to avoid double taxation with several countries."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Unemployment benefits",
+        "Pension"
+      ],
+      "contribution_rates": "7.7% from employees, 6.35% from employers",
+      "exemptions": [
+        "Short-term assignments under 6 months"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees working in Iceland."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Residence permit for self-employment"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with the Icelandic Business Registry",
+        "Obtain a tax number"
+      ],
+      "taxation": "Subject to standard income tax rates",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax regulations."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Iceland does not currently offer a specific digital nomad visa."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "Negotiated through collective agreements",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime paid at 1.038% of the hourly rate",
+      "paid_leave_entitlement": "24 days per year",
+      "maternity_paternity_leave": "12 months combined parental leave",
+      "termination_rules": "Notice period ranges from 1 to 3 months depending on tenure",
+      "legal_notes": [
+        {
+          "note": "Icelandic labor laws provide strong protections for workers, including rights to fair wages and safe working conditions."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Non-EEA nationals require a residence permit for business purposes"
+      ],
+      "company_types": [
+        "Private Limited Company",
+        "Public Limited Company",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "500,000 ISK for Private Limited Company",
+      "foreign_ownership_limits": "No restrictions for EEA nationals",
+      "legal_notes": [
+        {
+          "note": "Foreign investors are encouraged, but must comply with Icelandic business laws."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment laws in Iceland are governed by the Directorate of Labor and the Directorate of Immigration."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Iceland",
+    "summary": "Icelandic etiquette is characterized by a strong sense of equality, informality, and respect for personal space. While Icelanders are generally friendly and open, they value privacy and punctuality. Understanding these cultural norms will help expats integrate smoothly into Icelandic society.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet people with a firm handshake and direct eye contact.",
+          "Use first names rather than titles in most situations.",
+          "Respect personal space and avoid standing too close."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public Behavior",
+        "practices": [
+          "Be punctual for meetings and social gatherings.",
+          "Queue patiently and do not push ahead.",
+          "Avoid speaking loudly in public places."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing personal income or wealth",
+        "severity": "Moderate",
+        "context": "Social and business settings",
+        "recommendation": "Avoid discussing financial matters unless necessary."
+      },
+      {
+        "description": "Criticizing Icelandic culture or traditions",
+        "severity": "Severe",
+        "context": "Social interactions",
+        "recommendation": "Show respect and interest in local customs."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time and be prepared.",
+        "Meetings are generally informal but focused.",
+        "Expect direct communication and decision-making."
+      ],
+      "gift_giving": [
+        "Gifts are not common in business settings.",
+        "If giving a gift, choose something modest and thoughtful."
+      ],
+      "negotiation_style": [
+        "Expect straightforward and honest communication.",
+        "Decisions may take time as consensus is valued."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Treat business cards with respect."
+      ],
+      "dress_code": "Smart casual is generally acceptable, but formal attire may be required for high-level meetings."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Keep hands visible on the table.",
+        "Use utensils for most foods."
+      ],
+      "common_dishes": [
+        "Lamb",
+        "Seafood",
+        "Skyr"
+      ],
+      "dining_customs": [
+        "Reservations are recommended for dinner.",
+        "It is polite to finish all the food on your plate."
+      ],
+      "tipping_practices": "Tipping is not expected as service charges are included, but rounding up the bill is appreciated."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Góðan dag",
+          "pronunciation": "Goh-than dahg",
+          "meaning": "Good day",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Takk",
+          "pronunciation": "Tahk",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Miss"
+      ],
+      "tone_and_volume": "Maintain a moderate tone and volume; avoid speaking loudly.",
+      "taboo_topics": [
+        "Personal wealth",
+        "Politics",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Use when agreeing or acknowledging a point."
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or good job",
+          "appropriate_use": "Use to express approval.",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Icelanders value personal space; maintain an arm's length distance.",
+      "touching": "Handshakes are common; avoid hugging unless well-acquainted.",
+      "eye_contact": "Maintain direct eye contact as a sign of honesty and engagement."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Lutheranism"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays",
+        "Celebration of Christian holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Speak quietly"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebration of the birth of Jesus Christ",
+          "public_observances": "Family gatherings and church services"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies",
+          "significance": "Commemoration of the resurrection of Jesus",
+          "public_observances": "Church services and family meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual and practical, often influenced by the weather.",
+      "business": "Smart casual, with formal attire for high-level meetings.",
+      "religious_sites": "Modest clothing, covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches and pools."
+    },
+    "tipping_culture": "Tipping is not customary in Iceland, as service charges are included in bills. However, rounding up the bill or leaving small change is appreciated.",
+    "gift_giving": [
+      "Gifts are generally exchanged during personal celebrations such as birthdays or Christmas.",
+      "If invited to someone's home, it is polite to bring a small gift such as flowers or a bottle of wine."
+    ],
+    "public_behavior": [
+      "Maintain a low profile and avoid drawing unnecessary attention.",
+      "Respect local customs and traditions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes upon entering a home.",
+      "Bring a small gift for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Reykjavik",
+        "notable_differences": [
+          "More international influence and diverse cultural practices."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Icelandic laws protect individual privacy and personal data, and it is important to respect these regulations."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Iceland",
+    "summary": "Iceland boasts a highly developed internet infrastructure with widespread broadband availability and excellent mobile coverage. The country is well-suited for digital nomads, offering reliable connectivity and a range of digital services.",
+    "introduction": "Iceland's internet landscape is characterized by high-speed connections and extensive mobile network coverage, making it an attractive destination for both residents and digital nomads. The country's commitment to digital innovation ensures that expats can enjoy seamless connectivity.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Iceland has several internet service providers offering a range of broadband and fiber-optic services.",
+        "apps_websites": [
+          {
+            "name": "Síminn",
+            "type": "both",
+            "description": "Síminn is one of Iceland's leading telecommunications companies, offering internet, mobile, and TV services.",
+            "languages": [
+              {
+                "name": "Icelandic",
+                "code": "is",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on speed and data limits.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by both locals and expats for reliable internet services.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.siminn.is",
+              "app_store": "https://apps.apple.com/is/app/siminn/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.siminn"
+            },
+            "media": [
+              {
+                "url": "https://www.siminn.is/media/logo.png",
+                "type": "image",
+                "caption": "Síminn Logo",
+                "alt": "Síminn"
+              }
+            ],
+            "legal_considerations": []
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Providers",
+        "description": "Iceland's mobile network providers offer extensive coverage and competitive plans.",
+        "apps_websites": [
+          {
+            "name": "Vodafone Iceland",
+            "type": "both",
+            "description": "Vodafone Iceland provides mobile services with extensive coverage and a variety of plans.",
+            "languages": [
+              {
+                "name": "Icelandic",
+                "code": "is",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Offers prepaid and postpaid plans with different data options.",
+            "popularity_score": 8,
+            "user_base_description": "Popular among expats and locals for mobile connectivity.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.vodafone.is",
+              "app_store": "https://apps.apple.com/is/app/vodafone/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.vodafone"
+            },
+            "media": [
+              {
+                "url": "https://www.vodafone.is/media/logo.png",
+                "type": "image",
+                "caption": "Vodafone Iceland Logo",
+                "alt": "Vodafone Iceland"
+              }
+            ],
+            "legal_considerations": []
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Over 98% of households have internet access.",
+      "mobile_usage": "Mobile phone penetration is nearly 100%, with widespread 4G and growing 5G coverage.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Iceland offers some of the fastest internet speeds in the world.",
+        "Public Wi-Fi is widely available in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Icelandic internet services are regulated by the Post and Telecom Administration."
+      }
+    ],
+    "cultural_notes": [
+      "Icelanders are heavy internet users, with a strong presence on social media platforms."
+    ],
+    "recent_trends": [
+      "Increasing adoption of 5G technology.",
+      "Growing interest in remote work and digital nomadism."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for better mobile data rates.",
+      "Explore co-working spaces in Reykjavik for reliable internet and networking opportunities."
+    ]
+  },
+  "language": {
+    "summary": "Icelandic is the official language of Iceland, spoken by the majority of the population. While English is widely spoken, especially in Reykjavik and tourist areas, learning Icelandic can greatly enhance an expat's experience and integration into Icelandic society.",
+    "official": true,
+    "name": {
+      "english": "Icelandic",
+      "native": "Íslenska",
+      "nativeScript": "Íslenska"
+    },
+    "iso639Code": "is",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Icelandic has complex grammar and vocabulary.",
+      "Pronunciation can be challenging due to unique sounds.",
+      "Limited resources for learning compared to more widely spoken languages."
+    ],
+    "percentageOfSpeakers": 93,
+    "useInBusiness": "Icelandic is the primary language used in business, but English is commonly used in international companies and tourism-related businesses.",
+    "useInTourism": "English is widely used in the tourism industry, making it easy for visitors and expats to communicate.",
+    "keyPhrases": [
+      {
+        "phrase": "Góðan dag",
+        "pronunciation": "Goh-than dahg",
+        "meaning": "Good day"
+      },
+      {
+        "phrase": "Takk",
+        "pronunciation": "Tahk",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Hvað segirðu gott?",
+        "pronunciation": "Kva-th say-yer-thu got?",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Reykjavik Dialect",
+        "regions": [
+          "Reykjavik"
+        ],
+        "speakers": "Majority of the population in Reykjavik",
+        "description": "The Reykjavik dialect is considered the standard form of Icelandic, used in media and education."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 80,
+        "usefulnessForExpats": "English is widely spoken and understood, especially in urban areas and within the tourism industry."
+      },
+      {
+        "name": "Polish",
+        "percentage": 3,
+        "usefulnessForExpats": "Polish is spoken by the Polish community, the largest immigrant group in Iceland."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Icelandic courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Icelandic Online",
+        "description": "An online platform offering free Icelandic language courses.",
+        "link": {
+          "url": "https://icelandiconline.com",
+          "title": "Icelandic Online"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-paced learning",
+          "All levels"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "University of Iceland Language Centre",
+        "description": "Offers Icelandic language courses for foreigners.",
+        "link": {
+          "url": "https://www.hi.is/en/language_centre",
+          "title": "University of Iceland Language Centre"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "In-depth learning",
+          "Academic purposes"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Icelandic is the official language of Iceland, and proficiency may be required for certain jobs and residency applications."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Iceland is a straightforward process for both locals and foreigners, with civil ceremonies being the most common and legally recognized. Foreign marriages are recognized, and marriage can have implications for residency and property rights.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Iceland is governed by the Marriage Act No. 31/1993, which applies to both heterosexual and same-sex couples."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in Iceland",
+      "Basic knowledge of Icelandic language"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Icelandic marriages are generally recognized abroad, but it's advisable to check with the specific country for any additional requirements.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "An official copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Certificate of Marital Status",
+        "description": "Proof that you are legally free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "4 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Residence Permit",
+        "description": "Proof of legal residence in Iceland.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Gather Required Documents",
+          "description": "Collect all necessary documents and ensure they are authenticated and translated if needed.",
+          "estimated_time": "2-4 weeks",
+          "location": "Home country and Iceland",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of Marital Status",
+            "Passport",
+            "Residence Permit"
+          ]
+        },
+        {
+          "name": "Submit Application",
+          "description": "Submit the marriage application to the District Commissioner.",
+          "estimated_time": "1 day",
+          "estimated_cost": "5,000 ISK",
+          "location": "District Commissioner's Office",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of Marital Status",
+            "Passport",
+            "Residence Permit"
+          ]
+        },
+        {
+          "name": "Attend Ceremony",
+          "description": "Attend the civil marriage ceremony.",
+          "estimated_time": "1 day",
+          "location": "District Commissioner's Office or chosen venue",
+          "documents_needed": [
+            "Passport"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-5 weeks",
+      "total_estimated_cost": "5,000 ISK"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Lutheran",
+        "Catholic",
+        "Other recognized religious institutions"
+      ],
+      "notes": "While religious ceremonies are recognized, a civil registration is required for legal recognition."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Witnessed by two individuals"
+      ],
+      "notes": "Prenuptial agreements must be registered with the District Commissioner to be legally binding."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage or acquired by gift/inheritance remains separate.",
+      "inheritance": "Spouses have inheritance rights unless a will specifies otherwise."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "Up to 2 years",
+      "extension_options": [
+        "Renewable for additional 2 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial support",
+        "Residence permit application"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by mutual consent or by one party through the District Commissioner.",
+      "grounds": [
+        "Mutual consent",
+        "Separation for at least 2 years",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equitable distribution of joint property, separate property remains with the original owner.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "Iceland's media landscape is diverse, with a mix of traditional and digital outlets. The country enjoys a high level of press freedom, and media consumption is a significant part of daily life. English-language media is available, catering to both locals and expats.",
+    "media_landscape_overview": "Iceland's media landscape includes a variety of newspapers, television stations, radio channels, and online platforms. The media is characterized by a high degree of freedom and independence, with a focus on both local and international news.",
+    "press_freedom_info": {
+      "rating": "High",
+      "description": "Iceland ranks among the top countries for press freedom, with strong legal protections for journalists and minimal government interference.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "RÚV",
+        "type": "television",
+        "language": [
+          "Icelandic"
+        ],
+        "website": "https://www.ruv.is",
+        "description": "The Icelandic National Broadcasting Service, providing news, entertainment, and cultural programming.",
+        "coverage": "national",
+        "ownership": "state-owned",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "TV",
+          "Online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Morgunblaðið",
+        "type": "newspaper",
+        "language": [
+          "Icelandic"
+        ],
+        "website": "https://www.mbl.is",
+        "description": "One of Iceland's leading newspapers, covering a wide range of topics including politics, business, and culture.",
+        "coverage": "national",
+        "ownership": "independent",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 4,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Iceland Review",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.icelandreview.com",
+        "description": "An English-language magazine and website providing news and features about Iceland.",
+        "coverage": "national",
+        "ownership": "independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The Reykjavik Grapevine",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://grapevine.is",
+        "description": "A popular English-language magazine focusing on Icelandic culture, news, and events.",
+        "coverage": "national",
+        "ownership": "independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Reykjavik",
+        "description": "The capital city has a vibrant media scene with numerous outlets providing local news and cultural content.",
+        "local_outlets": [
+          {
+            "name": "DV",
+            "type": "newspaper",
+            "language": [
+              "Icelandic"
+            ],
+            "website": "https://www.dv.is",
+            "description": "A daily newspaper offering a mix of news, commentary, and entertainment.",
+            "coverage": "local",
+            "ownership": "independent",
+            "political_leaning": "center-left",
+            "subscription_info": {
+              "has_paywall": true,
+              "price_info": "Monthly subscription available",
+              "foreign_subscription_available": true
+            },
+            "expat_relevance": 3,
+            "available_platforms": [
+              "Print",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Reykjavik Grapevine",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://grapevine.is",
+        "description": "A popular English-language magazine focusing on Icelandic culture, news, and events.",
+        "coverage": "national",
+        "ownership": "independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "RÚV Facebook",
+          "type": "online",
+          "language": [
+            "Icelandic"
+          ],
+          "website": "https://www.facebook.com/ruv",
+          "description": "RÚV's official Facebook page, providing news updates and live streams.",
+          "coverage": "national",
+          "ownership": "state-owned",
+          "political_leaning": "neutral",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Facebook"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Visir",
+          "type": "online",
+          "language": [
+            "Icelandic"
+          ],
+          "website": "https://www.visir.is",
+          "description": "A comprehensive news portal aggregating content from various sources.",
+          "coverage": "national",
+          "ownership": "independent",
+          "political_leaning": "neutral",
+          "expat_relevance": 4,
+          "available_platforms": [
+            "Online"
+          ],
+          "english_section": false
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/network/europe/iceland/",
+          "title": "Expat.com Iceland Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to English-language outlets for easier access to news.",
+      "Follow local media on social media platforms for real-time updates.",
+      "Use news aggregators to get a broad view of Icelandic news."
+    ],
+    "legal_notes": [
+      {
+        "note": "Icelandic media is subject to laws that protect freedom of speech and press, with regulations overseen by the Icelandic Media Commission."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Iceland offers a variety of meetups and social groups for expats, focusing on community building, language exchange, and social integration. Reykjavik, being the capital, hosts the majority of these events, providing a vibrant environment for newcomers to connect and integrate into Icelandic society.",
+    "legal_notes": [
+      {
+        "note": "Meetups and social gatherings in Iceland are subject to local laws and regulations, including those related to public health and safety."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities. Connect with people who share your interests through online and in-person events.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in various activities",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various groups for expats in Iceland, offering a platform for sharing information, organizing events, and building community.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Icelandic"
+        ],
+        "typical_demographics": "Expats and Icelanders",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "The Nordic House",
+        "type": "offline",
+        "description": "A cultural institution in Reykjavik offering a variety of events, including language cafes and cultural meetups.",
+        "url": "https://nordichouse.is",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Icelandic"
+        ],
+        "typical_demographics": "Cultural enthusiasts, language learners",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Kex Hostel",
+        "type": "offline",
+        "description": "A popular venue for social gatherings and events, including live music and cultural nights.",
+        "url": "https://www.kexhostel.is",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Young professionals, travelers",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Reykjavik Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A social gathering for expats living in Reykjavik to meet, network, and share experiences.",
+        "typical_attendance": "30-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Reykjavik-Expat-Meetup",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Downtown Reykjavik"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Language Exchange Cafe",
+        "frequency": "Weekly",
+        "description": "An informal gathering for language enthusiasts to practice Icelandic and other languages.",
+        "typical_attendance": "20-30 people",
+        "links": [
+          {
+            "url": "https://nordichouse.is",
+            "title": "Nordic House Events"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Reykjavik"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Iceland Expat Community",
+        "focus": [
+          "Networking",
+          "Support",
+          "Social Activities"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "A community for expats in Iceland to connect, share experiences, and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Online discussions"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/IcelandExpatCommunity",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Reykjavik International Friends",
+        "focus": [
+          "Cultural Exchange",
+          "Social Integration"
+        ],
+        "size": "300+ members",
+        "established": "2018",
+        "description": "A group for both locals and internationals to meet and engage in cultural exchange activities.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural events",
+          "Language exchange"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Reykjavik-International-Friends",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English",
+          "Icelandic"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Icelandic Startups",
+        "industry": "Entrepreneurship",
+        "description": "A network supporting startups and entrepreneurs in Iceland through events, mentorship, and resources.",
+        "key_organizations": [
+          {
+            "name": "Startup Iceland",
+            "type": "Non-profit",
+            "description": "An organization promoting entrepreneurship and innovation in Iceland.",
+            "links": [
+              {
+                "url": "https://startupiceland.com",
+                "title": "Startup Iceland"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Startup Iceland Conference",
+            "frequency": "Annually",
+            "description": "A major conference bringing together entrepreneurs, investors, and industry leaders.",
+            "typical_attendance": "200-300 people",
+            "links": [
+              {
+                "url": "https://startupiceland.com/conference",
+                "title": "Conference Page"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Reykjavik"
+            ],
+            "entry_requirements": "Registration required",
+            "cost_range": "Varies"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Icelanders value personal space and privacy.",
+        "Direct communication is common and appreciated."
+      ],
+      "etiquette_tips": [
+        "Be punctual for meetups and events.",
+        "Respect local customs and traditions."
+      ],
+      "common_misconceptions": [
+        "Icelanders are cold or unfriendly; they are reserved but warm up once you get to know them."
+      ],
+      "friendship_formation": "Friendships in Iceland can take time to develop but are often deep and long-lasting.",
+      "business_networking": "Networking is informal but important; personal connections can be crucial for business success."
+    },
+    "city_specific_info": [
+      {
+        "city": "Reykjavik",
+        "description": "The capital city of Iceland, known for its vibrant cultural scene and active expat community.",
+        "popular_areas": [
+          "Downtown",
+          "Vesturbær",
+          "Laugardalur"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Public transport is reliable, but many prefer cycling or walking."
+      }
+    ],
+    "seasonal_considerations": [
+      "Winter months can limit outdoor meetups due to weather conditions.",
+      "Summer offers more opportunities for outdoor activities and events."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular in Reykjavik, offering opportunities to practice Icelandic and other languages.",
+      "options": [
+        "Language cafes",
+        "Tandem partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Iceland Retiree Network",
+          "focus": [
+            "Social Activities",
+            "Support"
+          ],
+          "size": "100+ members",
+          "established": "2020",
+          "description": "A community for retirees in Iceland to connect and engage in social activities.",
+          "membership_requirements": "Retirees",
+          "typical_activities": [
+            "Monthly meetups",
+            "Cultural outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/IcelandRetireeNetwork",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural events",
+        "Travel groups"
+      ],
+      "considerations": [
+        "Limited daylight in winter may affect outdoor activities."
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Iceland Family Network",
+          "focus": [
+            "Family Activities",
+            "Support"
+          ],
+          "size": "200+ families",
+          "established": "2017",
+          "description": "A network for families in Iceland to connect and participate in family-friendly activities.",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/IcelandFamilyNetwork",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English",
+            "Icelandic"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Family picnics"
+      ],
+      "considerations": [
+        "Ensure activities are age-appropriate and safe for children."
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Iceland",
+    "summary": "Iceland's real estate market is characterized by limited supply and high demand, particularly in Reykjavik and surrounding areas. The market is stable, with property values generally appreciating over time. Expats can find a variety of housing options, from modern apartments to traditional Icelandic homes.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-10 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable"
+      ],
+      "notes": [
+        "Leasehold agreements are common for commercial properties."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners are allowed to purchase property in Iceland, but may need to seek permission from the Ministry of Justice for certain types of land."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "40,000,000 - 100,000,000 ISK",
+        "notes": [
+          "Apartments are popular in urban areas like Reykjavik."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Detached House",
+        "typical_size_range": "100-250 sqm",
+        "average_price_range": "60,000,000 - 150,000,000 ISK",
+        "notes": [
+          "Detached houses offer more space and privacy."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "80-200 sqm",
+        "average_price_range": "50,000,000 - 120,000,000 ISK",
+        "notes": [
+          "Townhouses are a good compromise between apartments and detached houses."
+        ],
+        "suitable_for": [
+          "Families",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Reykjavik",
+        "description": "The capital city, known for its vibrant culture and amenities.",
+        "average_price_per_sqm": 600000,
+        "currency": "ISK",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Shops",
+          "Restaurants",
+          "Cultural venues"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Akureyri",
+        "description": "A northern town known for its scenic beauty and outdoor activities.",
+        "average_price_per_sqm": 400000,
+        "currency": "ISK",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Ski resorts",
+          "Hiking trails",
+          "Local shops"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer",
+        "Sign a purchase agreement",
+        "Conduct due diligence and property inspection",
+        "Finalize financing and secure a mortgage",
+        "Complete the transfer of ownership"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Signed purchase agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "25 years",
+        "30 years"
+      ],
+      "notes": [
+        "Mortgage availability may depend on residency status and financial standing."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of income",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Residence permits can be extended based on continued eligibility."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.2,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 22,
+      "stamp_duty": 0.5,
+      "inheritance_tax": 10,
+      "notes": [
+        "Tax rates may vary based on property location and type."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Reykjavik Real Estate",
+        "website": "https://www.reykjavikrealestate.is",
+        "contact": "info@reykjavikrealestate.is",
+        "email": "info@reykjavikrealestate.is",
+        "phone": "+354 123 4567",
+        "legal_notes": [
+          {
+            "note": "Licensed real estate agency in Iceland."
+          }
+        ],
+        "image_url": "https://www.reykjavikrealestate.is/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "Icelandic",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 150
+        }
+      }
+    ],
+    "currency": "ISK",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Icelandic",
+        "Limited English-speaking agents"
+      ],
+      "tips": [
+        "Hire a bilingual lawyer",
+        "Use translation services for documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.estate.is",
+        "title": "Icelandic Real Estate Listings"
+      },
+      {
+        "url": "https://www.icelandpropertyguide.com",
+        "title": "Guide to Buying Property in Iceland"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Iceland",
+    "summary": "Iceland's transportation system is well-suited for expats, offering reliable public transport in urban areas, a well-maintained road network, and various options for intercity travel. While public transport is limited outside major cities, driving is a popular and practical way to explore the country's stunning landscapes.",
+    "majorCities": [
+      {
+        "name": "Reykjavik",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Extensive bus network",
+          "Bike-friendly infrastructure"
+        ]
+      },
+      {
+        "name": "Akureyri",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Local bus services",
+          "Walkable city center"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Strætó",
+        "type": "bus",
+        "coverage": [
+          "Reykjavik",
+          "Kopavogur",
+          "Hafnarfjordur"
+        ],
+        "operatingHours": "06:00 - 24:00",
+        "paymentOptions": [
+          "Cash",
+          "Contactless card",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "490 ISK",
+          "monthly": "13,000 ISK"
+        },
+        "accessibility": "Most buses are wheelchair accessible",
+        "apps": [
+          {
+            "url": "https://www.straeto.is/app",
+            "title": "Strætó App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.straeto.is",
+            "title": "Strætó Website"
+          }
+        ],
+        "tips": [
+          "Purchase tickets via the app for convenience",
+          "Check schedules online as they vary by route"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Hreyfill",
+        "availability": [
+          "Reykjavik",
+          "Keflavik"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card",
+          "Mobile Payment"
+        ],
+        "averageCost": "Starting at 1000 ISK for short trips",
+        "apps": [
+          {
+            "url": "https://www.hreyfill.is/app",
+            "title": "Hreyfill App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use the app to estimate fares in advance",
+          "Tipping is not customary but appreciated"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "Icelandic driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, but can be challenging in winter",
+      "trafficLevels": "Low outside Reykjavik, moderate in the city",
+      "parkingAvailability": "Ample in most areas, paid parking in city centers",
+      "fuelCost": "Approx. 250 ISK per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Europcar"
+        ],
+        "averageCosts": "Starting at 10,000 ISK per day",
+        "insuranceRequirements": "Collision damage waiver recommended"
+      },
+      "tips": [
+        "Consider renting a 4x4 for rural travel",
+        "Check weather and road conditions before long trips"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Reykjavik to Akureyri",
+            "Reykjavik to Vik"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.straeto.is",
+              "title": "Strætó Intercity Booking"
+            }
+          ],
+          "averageCost": "5,000 - 10,000 ISK",
+          "comfort": "Standard seating with Wi-Fi",
+          "duration": "4-6 hours"
+        },
+        {
+          "type": "Domestic Flights",
+          "routes": [
+            "Reykjavik to Akureyri",
+            "Reykjavik to Egilsstaðir"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.icelandair.com",
+              "title": "Icelandair"
+            }
+          ],
+          "averageCost": "15,000 - 25,000 ISK",
+          "comfort": "Economy class seating",
+          "duration": "45 minutes to 1 hour"
+        }
+      ],
+      "tips": [
+        "Book in advance for better rates",
+        "Consider flights for quicker travel between distant cities"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public buses in Reykjavik",
+        "Car rentals for rural travel"
+      ],
+      "costEfficiency": "Public transport is affordable, but car rentals can be costly",
+      "safetyTips": [
+        "Always check road conditions in winter",
+        "Be aware of strong winds when driving"
+      ],
+      "accessibilityNotes": "Public transport in Reykjavik is generally accessible, but rural areas may have limited options"
+    },
+    "seasonalConsiderations": [
+      "Winter weather can affect road conditions and travel times",
+      "Summer offers extended daylight for travel"
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving under the influence is strictly prohibited and heavily penalized in Iceland."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Iceland's climate is subarctic and oceanic, characterized by cool summers and mild winters. The weather is highly variable, with frequent changes in temperature, wind, and precipitation. Expats should be prepared for diverse weather conditions throughout the year.",
+    "climate_classification": "Subarctic and Oceanic",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 2,
+          "average_low_celsius": -3,
+          "average_high_fahrenheit": 36,
+          "average_low_fahrenheit": 27
+        },
+        "precipitation": {
+          "average_mm": 90,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Winters in Iceland are cold and dark, with limited daylight. Snow and strong winds are common, especially in the northern regions.",
+        "expat_considerations": [
+          "Prepare for short daylight hours and cold temperatures.",
+          "Ensure homes are well-insulated and heated."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 7,
+          "average_low_celsius": 0,
+          "average_high_fahrenheit": 45,
+          "average_low_fahrenheit": 32
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Spring is a transitional season with increasing daylight and milder temperatures. Weather can be unpredictable with occasional snow.",
+        "expat_considerations": [
+          "Be prepared for fluctuating temperatures.",
+          "Take advantage of increasing daylight for outdoor activities."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 9,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 48
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Summers are cool and pleasant with long daylight hours, known as the Midnight Sun. Rain is less frequent, but still possible.",
+        "expat_considerations": [
+          "Enjoy outdoor activities during the long daylight hours.",
+          "Be prepared for occasional rain and cooler temperatures."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 9,
+          "average_low_celsius": 4,
+          "average_high_fahrenheit": 48,
+          "average_low_fahrenheit": 39
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 18
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Autumn is marked by cooling temperatures and increasing precipitation. The landscape is vibrant with autumn colors.",
+        "expat_considerations": [
+          "Prepare for cooler temperatures and increased rainfall.",
+          "Enjoy the autumn foliage and cultural events."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 30,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 25,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive individuals may experience mild effects during volcanic activity."
+      ],
+      "best_regions": [
+        "Reykjavik",
+        "Akureyri"
+      ],
+      "worst_regions": [
+        "Areas near active volcanoes"
+      ]
+    },
+    "humidity_overview": "Iceland has relatively high humidity year-round, with averages ranging from 70% to 80%. Humidity levels are generally higher in the morning and decrease slightly by evening.",
+    "natural_disasters": [
+      {
+        "type": "Volcanic Eruptions",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "South Coast",
+          "Highlands"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Stay informed about volcanic activity.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.almannavarnir.is",
+            "title": "Icelandic Civil Protection"
+          }
+        ]
+      },
+      {
+        "type": "Earthquakes",
+        "frequency": "Frequent",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Reykjanes Peninsula",
+          "South Iceland"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Secure heavy furniture.",
+          "Know evacuation routes."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.vedur.is",
+            "title": "Icelandic Meteorological Office"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Reykjavik",
+        "cities": [
+          "Reykjavik"
+        ],
+        "climate_type": "Oceanic",
+        "description": "Reykjavik experiences milder winters and cooler summers compared to the interior, with frequent rain and wind.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Milder temperatures due to oceanic influence.",
+          "Frequent rain and wind."
+        ]
+      },
+      {
+        "region": "North Iceland",
+        "cities": [
+          "Akureyri"
+        ],
+        "climate_type": "Subarctic",
+        "description": "North Iceland has colder winters and more snow compared to the south, with beautiful summer days.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Colder and snowier winters.",
+          "Longer daylight in summer."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "June",
+      "July",
+      "August"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Reykjavik",
+          "South Coast"
+        ],
+        "why": "Milder temperatures and less extreme weather conditions."
+      },
+      {
+        "preference": "Outdoor Activities",
+        "regions": [
+          "North Iceland",
+          "Westfjords"
+        ],
+        "why": "Access to hiking, skiing, and natural attractions."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Thermal layers",
+          "Waterproof coat",
+          "Insulated boots"
+        ],
+        "optional": [
+          "Snow goggles",
+          "Hand warmers"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light jacket",
+          "Waterproof shoes",
+          "Sunglasses"
+        ],
+        "optional": [
+          "Sun hat",
+          "Insect repellent"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Be prepared for rapid weather changes.",
+      "Use sunscreen in summer due to long daylight hours.",
+      "Stay hydrated and dress in layers to manage temperature changes."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather conditions can change rapidly; always check forecasts before travel."
+      }
+    ]
+  }
+}

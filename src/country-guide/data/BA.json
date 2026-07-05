@@ -1,0 +1,3490 @@
+{
+  "country_code": "BA",
+  "country": "Bosnia and Herzegovina",
+  "banking": {
+    "country_code": "BA",
+    "country": "Bosnia and Herzegovina",
+    "summary": "A developing banking system with a mix of local and international banks, offering basic services to foreigners with some restrictions.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "2-4 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings account"
+        ],
+        "additional_documents": [
+          "Proof of temporary address",
+          "Return ticket"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "All account types",
+          "Credit cards"
+        ],
+        "additional_documents": [
+          "Residence permit",
+          "Employment contract"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Valid passport",
+      "Proof of address (utility bill or rental agreement)",
+      "Employment letter or proof of income",
+      "Tax identification number (if applicable)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Croatia",
+        "Serbia",
+        "Slovenia"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration required"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Želim otvoriti bankovni račun",
+          "pronunciation": "ZHEH-leem ot-VO-ree-tee ban-KOV-nee RAH-choon"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "Govorite li engleski?",
+          "pronunciation": "go-VO-ree-teh lee EN-gles-kee"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "Koje dokumente trebam?",
+          "pronunciation": "KO-yeh do-koo-MEN-teh TREH-bam"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 4:00 PM, Monday-Friday",
+      "Bosnian is the primary language used in banks",
+      "Personal relationships are important in banking",
+      "Cash is still widely used for daily transactions",
+      "ATMs are available in most urban areas"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Exchange Regulations",
+        "content": [
+          "Foreign currency accounts are allowed but subject to reporting requirements"
+        ],
+        "links": [
+          {
+            "label": "Central Bank of Bosnia and Herzegovina",
+            "url": "https://www.cbbh.ba",
+            "title": "Official Banking Regulations"
+          }
+        ],
+        "importance": "important"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Raiffeisen Bank Bosnia and Herzegovina",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.raiffeisenbank.ba",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 50,
+          "currency": "BAM"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Sarajevo",
+          "Mostar",
+          "Banja Luka"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "BAM"
+        },
+        "locations": {
+          "headquarters": "Sarajevo",
+          "branch_locator_url": "https://www.raiffeisenbank.ba/en/contact-us"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "UniCredit Bank Bosnia and Herzegovina",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.unicreditbank.ba",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 100,
+          "currency": "BAM"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Premium"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Income verification"
+        ],
+        "branches_in_expat_areas": [
+          "Sarajevo",
+          "Mostar",
+          "Tuzla"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 8,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 12,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 4,
+          "currency": "BAM"
+        },
+        "locations": {
+          "headquarters": "Sarajevo",
+          "branch_locator_url": "https://www.unicreditbank.ba/en/contact"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "NLB Banka Sarajevo",
+        "international": true,
+        "english_support": false,
+        "website": "https://www.nlb.ba",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 150,
+          "checking": 75,
+          "currency": "BAM"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Sarajevo",
+          "Mostar"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 6,
+          "international_transfer_outgoing": 18,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "BAM"
+        },
+        "locations": {
+          "headquarters": "Sarajevo",
+          "branch_locator_url": "https://www.nlb.ba/kontakt"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse cuisine influenced by Ottoman, Mediterranean, and Central European flavors, featuring hearty meat dishes, fresh bread, and rich stews.",
+    "cost_of_living": {
+      "budget_meal": "BAM 10-20",
+      "mid_range_meal": "BAM 30-60",
+      "high_end_meal": "BAM 100+",
+      "grocery_comparison": "Low"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Sarajevo",
+        "description": "Urban cuisine with Ottoman and Austro-Hungarian influences",
+        "signature_dishes": [
+          {
+            "name": "Ćevapi",
+            "description": "Grilled minced meat sausages served with onions and flatbread",
+            "typical_price_range": "BAM 8-15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          },
+          {
+            "name": "Burek",
+            "description": "Flaky pastry filled with meat, cheese, or spinach",
+            "typical_price_range": "BAM 3-8",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian options available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Mostar",
+        "description": "Mediterranean-influenced cuisine with fresh seafood",
+        "signature_dishes": [
+          {
+            "name": "Mostarski ćevap",
+            "description": "Local variation of ćevapi with special seasoning",
+            "typical_price_range": "BAM 10-18",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          },
+          {
+            "name": "Fresh trout",
+            "description": "Grilled or fried trout from local rivers",
+            "typical_price_range": "BAM 25-40",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains fish"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Lamb",
+      "Beef",
+      "Flatbread",
+      "Yogurt",
+      "Onions",
+      "Tomatoes",
+      "Peppers"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Slow cooking",
+      "Baking",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited but growing vegetarian options",
+        "common_options": [
+          "Burek with cheese",
+          "Vegetable stews",
+          "Fresh salads"
+        ],
+        "challenges": [
+          "Many traditional dishes contain meat",
+          "Limited restaurant options"
+        ],
+        "tips": [
+          "Look for 'bez mesa' (without meat) on menus",
+          "Visit modern cafes in Sarajevo"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Widely available due to Muslim population",
+        "common_options": [
+          "Halal meat restaurants",
+          "Traditional Bosnian dishes"
+        ],
+        "challenges": [
+          "Not all restaurants are halal-certified"
+        ],
+        "tips": [
+          "Look for halal certification signs",
+          "Ask about meat sources"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink in urban areas",
+        "High food safety standards in restaurants",
+        "Street food is generally safe in tourist areas"
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas",
+        "Look for busy vendors"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Occasional stomach upset from rich food"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Sarajevo University Clinical Center",
+          "Mostar University Hospital"
+        ],
+        "poison_control": "Emergency: 124"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Pizzeria Napoli",
+            "location": "Sarajevo",
+            "price_range": "BAM 20-40",
+            "description": "Authentic Italian pizza and pasta"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in major cities",
+        "price_comparison": "Slightly higher than local prices",
+        "notable_restaurants": [
+          {
+            "name": "Peking",
+            "location": "Sarajevo",
+            "price_range": "BAM 30-60",
+            "description": "Traditional Chinese dishes"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Mercator",
+        "Bingo",
+        "Konzum",
+        "Tropic"
+      ],
+      "local_markets": [
+        {
+          "name": "Markale Market",
+          "location": "Sarajevo",
+          "specialty": "Fresh produce and local products",
+          "operating_hours": "6:00 AM - 6:00 PM daily"
+        },
+        {
+          "name": "Mostar Old Bazaar",
+          "location": "Mostar",
+          "specialty": "Traditional crafts and food",
+          "operating_hours": "8:00 AM - 8:00 PM daily"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Glovo",
+        "Wolt"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common and expected",
+        "Tipping is appreciated (10-15%)",
+        "Meals are social events",
+        "It's polite to finish your plate"
+      ],
+      "tipping_practices": "Expected in restaurants (10-15%)",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Keep hands visible on the table",
+        "Wait for the host to begin eating"
+      ],
+      "cultural_notes": [
+        "Coffee culture is very important",
+        "Meals often include multiple courses",
+        "Hospitality is highly valued"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Fresh herbs",
+          "Young lamb",
+          "Spring vegetables"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Grilled meats",
+          "Fresh salads",
+          "Cold soups"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Game meat",
+          "Mushrooms",
+          "Preserved foods"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Hearty stews",
+          "Preserved meats",
+          "Hot soups"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Bosnian Cooking Experience",
+        "location": "Sarajevo",
+        "focus": "Traditional Bosnian dishes",
+        "price_range": "BAM 50-100",
+        "languages_offered": [
+          "English",
+          "Bosnian"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Glovo",
+      "Wolt",
+      "Donesi.ba"
+    ]
+  },
+  "cultural": {
+    "country": "Bosnia and Herzegovina",
+    "summary": "A rich culture known for its diverse heritage, music, and festivals, blending Ottoman, Austro-Hungarian, and Slavic traditions.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic (for religious events)"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Nova godina",
+        "description": "Celebration of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Public celebrations"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Sarajevo",
+            "Mostar",
+            "Banja Luka"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Similar to Western celebrations",
+            "Public transport available"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Dan nezavisnosti",
+        "description": "Commemoration of Bosnia and Herzegovina's independence",
+        "date": {
+          "fixed_date": "March 1",
+          "date_description": "March 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National independence from Yugoslavia",
+        "typical_activities": [
+          "Official ceremonies",
+          "Cultural events",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Sarajevo"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation recommended",
+            "Learn about local history"
+          ]
+        }
+      },
+      {
+        "name": "Labor Day",
+        "local_name": "Praznik rada",
+        "description": "International Workers' Day celebration",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of workers' rights",
+        "typical_activities": [
+          "Parades",
+          "Public gatherings",
+          "Family time"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Similar to European celebrations",
+            "Public events available"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Sarajevo Film Festival",
+        "local_name": "Sarajevski filmski festival",
+        "description": "International film festival showcasing regional and international cinema",
+        "date": {
+          "date_description": "August annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Premier cultural event attracting international attention",
+        "typical_activities": [
+          "Film screenings",
+          "Cultural events",
+          "Networking",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Sarajevo"
+          ],
+          "main_celebration_locations": [
+            "Sarajevo City Center"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "English-friendly event",
+            "International atmosphere",
+            "Advance booking recommended"
+          ]
+        }
+      },
+      {
+        "name": "Mostar Summer Festival",
+        "local_name": "Mostarski ljetni festival",
+        "description": "Cultural festival featuring music, theater, and art",
+        "date": {
+          "date_description": "July-August annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Celebration of Mostar's cultural heritage",
+        "typical_activities": [
+          "Concerts",
+          "Theater performances",
+          "Art exhibitions",
+          "Street performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Mostar"
+          ],
+          "main_celebration_locations": [
+            "Mostar Old Town"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Beautiful setting",
+            "Cultural immersion",
+            "Photography opportunities"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Banja Luka Summer",
+        "local_name": "Banjalučko ljeto",
+        "description": "Summer cultural festival in Banja Luka",
+        "date": {
+          "date_description": "July-August annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 21,
+        "significance": "Regional cultural celebration",
+        "typical_activities": [
+          "Concerts",
+          "Cultural events",
+          "Food festivals"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Banja Luka"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Local atmosphere",
+            "Good for cultural immersion"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "Ramazanski bajram",
+        "description": "Islamic celebration marking the end of Ramadan",
+        "date": {
+          "lunar_date": "Islamic calendar",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Major Islamic holiday celebrated by Muslim community",
+        "typical_activities": [
+          "Family gatherings",
+          "Special prayers",
+          "Feasting",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Mosques throughout the country"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation",
+            "Learn about local customs",
+            "Dress modestly"
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Adha",
+        "local_name": "Kurban bajram",
+        "description": "Islamic festival of sacrifice",
+        "date": {
+          "lunar_date": "Islamic calendar",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 4,
+        "significance": "Important Islamic holiday involving sacrifice and charity",
+        "typical_activities": [
+          "Sacrificial rituals",
+          "Family gatherings",
+          "Charity distribution"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Mosques and family homes"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation",
+            "Understand cultural significance",
+            "Avoid sensitive areas"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Religious Observances",
+        "content": [
+          "Public holidays include both secular and religious observances",
+          "Respect for all religious practices is expected"
+        ],
+        "links": [
+          {
+            "label": "Bosnia and Herzegovina Government",
+            "url": "https://www.vijeceministara.gov.ba",
+            "title": "Official Holiday Calendar"
+          }
+        ],
+        "importance": "important"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 15, with a well-established system following European standards.",
+    "structure": {
+      "levels": [
+        "Primary (1-5)",
+        "Secondary (6-9)",
+        "High School (10-12)",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6-15",
+      "progression_path": "National curriculum with standardized testing"
+    },
+    "school_types": [
+      {
+        "name": "Public Primary Schools",
+        "description": "State-funded primary education",
+        "curriculum": [
+          "Bosnian national curriculum"
+        ],
+        "language_of_instruction": [
+          "Bosnian",
+          "Croatian",
+          "Serbian"
+        ],
+        "age_range": "6-11 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Birth certificate",
+          "Proof of residence",
+          "Health certificate"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Primary School 'Sveti Sava'",
+          "Primary School 'Meša Selimović'"
+        ]
+      },
+      {
+        "name": "Public Secondary Schools",
+        "description": "State-funded secondary education",
+        "curriculum": [
+          "Bosnian national curriculum"
+        ],
+        "language_of_instruction": [
+          "Bosnian",
+          "Croatian",
+          "Serbian"
+        ],
+        "age_range": "12-15 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Primary school completion",
+          "Proof of residence"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Gymnasium Sarajevo",
+          "Technical School Mostar"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Private schools offering international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "British curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BAM 5,000-15,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Entrance exam",
+          "English proficiency"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "International School of Sarajevo",
+          "QSI International School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Bosnian national curriculum following European standards",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British curriculum"
+      ],
+      "language_requirements": "Bosnian required for public schools, English for international schools",
+      "examination_systems": [
+        "Standardized national exams",
+        "International Baccalaureate exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First semester (September-January)",
+        "Second semester (February-June)"
+      ],
+      "major_holidays": [
+        "Winter break (2 weeks)",
+        "Spring break (1 week)",
+        "Summer break (3 months)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded higher education institutions",
+          "notable_examples": [
+            "University of Sarajevo",
+            "University of Mostar",
+            "University of Banja Luka"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded higher education institutions",
+          "notable_examples": [
+            "International University of Sarajevo",
+            "American University in Bosnia and Herzegovina"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Exchange programs with European universities"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exam",
+        "Language proficiency"
+      ],
+      "visa_information": "Student visa required for non-Bosnian residents",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "International scholarships",
+        "University-specific grants"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support",
+        "Learning disability assistance",
+        "Physical disability accommodations"
+      ],
+      "schools": [
+        "Special education centers",
+        "Inclusive education programs"
+      ],
+      "legal_rights": "Right to education guaranteed by law"
+    },
+    "language_considerations": [
+      "Bosnian required for public schools",
+      "English available in international schools",
+      "Language support available for non-native speakers"
+    ],
+    "registration_process": [
+      "Contact school directly",
+      "Submit required documents",
+      "Attend orientation (if required)",
+      "Complete enrollment forms"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "BAM 5,000-15,000 for international schools"
+      ],
+      "additional_costs": [
+        "Books (BAM 200-500/year)",
+        "Uniforms (BAM 100-300)",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Government subsidies",
+        "Scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education accreditation required",
+      "International schools accredited by international bodies",
+      "University degrees recognized internationally"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Rights",
+        "content": [
+          "Compulsory education is free and guaranteed by law",
+          "Foreign students may attend public schools"
+        ],
+        "links": [
+          {
+            "label": "Ministry of Education",
+            "url": "https://www.mcp.gov.ba",
+            "title": "Official Education Information"
+          }
+        ],
+        "importance": "important"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Job market is competitive, with opportunities in manufacturing, services, and tourism. Work permits required for foreigners.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Employer applies for work permit",
+        "Submit required documents to Ministry of Labor",
+        "Pay application fee",
+        "Wait for approval",
+        "Apply for residence permit"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Educational qualifications",
+        "Health certificate",
+        "Criminal background check"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "BAM 300-600",
+      "renewal_process": [
+        "Apply 2 months before expiration",
+        "Submit updated documents"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Requirements",
+          "content": [
+            "Work permits are employer-specific",
+            "Cannot change employers without new permit"
+          ],
+          "links": [
+            {
+              "label": "Ministry of Labor",
+              "url": "https://www.mrms.gov.ba",
+              "title": "Work Permit Information"
+            }
+          ],
+          "importance": "critical"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Employment Visa",
+        "purpose": "Work in Bosnia and Herzegovina",
+        "eligibility": [
+          "Job offer from Bosnian employer",
+          "Required qualifications"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Establish or manage business",
+        "eligibility": [
+          "Business plan",
+          "Sufficient funds"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Business management only",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Taxed on worldwide income if resident",
+        "Non-residents taxed only on Bosnian income"
+      ],
+      "income_tax_rates": "Progressive 0-10%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "March 31 for annual returns"
+      ],
+      "tax_treaties": [
+        "Croatia",
+        "Serbia",
+        "Slovenia",
+        "Germany"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt for first 5 years"
+      ],
+      "double_taxation_agreements": [
+        "Croatia",
+        "Serbia",
+        "Slovenia"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Obligations",
+          "content": [
+            "Residents must file annual tax returns",
+            "Employers withhold taxes automatically"
+          ],
+          "links": [
+            {
+              "label": "Tax Administration",
+              "url": "https://www.uino.gov.ba",
+              "title": "Tax Information"
+            }
+          ],
+          "importance": "important"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Pension contributions",
+        "Unemployment benefits",
+        "Disability benefits"
+      ],
+      "contribution_rates": "17% employee, 22% employer",
+      "exemptions": [
+        "EU citizens may have reciprocal agreements"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security",
+          "content": [
+            "Mandatory for all employees",
+            "Provides healthcare and pension benefits"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business visa required",
+        "Business registration mandatory"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with Commercial Court",
+        "Obtain tax identification number",
+        "Register for VAT if applicable",
+        "Open business bank account"
+      ],
+      "taxation": "Self-employed tax rates apply (10% on profits)",
+      "legal_notes": [
+        {
+          "title": "Freelance Work",
+          "content": [
+            "Must register as business entity",
+            "Separate tax obligations apply"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available",
+            "Must use business or employment visa"
+          ],
+          "links": [],
+          "importance": "informational"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "BAM 1,000/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime (150% of regular rate)",
+      "paid_leave_entitlement": "20 days/year",
+      "maternity_paternity_leave": "12 weeks maternity, 3 days paternity",
+      "termination_rules": "Notice period required (30 days minimum)",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "All workers have same rights regardless of nationality",
+            "Labor disputes handled by courts"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Must have local partner for some industries"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Sole Proprietorship",
+        "Joint Stock Company"
+      ],
+      "minimum_capital_requirements": "BAM 5,000 for Limited Liability Company",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Foreigners can establish businesses",
+            "Some sectors require local partnership"
+          ],
+          "links": [
+            {
+              "label": "Commercial Court",
+              "url": "https://www.ks.gov.ba",
+              "title": "Business Registration"
+            }
+          ],
+          "importance": "important"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law",
+        "content": [
+          "Bosnian labor law applies to all workers",
+          "Equal treatment guaranteed by law"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Bosnia and Herzegovina",
+    "summary": "Friendly and warm culture with strong community ties, hospitality, and respect for traditions.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes are common for both men and women",
+          "Close friends and family may kiss on both cheeks",
+          "Use formal titles when meeting someone for the first time"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Guests are always offered coffee and food",
+          "It's polite to accept at least a small amount",
+          "Bring a small gift when visiting someone's home"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Social gatherings",
+        "practices": [
+          "Arrive on time or slightly late (not early)",
+          "Dress appropriately for the occasion",
+          "Show interest in family and personal matters"
+        ],
+        "importance_level": "Good to know"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing the war or ethnic tensions",
+        "severity": "Severe",
+        "context": "Social and business settings",
+        "recommendation": "Avoid political discussions about the 1990s conflict"
+      },
+      {
+        "description": "Refusing hospitality",
+        "severity": "Moderate",
+        "context": "Home visits and social gatherings",
+        "recommendation": "Accept at least a small amount of offered food or drink"
+      },
+      {
+        "description": "Pointing with index finger",
+        "severity": "Mild",
+        "context": "General communication",
+        "recommendation": "Use open hand or thumb to point"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for business meetings",
+        "Dress formally and conservatively",
+        "Bring business cards with both sides translated",
+        "Allow time for relationship building before business"
+      ],
+      "gift_giving": [
+        "Small gifts from your home country are appreciated",
+        "Avoid expensive gifts as they may be seen as bribes",
+        "Flowers are appropriate for social visits"
+      ],
+      "negotiation_style": [
+        "Relationship-based approach",
+        "Patience is important",
+        "Decisions may take time",
+        "Respect hierarchy and authority"
+      ],
+      "business_card_etiquette": [
+        "Present cards with both hands",
+        "Include cards in both English and Bosnian",
+        "Study the card before putting it away"
+      ],
+      "dress_code": "Business formal"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to begin eating",
+        "Keep hands visible on the table",
+        "Use utensils for most foods",
+        "Finish everything on your plate"
+      ],
+      "common_dishes": [
+        "Ćevapi (grilled meat sausages)",
+        "Burek (flaky pastry)",
+        "Bosanski lonac (meat and vegetable stew)",
+        "Coffee (always offered to guests)"
+      ],
+      "dining_customs": [
+        "Meals are social events",
+        "Sharing food is common",
+        "Coffee is served after meals",
+        "Toasting is common with alcohol"
+      ],
+      "tipping_practices": "Expected (10-15%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Dobro jutro",
+          "pronunciation": "DO-bro YOO-tro",
+          "meaning": "Good morning",
+          "context": "Morning greetings"
+        },
+        {
+          "phrase": "Hvala",
+          "pronunciation": "HVAH-lah",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "Molim",
+          "pronunciation": "MO-leem",
+          "meaning": "Please/You're welcome",
+          "context": "Polite requests and responses"
+        },
+        {
+          "phrase": "Živjeli",
+          "pronunciation": "ZHEEV-yeh-lee",
+          "meaning": "Cheers",
+          "context": "Toasting"
+        }
+      ],
+      "honorifics": [
+        "Gospodin (Mr.)",
+        "Gospođa (Mrs.)",
+        "Gospođica (Miss)",
+        "Profesor (Professor)",
+        "Doktor (Doctor)"
+      ],
+      "tone_and_volume": "Moderate to warm",
+      "taboo_topics": [
+        "The 1990s war",
+        "Ethnic tensions",
+        "Personal finances",
+        "Criticism of local customs"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/OK",
+          "appropriate_use": "General approval"
+        },
+        {
+          "description": "Open palm pointing",
+          "meaning": "Direction or emphasis",
+          "appropriate_use": "Polite pointing"
+        },
+        {
+          "description": "Hand on heart",
+          "meaning": "Sincerity or gratitude",
+          "appropriate_use": "Expressing genuine feelings"
+        }
+      ],
+      "personal_space": "Close (arm's length)",
+      "touching": "Common among same gender, handshakes with opposite gender",
+      "eye_contact": "Direct eye contact is respectful and expected"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Orthodox Christianity",
+        "Catholicism"
+      ],
+      "common_practices": [
+        "Friday prayers for Muslims",
+        "Sunday services for Christians",
+        "Religious holidays observed"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting religious sites",
+        "Remove shoes before entering mosques",
+        "Be quiet and respectful",
+        "Ask permission before taking photos"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "Varies (Islamic calendar)",
+          "significance": "End of Ramadan",
+          "public_observances": "Family gatherings, special prayers"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Jesus Christ",
+          "public_observances": "Church services, family gatherings"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Smart casual",
+      "business": "Formal (suit and tie for men, conservative dress for women)",
+      "religious_sites": "Modest (covered shoulders and knees)",
+      "beaches_and_tourist_areas": "Casual but respectful",
+      "regional_variations": [
+        {
+          "region": "Sarajevo",
+          "specific_guidance": "More cosmopolitan, slightly more relaxed dress"
+        },
+        {
+          "region": "Mostar",
+          "specific_guidance": "Conservative dress, especially in old town"
+        }
+      ]
+    },
+    "tipping_culture": "Expected (10-15% in restaurants, round up for taxis)",
+    "gift_giving": [
+      "Bring flowers or small gifts when visiting homes",
+      "Avoid expensive gifts as they may be seen as inappropriate",
+      "Gifts from your home country are appreciated",
+      "Present gifts with both hands"
+    ],
+    "public_behavior": [
+      "Be respectful in public spaces",
+      "Dress appropriately for the setting",
+      "Avoid loud or boisterous behavior",
+      "Show respect for elderly people"
+    ],
+    "home_visit_customs": [
+      "Remove shoes when entering homes",
+      "Bring a small gift for the host",
+      "Accept offered food and drink",
+      "Show interest in family photos and stories"
+    ],
+    "regional_differences": [
+      {
+        "region": "Sarajevo",
+        "notable_differences": [
+          "More cosmopolitan atmosphere",
+          "Greater acceptance of Western customs",
+          "More diverse population"
+        ]
+      },
+      {
+        "region": "Mostar",
+        "notable_differences": [
+          "More traditional customs",
+          "Stronger religious influence",
+          "More conservative dress codes"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for all religious practices is expected",
+          "Cultural differences should be approached with sensitivity"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Bosnia and Herzegovina",
+    "summary": "Improving digital infrastructure with increasing internet access, particularly in urban areas.",
+    "introduction": "Growing digital landscape with expanding connectivity and mobile adoption",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform",
+            "languages": [
+              {
+                "name": "Bosnian",
+                "code": "bs",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            }
+          },
+          {
+            "name": "Instagram",
+            "type": "both",
+            "description": "Popular photo and video sharing platform",
+            "languages": [
+              {
+                "name": "Bosnian",
+                "code": "bs",
+                "support_level": "partial"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Popular among younger demographics",
+            "links": {
+              "website": "https://instagram.com",
+              "app_store": "https://apps.apple.com/app/instagram/id389801252",
+              "play_store": "https://play.google.com/store/apps/details?id=com.instagram.android"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Messaging",
+        "description": "Communication and messaging apps",
+        "apps_websites": [
+          {
+            "name": "WhatsApp",
+            "type": "both",
+            "description": "Primary messaging platform",
+            "languages": [
+              {
+                "name": "Bosnian",
+                "code": "bs",
+                "support_level": "partial"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Universal messaging app",
+            "links": {
+              "website": "https://whatsapp.com",
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger/id310633997",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          },
+          {
+            "name": "Viber",
+            "type": "both",
+            "description": "Popular messaging and calling app",
+            "languages": [
+              {
+                "name": "Bosnian",
+                "code": "bs",
+                "support_level": "partial"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 7,
+            "user_base_description": "Popular for international calls",
+            "links": {
+              "website": "https://viber.com",
+              "app_store": "https://apps.apple.com/app/viber/id382617920",
+              "play_store": "https://play.google.com/store/apps/details?id=com.viber.voip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Transportation and ride-sharing services",
+        "apps_websites": [
+          {
+            "name": "Moovit",
+            "type": "both",
+            "description": "Public transportation app",
+            "languages": [
+              {
+                "name": "Bosnian",
+                "code": "bs",
+                "support_level": "partial"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 6,
+            "user_base_description": "Useful for navigating public transport",
+            "links": {
+              "website": "https://moovit.com",
+              "app_store": "https://apps.apple.com/app/moovit/id498477945",
+              "play_store": "https://play.google.com/store/apps/details?id=com.tranzmate"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Moderate (65% of population)",
+      "mobile_usage": "High (90% smartphone ownership)",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "4G coverage in urban areas",
+        "Fiber optic expanding in cities",
+        "WiFi common in cafes and restaurants"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Internet freedom generally respected",
+          "Some government monitoring may occur",
+          "VPN usage is legal"
+        ],
+        "links": [],
+        "importance": "informational"
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for staying connected",
+      "WhatsApp is preferred for business communication",
+      "Online shopping is growing but still developing"
+    ],
+    "recent_trends": [
+      "Increased adoption of mobile banking",
+      "Growth in food delivery apps",
+      "Expansion of e-commerce platforms"
+    ],
+    "expert_recommendations": [
+      "Use WhatsApp for business communication",
+      "Download offline maps for rural areas",
+      "Consider local payment apps for convenience"
+    ]
+  },
+  "language": {
+    "summary": "Bosnian, Croatian, and Serbian are the official languages, with Bosnian being the primary language for official purposes.",
+    "official": true,
+    "name": {
+      "english": "Bosnian",
+      "native": "Bosanski"
+    },
+    "iso639Code": "bs",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Similar to Croatian and Serbian",
+      "Familiar grammar for Slavic language speakers",
+      "Latin alphabet makes reading easier",
+      "Complex verb conjugations"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Bosnian required for most jobs, English acceptable in international companies",
+    "useInTourism": "Bosnian spoken in tourist areas, English common in hotels and restaurants",
+    "keyPhrases": [
+      {
+        "phrase": "Dobro jutro",
+        "pronunciation": "DO-bro YOO-tro",
+        "meaning": "Good morning"
+      },
+      {
+        "phrase": "Dobar dan",
+        "pronunciation": "DO-bar DAHN",
+        "meaning": "Good day"
+      },
+      {
+        "phrase": "Dobro veče",
+        "pronunciation": "DO-bro VEH-cheh",
+        "meaning": "Good evening"
+      },
+      {
+        "phrase": "Hvala",
+        "pronunciation": "HVAH-lah",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Molim",
+        "pronunciation": "MO-leem",
+        "meaning": "Please/You're welcome"
+      },
+      {
+        "phrase": "Izvinite",
+        "pronunciation": "iz-VEE-nee-teh",
+        "meaning": "Excuse me/Sorry"
+      },
+      {
+        "phrase": "Govorite li engleski?",
+        "pronunciation": "go-VO-ree-teh lee EN-gles-kee",
+        "meaning": "Do you speak English?"
+      },
+      {
+        "phrase": "Ne razumijem",
+        "pronunciation": "neh rah-ZOO-mee-yem",
+        "meaning": "I don't understand"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Eastern Bosnian",
+        "regions": [
+          "Sarajevo",
+          "Eastern Bosnia"
+        ],
+        "speakers": "40%",
+        "description": "Standard Bosnian dialect with some Turkish loanwords"
+      },
+      {
+        "name": "Western Bosnian",
+        "regions": [
+          "Mostar",
+          "Western Bosnia"
+        ],
+        "speakers": "35%",
+        "description": "Closer to Croatian with fewer Turkish influences"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 25,
+        "regions": [
+          "Urban areas",
+          "Tourist destinations"
+        ],
+        "usefulnessForExpats": "Essential for international business and tourism"
+      },
+      {
+        "name": "German",
+        "percentage": 15,
+        "regions": [
+          "Throughout the country"
+        ],
+        "usefulnessForExpats": "Useful due to historical connections and business ties"
+      },
+      {
+        "name": "Turkish",
+        "percentage": 5,
+        "regions": [
+          "Sarajevo",
+          "Mostar"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly cultural"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free language learning app with Bosnian course",
+        "link": {
+          "label": "Duolingo",
+          "url": "https://www.duolingo.com",
+          "title": "Learn Bosnian"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Learn Bosnian",
+        "description": "Comprehensive online Bosnian course",
+        "link": {
+          "label": "Learn Bosnian",
+          "url": "https://www.learnbosnian.com",
+          "title": "Online Bosnian Course"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "All levels",
+          "Grammar focus"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "University of Sarajevo Language Center",
+        "description": "Intensive Bosnian language courses for foreigners",
+        "link": {
+          "label": "University of Sarajevo",
+          "url": "https://www.unsa.ba",
+          "title": "Language Center"
+        },
+        "cost": "BAM 500-1000",
+        "bestFor": [
+          "Intensive learning",
+          "Academic approach"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Bosnian Language Exchange",
+        "description": "Facebook group for language exchange",
+        "link": {
+          "label": "Facebook Group",
+          "url": "https://www.facebook.com/groups/bosnianlanguage",
+          "title": "Bosnian Language Exchange"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Rights",
+        "content": [
+          "Bosnian, Croatian, and Serbian are all official languages",
+          "All three languages are mutually intelligible",
+          "Official documents available in all three languages"
+        ],
+        "links": [
+          {
+            "label": "Constitution of Bosnia and Herzegovina",
+            "url": "https://www.parlament.ba",
+            "title": "Official Language Provisions"
+          }
+        ],
+        "importance": "important"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized, with civil ceremony required for legal recognition.",
+    "legal_notes": [
+      {
+        "title": "Marriage Law",
+        "content": [
+          "Civil marriage is required for legal recognition",
+          "Religious ceremonies are optional but common",
+          "Same-sex marriage is not recognized"
+        ],
+        "links": [
+          {
+            "label": "Family Law",
+            "url": "https://www.parlament.ba",
+            "title": "Marriage Regulations"
+          }
+        ],
+        "importance": "important"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence for 3 years",
+      "Basic knowledge of Bosnian language",
+      "No criminal record",
+      "Proof of financial stability"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized internationally",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Proof of single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "BAM 200-400",
+          "location": "Home country and Bosnia",
+          "documents_needed": [
+            "Birth certificate",
+            "Certificate of no impediment"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Register marriage at local registry office",
+          "estimated_time": "1 day",
+          "estimated_cost": "BAM 50-100",
+          "location": "Local registry office",
+          "documents_needed": [
+            "All required documents",
+            "Two witnesses"
+          ]
+        },
+        {
+          "name": "Religious Ceremony (Optional)",
+          "description": "Religious wedding ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "BAM 200-500",
+          "location": "Religious institution",
+          "documents_needed": [
+            "Civil marriage certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "BAM 500-1,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islam",
+        "Orthodox Christianity",
+        "Catholicism"
+      ],
+      "notes": "Civil ceremony must be performed first for legal recognition"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Notarized by public notary",
+        "Both parties must have legal representation",
+        "Full financial disclosure required"
+      ],
+      "notes": "Must be notarized and registered with court"
+    },
+    "property_rights": {
+      "joint_property": "Default regime for marital property",
+      "separate_property": "Can be established by prenuptial agreement",
+      "inheritance": "Bosnian inheritance laws apply, spouse has priority"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification visa",
+      "duration": "1 year initially",
+      "extension_options": [
+        "Annual extensions available",
+        "Permanent residence after 3 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of financial support",
+        "Health insurance",
+        "Criminal background check"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court proceedings",
+      "grounds": [
+        "Mutual consent",
+        "Irretrievable breakdown",
+        "Fault-based grounds"
+      ],
+      "property_division": "Equal division of marital property",
+      "child_custody": "Best interests of child standard"
+    }
+  },
+  "media": {
+    "summary": "A mix of local and international media outlets with diverse ownership and political perspectives.",
+    "media_landscape_overview": "Diverse media landscape with both state-owned and private outlets",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media, but generally free press",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "BHT 1",
+        "type": "television",
+        "language": [
+          "Bosnian",
+          "Croatian",
+          "Serbian"
+        ],
+        "website": "https://www.bht.ba",
+        "description": "Main public television broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Terrestrial TV",
+          "Online streaming"
+        ]
+      },
+      {
+        "name": "N1",
+        "type": "television",
+        "language": [
+          "Bosnian",
+          "English"
+        ],
+        "website": "https://ba.n1info.com",
+        "description": "Regional news channel with international focus",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Cable TV",
+          "Online streaming"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Dnevni Avaz",
+        "type": "newspaper",
+        "language": [
+          "Bosnian"
+        ],
+        "website": "https://www.avaz.ba",
+        "description": "Leading daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Sarajevo Times",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.sarajevotimes.com",
+        "description": "English-language news website",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Website",
+          "Social media"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Balkan Insight",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://balkaninsight.com",
+        "description": "Regional news and analysis",
+        "coverage": "international",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Website",
+          "Newsletter"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Sarajevo",
+        "description": "Capital city with diverse media outlets",
+        "local_outlets": [
+          {
+            "name": "Sarajevo.ba",
+            "type": "online",
+            "language": [
+              "Bosnian"
+            ],
+            "website": "https://www.sarajevo.ba",
+            "description": "Official city website with news",
+            "coverage": "local",
+            "ownership": "Municipal",
+            "political_leaning": "neutral",
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Website"
+            ]
+          }
+        ]
+      },
+      {
+        "region_name": "Mostar",
+        "description": "Southern city with local media focus",
+        "local_outlets": [
+          {
+            "name": "Hercegovina.info",
+            "type": "online",
+            "language": [
+              "Bosnian"
+            ],
+            "website": "https://www.hercegovina.info",
+            "description": "Local news for Herzegovina region",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "Website"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.com Bosnia",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat.com",
+        "description": "Expat community and information platform",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Website",
+          "Forum"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "BHT 1 Facebook",
+          "type": "online",
+          "language": [
+            "Bosnian"
+          ],
+          "website": "https://www.facebook.com/bht1",
+          "description": "Public broadcaster's social media",
+          "coverage": "national",
+          "ownership": "State-owned",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Facebook"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Klix.ba",
+          "type": "online",
+          "language": [
+            "Bosnian"
+          ],
+          "website": "https://www.klix.ba",
+          "description": "Popular news aggregator",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Website",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "Expat.com Forum",
+          "url": "https://www.expat.com/forum/viewforum.php?f=123",
+          "title": "Bosnia and Herzegovina Expat Forum",
+          "description": "Community forum for expats in Bosnia"
+        },
+        {
+          "label": "Facebook Expat Groups",
+          "url": "https://www.facebook.com/groups/bosniaexpats",
+          "title": "Bosnia Expats Facebook Group",
+          "description": "Social media group for expats"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow multiple sources for balanced perspective",
+      "Use English-language outlets for easier understanding",
+      "Join expat social media groups for community news",
+      "Consider local language learning for deeper engagement"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Freedom",
+        "content": [
+          "Press freedom is generally respected",
+          "Some political influence on state media",
+          "Private media operates independently"
+        ],
+        "links": [
+          {
+            "label": "Reporters Without Borders",
+            "url": "https://rsf.org",
+            "title": "Press Freedom Index"
+          }
+        ],
+        "importance": "informational"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities with growing networking opportunities.",
+    "legal_notes": [
+      {
+        "title": "Assembly Rights",
+        "content": [
+          "Freedom of assembly is guaranteed by law",
+          "Large gatherings may require permits",
+          "Respect local customs and regulations"
+        ],
+        "links": [],
+        "importance": "informational"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat communities",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Bosnian"
+        ],
+        "typical_demographics": "All ages, international community",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "hybrid",
+        "description": "International platform for organizing events",
+        "url": "https://www.meetup.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Young professionals, tech community",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Popular for small group communication",
+        "url": "https://www.whatsapp.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Bosnian"
+        ],
+        "typical_demographics": "All ages, close-knit communities",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Cafes in Sarajevo",
+        "type": "offline",
+        "description": "Popular meeting spots in the capital",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Bosnian"
+        ],
+        "typical_demographics": "All ages, diverse community",
+        "cost": "Cost of drinks/food"
+      },
+      {
+        "name": "Co-working Spaces",
+        "type": "offline",
+        "description": "Professional networking environments",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Young professionals, entrepreneurs",
+        "cost": "BAM 50-200/month"
+      },
+      {
+        "name": "Cultural Centers",
+        "type": "offline",
+        "description": "Venues for cultural events and networking",
+        "popularity_score": 6,
+        "language_requirements": [
+          "Bosnian",
+          "English"
+        ],
+        "typical_demographics": "Cultural enthusiasts, all ages",
+        "cost": "Free to low cost"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Sarajevo Film Festival",
+        "frequency": "Annual (August)",
+        "description": "International film festival with networking opportunities",
+        "typical_attendance": "Thousands",
+        "links": [
+          {
+            "label": "Official Website",
+            "url": "https://www.sff.ba",
+            "title": "Sarajevo Film Festival"
+          }
+        ],
+        "platforms": [
+          "Physical venues",
+          "Online streaming"
+        ],
+        "neighborhoods": [
+          "Sarajevo City Center"
+        ],
+        "cost_range": "BAM 50-200"
+      },
+      {
+        "name": "Expat Coffee Meetups",
+        "frequency": "Weekly",
+        "description": "Informal coffee gatherings for expats",
+        "typical_attendance": "10-30 people",
+        "platforms": [
+          "Physical venues"
+        ],
+        "neighborhoods": [
+          "Sarajevo",
+          "Mostar"
+        ],
+        "cost_range": "BAM 5-15"
+      },
+      {
+        "name": "Language Exchange Events",
+        "frequency": "Monthly",
+        "description": "Bosnian-English language exchange",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Physical venues"
+        ],
+        "neighborhoods": [
+          "Sarajevo"
+        ],
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Sarajevo Expats",
+        "focus": [
+          "Social networking",
+          "Cultural exchange",
+          "Business networking"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "Largest expat community in Bosnia",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Coffee meetups",
+          "Cultural events",
+          "Business networking"
+        ],
+        "links": [
+          {
+            "label": "Facebook Group",
+            "url": "https://www.facebook.com/groups/sarajevoexpats",
+            "title": "Sarajevo Expats"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Mostar International Community",
+        "focus": [
+          "Cultural exchange",
+          "Language learning"
+        ],
+        "size": "200+ members",
+        "established": "2018",
+        "description": "International community in Mostar",
+        "membership_requirements": "Open to international residents",
+        "typical_activities": [
+          "Language exchange",
+          "Cultural tours",
+          "Social events"
+        ],
+        "links": [
+          {
+            "label": "Facebook Group",
+            "url": "https://www.facebook.com/groups/mostarinternational",
+            "title": "Mostar International Community"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English",
+          "Bosnian"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Bosnian Young Professionals",
+        "focus": [
+          "Professional development",
+          "Networking"
+        ],
+        "size": "300+ members",
+        "established": "2017",
+        "description": "Network for young Bosnian professionals",
+        "membership_requirements": "Young professionals",
+        "typical_activities": [
+          "Professional workshops",
+          "Networking events",
+          "Mentorship"
+        ],
+        "links": [
+          {
+            "label": "LinkedIn Group",
+            "url": "https://www.linkedin.com/groups/bosnianprofessionals",
+            "title": "Bosnian Young Professionals"
+          }
+        ],
+        "platforms": [
+          "LinkedIn",
+          "Physical events"
+        ],
+        "language_requirements": [
+          "Bosnian",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Bosnian Tech Community",
+        "industry": "Technology",
+        "description": "Growing tech community with international connections",
+        "key_organizations": [
+          {
+            "name": "Sarajevo Tech Meetup",
+            "type": "Professional network",
+            "description": "Monthly tech meetups and workshops",
+            "links": [
+              {
+                "label": "Meetup Page",
+                "url": "https://www.meetup.com/sarajevo-tech",
+                "title": "Sarajevo Tech Meetup"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks",
+            "frequency": "Monthly",
+            "description": "Technical presentations and networking",
+            "typical_attendance": "50-100 people",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal initial interactions",
+        "Personal relationships important in business",
+        "Family-oriented social structure"
+      ],
+      "etiquette_tips": [
+        "Dress appropriately for the occasion",
+        "Bring a small gift when visiting homes",
+        "Show respect for local customs",
+        "Learn basic Bosnian phrases"
+      ],
+      "common_misconceptions": [
+        "All Bosnians speak the same way",
+        "Religion is always a sensitive topic",
+        "Everyone is interested in the war"
+      ],
+      "friendship_formation": "Through social activities and shared interests",
+      "business_networking": "Formal and informal, relationship-based approach"
+    },
+    "city_specific_info": [
+      {
+        "city": "Sarajevo",
+        "description": "Capital city with largest expat community",
+        "popular_areas": [
+          "Baščaršija",
+          "Marijin Dvor",
+          "Centar"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, standard precautions",
+        "transportation_tips": "Good public transport, walkable city center"
+      },
+      {
+        "city": "Mostar",
+        "description": "Historic city with growing international community",
+        "popular_areas": [
+          "Old Town",
+          "West Mostar"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Generally safe, tourist-friendly",
+        "transportation_tips": "Walkable old town, limited public transport"
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer: Outdoor events and festivals",
+      "Winter: Indoor cultural events",
+      "Spring/Autumn: Good weather for outdoor activities"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available through various platforms",
+      "options": [
+        "Formal language exchange programs",
+        "Informal conversation groups",
+        "University language courses",
+        "Online language exchange platforms"
+      ],
+      "platforms": [
+        "Facebook groups",
+        "University language centers",
+        "Private language schools",
+        "Online platforms (italki, Tandem)"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Bosnia and Herzegovina",
+    "summary": "Foreigners can buy property with some restrictions, particularly in rural areas.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiable terms"
+      ],
+      "notes": [
+        "Leasehold common in urban areas",
+        "Freehold available in most areas"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property Ownership",
+        "content": [
+          "Foreigners can own property in most areas",
+          "Some rural areas have restrictions",
+          "Legal representation recommended"
+        ],
+        "links": [
+          {
+            "label": "Property Law",
+            "url": "https://www.parlament.ba",
+            "title": "Official Property Regulations"
+          }
+        ],
+        "importance": "important"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "40-120 sqm",
+        "average_price_range": "BAM 1,500-3,000 per sqm",
+        "notes": [
+          "Most common in urban areas",
+          "Good investment potential"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None in urban areas"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "80-200 sqm",
+        "average_price_range": "BAM 1,200-2,500 per sqm",
+        "notes": [
+          "Popular in suburbs",
+          "Garden space available"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "Some rural restrictions"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "BAM 2,000-4,000 per sqm",
+        "notes": [
+          "Luxury market",
+          "High-end amenities"
+        ],
+        "suitable_for": [
+          "High-income expats",
+          "Luxury buyers"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Sarajevo",
+        "description": "Capital city with diverse property options",
+        "average_price_per_sqm": 2500,
+        "currency": "BAM",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Hospitals",
+          "Shopping centers",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Mostar",
+        "description": "Historic city with growing property market",
+        "average_price_per_sqm": 1800,
+        "currency": "BAM",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Tourist attractions",
+          "Restaurants",
+          "Shopping",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Banja Luka",
+        "description": "Second largest city with affordable options",
+        "average_price_per_sqm": 1500,
+        "currency": "BAM",
+        "popular_with_expats": false,
+        "safety_rating": 8,
+        "amenities": [
+          "Universities",
+          "Hospitals",
+          "Shopping",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Legal due diligence",
+        "Purchase agreement signing",
+        "Property registration",
+        "Title transfer"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Valid passport",
+        "Proof of funds",
+        "Property valuation",
+        "Legal representation documents"
+      ],
+      "closing_costs": [
+        {
+          "description": "Property transfer tax",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "10-25 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages",
+        "International banks available",
+        "Proof of income required"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "90 days",
+        "requirements": [
+          "Valid passport",
+          "Proof of funds"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Can purchase property on tourist visa"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1 year",
+        "requirements": [
+          "Employment or business",
+          "Proof of accommodation"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Easier property purchase with residence permit"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 10,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "Annual property tax based on value",
+        "Capital gains tax after 3 years"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Century 21 Bosnia",
+        "website": "https://www.century21.ba",
+        "contact": "Sarajevo Office",
+        "email": "info@century21.ba",
+        "phone": "+387 33 123 456",
+        "legal_notes": [],
+        "image_url": "https://www.century21.ba/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Investment"
+        ],
+        "languages_spoken": [
+          "Bosnian",
+          "English",
+          "German"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 150
+        }
+      },
+      {
+        "name": "REMAX Bosnia",
+        "website": "https://www.remax.ba",
+        "contact": "Mostar Office",
+        "email": "info@remax.ba",
+        "phone": "+387 36 789 012",
+        "legal_notes": [],
+        "image_url": "https://www.remax.ba/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Luxury",
+          "International clients"
+        ],
+        "languages_spoken": [
+          "Bosnian",
+          "English",
+          "Croatian"
+        ],
+        "years_in_business": 12,
+        "client_reviews": {
+          "rating": 4.3,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "BAM",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Bosnian",
+        "Complex property laws",
+        "Language barriers with officials"
+      ],
+      "tips": [
+        "Hire a local lawyer",
+        "Use English-speaking real estate agents",
+        "Learn basic Bosnian property terms"
+      ]
+    },
+    "additional_resources": [
+      {
+        "label": "Property Registration Office",
+        "url": "https://www.katastar.ba",
+        "title": "Official Property Registry",
+        "description": "Official property registration and information"
+      },
+      {
+        "label": "Bosnian Real Estate Association",
+        "url": "https://www.bnra.ba",
+        "title": "Professional Association",
+        "description": "Industry association for real estate professionals"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Bosnia and Herzegovina",
+    "summary": "Developing transportation infrastructure with various options, including public transport and ride-sharing services.",
+    "majorCities": [
+      {
+        "name": "Sarajevo",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Tram system",
+          "Extensive bus network",
+          "Walkable city center"
+        ]
+      },
+      {
+        "name": "Mostar",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Compact old town",
+          "Limited public transport",
+          "Walkable center"
+        ]
+      },
+      {
+        "name": "Banja Luka",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Bus network",
+          "Growing city",
+          "Car-friendly"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Sarajevo Tram",
+        "type": "tram",
+        "coverage": [
+          "City center",
+          "Marijin Dvor",
+          "Ilidža"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Transport card",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "BAM 1.80",
+          "daily": "BAM 5.00",
+          "monthly": "BAM 50.00"
+        },
+        "accessibility": "Limited accessibility for wheelchairs",
+        "apps": [
+          {
+            "label": "Sarajevo Transport App",
+            "url": "https://play.google.com/store/apps/details?id=com.sarajevo.transport",
+            "title": "Official Transport App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "label": "GRAS Sarajevo",
+            "url": "https://www.gras.ba",
+            "title": "Official Transport Company"
+          }
+        ],
+        "tips": [
+          "Buy tickets from kiosks or machines",
+          "Validate ticket upon boarding",
+          "Trams run frequently during peak hours"
+        ]
+      },
+      {
+        "name": "Sarajevo Bus Network",
+        "type": "bus",
+        "coverage": [
+          "Entire city",
+          "Suburbs",
+          "Airport"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Cash",
+          "Transport card",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "BAM 1.80",
+          "daily": "BAM 5.00",
+          "monthly": "BAM 50.00"
+        },
+        "accessibility": "Some buses have wheelchair access",
+        "apps": [
+          {
+            "label": "Moovit",
+            "url": "https://moovit.com",
+            "title": "Public Transport App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "label": "GRAS Sarajevo",
+            "url": "https://www.gras.ba",
+            "title": "Official Transport Company"
+          }
+        ],
+        "tips": [
+          "Signal driver to stop",
+          "Have exact change ready",
+          "Routes may change during construction"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Sarajevo",
+          "Mostar"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "BAM 5-15",
+        "apps": [
+          {
+            "label": "Uber",
+            "url": "https://www.uber.com",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Uber account",
+          "Payment method"
+        ],
+        "tips": [
+          "Check driver rating before booking",
+          "Share trip with friends for safety",
+          "Cash payment available"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Local license required after 6 months"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable (good in cities, poor in rural areas)",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Limited in city centers",
+      "fuelCost": "BAM 2-3/liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Europcar",
+          "Local companies"
+        ],
+        "averageCosts": "BAM 50-100/day",
+        "insuranceRequirements": "Required (included in rental)"
+      },
+      "tips": [
+        "Drive defensively",
+        "Watch for pedestrians",
+        "Park in designated areas",
+        "Carry international driving permit"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Sarajevo-Mostar",
+            "Sarajevo-Banja Luka",
+            "Mostar-Banja Luka"
+          ],
+          "bookingOptions": [
+            {
+              "label": "Centrotrans",
+              "url": "https://www.centrotrans.com",
+              "title": "Bus Company"
+            }
+          ],
+          "averageCost": "BAM 15-30",
+          "comfort": "Basic",
+          "duration": "2-4 hours"
+        },
+        {
+          "type": "Train",
+          "routes": [
+            "Sarajevo-Mostar",
+            "Sarajevo-Banja Luka"
+          ],
+          "bookingOptions": [
+            {
+              "label": "ŽFBH",
+              "url": "https://www.zfbh.ba",
+              "title": "Railway Company"
+            }
+          ],
+          "averageCost": "BAM 10-25",
+          "comfort": "Basic",
+          "duration": "3-5 hours"
+        }
+      ],
+      "tips": [
+        "Book bus tickets in advance",
+        "Trains are slower but scenic",
+        "Check schedules online",
+        "Bring snacks for long journeys"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport in cities",
+        "Car rental for rural areas",
+        "Walking in city centers"
+      ],
+      "costEfficiency": "Moderate (public transport is affordable)",
+      "safetyTips": [
+        "Use official taxi services",
+        "Avoid unlicensed transport",
+        "Keep valuables secure",
+        "Be aware of surroundings"
+      ],
+      "accessibilityNotes": "Good in urban areas, limited in rural areas"
+    },
+    "seasonalConsiderations": [
+      "Winter: Snow may affect transport",
+      "Summer: Increased tourist traffic",
+      "Spring/Autumn: Best weather for walking"
+    ],
+    "legal_notes": [
+      {
+        "title": "Transportation Regulations",
+        "content": [
+          "Seat belts mandatory for all passengers",
+          "Speed limits strictly enforced",
+          "Public transport operates on schedule"
+        ],
+        "links": [
+          {
+            "label": "Ministry of Transport",
+            "url": "https://www.mtc.gov.ba",
+            "title": "Transport Regulations"
+          }
+        ],
+        "importance": "important"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Continental climate with four distinct seasons.",
+    "climate_classification": "Continental",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 40,
+          "morning_percent": 45,
+          "evening_percent": 35
+        },
+        "description": "Hot and dry with low humidity.",
+        "expat_considerations": [
+          "Stay hydrated",
+          "Plan outdoor activities for early morning or late evening"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with increasing rainfall.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Cold temperatures with snow in some regions.",
+        "expat_considerations": [
+          "Dress warmly",
+          "Expect snow in mountainous areas"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality"
+      ],
+      "best_regions": [
+        "Sarajevo",
+        "Mostar"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [
+      {
+        "type": "Earthquakes",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "All regions"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Bosnian Ministry of Security",
+            "url": "https://www.msb.gov.ba/",
+            "description": "Official emergency information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Sarajevo",
+        "cities": [
+          "Sarajevo"
+        ],
+        "climate_type": "Continental",
+        "description": "Warm summers and cold winters with urban amenities",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher temperatures in summer",
+          "Cultural diversity"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April to June for pleasant weather",
+      "September to October for cultural experiences"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Sarajevo"
+        ],
+        "why": "Major city with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing"
+        ],
+        "optional": [
+          "Scarf",
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Gloves",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure",
+      "Be aware of air quality during winter",
+      "Take precautions during extreme weather"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather Warnings",
+        "content": [
+          "Official weather warnings issued by government",
+          "Follow local emergency procedures",
+          "Stay informed during extreme weather"
+        ],
+        "links": [
+          {
+            "label": "Federal Hydrometeorological Institute",
+            "url": "https://www.fhmzbih.gov.ba",
+            "title": "Official Weather Information"
+          }
+        ],
+        "importance": "important"
+      }
+    ]
+  }
+}

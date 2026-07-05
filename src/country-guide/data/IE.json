@@ -1,0 +1,2905 @@
+{
+  "country_code": "IE",
+  "country": "Ireland",
+  "banking": {
+    "country_code": "IE",
+    "country": "Ireland",
+    "summary": "Ireland offers a robust banking system with several options for expats. Major banks provide services in English and have a range of accounts suitable for foreigners. Online banking is prevalent, and many banks offer mobile apps to facilitate easy management of accounts.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of employment"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student Account",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of enrollment"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "PPS number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign income declaration"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Ba mhaith liom cuntas bainc a oscailt.",
+          "pronunciation": "Bah wah lum coon-tas ban-k ah os-kilt."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Cad iad na táillí?",
+          "pronunciation": "Cod eed na taw-lee?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banks in Ireland typically operate from 9:30 AM to 4:30 PM, Monday to Friday.",
+      "It is common to make appointments for more complex banking needs."
+    ],
+    "legal_notes": [
+      {
+        "note": "All banks in Ireland are regulated by the Central Bank of Ireland.",
+        "source": "Central Bank of Ireland"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank of Ireland",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bankofireland.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "PPS number"
+        ],
+        "branches_in_expat_areas": [
+          "Dublin",
+          "Cork",
+          "Galway"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Dublin",
+          "branch_locator_url": "https://www.bankofireland.com/locator"
+        },
+        "legal_notes": [
+          {
+            "note": "Bank of Ireland is one of the largest banks in Ireland and offers a wide range of services for expats.",
+            "source": "Bank of Ireland"
+          }
+        ]
+      },
+      {
+        "name": "Allied Irish Banks (AIB)",
+        "international": true,
+        "english_support": true,
+        "website": "https://aib.ie",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "PPS number"
+        ],
+        "branches_in_expat_areas": [
+          "Dublin",
+          "Limerick",
+          "Cork"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 4.5,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 12,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2.5,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Dublin",
+          "branch_locator_url": "https://aib.ie/branchlocator"
+        },
+        "legal_notes": [
+          {
+            "note": "AIB offers comprehensive banking services and has a strong presence in expat communities.",
+            "source": "Allied Irish Banks"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Irish cuisine is known for its hearty and comforting dishes, often featuring potatoes, meats, and seafood. Traditional Irish food has evolved to include modern influences, offering a diverse culinary experience. Expats will find a variety of options catering to different tastes and dietary needs.",
+    "cost_of_living": {
+      "budget_meal": "10-15 EUR",
+      "mid_range_meal": "20-35 EUR",
+      "high_end_meal": "50-100 EUR",
+      "grocery_comparison": "Grocery prices are generally higher than the EU average, with imported goods costing more."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Dublin",
+        "description": "Dublin offers a mix of traditional Irish and international cuisines, with a vibrant dining scene.",
+        "signature_dishes": [
+          {
+            "name": "Coddle",
+            "description": "A traditional Dublin stew made with sausages, bacon, potatoes, and onions.",
+            "typical_price_range": "12-18 EUR",
+            "dietary_notes": [
+              "Contains pork",
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/coddle.jpg"
+          }
+        ]
+      },
+      {
+        "region": "Cork",
+        "description": "Known for its artisanal food producers and seafood, Cork offers a rich culinary experience.",
+        "signature_dishes": [
+          {
+            "name": "Drisheen",
+            "description": "A type of blood sausage that is a local specialty in Cork.",
+            "typical_price_range": "8-12 EUR",
+            "dietary_notes": [
+              "Contains blood",
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/drisheen.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Potatoes",
+      "Cabbage",
+      "Lamb",
+      "Beef",
+      "Salmon",
+      "Butter"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Roasting",
+      "Baking",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are increasingly available in Ireland, especially in urban areas.",
+        "common_options": [
+          "Vegetable stew",
+          "Cheese and onion pie"
+        ],
+        "challenges": [
+          "Limited options in rural areas"
+        ],
+        "tips": [
+          "Look for vegetarian-friendly restaurants in cities like Dublin and Cork."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Gluten-free products are widely available in supermarkets and restaurants.",
+        "common_options": [
+          "Gluten-free bread",
+          "Celiac-friendly dishes"
+        ],
+        "challenges": [
+          "Cross-contamination in some traditional dishes"
+        ],
+        "tips": [
+          "Always ask about preparation methods when dining out."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables before consumption.",
+        "Ensure meat is cooked thoroughly."
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but ensure vendors follow hygiene practices."
+      ],
+      "water_safety": "Tap water is safe to drink in Ireland.",
+      "common_issues": [
+        "Food allergies",
+        "Lactose intolerance"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "St. James's Hospital, Dublin",
+          "Cork University Hospital"
+        ],
+        "poison_control": "01 809 2166"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Widely available in cities",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "China Sichuan",
+            "location": "Dublin",
+            "price_range": "20-40 EUR",
+            "description": "Authentic Sichuan cuisine with a modern twist."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Common in urban areas",
+        "price_comparison": "Affordable",
+        "notable_restaurants": [
+          {
+            "name": "Pickle",
+            "location": "Dublin",
+            "price_range": "25-50 EUR",
+            "description": "Renowned for its North Indian dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Tesco",
+        "SuperValu",
+        "Dunnes Stores"
+      ],
+      "local_markets": [
+        {
+          "name": "English Market",
+          "location": "Cork",
+          "specialty": "Fresh produce and artisanal foods",
+          "operating_hours": "8 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local produce is cheaper than imported goods.",
+      "online_options": [
+        "Tesco Online",
+        "SuperValu Online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Wait to be seated by staff in formal settings.",
+        "It's polite to finish all the food on your plate."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; 10-15% is customary in restaurants.",
+      "table_manners": [
+        "Keep your hands on the table, not in your lap.",
+        "Use cutlery appropriately."
+      ],
+      "cultural_notes": [
+        "Pubs are a central part of Irish social life, often serving food."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Wild garlic",
+          "Lamb"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Blackberries",
+          "Mushrooms"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Ballymaloe Cookery School",
+        "location": "Shanagarry, County Cork",
+        "focus": "Traditional Irish cooking",
+        "price_range": "100-200 EUR",
+        "languages_offered": [
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Deliveroo",
+      "Just Eat",
+      "Uber Eats"
+    ]
+  },
+  "cultural": {
+    "country": "Ireland",
+    "summary": "Ireland is known for its rich cultural heritage, vibrant festivals, and welcoming social customs. Expats can immerse themselves in the local culture through participation in various events and celebrations throughout the year.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "St. Patrick's Day",
+        "local_name": "Lá Fhéile Pádraig",
+        "description": "Celebration of St. Patrick, the patron saint of Ireland, marked by parades, wearing green, and cultural festivities.",
+        "date": {
+          "fixed_date": "03-17",
+          "date_description": "March 17th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday celebrating Irish culture and heritage.",
+        "typical_activities": [
+          "Parades",
+          "Wearing green",
+          "Attending church services",
+          "Enjoying traditional music and dance"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Dublin",
+            "Cork",
+            "Galway"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Expect large crowds in major cities.",
+            "Participate in local parades and events."
+          ]
+        }
+      },
+      {
+        "name": "Christmas Day",
+        "local_name": "Lá Nollag",
+        "description": "Celebration of the birth of Jesus Christ, observed with family gatherings, feasting, and gift-giving.",
+        "date": {
+          "fixed_date": "12-25",
+          "date_description": "December 25th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Religious and cultural holiday celebrated by Christians worldwide.",
+        "typical_activities": [
+          "Family gatherings",
+          "Attending church services",
+          "Exchanging gifts",
+          "Christmas dinner"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local community events and church services.",
+            "Participate in festive markets and activities."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Galway International Arts Festival",
+        "description": "A major cultural event featuring theatre, music, visual arts, and street performances.",
+        "date": {
+          "date_description": "Held annually in July"
+        },
+        "is_public_holiday": false,
+        "duration_days": 14,
+        "significance": "Showcases international and local artists, enhancing cultural exchange.",
+        "typical_activities": [
+          "Art exhibitions",
+          "Live performances",
+          "Workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "County Galway"
+          ],
+          "main_celebration_locations": [
+            "Galway City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Volunteer opportunities available.",
+            "Engage with local artists and performers."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Puck Fair",
+        "description": "One of Ireland's oldest fairs, featuring a parade, horse fair, and the crowning of a wild goat as 'King Puck'.",
+        "date": {
+          "date_description": "Held annually in August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebrates rural traditions and community spirit.",
+        "typical_activities": [
+          "Parades",
+          "Livestock fairs",
+          "Music and dance"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "County Kerry"
+          ],
+          "main_celebration_locations": [
+            "Killorglin"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Experience traditional Irish rural life.",
+            "Participate in local festivities and markets."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Easter",
+        "description": "Christian holiday celebrating the resurrection of Jesus Christ, marked by church services and family gatherings.",
+        "date": {
+          "lunar_date": "First Sunday after the first full moon following the vernal equinox",
+          "date_description": "Varies each year, typically in March or April"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Central event in the Christian liturgical year.",
+        "typical_activities": [
+          "Church services",
+          "Easter egg hunts",
+          "Family meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local church services.",
+            "Participate in community Easter events."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in Ireland are governed by the Organisation of Working Time Act 1997.",
+        "source": "Irish Statute Book"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Ireland's education system is known for its high standards and is divided into primary, secondary, and higher education. The country offers a range of educational opportunities for expat families, including international schools and English language programs.",
+    "structure": {
+      "levels": [
+        "Primary Education",
+        "Secondary Education",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 16",
+      "progression_path": "Primary to Junior Cycle to Senior Cycle to Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "State-funded schools following the national curriculum.",
+        "curriculum": [
+          "Irish National Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Irish"
+        ],
+        "age_range": "4-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering various curricula.",
+        "curriculum": [
+          "Irish National Curriculum",
+          "International Baccalaureate",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "4-18",
+        "fees_range": "5,000-20,000 EUR per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Major cities",
+        "notable_examples": [
+          "St. Andrew's College, Dublin",
+          "The King's Hospital, Dublin"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expat families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "4-18",
+        "fees_range": "10,000-25,000 EUR per year",
+        "admission_requirements": [
+          "Application form",
+          "Interview"
+        ],
+        "availability": "Dublin, Cork",
+        "notable_examples": [
+          "International School of Dublin",
+          "Nord Anglia International School Dublin"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Irish National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "English proficiency required for most schools; Irish taught in public schools.",
+      "examination_systems": [
+        "Junior Certificate",
+        "Leaving Certificate"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Autumn Term",
+        "Spring Term",
+        "Summer Term"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Universities",
+          "description": "Offer a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Trinity College Dublin",
+            "University College Dublin"
+          ]
+        },
+        {
+          "name": "Institutes of Technology",
+          "description": "Focus on vocational and technical education.",
+          "notable_examples": [
+            "Dublin Institute of Technology",
+            "Cork Institute of Technology"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "Study Abroad Programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "English language proficiency"
+      ],
+      "visa_information": "Non-EU students require a study visa.",
+      "scholarship_opportunities": [
+        "Government of Ireland Scholarships",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Individualized Education Plans",
+        "Resource teaching",
+        "Special Needs Assistants"
+      ],
+      "schools": [
+        "St. Michael's House, Dublin",
+        "Enable Ireland Schools"
+      ],
+      "legal_rights": "Education for Persons with Special Educational Needs Act 2004 guarantees support."
+    },
+    "language_considerations": [
+      "English is the primary language of instruction.",
+      "Irish is a compulsory subject in public schools."
+    ],
+    "registration_process": [
+      "Contact the school directly",
+      "Submit application form",
+      "Provide necessary documentation"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free in public schools",
+        "5,000-25,000 EUR in private and international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Bursaries"
+      ]
+    },
+    "accreditation_information": [
+      "Schools are inspected by the Department of Education and Skills.",
+      "International schools may have additional accreditations like CIS or NEASC."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education in Ireland is governed by the Education Act 1998.",
+        "source": "Irish Statute Book"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Ireland offers a dynamic job market with opportunities in sectors like technology, pharmaceuticals, and finance. The country is welcoming to foreign workers, but understanding visa requirements and tax implications is crucial for a smooth transition.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "Up to 2 years",
+      "application_process": [
+        "Find a job offer from an Irish employer",
+        "Employer applies for a work permit on behalf of the employee",
+        "Submit required documents",
+        "Pay application fee"
+      ],
+      "requirements": [
+        "Job offer from a registered Irish employer",
+        "Relevant qualifications and experience",
+        "Passport",
+        "Proof of residence"
+      ],
+      "processing_time": "6-8 weeks",
+      "cost": "500-1000 EUR",
+      "renewal_process": [
+        "Submit renewal application",
+        "Provide updated employment contract",
+        "Pay renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and non-transferable.",
+          "source": "Department of Enterprise, Trade and Employment"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "General Employment Permit",
+        "purpose": "Allows foreign nationals to work in Ireland in a wide range of occupations.",
+        "eligibility": [
+          "Job offer from an Irish employer",
+          "Salary threshold of at least 30,000 EUR"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "3 years",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Holders can apply for permanent residency after 5 years of legal residence.",
+            "source": "Irish Naturalisation and Immigration Service"
+          }
+        ]
+      },
+      {
+        "name": "Critical Skills Employment Permit",
+        "purpose": "Designed to attract highly skilled workers to Ireland.",
+        "eligibility": [
+          "Job offer in a highly skilled occupation",
+          "Salary threshold of at least 32,000 EUR"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "Indefinite with permanent residency",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Eligible for immediate family reunification.",
+            "source": "Department of Enterprise, Trade and Employment"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days rule: Individuals present in Ireland for 183 days or more in a tax year are considered tax residents.",
+        "280 days rule: Total presence of 280 days over two consecutive years."
+      ],
+      "income_tax_rates": "20% on income up to 36,800 EUR; 40% on income over 36,800 EUR",
+      "tax_year": "January 1st to December 31st",
+      "filing_deadlines": "October 31st",
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "special_expat_provisions": [
+        "Foreign earnings deduction for employees working abroad",
+        "Special Assignee Relief Programme (SARP)"
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "legal_notes": [
+        {
+          "note": "Ireland has a comprehensive network of double taxation treaties.",
+          "source": "Revenue Commissioners"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Unemployment benefits",
+        "Maternity and paternity benefits",
+        "Healthcare"
+      ],
+      "contribution_rates": "4% for employees; 10.75% for employers",
+      "exemptions": [
+        "EU citizens with an A1 certificate"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees.",
+          "source": "Department of Social Protection"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Stamp 0 or Stamp 1G for non-EU nationals"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Companies Registration Office",
+        "Obtain a tax number",
+        "Register for VAT if applicable"
+      ],
+      "taxation": "Subject to self-assessment tax regime",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with self-employment tax regulations.",
+          "source": "Revenue Commissioners"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Ireland does not currently offer a specific digital nomad visa.",
+          "source": "Irish Naturalisation and Immigration Service"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "11.30 EUR per hour",
+      "working_hours": "Maximum 48 hours per week",
+      "overtime_regulations": "Overtime pay is not mandatory but often negotiated",
+      "paid_leave_entitlement": "20 days per year",
+      "maternity_paternity_leave": "26 weeks maternity leave; 2 weeks paternity leave",
+      "termination_rules": "Minimum notice period of 1 week; redundancy payments may apply",
+      "legal_notes": [
+        {
+          "note": "Employment rights are protected under the Employment Equality Acts.",
+          "source": "Workplace Relations Commission"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Non-EU nationals require a business permission",
+        "Certain sectors may have additional restrictions"
+      ],
+      "company_types": [
+        "Private Limited Company",
+        "Sole Trader",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "No minimum capital for most company types",
+      "foreign_ownership_limits": "No limits on foreign ownership",
+      "legal_notes": [
+        {
+          "note": "Ireland offers a favorable environment for business startups.",
+          "source": "Enterprise Ireland"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment and immigration laws are subject to change; always consult with a legal expert.",
+        "source": "Irish Naturalisation and Immigration Service"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Ireland",
+    "summary": "Ireland is known for its warm hospitality and friendly social customs. Expats will find that the Irish are generally informal and enjoy engaging in conversation. Understanding local etiquette, including social and business norms, can greatly enhance the expat experience.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "A handshake is the most common form of greeting.",
+          "It's customary to greet with a smile and make eye contact.",
+          "In informal settings, greetings may include a hug or a kiss on the cheek."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Socializing",
+        "practices": [
+          "Pubs are central to social life; it's common to buy rounds of drinks.",
+          "Invitations to someone's home are a sign of friendship.",
+          "It's polite to bring a small gift, such as wine or chocolates, when visiting someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Avoid discussing Northern Ireland politics unless you know the person's views.",
+        "severity": "Severe",
+        "context": "Political discussions",
+        "recommendation": "Steer clear of sensitive political topics unless you're familiar with the person's stance."
+      },
+      {
+        "description": "Do not confuse Ireland with the UK.",
+        "severity": "Moderate",
+        "context": "National identity",
+        "recommendation": "Acknowledge Ireland's distinct culture and history."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may start a few minutes late.",
+        "Begin meetings with small talk to build rapport.",
+        "Meetings are often informal and relaxed."
+      ],
+      "gift_giving": [
+        "Gifts are not typically exchanged in business settings.",
+        "If giving a gift, avoid overly expensive items."
+      ],
+      "negotiation_style": [
+        "Irish businesspeople value relationships and trust.",
+        "Expect negotiations to be friendly and non-confrontational.",
+        "Humor is often used to diffuse tension."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Cards should be received with interest and stored respectfully."
+      ],
+      "dress_code": "Business attire is generally conservative; suits are common for formal meetings."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to begin eating before you start.",
+        "Keep your hands visible on the table, not in your lap.",
+        "Use cutlery appropriately; the fork is held in the left hand and the knife in the right."
+      ],
+      "common_dishes": [
+        "Irish stew",
+        "Colcannon",
+        "Soda bread"
+      ],
+      "dining_customs": [
+        "It's polite to finish all the food on your plate.",
+        "Compliment the host on the meal."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory; 10-15% is customary in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "How's it going?",
+          "pronunciation": "How's it goin'?",
+          "meaning": "How are you?",
+          "context": "Informal greeting"
+        },
+        {
+          "phrase": "Cheers",
+          "pronunciation": "Cheers",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Ms."
+      ],
+      "tone_and_volume": "The tone is generally friendly and informal; avoid speaking too loudly.",
+      "taboo_topics": [
+        "Religion",
+        "Politics",
+        "Personal finances"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Use in casual settings",
+          "avoid": false
+        },
+        {
+          "description": "Pointing",
+          "meaning": "Can be considered rude",
+          "appropriate_use": "Avoid pointing directly at people",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Irish people generally maintain an arm's length distance during conversations.",
+      "touching": "Light touches on the arm or shoulder are acceptable in informal settings.",
+      "eye_contact": "Maintaining eye contact is important as it signifies attentiveness and sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity (predominantly Roman Catholic)"
+      ],
+      "common_practices": [
+        "Attending church services",
+        "Celebrating religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Remain silent and respectful during services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "St. Patrick's Day",
+          "date_or_period": "March 17th",
+          "significance": "Celebrates St. Patrick, the patron saint of Ireland.",
+          "public_observances": "Parades, wearing green, and attending church services."
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25th",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Family gatherings, church services, and gift-giving."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual and weather-appropriate; layers are recommended due to variable weather.",
+      "business": "Conservative business attire; suits for men and equivalent for women.",
+      "religious_sites": "Modest clothing covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Casual and comfortable; swimwear is acceptable at beaches.",
+      "regional_variations": [
+        {
+          "region": "Rural areas",
+          "specific_guidance": "Dress more casually and practically for outdoor activities."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is not obligatory but appreciated; common in restaurants, taxis, and for personal services.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings but not expected.",
+      "Avoid overly extravagant gifts; small tokens are preferred."
+    ],
+    "public_behavior": [
+      "Queueing is important; always wait your turn.",
+      "Public displays of affection are generally acceptable but should be moderate."
+    ],
+    "home_visit_customs": [
+      "Remove your shoes if the host does so.",
+      "Offer to help with meal preparation or cleanup."
+    ],
+    "regional_differences": [
+      {
+        "region": "Northern Ireland",
+        "notable_differences": [
+          "Be aware of the political sensitivities and cultural differences."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public behavior and etiquette are influenced by cultural norms and may vary by region.",
+        "source": "Irish Tourist Board"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Ireland",
+    "summary": "Ireland boasts a modern internet infrastructure with widespread broadband availability and extensive mobile coverage. The country is well-suited for digital nomads, offering reliable connectivity and numerous co-working spaces.",
+    "introduction": "Ireland's internet landscape is characterized by high-speed broadband, comprehensive mobile networks, and a growing digital services sector. Expats and digital nomads will find Ireland to be a conducive environment for remote work and online activities.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Ireland offer a variety of broadband packages, including fiber and DSL options.",
+        "apps_websites": [
+          {
+            "name": "Eir",
+            "type": "both",
+            "description": "Eir is one of Ireland's largest telecommunications companies, providing broadband, mobile, and TV services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start from 39.99 EUR per month for broadband.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used across Ireland, especially in urban areas.",
+            "links": {
+              "website": "https://www.eir.ie",
+              "app_store": "https://apps.apple.com/ie/app/eir/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.eir"
+            }
+          },
+          {
+            "name": "Virgin Media",
+            "type": "both",
+            "description": "Virgin Media offers high-speed broadband, digital TV, and mobile services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Broadband plans start from 45 EUR per month.",
+            "popularity_score": 9,
+            "user_base_description": "Popular in urban areas with a strong presence in Dublin.",
+            "links": {
+              "website": "https://www.virginmedia.ie",
+              "app_store": "https://apps.apple.com/ie/app/virgin-media/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.virginmedia"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Networks",
+        "description": "Ireland has extensive mobile coverage with several providers offering competitive plans.",
+        "apps_websites": [
+          {
+            "name": "Vodafone Ireland",
+            "type": "both",
+            "description": "Vodafone is a leading mobile network provider in Ireland, offering a range of prepaid and postpaid plans.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start from 20 EUR per month.",
+            "popularity_score": 9,
+            "user_base_description": "One of the most popular mobile networks in Ireland.",
+            "links": {
+              "website": "https://www.vodafone.ie",
+              "app_store": "https://apps.apple.com/ie/app/vodafone-ireland/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.vodafone"
+            }
+          },
+          {
+            "name": "Three Ireland",
+            "type": "both",
+            "description": "Three offers competitive mobile plans with extensive 4G and 5G coverage.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Unlimited data plans start from 30 EUR per month.",
+            "popularity_score": 8,
+            "user_base_description": "Known for its unlimited data plans and strong network coverage.",
+            "links": {
+              "website": "https://www.three.ie",
+              "app_store": "https://apps.apple.com/ie/app/three-ireland/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.three"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Over 90% of households have internet access.",
+      "mobile_usage": "High mobile phone penetration with over 5 million active mobile subscriptions.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Ireland has extensive 4G coverage and growing 5G infrastructure.",
+        "Public Wi-Fi is widely available in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet services in Ireland are regulated by the Commission for Communications Regulation (ComReg).",
+        "source": "Commission for Communications Regulation"
+      }
+    ],
+    "cultural_notes": [
+      "The Irish are generally tech-savvy and quick to adopt new digital technologies."
+    ],
+    "recent_trends": [
+      "Increasing adoption of 5G technology.",
+      "Growth in remote work and digital nomadism due to reliable internet infrastructure."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for better mobile data rates.",
+      "Explore co-working spaces in Dublin and Cork for reliable internet and networking opportunities."
+    ]
+  },
+  "language": {
+    "summary": "Ireland has two official languages: English and Irish (Gaeilge). English is the predominant language used in daily life, business, and education, while Irish is primarily spoken in certain regions known as Gaeltacht areas. Expats will find that English suffices for most interactions, but learning some basic Irish phrases can be beneficial and appreciated.",
+    "official": true,
+    "name": {
+      "english": "Irish",
+      "native": "Gaeilge",
+      "nativeScript": "Gaeilge"
+    },
+    "iso639Code": "gle",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Irish has a unique grammatical structure and pronunciation that differs significantly from English.",
+      "The language uses a different set of phonetic rules, which can be challenging for English speakers."
+    ],
+    "percentageOfSpeakers": 1.7,
+    "useInBusiness": "Limited; primarily used in cultural and educational contexts.",
+    "useInTourism": "Basic Irish phrases are used in tourism to enhance cultural experiences.",
+    "keyPhrases": [
+      {
+        "phrase": "Dia dhuit",
+        "pronunciation": "Dee-ah gwit",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Slán",
+        "pronunciation": "Slawn",
+        "meaning": "Goodbye"
+      },
+      {
+        "phrase": "Go raibh maith agat",
+        "pronunciation": "Guh rev mah agut",
+        "meaning": "Thank you"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Connacht Irish",
+        "regions": [
+          "Connacht"
+        ],
+        "speakers": "Approximately 40,000",
+        "description": "Spoken in the western part of Ireland, particularly in County Galway and County Mayo."
+      },
+      {
+        "name": "Munster Irish",
+        "regions": [
+          "Munster"
+        ],
+        "speakers": "Approximately 35,000",
+        "description": "Predominantly spoken in the southern counties of Kerry, Cork, and Waterford."
+      },
+      {
+        "name": "Ulster Irish",
+        "regions": [
+          "Ulster"
+        ],
+        "speakers": "Approximately 20,000",
+        "description": "Found mainly in County Donegal in the north of Ireland."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 98,
+        "usefulnessForExpats": "Essential for daily communication, business, and education."
+      },
+      {
+        "name": "Polish",
+        "percentage": 2.7,
+        "regions": [
+          "Urban areas"
+        ],
+        "usefulnessForExpats": "Useful for Polish-speaking communities and cultural integration."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Irish courses for beginners.",
+        "link": {
+          "url": "https://www.duolingo.com/course/ga/en/Learn-Irish",
+          "title": "Duolingo Irish Course"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "TG4",
+        "description": "Irish language television channel offering programs and online resources for learning Irish.",
+        "link": {
+          "url": "https://www.tg4.ie/en/",
+          "title": "TG4"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Intermediate learners",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Gaelchultúr",
+        "description": "Offers structured Irish language courses for all levels, including online options.",
+        "link": {
+          "url": "https://www.gaelchultur.com/",
+          "title": "Gaelchultúr"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "Structured learning",
+          "All levels"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Conradh na Gaeilge",
+        "description": "An organization promoting the Irish language, offering events and meetups for learners.",
+        "link": {
+          "url": "https://cnag.ie/en/",
+          "title": "Conradh na Gaeilge"
+        },
+        "cost": "Membership fees may apply",
+        "bestFor": [
+          "Cultural immersion",
+          "Networking"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "The Official Languages Act 2003 promotes the use of Irish in public affairs and services.",
+        "source": "Government of Ireland"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Ireland is a legally binding contract between two people. It can be a civil or religious ceremony, and both types are legally recognized. Foreign marriages are generally recognized in Ireland, provided they are valid under the law of the country where they took place.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Ireland is governed by the Civil Registration Act 2004.",
+        "source": "Irish Statute Book"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in Ireland",
+      "Good character",
+      "Intention to reside in Ireland"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Marriages conducted in Ireland are generally recognized abroad, but it is advisable to check with the specific country's embassy.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Proof of identity and nationality.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Proof of age and parentage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Marriage Registration Form",
+        "description": "Form to be completed for marriage registration.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Proof that there is no legal obstacle to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Notification of Intent to Marry",
+          "description": "Notify the Registrar of your intention to marry at least 3 months before the wedding date.",
+          "estimated_time": "1 hour",
+          "estimated_cost": "200 EUR",
+          "location": "Local Civil Registration Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony, either civil or religious.",
+          "estimated_time": "1 hour",
+          "location": "Registrar's Office or place of worship",
+          "documents_needed": [
+            "Marriage Registration Form"
+          ]
+        },
+        {
+          "name": "Registration of Marriage",
+          "description": "Register the marriage with the Civil Registration Office.",
+          "estimated_time": "30 minutes",
+          "location": "Local Civil Registration Office",
+          "documents_needed": [
+            "Marriage Registration Form"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-4 months",
+      "total_estimated_cost": "200 EUR"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Church of Ireland",
+        "Muslim",
+        "Jewish"
+      ],
+      "notes": "Religious ceremonies must be conducted by a registered solemnizer to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Both parties must have independent legal advice",
+        "Full financial disclosure is required"
+      ],
+      "notes": "Prenuptial agreements are not legally binding but may be considered by courts."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is generally considered joint property.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Spouses have a legal right to inherit from each other, with specific shares defined by law."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial support",
+        "Proof of accommodation"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce in Ireland requires living apart for at least 2 of the previous 3 years and a court decree.",
+      "grounds": [
+        "Living apart for 2 years",
+        "No prospect of reconciliation"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "Ireland has a vibrant media landscape with a mix of traditional and digital platforms. English-language media is predominant, catering to both local and international audiences. The country enjoys a high level of press freedom, with a diverse range of outlets providing news and information.",
+    "media_landscape_overview": "Ireland's media landscape is characterized by a strong presence of national newspapers, television, and radio stations, alongside a growing number of digital news platforms. The media is largely privately owned, with a few state-owned entities. English is the primary language of media, making it accessible to expats.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Ireland ranks highly in global press freedom indices, with strong legal protections for journalists and a diverse media environment.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The Irish Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.irishtimes.com",
+        "description": "Ireland's leading newspaper, known for its comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "€12 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile App"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "RTÉ News",
+        "type": "television",
+        "language": [
+          "English",
+          "Irish"
+        ],
+        "website": "https://www.rte.ie/news",
+        "description": "The national broadcaster providing extensive news coverage across TV, radio, and online platforms.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Television",
+          "Radio",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Independent",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.independent.ie",
+        "description": "A major daily newspaper offering a mix of news, sports, and entertainment.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "€11 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile App"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Dublin",
+        "description": "Dublin, as the capital city, hosts a variety of local media outlets providing news and entertainment.",
+        "local_outlets": [
+          {
+            "name": "Dublin Live",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.dublinlive.ie",
+            "description": "An online news platform focusing on local news, events, and lifestyle in Dublin.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Irish Emigrant",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.irishemigrant.com",
+        "description": "A digital publication providing news and information specifically for the Irish diaspora and expats living in Ireland.",
+        "coverage": "international",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "TheJournal.ie",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.thejournal.ie",
+          "description": "A popular online news source known for its interactive and reader-driven content.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Online",
+            "Mobile App"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "NewsWhip",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.newswhip.com",
+          "description": "An Irish news aggregator that tracks and analyzes the spread of news stories across social media.",
+          "coverage": "international",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatforum.com/expats/ireland-expat-forum-expats-living-ireland/",
+          "title": "Ireland Expat Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to digital editions of newspapers for comprehensive coverage.",
+      "Follow local news outlets on social media for real-time updates.",
+      "Utilize news aggregators to get a broad perspective on current events."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Ireland is regulated by the Broadcasting Authority of Ireland, ensuring compliance with national standards.",
+        "source": "Broadcasting Authority of Ireland"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Ireland offers a vibrant community life for expats, with numerous social groups, networking opportunities, and language exchange programs to facilitate social integration. Expats can easily find communities and events that cater to their interests, helping them to settle into Irish life.",
+    "legal_notes": [
+      {
+        "note": "Meetups and social gatherings in Ireland must comply with local health and safety regulations.",
+        "source": "Health Service Executive (HSE)"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities. Expats can join groups based on their interests and participate in events.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Diverse age groups and interests",
+        "cost": "Free to join; some events may have fees"
+      },
+      {
+        "name": "Internations",
+        "type": "online",
+        "description": "A global expat community offering networking events and resources for expatriates living in Ireland.",
+        "url": "https://www.internations.org",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "International professionals and expats",
+        "cost": "Free basic membership; premium membership available"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "The International Bar",
+        "type": "offline",
+        "description": "A popular venue in Dublin for social gatherings, live music, and comedy nights, frequented by locals and expats alike.",
+        "popularity_score": 8,
+        "typical_demographics": "Young professionals and students",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Cork English College",
+        "type": "offline",
+        "description": "Offers language exchange events and cultural activities for expats and locals to practice languages and meet new people.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Irish"
+        ],
+        "typical_demographics": "Language learners and cultural enthusiasts",
+        "cost": "Event-specific fees"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Dublin Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular meetup for expats living in Dublin to network, share experiences, and make new friends.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/dublin-expats",
+            "title": "Dublin Expat Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Dublin City Centre"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to attend"
+      },
+      {
+        "name": "Galway Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual event for language enthusiasts to practice different languages in a friendly environment.",
+        "typical_attendance": "20-40 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/galway-language-exchange",
+            "title": "Galway Language Exchange"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Galway City"
+        ],
+        "entry_requirements": "Open to all language levels",
+        "cost_range": "Free to attend"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Irish International Club",
+        "focus": [
+          "Networking",
+          "Cultural Exchange"
+        ],
+        "size": "500+ members",
+        "established": "2010",
+        "description": "A community for internationals in Ireland to connect, share experiences, and participate in cultural activities.",
+        "membership_requirements": "Open to all nationalities",
+        "typical_activities": [
+          "Cultural events",
+          "Networking sessions"
+        ],
+        "links": [
+          {
+            "url": "https://www.irishinternationalclub.ie",
+            "title": "Irish International Club"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Gaelic Athletic Association (GAA)",
+        "focus": [
+          "Sports",
+          "Community Building"
+        ],
+        "size": "Large",
+        "established": "1884",
+        "description": "Ireland's largest sporting organization, promoting Gaelic games and community involvement.",
+        "membership_requirements": "Open to all interested in Gaelic sports",
+        "typical_activities": [
+          "Sports events",
+          "Community gatherings"
+        ],
+        "links": [
+          {
+            "url": "https://www.gaa.ie",
+            "title": "GAA Official Website"
+          }
+        ],
+        "platforms": [
+          "Website"
+        ],
+        "language_requirements": [
+          "English",
+          "Irish"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tech Meetups Ireland",
+        "industry": "Technology",
+        "description": "A network for tech professionals to connect, share knowledge, and explore career opportunities.",
+        "key_organizations": [
+          {
+            "name": "TechIreland",
+            "type": "Non-profit",
+            "description": "Supports the growth of the tech sector in Ireland by connecting startups and investors.",
+            "links": [
+              {
+                "url": "https://www.techireland.org",
+                "title": "TechIreland"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Dublin Tech Summit",
+            "frequency": "Annually",
+            "description": "One of Europe's largest tech conferences, attracting global tech leaders and innovators.",
+            "typical_attendance": "Thousands",
+            "links": [
+              {
+                "url": "https://dublintechsummit.tech",
+                "title": "Dublin Tech Summit"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Dublin"
+            ],
+            "entry_requirements": "Ticket purchase required",
+            "cost_range": "€100-€300"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Irish people are known for their friendliness and hospitality.",
+        "Socializing often occurs in pubs and community events."
+      ],
+      "etiquette_tips": [
+        "Be punctual for social events, but expect some flexibility.",
+        "It's common to buy rounds of drinks in social settings."
+      ],
+      "common_misconceptions": [
+        "Not all Irish people have a strong accent.",
+        "Ireland is not part of the United Kingdom."
+      ],
+      "friendship_formation": "Building friendships often involves participating in local events and showing genuine interest in Irish culture.",
+      "business_networking": "Networking is informal and often occurs in social settings like pubs or community events."
+    },
+    "city_specific_info": [
+      {
+        "city": "Dublin",
+        "description": "Dublin is the capital city of Ireland, known for its vibrant cultural scene and diverse expat community.",
+        "popular_areas": [
+          "Temple Bar",
+          "Rathmines",
+          "Ballsbridge"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas at night.",
+        "transportation_tips": "Public transport is extensive, with buses, trams, and trains available."
+      },
+      {
+        "city": "Cork",
+        "description": "Cork is Ireland's second-largest city, offering a mix of cultural attractions and a welcoming community.",
+        "popular_areas": [
+          "City Centre",
+          "Douglas",
+          "Blackrock"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Safe, with a friendly local community.",
+        "transportation_tips": "Buses are the main form of public transport; cycling is also popular."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer months (June to August) are popular for outdoor events and festivals.",
+      "Winter can be quieter, with more indoor gatherings and cultural events."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange programs in Ireland offer a chance to practice languages and meet new people.",
+      "options": [
+        "Language meetups",
+        "Tandem partners",
+        "Language schools"
+      ],
+      "platforms": [
+        "Meetup",
+        "Tandem",
+        "Local language schools"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Active Retirement Ireland",
+          "focus": [
+            "Retirement",
+            "Social Activities"
+          ],
+          "size": "Large",
+          "established": "1978",
+          "description": "A national network for retired people to engage in social, cultural, and learning activities.",
+          "membership_requirements": "Retired individuals",
+          "typical_activities": [
+            "Social events",
+            "Travel groups"
+          ],
+          "links": [
+            {
+              "url": "https://www.activeirl.ie",
+              "title": "Active Retirement Ireland"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural trips",
+        "Workshops"
+      ],
+      "considerations": [
+        "Consider joining local clubs for social integration."
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Family Fun Ireland",
+          "focus": [
+            "Family Activities",
+            "Children"
+          ],
+          "size": "Medium",
+          "established": "2005",
+          "description": "Provides information on family-friendly events and activities across Ireland.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Family outings",
+            "Children's workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.familyfun.ie",
+              "title": "Family Fun Ireland"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Outdoor adventures",
+        "Educational tours",
+        "Family festivals"
+      ],
+      "considerations": [
+        "Check event suitability for children before attending."
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Ireland",
+    "summary": "Ireland's real estate market offers a variety of housing options for expats, ranging from urban apartments to rural cottages. The market is generally stable, with Dublin being the most expensive city. Foreigners can buy property in Ireland without restrictions, making it an attractive destination for expats.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "125 years"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Leasehold properties are common in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "There are no restrictions on foreign ownership of property in Ireland.",
+        "source": "Irish Property Council"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "200,000-600,000 EUR",
+        "notes": [
+          "Apartments are popular in urban areas like Dublin and Cork."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Detached House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "300,000-1,000,000 EUR",
+        "notes": [
+          "Detached houses are common in suburban and rural areas."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Cottage",
+        "typical_size_range": "70-150 sqm",
+        "average_price_range": "150,000-400,000 EUR",
+        "notes": [
+          "Cottages are often found in rural areas and are popular for holiday homes."
+        ],
+        "suitable_for": [
+          "Retirees",
+          "Holiday home buyers"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Dublin",
+        "description": "The capital city of Ireland, known for its vibrant culture and economic opportunities.",
+        "average_price_per_sqm": 5000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Restaurants",
+          "Parks",
+          "Museums"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Cork",
+        "description": "Ireland's second-largest city, known for its cultural heritage and friendly community.",
+        "average_price_per_sqm": 3500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Theatres",
+          "Cafes",
+          "Historical sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Galway",
+        "description": "A vibrant city on the west coast, known for its arts scene and lively atmosphere.",
+        "average_price_per_sqm": 3000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Art galleries",
+          "Music venues",
+          "Coastal walks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Hire a solicitor to handle legal aspects.",
+        "Conduct a survey and valuation.",
+        "Exchange contracts and pay a deposit.",
+        "Complete the purchase and transfer ownership."
+      ],
+      "typical_timeframe": "8-12 weeks",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "PPS number"
+      ],
+      "closing_costs": [
+        {
+          "description": "Solicitor fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Surveyor fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "30 years"
+      ],
+      "notes": [
+        "Mortgage availability depends on financial status and credit history."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Stamp 4",
+        "duration": "2 years",
+        "requirements": [
+          "Proof of residence",
+          "Employment or financial means"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Stamp 4 holders can buy property and work without restrictions."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.18,
+      "capital_gains_tax": 33,
+      "rental_income_tax": 20,
+      "stamp_duty": 1,
+      "inheritance_tax": 33,
+      "notes": [
+        "Tax rates are subject to change and may vary based on individual circumstances."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "DNG",
+        "website": "https://www.dng.ie",
+        "contact": "info@dng.ie",
+        "email": "info@dng.ie",
+        "phone": "+353 1 491 2600",
+        "legal_notes": [
+          {
+            "note": "DNG is a leading real estate agency in Ireland, offering services to expats.",
+            "source": "DNG"
+          }
+        ],
+        "image_url": "https://www.dng.ie/images/logo.png",
+        "specializes_in": [
+          "Residential sales",
+          "Property management"
+        ],
+        "languages_spoken": [
+          "English"
+        ],
+        "years_in_business": 30,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "EUR",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Understanding legal jargon"
+      ],
+      "tips": [
+        "Consider hiring a bilingual solicitor for assistance."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.citizensinformation.ie/en/housing/",
+        "title": "Citizens Information - Housing"
+      },
+      {
+        "url": "https://www.propertypriceregister.ie",
+        "title": "Property Price Register"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Ireland",
+    "summary": "Ireland offers a comprehensive transportation network that includes public transport, ride-hailing services, and well-maintained roads. Expats will find it easy to navigate both urban and rural areas, with options for local and international travel.",
+    "majorCities": [
+      {
+        "name": "Dublin",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Extensive bus network",
+          "Luas tram system",
+          "DART train service"
+        ]
+      },
+      {
+        "name": "Cork",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "City bus service",
+          "Intercity rail connections"
+        ]
+      },
+      {
+        "name": "Galway",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "CityLink and Bus Éireann services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Dublin Bus",
+        "type": "bus",
+        "coverage": [
+          "Dublin",
+          "Greater Dublin Area"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Leap Card",
+          "Cash",
+          "Mobile App"
+        ],
+        "fareEstimates": {
+          "basic": "2.00 EUR",
+          "daily": "7.00 EUR",
+          "monthly": "140.00 EUR"
+        },
+        "accessibility": "Wheelchair accessible buses available",
+        "apps": [
+          {
+            "url": "https://www.dublinbus.ie/Your-Journey1/Timetables/",
+            "title": "Dublin Bus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.dublinbus.ie",
+            "title": "Dublin Bus Official Website"
+          }
+        ],
+        "tips": [
+          "Use the Leap Card for discounted fares.",
+          "Check real-time bus arrivals on the app."
+        ]
+      },
+      {
+        "name": "Luas",
+        "type": "tram",
+        "coverage": [
+          "Dublin"
+        ],
+        "operatingHours": "5:30 AM - 12:30 AM",
+        "paymentOptions": [
+          "Leap Card",
+          "Ticket Machines"
+        ],
+        "fareEstimates": {
+          "basic": "2.10 EUR",
+          "daily": "8.00 EUR",
+          "monthly": "150.00 EUR"
+        },
+        "accessibility": "Fully accessible for wheelchairs",
+        "apps": [
+          {
+            "url": "https://www.luas.ie/luas-app.html",
+            "title": "Luas App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.luas.ie",
+            "title": "Luas Official Website"
+          }
+        ],
+        "tips": [
+          "Trams are frequent during peak hours.",
+          "Validate your ticket before boarding."
+        ]
+      },
+      {
+        "name": "Irish Rail",
+        "type": "train",
+        "coverage": [
+          "Nationwide"
+        ],
+        "operatingHours": "5:00 AM - 11:30 PM",
+        "paymentOptions": [
+          "Leap Card",
+          "Online Booking",
+          "Ticket Machines"
+        ],
+        "fareEstimates": {
+          "basic": "3.00 EUR",
+          "monthly": "160.00 EUR"
+        },
+        "accessibility": "Most stations are accessible",
+        "apps": [
+          {
+            "url": "https://www.irishrail.ie/en-ie/your-journey/ireland-travel-app",
+            "title": "Irish Rail App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.irishrail.ie",
+            "title": "Irish Rail Official Website"
+          }
+        ],
+        "tips": [
+          "Book tickets online for discounts.",
+          "Check for engineering works on weekends."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Dublin",
+          "Cork",
+          "Galway"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "PayPal"
+        ],
+        "averageCost": "1.20 EUR per km",
+        "apps": [
+          {
+            "url": "https://www.uber.com/global/en/cities/dublin/",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use promo codes for discounts.",
+          "Check fare estimates before booking."
+        ]
+      },
+      {
+        "name": "Free Now",
+        "availability": [
+          "Dublin",
+          "Cork",
+          "Limerick"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "Cash"
+        ],
+        "averageCost": "1.10 EUR per km",
+        "apps": [
+          {
+            "url": "https://www.free-now.com/ie/",
+            "title": "Free Now App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Book in advance during peak hours.",
+          "Check driver ratings before confirming."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign license",
+          "International Driving Permit (recommended)"
+        ],
+        "residents": [
+          "Irish driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "High in urban areas, moderate in rural areas",
+      "parkingAvailability": "Limited in city centers, ample in suburbs",
+      "fuelCost": "1.60 EUR per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Enterprise"
+        ],
+        "averageCosts": "40 EUR per day",
+        "insuranceRequirements": "Collision Damage Waiver recommended"
+      },
+      "tips": [
+        "Consider renting a car for rural travel.",
+        "Be cautious of narrow country roads."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "train",
+          "routes": [
+            "Dublin to Cork",
+            "Dublin to Galway",
+            "Cork to Limerick"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.irishrail.ie",
+              "title": "Irish Rail Booking"
+            }
+          ],
+          "averageCost": "30 EUR",
+          "comfort": "High",
+          "duration": "2-3 hours"
+        },
+        {
+          "type": "bus",
+          "routes": [
+            "Dublin to Belfast",
+            "Cork to Galway"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.buseireann.ie",
+              "title": "Bus Éireann Booking"
+            }
+          ],
+          "averageCost": "15 EUR",
+          "comfort": "Moderate",
+          "duration": "3-4 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for better prices.",
+        "Check schedules for express services."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport in cities",
+        "Ride-hailing services for convenience"
+      ],
+      "costEfficiency": "Public transport is cost-effective for daily commuting.",
+      "safetyTips": [
+        "Keep an eye on personal belongings in crowded areas.",
+        "Use licensed taxis or ride-hailing apps."
+      ],
+      "accessibilityNotes": "Most public transport is accessible, but check specific routes for details."
+    },
+    "seasonalConsiderations": [
+      "Winter weather can affect road conditions, especially in rural areas.",
+      "Summer tourist season may increase demand for transport services."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving in Ireland requires adherence to local traffic laws and regulations.",
+        "source": "Road Safety Authority"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Ireland experiences a temperate maritime climate, characterized by mild winters and cool summers. The weather is often unpredictable, with frequent changes throughout the day. Rain is common, and the country is known for its lush green landscapes, a result of its consistent precipitation.",
+    "climate_classification": "Cfb - Temperate Oceanic Climate",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 12,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 54,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Spring in Ireland is mild and gradually warming, with increasing daylight hours. The landscape becomes vibrant with blooming flowers and greenery.",
+        "expat_considerations": [
+          "Carry an umbrella or raincoat for sudden showers.",
+          "Enjoy outdoor activities as the weather improves."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Summer is the warmest season, with long daylight hours and relatively dry weather. It's an ideal time for festivals and outdoor events.",
+        "expat_considerations": [
+          "Participate in local festivals and outdoor activities.",
+          "Book accommodations early due to tourist season."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 8,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 46
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 16
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Autumn sees cooler temperatures and increased rainfall. The countryside is picturesque with autumn foliage.",
+        "expat_considerations": [
+          "Prepare for cooler and wetter weather.",
+          "Enjoy scenic drives and hikes to see autumn colors."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 8,
+          "average_low_celsius": 2,
+          "average_high_fahrenheit": 46,
+          "average_low_fahrenheit": 36
+        },
+        "precipitation": {
+          "average_mm": 90,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 90,
+          "morning_percent": 95,
+          "evening_percent": 85
+        },
+        "description": "Winters are mild but damp, with occasional frost and snow in higher regions. Days are short, and nights are long.",
+        "expat_considerations": [
+          "Dress in layers to stay warm and dry.",
+          "Be prepared for shorter daylight hours."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Spring",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM2.5",
+            "Nitrogen Dioxide"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "PM2.5",
+            "Nitrogen Dioxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality, but sensitive individuals should monitor pollution levels during winter."
+      ],
+      "best_regions": [
+        "West Coast",
+        "Rural Areas"
+      ],
+      "worst_regions": [
+        "Dublin",
+        "Cork"
+      ]
+    },
+    "humidity_overview": "Ireland has high humidity levels year-round, averaging between 75% and 90%. This contributes to the lush, green landscape but can make the air feel cooler than the actual temperature.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal Areas",
+          "River Valleys"
+        ],
+        "typical_season": [
+          "Winter",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather alerts.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.met.ie",
+            "title": "Met Éireann Weather Alerts"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "West Coast",
+        "cities": [
+          "Galway",
+          "Limerick"
+        ],
+        "climate_type": "Oceanic",
+        "description": "The West Coast experiences more rainfall and wind due to its exposure to the Atlantic Ocean.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Higher rainfall",
+          "Stronger winds"
+        ]
+      },
+      {
+        "region": "East Coast",
+        "cities": [
+          "Dublin",
+          "Wicklow"
+        ],
+        "climate_type": "Temperate",
+        "description": "The East Coast is generally drier and less windy compared to the West.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Less rainfall",
+          "Milder temperatures"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May",
+      "June",
+      "September"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "East Coast",
+          "South Coast"
+        ],
+        "why": "These regions offer milder weather with less rainfall, making them more comfortable for daily living."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Raincoat",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Umbrella",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Sunscreen",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Warm layers",
+          "Waterproof jacket",
+          "Boots"
+        ],
+        "optional": [
+          "Scarf",
+          "Gloves"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Heavy coat",
+          "Thermal layers",
+          "Waterproof boots"
+        ],
+        "optional": [
+          "Hat",
+          "Scarf",
+          "Gloves"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Be prepared for frequent weather changes; dress in layers.",
+      "High humidity can affect those with respiratory issues."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related warnings and alerts are issued by Met Éireann, Ireland's national meteorological service.",
+        "source": "Met Éireann"
+      }
+    ]
+  }
+}

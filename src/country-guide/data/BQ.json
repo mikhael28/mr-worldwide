@@ -1,0 +1,2831 @@
+{
+  "country_code": "BQ",
+  "country": "Bonaire, Sint Eustatius and Saba",
+  "banking": {
+    "country_code": "BQ",
+    "country": "Bonaire, Sint Eustatius and Saba",
+    "summary": "Bonaire offers a stable banking system with both local and international banks. As a Dutch Caribbean territory, it follows European banking standards with good English support. Foreigners can open accounts relatively easily, though some banks may require local residency.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-3 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of temporary address",
+          "Return ticket"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Credit"
+        ],
+        "additional_documents": [
+          "Residence card",
+          "Employment contract"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Valid passport with minimum 6 months validity",
+      "Visa or residence permit",
+      "Proof of address in Bonaire",
+      "Employment letter or income proof",
+      "Tax identification number (if applicable)",
+      "Initial deposit (varies by account type)",
+      "Reference letter from employer or bank"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Netherlands",
+        "European Union"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration",
+        "Foreign account reporting if applicable"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Ik wil graag een bankrekening openen",
+          "pronunciation": "Ik vil khrahkh un bank-reh-ken-ing oh-puh-nuhn"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "Spreekt u Engels?",
+          "pronunciation": "Spraykt oo Eng-uhls"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "Welke documenten heb ik nodig?",
+          "pronunciation": "Vel-kuh doh-koo-men-tuhn hep ik noh-dikh"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 3:00 PM, Monday-Friday",
+      "English is widely spoken in banks",
+      "Personal relationships important for business banking",
+      "Digital banking is well-developed",
+      "Banks may close during Dutch holidays"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Account Reporting",
+        "content": [
+          "Foreign nationals must report foreign accounts",
+          "Tax implications for international transfers",
+          "Compliance with Dutch Caribbean banking regulations"
+        ],
+        "links": []
+      },
+      {
+        "title": "Currency",
+        "content": [
+          "US Dollar (USD) is the official currency",
+          "Euro accounts available",
+          "Exchange rate stability due to USD peg"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "RBC Royal Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.rbcroyalbank.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 500,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Credit",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Kralendijk",
+          "Rincon"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 35,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Kralendijk",
+          "branch_locator_url": "https://www.rbcroyalbank.com/locations"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Maduro & Curiel's Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.mcb-bank.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 1000,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Kralendijk",
+          "Rincon"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15,
+          "international_transfer_outgoing": 40,
+          "international_transfer_incoming": 20,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Kralendijk"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse culinary scene influenced by Caribbean flavors, Dutch traditions, and local island ingredients. The cuisine reflects Bonaire's multicultural heritage with fresh seafood, tropical fruits, and traditional Caribbean dishes.",
+    "cost_of_living": {
+      "budget_meal": "USD 10-20",
+      "mid_range_meal": "USD 20-40",
+      "high_end_meal": "USD 50+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Kralendijk",
+        "description": "Capital city with diverse international and local dining options",
+        "signature_dishes": [
+          {
+            "name": "Keshi Yena",
+            "description": "Stuffed cheese with spiced meat, raisins, and olives",
+            "typical_price_range": "USD 15-25",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains dairy",
+              "Meat-based"
+            ]
+          },
+          {
+            "name": "Sopi di Piska",
+            "description": "Traditional fish soup with local herbs and vegetables",
+            "typical_price_range": "USD 12-20",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Seafood",
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Rincon",
+        "description": "Traditional village with authentic local cuisine",
+        "signature_dishes": [
+          {
+            "name": "Kabritu Stoba",
+            "description": "Goat stew with local spices and vegetables",
+            "typical_price_range": "USD 18-28",
+            "spice_level": "Medium-Hot",
+            "dietary_notes": [
+              "Meat-based",
+              "Traditional preparation"
+            ]
+          },
+          {
+            "name": "Funchi",
+            "description": "Cornmeal porridge served with fish or meat",
+            "typical_price_range": "USD 8-15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Gluten-free",
+              "Vegetarian option available"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Seafood",
+      "Plantains",
+      "Rice",
+      "Beans",
+      "Cornmeal",
+      "Coconut",
+      "Local herbs",
+      "Tropical fruits"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Stewing",
+      "Steaming",
+      "Smoking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited but growing vegetarian options available",
+        "common_options": [
+          "Rice and beans",
+          "Funchi",
+          "Tropical fruit salads",
+          "Local vegetables"
+        ],
+        "challenges": [
+          "Many traditional dishes contain meat or seafood",
+          "Limited restaurant options"
+        ],
+        "tips": [
+          "Ask for vegetarian versions of traditional dishes",
+          "Visit international restaurants",
+          "Learn to cook local vegetarian dishes"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Very limited vegan options in traditional cuisine",
+        "common_options": [
+          "Fresh fruits",
+          "Some vegetable dishes",
+          "Rice preparations"
+        ],
+        "challenges": [
+          "Dairy and meat used extensively",
+          "Limited awareness of veganism"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly",
+          "Shop at local markets for fresh produce",
+          "Consider self-catering"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Many traditional dishes are naturally gluten-free",
+        "common_options": [
+          "Rice dishes",
+          "Cornmeal preparations",
+          "Fresh seafood",
+          "Local vegetables"
+        ],
+        "challenges": [
+          "Cross-contamination in restaurants",
+          "Limited labeling"
+        ],
+        "tips": [
+          "Stick to naturally gluten-free local dishes",
+          "Communicate with restaurant staff",
+          "Choose simple preparations"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink in urban areas",
+        "High food safety standards in established restaurants",
+        "Fresh seafood is safe when properly cooked",
+        "Local produce is generally safe when washed"
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas",
+        "Choose busy vendors with high turnover",
+        "Avoid food that has been sitting out"
+      ],
+      "water_safety": "Bottled water recommended in rural areas and for sensitive stomachs",
+      "common_issues": [
+        "Occasional stomach upset from rich local cuisine",
+        "Heat-related food spoilage in outdoor settings"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in Kralendijk",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "La Guernica",
+            "location": "Kralendijk",
+            "price_range": "USD 20-40",
+            "description": "Authentic Italian cuisine with local influences"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in major tourist areas",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "China Garden",
+            "location": "Kralendijk",
+            "price_range": "USD 15-30",
+            "description": "Chinese restaurant with local adaptations"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "American",
+        "availability": "Common in tourist areas",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Eddy's Restaurant",
+            "location": "Kralendijk",
+            "price_range": "USD 15-35",
+            "description": "American-style restaurant with local seafood"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Warehouse Bonaire",
+        "Van den Tweel",
+        "Super Food Plaza"
+      ],
+      "local_markets": [
+        {
+          "name": "Kralendijk Market",
+          "location": "Downtown Kralendijk",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "Monday-Saturday 6:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Rincon Market",
+          "location": "Rincon village",
+          "specialty": "Traditional local products",
+          "operating_hours": "Tuesday-Saturday 7:00 AM - 5:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities, limited in rural areas",
+      "cost_comparison": "Moderate, imported goods more expensive"
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is customary, around 10-15%",
+        "Meals are social occasions",
+        "Sharing dishes is common",
+        "Lunch is the main meal of the day"
+      ],
+      "tipping_practices": "Expected in restaurants, 10-15% standard",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Wait for host to begin eating",
+        "Keep hands visible on table",
+        "Finish everything on your plate"
+      ],
+      "cultural_notes": [
+        "Respect for food and hospitality",
+        "Compliment the food",
+        "Dress appropriately for the setting"
+      ]
+    }
+  },
+  "cultural": {
+    "country": "Bonaire",
+    "summary": "A vibrant culture known for its music, art, and festivals.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Nieuwjaarsdag",
+        "description": "Celebration of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Celebrations"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Kralendijk",
+            "Rincon"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated by all communities"
+          ]
+        }
+      },
+      {
+        "name": "Carnival",
+        "local_name": "Carnaval",
+        "description": "Major festival with parades and music",
+        "date": {
+          "date_description": "February/March (varies by year)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Cultural celebration before Lent",
+        "typical_activities": [
+          "Parades",
+          "Music",
+          "Dancing",
+          "Costumes"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Kralendijk"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Very welcoming to expat participation"
+          ]
+        }
+      },
+      {
+        "name": "King's Day",
+        "local_name": "Koningsdag",
+        "description": "Celebration of the Dutch monarchy",
+        "date": {
+          "fixed_date": "April 27",
+          "date_description": "April 27th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Dutch national celebration",
+        "typical_activities": [
+          "Orange-themed celebrations",
+          "Street parties",
+          "Markets"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Kralendijk",
+            "Rincon"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Dutch heritage celebration, open to all"
+          ]
+        }
+      },
+      {
+        "name": "Liberation Day",
+        "local_name": "Bevrijdingsdag",
+        "description": "Commemoration of WWII liberation",
+        "date": {
+          "fixed_date": "May 5",
+          "date_description": "May 5th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Historical commemoration",
+        "typical_activities": [
+          "Memorial services",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Kralendijk"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful participation encouraged"
+          ]
+        }
+      },
+      {
+        "name": "Christmas Day",
+        "local_name": "Kerstmis",
+        "description": "Christian celebration",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Christian religious celebration",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Kralendijk",
+            "Rincon"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated by all communities"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Bonaire Carnival",
+        "local_name": "Carnaval Bonaire",
+        "description": "Colorful celebration with parades, music, and dancing",
+        "date": {
+          "date_description": "February/March (varies by year)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Major cultural event showcasing local traditions",
+        "typical_activities": [
+          "Parades",
+          "Music",
+          "Dancing",
+          "Costumes",
+          "Street parties"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Kralendijk"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Very welcoming to expat participation"
+          ]
+        }
+      },
+      {
+        "name": "Simadan Festival",
+        "local_name": "Simadan",
+        "description": "Harvest festival celebrating local agriculture",
+        "date": {
+          "date_description": "March/April (harvest season)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Traditional celebration of local farming heritage",
+        "typical_activities": [
+          "Harvest celebrations",
+          "Traditional music",
+          "Local food"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Rincon"
+          ],
+          "main_celebration_locations": [
+            "Rincon"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Traditional local celebration, respectful participation"
+          ]
+        }
+      },
+      {
+        "name": "Bonaire Jazz Festival",
+        "local_name": "Bonaire Jazz Festival",
+        "description": "International jazz festival attracting musicians worldwide",
+        "date": {
+          "date_description": "October annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Promotes cultural exchange and local tourism",
+        "typical_activities": [
+          "Jazz concerts",
+          "Workshops",
+          "Cultural exchange"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Kralendijk"
+          ],
+          "main_celebration_locations": [
+            "Kralendijk"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International event, very welcoming to expats"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Kralendijk Cultural Events",
+        "local_name": "Evenementen Kralendijk",
+        "description": "Capital city hosts major cultural events",
+        "date": {
+          "date_description": "Throughout the year"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Cultural hub of the island",
+        "typical_activities": [
+          "Cultural festivals",
+          "Music events",
+          "Art exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Kralendijk"
+          ],
+          "main_celebration_locations": [
+            "Kralendijk"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Very accessible to expat community"
+          ]
+        }
+      },
+      {
+        "name": "Rincon Traditional Events",
+        "local_name": "Tradisjonel Evenementen Rincon",
+        "description": "Cultural heart with traditional celebrations",
+        "date": {
+          "date_description": "Throughout the year"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Preservation of traditional culture",
+        "typical_activities": [
+          "Traditional celebrations",
+          "Cultural preservation",
+          "Community events"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Rincon"
+          ],
+          "main_celebration_locations": [
+            "Rincon"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Traditional community, respectful participation encouraged"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christian Religious Practices",
+        "local_name": "Kristen Pratikas",
+        "description": "Christian religious practices and observances",
+        "date": {
+          "date_description": "Throughout the year"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Religious and cultural practices",
+        "typical_activities": [
+          "Sunday services",
+          "Religious holidays",
+          "Prayer"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "St. Bernardus Church",
+            "Various local churches"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Open to all, respectful participation encouraged"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Recognition",
+        "content": [
+          "Public holidays are officially recognized"
+        ],
+        "links": []
+      },
+      {
+        "title": "Religious Freedom",
+        "content": [
+          "Religious freedom is protected by law"
+        ],
+        "links": []
+      },
+      {
+        "title": "Event Permits",
+        "content": [
+          "Cultural events may require permits for large gatherings"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 16.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 4-16",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following national curriculum",
+        "curriculum": [
+          "National curriculum"
+        ],
+        "language_of_instruction": [
+          "Dutch"
+        ],
+        "age_range": "4-16 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence permit",
+          "Age verification"
+        ],
+        "availability": "Widely available"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Independent schools with alternative curricula",
+        "curriculum": [
+          "National curriculum",
+          "International curricula"
+        ],
+        "language_of_instruction": [
+          "Dutch",
+          "English"
+        ],
+        "age_range": "4-18 years",
+        "fees_range": "USD 5,000-15,000/year",
+        "admission_requirements": [
+          "Application",
+          "Entrance exam",
+          "Financial verification"
+        ],
+        "availability": "Limited availability"
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "American curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "4-18 years",
+        "fees_range": "USD 10,000-20,000/year",
+        "admission_requirements": [
+          "Application",
+          "Language proficiency",
+          "Financial verification"
+        ],
+        "availability": "Limited availability"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Bonairean national curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American curriculum"
+      ],
+      "language_requirements": "Dutch required",
+      "examination_systems": [
+        "National examinations",
+        "International assessments"
+      ]
+    },
+    "calendar": {
+      "academic_year": "August-July",
+      "terms": [
+        "First",
+        "Second"
+      ],
+      "major_holidays": [
+        "Christmas break",
+        "Easter break",
+        "Summer vacation"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Community Colleges",
+          "description": "Local community colleges offering vocational training"
+        },
+        {
+          "name": "Distance Learning Programs",
+          "description": "Online and distance education options"
+        }
+      ],
+      "international_programs": [
+        "Online degree programs",
+        "Study abroad partnerships"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Language proficiency",
+        "Academic transcripts"
+      ],
+      "visa_information": "Student visa required for non-Bonairean residents"
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support",
+        "Speech therapy",
+        "Occupational therapy"
+      ],
+      "schools": [
+        "Specialized learning centers",
+        "Inclusive education programs"
+      ],
+      "legal_rights": "Limited access"
+    },
+    "language_considerations": [
+      "Dutch required for public schools"
+    ],
+    "registration_process": [
+      "Submit application forms",
+      "Provide required documents",
+      "Attend orientation session",
+      "Complete enrollment procedures"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools"
+      ],
+      "additional_costs": [
+        "Books",
+        "Uniforms",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Government scholarships",
+        "Private grants",
+        "Student loans"
+      ]
+    },
+    "accreditation_information": [
+      "Schools accredited by Dutch Caribbean education authorities",
+      "International schools may have additional accreditations"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Requirements",
+        "content": [
+          "Education is compulsory until age 16",
+          "Foreign students require proper documentation",
+          "Language requirements vary by school type"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "A growing job market with opportunities in tourism and services.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [],
+      "requirements": [],
+      "processing_time": "1-3 months",
+      "cost": "USD 100-200",
+      "linked_to_employer": true,
+      "legal_notes": []
+    },
+    "visa_types": [
+      {
+        "name": "Work Permit",
+        "purpose": "Employment authorization",
+        "eligibility": [
+          "Job offer",
+          "Employer sponsorship",
+          "Valid passport"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Residence Permit",
+        "purpose": "Long-term residence",
+        "eligibility": [
+          "Employment",
+          "Housing",
+          "Financial means"
+        ],
+        "duration": "1-5 years",
+        "extendable": true,
+        "extension_duration": "1-5 years",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if staying more than 183 days per year"
+      ],
+      "income_tax_rates": "Progressive 10-30%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "April 30 for individual returns",
+        "March 31 for business returns"
+      ],
+      "tax_treaties": [
+        "Netherlands",
+        "European Union"
+      ],
+      "double_taxation_agreements": [
+        "Netherlands",
+        "EU member states"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Reporting",
+          "content": [
+            "Foreign income must be reported",
+            "Tax credits available for foreign taxes paid"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment",
+        "Disability"
+      ],
+      "contribution_rates": "5% employee, 10% employer",
+      "legal_notes": [
+        {
+          "title": "Social Security Requirements",
+          "content": [
+            "Contributions required for all employees",
+            "Benefits available after qualifying period"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Work permit or residence permit"
+      ],
+      "business_registration_required": true,
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Requirements",
+          "content": [
+            "Must register with Chamber of Commerce",
+            "Quarterly tax payments required"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "Tourist visa (limited work)",
+      "requirements": [
+        "Valid passport",
+        "Proof of financial means"
+      ],
+      "duration": "Up to 90 days",
+      "tax_implications": "Income earned locally is taxable",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Restrictions",
+          "content": [
+            "Limited work activities permitted",
+            "Cannot establish local business"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "USD 1,500/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "15 days/year",
+      "maternity_paternity_leave": "16 weeks maternity, 10 days paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "Equal treatment for foreign workers",
+            "Labor disputes handled by local courts"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors restricted to locals"
+      ],
+      "company_types": [
+        "Limited Liability",
+        "Sole Proprietorship",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "USD 10,000 for Limited Liability",
+      "legal_notes": [
+        {
+          "title": "Business Startup Requirements",
+          "content": [
+            "Business license required",
+            "Local partner may be required for certain sectors"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Regulations",
+        "content": [
+          "Work permits linked to specific employers",
+          "Foreign workers have same rights as locals",
+          "Labor laws follow Dutch Caribbean standards"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Bonaire",
+    "summary": "A culture that values respect, hospitality, and community.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Greeting with handshakes is common",
+          "Personal relationships are important in business",
+          "Respect for elders is expected",
+          "Community events are well-attended"
+        ],
+        "importance_level": "Essential"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Political discussions",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Avoid discussing sensitive political topics"
+      },
+      {
+        "description": "Religious beliefs",
+        "severity": "Moderate",
+        "context": "Religious contexts",
+        "recommendation": "Respect religious beliefs and practices"
+      },
+      {
+        "description": "Local customs",
+        "severity": "Moderate",
+        "context": "Social interactions",
+        "recommendation": "Don't criticize local customs or traditions"
+      },
+      {
+        "description": "Public behavior",
+        "severity": "Mild",
+        "context": "Public spaces",
+        "recommendation": "Avoid loud or aggressive behavior in public"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but flexible",
+        "Business cards exchanged at beginning of meetings",
+        "Small talk before business discussions",
+        "Formal titles used initially"
+      ],
+      "gift_giving": [
+        "Small gifts from home country appreciated",
+        "Avoid expensive gifts which may be seen as bribes",
+        "Flowers or local crafts are appropriate"
+      ],
+      "negotiation_style": [
+        "Relationship-building is important",
+        "Decisions may take time",
+        "Consensus-building approach preferred"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Include title and company information",
+        "Respect the card when received"
+      ],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Keep hands visible on table",
+        "Finish everything on your plate",
+        "Compliment the food"
+      ],
+      "common_dishes": [
+        "Keshi Yena (stuffed cheese)",
+        "Sopi di Piska (fish soup)",
+        "Local seafood specialties"
+      ],
+      "dining_customs": [
+        "Meals are social occasions",
+        "Sharing dishes is common",
+        "Lunch is the main meal of the day"
+      ],
+      "tipping_practices": "Expected in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Good morning",
+          "pronunciation": "Bohn dee-ah",
+          "meaning": "Morning greeting",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Thank you",
+          "pronunciation": "Dahn-kee",
+          "meaning": "Expression of gratitude",
+          "context": "Polite communication"
+        },
+        {
+          "phrase": "You're welcome",
+          "pronunciation": "Dee nah-dah",
+          "meaning": "Response to thank you",
+          "context": "Polite communication"
+        }
+      ],
+      "honorifics": [
+        "Use formal titles initially",
+        "Respect for elders shown through language",
+        "Professional titles important in business"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Avoid criticizing local government",
+        "Don't discuss personal finances",
+        "Avoid controversial religious topics"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up gesture",
+          "meaning": "Positive approval or agreement",
+          "appropriate_use": "General positive reinforcement",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude or impolite gesture",
+          "appropriate_use": "Should be avoided",
+          "avoid": true
+        },
+        {
+          "description": "Firm handshake",
+          "meaning": "Professional greeting",
+          "appropriate_use": "Business and formal meetings",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Moderate",
+      "touching": "Common among friends",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity"
+      ],
+      "common_practices": [
+        "Sunday church attendance",
+        "Religious holidays observed",
+        "Prayer before meals common"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches",
+        "Remove hats indoors",
+        "Respect quiet during services"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Jesus Christ",
+          "public_observances": "Church services, family gatherings, gift giving"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "March/April (varies)",
+          "significance": "Resurrection of Jesus Christ",
+          "public_observances": "Church services, family meals, egg hunts"
+        },
+        {
+          "name": "Good Friday",
+          "date_or_period": "Friday before Easter",
+          "significance": "Crucifixion of Jesus Christ",
+          "public_observances": "Church services, fasting, reflection"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual",
+      "business": "Smart casual",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected in restaurants.",
+    "gift_giving": [
+      "Small gifts from home country appreciated",
+      "Flowers or local crafts are appropriate",
+      "Avoid expensive gifts initially"
+    ],
+    "public_behavior": [
+      "Respect local customs and traditions",
+      "Dress appropriately for the setting",
+      "Be mindful of noise levels",
+      "Show respect for religious sites"
+    ],
+    "home_visit_customs": [
+      "Remove shoes if others do",
+      "Bring a small gift for the host",
+      "Compliment the home",
+      "Stay for appropriate amount of time"
+    ],
+    "legal_notes": [
+      {
+        "title": "Local Laws and Customs",
+        "content": [
+          "Respect local laws and customs",
+          "Public behavior should be respectful",
+          "Religious freedom is protected by law"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Bonaire",
+    "summary": "A developing digital infrastructure with improving internet access.",
+    "introduction": "Expanding digital landscape",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social media platforms for communication and news",
+        "apps_websites": []
+      },
+      {
+        "name": "E-commerce",
+        "description": "Online shopping platforms and local stores",
+        "apps_websites": []
+      },
+      {
+        "name": "Digital Banking",
+        "description": "Banking applications and online financial services",
+        "apps_websites": []
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Moderate",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "4G coverage in urban areas",
+        "Fiber optic internet available in major cities",
+        "WiFi common in public spaces"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Internet freedom protected by law",
+          "Data privacy regulations follow EU standards",
+          "Cybersecurity laws in place"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Social media heavily used for communication",
+      "Digital divide between urban and rural areas",
+      "Growing acceptance of online services"
+    ],
+    "recent_trends": [
+      "Increased mobile internet usage",
+      "Growth in digital banking adoption",
+      "Expansion of e-commerce platforms"
+    ],
+    "expert_recommendations": [
+      "Use VPN for secure connections",
+      "Backup important data regularly",
+      "Stay updated on cybersecurity best practices"
+    ]
+  },
+  "language": {
+    "summary": "Dutch is the official language, with Papiamento widely spoken.",
+    "official": true,
+    "name": {
+      "english": "Dutch",
+      "native": "Nederlands"
+    },
+    "iso639Code": "nl",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "Widely spoken and taught"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Dutch required for most jobs",
+    "useInTourism": "Papiamento spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Hello",
+        "pronunciation": "Oh-lah",
+        "meaning": "General greeting"
+      },
+      {
+        "phrase": "Goodbye",
+        "pronunciation": "Ah-yo",
+        "meaning": "Farewell"
+      },
+      {
+        "phrase": "Please",
+        "pronunciation": "Por fah-bor",
+        "meaning": "Polite request"
+      },
+      {
+        "phrase": "Excuse me",
+        "pronunciation": "Des-pen-sah",
+        "meaning": "Getting attention"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Bonairean Papiamento",
+        "description": "Local variant with Dutch influences",
+        "regions": [
+          "Bonaire"
+        ],
+        "speakers": "Local population"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Papiamento",
+        "percentage": 60,
+        "usefulnessForExpats": "Useful for communication in local areas"
+      },
+      {
+        "name": "English",
+        "percentage": 40,
+        "usefulnessForExpats": "Widely understood in tourist areas"
+      },
+      {
+        "name": "Spanish",
+        "percentage": 20,
+        "usefulnessForExpats": "Useful for regional communication"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "Language Schools",
+        "name": "Local language centers",
+        "description": "In-person language instruction",
+        "cost": "USD 200-500 for basic courses"
+      },
+      {
+        "type": "Online Resources",
+        "name": "Duolingo and YouTube channels",
+        "description": "Digital language learning platforms",
+        "cost": "Free to moderate"
+      },
+      {
+        "type": "Practice Opportunities",
+        "name": "Local conversation groups",
+        "description": "Language exchange meetups",
+        "cost": "Free"
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Dutch is required for government services",
+          "Legal documents must be in Dutch",
+          "Language requirements for certain jobs"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized.",
+    "legal_notes": [
+      {
+        "title": "Marriage Regulations",
+        "content": [
+          "Marriage laws follow Dutch Caribbean regulations",
+          "Foreign marriages recognized if legally valid in country of origin",
+          "Same-sex marriage is legal and recognized"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence for 5 years",
+      "Basic knowledge of Dutch language",
+      "No criminal record",
+      "Financial self-sufficiency"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Valid passport",
+        "description": "Current passport with at least 6 months validity",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth certificate with apostille",
+        "description": "Official birth certificate with apostille certification",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of no impediment",
+        "description": "Document proving eligibility to marry",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce decree if previously married",
+        "description": "Official divorce documentation if applicable",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Death certificate if widowed",
+        "description": "Spouse's death certificate if applicable",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit application",
+          "description": "Submit application to civil registry",
+          "estimated_time": "1 day",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "Application form",
+            "Required documents"
+          ]
+        },
+        {
+          "name": "Document review",
+          "description": "Provide required documents for review",
+          "estimated_time": "1-2 weeks",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "All required documents"
+          ]
+        },
+        {
+          "name": "Processing period",
+          "description": "Wait for processing and approval",
+          "estimated_time": "2-4 weeks",
+          "location": "Civil registry office",
+          "documents_needed": []
+        },
+        {
+          "name": "Civil ceremony",
+          "description": "Attend civil ceremony",
+          "estimated_time": "1 day",
+          "location": "Civil registry office or approved venue",
+          "documents_needed": [
+            "Valid ID",
+            "Witnesses"
+          ]
+        },
+        {
+          "name": "Certificate issuance",
+          "description": "Receive marriage certificate",
+          "estimated_time": "1-2 weeks",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "Valid ID"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "USD 100-200"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Other religions"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Notarized by public notary",
+        "Registered with civil registry"
+      ],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Bonairean inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually",
+        "Path to permanent residence after 3 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of relationship",
+        "Financial support evidence"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault",
+        "Mutual consent"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A diverse media landscape with a mix of local and international outlets.",
+    "media_landscape_overview": "Diverse media landscape",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Strong protections for press freedom",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Bonaire Reporter",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://bonairereporter.com",
+        "description": "Local news and events coverage",
+        "coverage": "local",
+        "ownership": "Private",
+        "expat_relevance": 8
+      },
+      {
+        "name": "Extra Bonaire",
+        "type": "newspaper",
+        "language": [
+          "Dutch"
+        ],
+        "website": "https://extrabonaire.com",
+        "description": "General news and information",
+        "coverage": "local",
+        "ownership": "Private",
+        "expat_relevance": 6
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Bonaire Reporter",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://bonairereporter.com",
+        "description": "Local news, events, and expat information",
+        "coverage": "local",
+        "ownership": "Private",
+        "expat_relevance": 9
+      },
+      {
+        "name": "Bonaire Insider",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://bonaireinsider.com",
+        "description": "Tourism, lifestyle, and local culture",
+        "coverage": "local",
+        "ownership": "Private",
+        "expat_relevance": 8
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Kralendijk",
+        "description": "Capital city with multiple media sources",
+        "local_outlets": []
+      },
+      {
+        "region_name": "Rincon",
+        "description": "Smaller community with limited media",
+        "local_outlets": []
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Bonaire Expat Community",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://facebook.com/groups/bonaireexpat",
+        "description": "Expat support and information sharing",
+        "coverage": "local",
+        "ownership": "Community",
+        "expat_relevance": 10
+      },
+      {
+        "name": "Bonaire Insider",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://bonaireinsider.com",
+        "description": "Expat lifestyle and local information",
+        "coverage": "local",
+        "ownership": "Private",
+        "expat_relevance": 9
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Facebook Groups for Local News",
+          "type": "online",
+          "language": [
+            "English",
+            "Dutch"
+          ],
+          "website": "https://facebook.com",
+          "description": "Community-driven news sharing through Facebook groups",
+          "coverage": "local",
+          "ownership": "Meta",
+          "expat_relevance": 8
+        },
+        {
+          "name": "Instagram Accounts for Events",
+          "type": "online",
+          "language": [
+            "English",
+            "Dutch"
+          ],
+          "website": "https://instagram.com",
+          "description": "Event updates and local happenings through Instagram",
+          "coverage": "local",
+          "ownership": "Meta",
+          "expat_relevance": 7
+        },
+        {
+          "name": "WhatsApp Groups for Community Updates",
+          "type": "online",
+          "language": [
+            "English",
+            "Dutch"
+          ],
+          "website": "https://whatsapp.com",
+          "description": "Real-time community updates through WhatsApp groups",
+          "coverage": "local",
+          "ownership": "Meta",
+          "expat_relevance": 9
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News",
+          "type": "online",
+          "language": [
+            "English",
+            "Dutch"
+          ],
+          "website": "https://news.google.com",
+          "description": "Aggregated news from various local and international sources",
+          "coverage": "international",
+          "ownership": "Google",
+          "expat_relevance": 7
+        },
+        {
+          "name": "Local News Websites",
+          "type": "online",
+          "language": [
+            "English",
+            "Dutch"
+          ],
+          "website": "Various local sites",
+          "description": "Direct access to local news sources",
+          "coverage": "local",
+          "ownership": "Various",
+          "expat_relevance": 8
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "Expat.com",
+          "url": "https://expat.com",
+          "title": "Expat Community Forum",
+          "description": "International expat community and resources"
+        },
+        {
+          "label": "InterNations",
+          "url": "https://internations.org",
+          "title": "InterNations Expat Network",
+          "description": "Professional expat networking platform"
+        },
+        {
+          "label": "Local Facebook Groups",
+          "url": "https://facebook.com",
+          "title": "Bonaire Expat Facebook Groups",
+          "description": "Local expat community groups on Facebook"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow local Facebook groups for community updates",
+      "Use multiple sources for balanced news coverage",
+      "Join expat forums for insider information"
+    ],
+    "legal_notes": [
+      {
+        "title": "Press Freedom",
+        "content": [
+          "Press freedom protected by law"
+        ],
+        "links": []
+      },
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Media regulations follow Dutch standards"
+        ],
+        "links": []
+      },
+      {
+        "title": "Defamation Laws",
+        "content": [
+          "Defamation laws apply to media content"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [
+      {
+        "title": "Assembly Rights",
+        "content": [
+          "Freedom of assembly protected by law"
+        ],
+        "links": []
+      },
+      {
+        "title": "Gathering Permits",
+        "content": [
+          "Large gatherings may require permits"
+        ],
+        "links": []
+      },
+      {
+        "title": "Local Customs",
+        "content": [
+          "Respect local customs and regulations"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for community organization"
+      },
+      {
+        "name": "WhatsApp",
+        "type": "online",
+        "description": "Used for smaller group coordination"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Growing platform for organized meetups"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Beach bars and restaurants",
+        "type": "offline",
+        "description": "Casual socializing venues"
+      },
+      {
+        "name": "Community centers",
+        "type": "offline",
+        "description": "Organized events venues"
+      },
+      {
+        "name": "Hotels and resorts",
+        "type": "offline",
+        "description": "Tourist-focused events venues"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Weekly beach cleanups",
+        "frequency": "Weekly",
+        "description": "Environmental community service",
+        "typical_attendance": "20-50 people"
+      },
+      {
+        "name": "Monthly expat meetups",
+        "frequency": "Monthly",
+        "description": "Social networking for expats",
+        "typical_attendance": "30-80 people"
+      },
+      {
+        "name": "Language exchange evenings",
+        "frequency": "Bi-weekly",
+        "description": "Practice Dutch and Papiamento",
+        "typical_attendance": "15-40 people"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Bonaire Expat Community",
+        "focus": [
+          "Social events",
+          "Support groups",
+          "Information sharing"
+        ],
+        "size": "Large",
+        "established": "2015",
+        "description": "Main expat community for Bonaire",
+        "links": [
+          {
+            "label": "Facebook Group",
+            "url": "https://facebook.com/groups/bonaireexpat",
+            "title": "Bonaire Expat Community",
+            "description": "Main expat community group"
+          }
+        ]
+      },
+      {
+        "name": "Dutch Expat Group",
+        "focus": [
+          "Cultural events",
+          "Language practice",
+          "Networking"
+        ],
+        "size": "Medium",
+        "established": "2018",
+        "description": "Dutch-speaking expat community",
+        "links": [
+          {
+            "label": "Facebook Group",
+            "url": "https://facebook.com/groups/dutchexpatbonaire",
+            "title": "Dutch Expat Group",
+            "description": "Dutch-speaking expat community"
+          }
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Rincon Cultural Association",
+        "focus": [
+          "Local traditions and culture"
+        ],
+        "size": "Medium",
+        "established": "1990",
+        "description": "Local traditions and culture preservation",
+        "links": []
+      },
+      {
+        "name": "Kralendijk Business Network",
+        "focus": [
+          "Professional networking"
+        ],
+        "size": "Large",
+        "established": "2005",
+        "description": "Professional networking and business development",
+        "links": []
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tourism Industry Association",
+        "industry": "Tourism and hospitality",
+        "description": "Industry meetings and training sessions",
+        "key_organizations": []
+      },
+      {
+        "name": "Bonaire Chamber of Commerce",
+        "industry": "Business development",
+        "description": "Networking events and business support",
+        "key_organizations": []
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More relaxed approach to time",
+        "Personal relationships important in business",
+        "Community-oriented culture"
+      ],
+      "etiquette_tips": [
+        "Respect local customs and traditions",
+        "Be patient with slower pace of life",
+        "Show interest in local culture"
+      ],
+      "common_misconceptions": [
+        "Island life is always relaxed",
+        "Everyone speaks English fluently",
+        "Tourist areas represent local culture"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Kralendijk",
+        "description": "Capital city with high concentration of expats and professionals",
+        "popular_areas": [
+          "Multiple restaurants and bars",
+          "Community centers"
+        ],
+        "expat_density": "High"
+      },
+      {
+        "city": "Rincon",
+        "description": "Traditional town with community-focused culture",
+        "popular_areas": [
+          "Local community centers",
+          "Traditional restaurants"
+        ],
+        "expat_density": "Medium"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Formal language exchange programs",
+        "Informal conversation groups",
+        "One-on-one language partners"
+      ],
+      "platforms": [
+        "Facebook groups",
+        "Local community centers",
+        "Language schools"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Bonaire",
+    "summary": "Foreigners can buy property with some restrictions. The real estate market offers opportunities in both residential and investment properties, with a focus on tourism-related real estate.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year lease",
+        "Renewable leases",
+        "Government land leases"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiated terms",
+        "Market value adjustments"
+      ],
+      "notes": [
+        "Leasehold common for government land",
+        "Private land usually freehold"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property Ownership",
+        "content": [
+          "Foreigners can own property",
+          "Some restrictions on coastal properties",
+          "Government approval required for large developments"
+        ],
+        "links": []
+      },
+      {
+        "title": "Rental Regulations",
+        "content": [
+          "Short-term rentals require permits",
+          "Tourist accommodation licenses needed",
+          "Tax implications for rental income"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "USD 300,000-800,000",
+        "notes": [
+          "Popular with expats",
+          "Often include private pools",
+          "Tourist rental potential"
+        ],
+        "suitable_for": [
+          "Families",
+          "Tourist rentals",
+          "Permanent residence"
+        ],
+        "restrictions_for_foreigners": [
+          "None for residential use",
+          "Tourist rental requires license"
+        ]
+      },
+      {
+        "type": "Apartment/Condo",
+        "typical_size_range": "80-200 sqm",
+        "average_price_range": "USD 150,000-400,000",
+        "notes": [
+          "Lower maintenance",
+          "Security features",
+          "Shared amenities"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Investment"
+        ],
+        "restrictions_for_foreigners": [
+          "None",
+          "HOA rules may apply"
+        ]
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "120-250 sqm",
+        "average_price_range": "USD 250,000-500,000",
+        "notes": [
+          "Good value for money",
+          "Private outdoor space",
+          "Community living"
+        ],
+        "suitable_for": [
+          "Families",
+          "Professionals",
+          "Long-term investment"
+        ],
+        "restrictions_for_foreigners": [
+          "None",
+          "Community guidelines apply"
+        ]
+      },
+      {
+        "type": "Land",
+        "typical_size_range": "500-2000 sqm",
+        "average_price_range": "USD 50,000-200,000",
+        "notes": [
+          "Custom building potential",
+          "Investment opportunity",
+          "Development restrictions apply"
+        ],
+        "suitable_for": [
+          "Custom homes",
+          "Investment",
+          "Future development"
+        ],
+        "restrictions_for_foreigners": [
+          "Some coastal restrictions",
+          "Environmental regulations apply"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Kralendijk",
+        "description": "Capital city with modern amenities and international community",
+        "average_price_per_sqm": 2500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Hospitals",
+          "Shopping centers",
+          "Restaurants",
+          "Banks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Belnem",
+        "description": "Residential area with modern developments and ocean views",
+        "average_price_per_sqm": 2800,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beach access",
+          "Golf course",
+          "Restaurants",
+          "Shopping",
+          "Medical facilities"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Rincon",
+        "description": "Traditional village with authentic local culture",
+        "average_price_per_sqm": 1800,
+        "currency": "USD",
+        "popular_with_expats": false,
+        "safety_rating": 7,
+        "amenities": [
+          "Local markets",
+          "Traditional restaurants",
+          "Community centers",
+          "Churches"
+        ],
+        "proximity_to_services": {
+          "hospitals": false,
+          "international_schools": false,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Offer and negotiation",
+        "Due diligence and property inspection",
+        "Contract signing and deposit payment",
+        "Property transfer and registration",
+        "Final payment and handover"
+      ],
+      "typical_timeframe": "30-60 days",
+      "required_documents": [
+        "Valid passport",
+        "Proof of funds",
+        "Property inspection report",
+        "Title search results",
+        "Tax clearance certificate",
+        "Notary appointment"
+      ],
+      "closing_costs": [
+        {
+          "description": "Transfer tax",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years",
+        "30 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners",
+        "International banks may have stricter requirements",
+        "Proof of income and assets required"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "Up to 90 days",
+        "requirements": [
+          "Valid passport",
+          "Return ticket",
+          "Proof of funds"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Can purchase property but cannot work",
+          "Must maintain tourist status"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1-5 years",
+        "requirements": [
+          "Property ownership",
+          "Financial means",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Full rights including work",
+          "Path to permanent residence"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 1,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 20,
+      "stamp_duty": 1,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax based on assessed value",
+        "Capital gains tax on property sales",
+        "Rental income subject to income tax"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Bonaire Real Estate",
+        "website": "https://www.bonaire-realestate.com",
+        "contact": "Main Office",
+        "email": "info@bonaire-realestate.com",
+        "phone": "+599 701 1234",
+        "legal_notes": [],
+        "image_url": "/assets/images/bonaire-real-estate.jpg",
+        "specializes_in": [
+          "Residential properties",
+          "Investment properties",
+          "Tourist rentals"
+        ],
+        "languages_spoken": [
+          "English",
+          "Dutch",
+          "Spanish",
+          "Papiamento"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.8,
+          "count": 127
+        }
+      },
+      {
+        "name": "Caribbean Properties Bonaire",
+        "website": "https://www.caribbeanpropertiesbonaire.com",
+        "contact": "Kralendijk Office",
+        "email": "sales@caribbeanpropertiesbonaire.com",
+        "phone": "+599 701 5678",
+        "legal_notes": [],
+        "image_url": "/assets/images/caribbean-properties.jpg",
+        "specializes_in": [
+          "Luxury properties",
+          "Beachfront homes",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Dutch",
+          "French"
+        ],
+        "years_in_business": 12,
+        "client_reviews": {
+          "rating": 4.6,
+          "count": 89
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Dutch",
+        "Local terminology",
+        "Cultural differences in negotiation"
+      ],
+      "tips": [
+        "Work with English-speaking agents",
+        "Hire local legal counsel",
+        "Learn basic real estate terms"
+      ]
+    },
+    "additional_resources": [
+      {
+        "title": "Bonaire Chamber of Commerce",
+        "url": "https://www.bonairechamber.com",
+        "description": "Business and property information"
+      },
+      {
+        "title": "Bonaire Government Portal",
+        "url": "https://www.bonairegov.com",
+        "description": "Official property regulations and requirements"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Bonaire",
+    "summary": "A developing transportation infrastructure with various options. The island is small enough to navigate easily, with car rental being the most popular choice for expats and tourists.",
+    "majorCities": [
+      {
+        "name": "Kralendijk",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Walkable downtown",
+          "Multiple car rental options",
+          "Taxi services available"
+        ]
+      },
+      {
+        "name": "Rincon",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Traditional village layout",
+          "Limited public transport",
+          "Car recommended"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Bonaire Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Kralendijk",
+          "Rincon",
+          "Major tourist areas"
+        ],
+        "operatingHours": "Monday-Saturday 6:00 AM - 8:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Prepaid cards"
+        ],
+        "fareEstimates": {
+          "basic": "USD 1.50",
+          "daily": "USD 5.00",
+          "monthly": "USD 80.00"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses run infrequently",
+          "Schedule may vary",
+          "Cash payment preferred"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Local Taxi Services",
+        "availability": [
+          "Kralendijk",
+          "Airport",
+          "Major hotels"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card"
+        ],
+        "averageCost": "USD 15-25 per trip",
+        "apps": [],
+        "requirementsForUse": [
+          "Phone booking",
+          "Hotel concierge booking"
+        ],
+        "tips": [
+          "Negotiate fare before trip",
+          "Tipping expected",
+          "Limited availability in rural areas"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Local license required after 6 months",
+          "International permit accepted initially"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good",
+      "trafficLevels": "Low",
+      "parkingAvailability": "Available in urban areas",
+      "fuelCost": "USD 1.00-1.50/liter",
+      "rentalOptions": {
+        "companies": [
+          "Budget",
+          "Hertz",
+          "Avis",
+          "Local rental companies"
+        ],
+        "averageCosts": "USD 30-50/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Drive defensively",
+        "Watch for pedestrians",
+        "Parking is free in most areas",
+        "Fuel stations close early"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Car",
+          "routes": [
+            "Kralendijk to Rincon",
+            "Around the island"
+          ],
+          "bookingOptions": [],
+          "averageCost": "USD 30-50/day rental",
+          "comfort": "High",
+          "duration": "15-30 minutes between major areas"
+        },
+        {
+          "type": "Bicycle",
+          "routes": [
+            "Coastal roads",
+            "Scenic routes"
+          ],
+          "bookingOptions": [],
+          "averageCost": "USD 15-25/day rental",
+          "comfort": "Medium",
+          "duration": "30-60 minutes between major areas"
+        }
+      ],
+      "tips": [
+        "Car is most convenient",
+        "Bicycle good for short distances",
+        "Plan for weather conditions"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Car rental",
+        "Bicycle for local trips",
+        "Walking in urban areas"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Always wear seatbelts",
+        "Avoid driving at night in rural areas",
+        "Keep emergency contacts handy"
+      ],
+      "accessibilityNotes": "Good in urban areas, limited in rural areas"
+    },
+    "seasonalConsiderations": [
+      "Heavy rain may affect road conditions",
+      "Tourist season increases traffic",
+      "Hurricane season requires evacuation planning"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving License",
+        "content": [
+          "International permit valid for 6 months",
+          "Local license required for residents",
+          "Insurance mandatory"
+        ],
+        "links": []
+      },
+      {
+        "title": "Traffic Rules",
+        "content": [
+          "Right-hand driving",
+          "Speed limits strictly enforced",
+          "DUI laws strictly enforced"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "weather": {
+    "summary": "A tropical climate with warm temperatures year-round.",
+    "climate_classification": "Tropical",
+    "seasons": [
+      {
+        "name": "Wet Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Hot and humid with frequent rain.",
+        "expat_considerations": [
+          "Prepare for heavy rainfall and potential flooding.",
+          "Good time for lush landscapes."
+        ]
+      },
+      {
+        "name": "Dry Season",
+        "months": [
+          "October",
+          "November",
+          "December",
+          "January",
+          "February",
+          "March"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Milder temperatures with less humidity.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and exploring.",
+          "Fewer tourists during this season."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 35,
+      "seasonal_variations": [],
+      "health_impacts": [
+        "Generally good air quality",
+        "Can be poor during wildfires"
+      ],
+      "best_regions": [
+        "Kralendijk"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "High humidity year-round.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas"
+        ],
+        "typical_season": [
+          "June to October"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather conditions.",
+          "Have an emergency plan."
+        ],
+        "emergency_resources": []
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Kralendijk",
+        "cities": [
+          "Kralendijk"
+        ],
+        "climate_type": "Tropical",
+        "description": "Warm temperatures with urban amenities",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher temperatures in summer.",
+          "Cultural diversity."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November to March for pleasant weather",
+      "April for fewer tourists"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Kralendijk"
+        ],
+        "why": "Major city with international communities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Light clothing",
+          "Rain gear"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months.",
+      "Protect against sun exposure."
+    ],
+    "legal_notes": []
+  }
+}

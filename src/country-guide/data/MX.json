@@ -1,0 +1,2916 @@
+{
+  "country_code": "MX",
+  "country": "Mexico",
+  "banking": {
+    "country_code": "MX",
+    "country": "Mexico",
+    "summary": "Mexico's banking system is modern and offers a variety of services suitable for expats. Major banks provide online banking, international transfers, and have branches in expat-friendly areas. While English is not universally spoken, many banks in urban areas offer some level of English support.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of address in Mexico"
+        ]
+      },
+      {
+        "visa_type": "Temporary Resident Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Proof of income"
+        ]
+      },
+      {
+        "visa_type": "Permanent Resident Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "additional_documents": [
+          "Proof of income"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Tax ID (RFC)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "Canada",
+        "United Kingdom"
+      ],
+      "reporting_requirements": [
+        "Annual tax return"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Me gustaría abrir una cuenta bancaria.",
+          "pronunciation": "Me goo-sta-ree-a ah-breer oo-na kwen-ta ban-ka-ree-a."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "¿Cuáles son las tarifas?",
+          "pronunciation": "Koo-ah-les son las ta-ree-fas?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Mexican banks typically require a face-to-face meeting for account opening.",
+      "It is common for banks to request multiple forms of identification."
+    ],
+    "legal_notes": [
+      {
+        "title": "All financial transactions are subject to Mexican financial regulations.",
+        "source": "Mexican Banking and Securities Commission"
+      }
+    ],
+    "banks": [
+      {
+        "name": "BBVA Bancomer",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bbva.mx",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 5000,
+          "currency": "MXN"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Mexico City",
+          "Guadalajara",
+          "Monterrey"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 50,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Mexico City",
+          "branch_locator_url": "https://www.bbva.mx/sucursales.html"
+        },
+        "legal_notes": [
+          {
+            "title": "BBVA Bancomer is regulated by the Mexican Banking and Securities Commission.",
+            "source": "BBVA Bancomer"
+          }
+        ]
+      },
+      {
+        "name": "Santander Mexico",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.santander.com.mx",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 1500,
+          "checking": 5000,
+          "currency": "MXN"
+        },
+        "account_types": [
+          "Savings",
+          "Checking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Cancun",
+          "Playa del Carmen",
+          "Puerto Vallarta"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 45,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3.5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Mexico City",
+          "branch_locator_url": "https://www.santander.com.mx/sucursales.html"
+        },
+        "legal_notes": [
+          {
+            "title": "Santander Mexico is regulated by the Mexican Banking and Securities Commission.",
+            "source": "Santander Mexico"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Mexican cuisine is a vibrant and diverse blend of indigenous and European influences, known for its bold flavors and colorful presentation. It offers a wide range of options for expats, from street food to fine dining, with something to suit every palate.",
+    "cost_of_living": {
+      "budget_meal": "$3-$6",
+      "mid_range_meal": "$10-$20",
+      "high_end_meal": "$30 and up",
+      "grocery_comparison": "Groceries are generally cheaper than in the US, with local produce and staples being very affordable."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Yucatan",
+        "description": "Yucatecan cuisine is known for its unique flavors influenced by Mayan culture, with a focus on spices and citrus.",
+        "signature_dishes": [
+          {
+            "name": "Cochinita Pibil",
+            "description": "Slow-roasted pork marinated in citrus juice and annatto seed, traditionally cooked in a pit.",
+            "typical_price_range": "$5-$10",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains pork"
+            ]
+          },
+          {
+            "name": "Sopa de Lima",
+            "description": "A light and refreshing lime soup with chicken and crispy tortilla strips.",
+            "typical_price_range": "$3-$6",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Oaxaca",
+        "description": "Oaxacan cuisine is famous for its moles, tlayudas, and use of native ingredients like corn and beans.",
+        "signature_dishes": [
+          {
+            "name": "Mole Negro",
+            "description": "A rich and complex sauce made with chocolate, chilies, and spices, often served over chicken.",
+            "typical_price_range": "$8-$15",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains nuts"
+            ]
+          },
+          {
+            "name": "Tlayuda",
+            "description": "A large, crispy tortilla topped with beans, cheese, avocado, and meat.",
+            "typical_price_range": "$4-$8",
+            "dietary_notes": [
+              "Vegetarian options available"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Corn",
+      "Beans",
+      "Chilies",
+      "Tomatoes",
+      "Avocados"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Frying",
+      "Roasting"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While traditional Mexican cuisine is meat-heavy, vegetarian options are becoming more available, especially in urban areas.",
+        "common_options": [
+          "Chiles Rellenos",
+          "Quesadillas",
+          "Enchiladas"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Hidden animal products in broths"
+        ],
+        "tips": [
+          "Ask for dishes 'sin carne' (without meat)",
+          "Explore local markets for fresh produce"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Many traditional dishes are naturally gluten-free, but cross-contamination can be an issue.",
+        "common_options": [
+          "Corn tortillas",
+          "Tamales",
+          "Sopes"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens",
+          "Limited labeling"
+        ],
+        "tips": [
+          "Stick to naturally gluten-free dishes",
+          "Communicate dietary needs clearly"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure meat is cooked thoroughly.",
+        "Be cautious with dairy products."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Look for cleanliness and food handling practices.",
+        "Start with cooked foods to minimize risk."
+      ],
+      "water_safety": "Tap water is not recommended for drinking. Use bottled or filtered water.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Hospital Ángeles, Mexico City",
+          "Hospital San Javier, Guadalajara"
+        ],
+        "poison_control": "01-800-911-6000"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in urban areas",
+        "price_comparison": "Similar to local mid-range dining",
+        "notable_restaurants": [
+          {
+            "name": "Rosetta",
+            "location": "Mexico City",
+            "price_range": "$$$",
+            "description": "Upscale Italian dining with a focus on seasonal ingredients."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Japanese",
+        "availability": "Available in major cities",
+        "price_comparison": "Higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Tori Tori",
+            "location": "Mexico City",
+            "price_range": "$$$",
+            "description": "Popular for sushi and traditional Japanese dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Chedraui",
+        "Soriana",
+        "Walmart"
+      ],
+      "local_markets": [
+        {
+          "name": "Mercado de San Juan",
+          "location": "Mexico City",
+          "specialty": "Gourmet and exotic foods",
+          "operating_hours": "8 AM - 6 PM"
+        },
+        {
+          "name": "Mercado 20 de Noviembre",
+          "location": "Oaxaca",
+          "specialty": "Local produce and traditional foods",
+          "operating_hours": "7 AM - 5 PM"
+        }
+      ],
+      "imported_goods_availability": "Good availability in major cities, limited in rural areas",
+      "cost_comparison": "Imported goods are generally more expensive than local products",
+      "online_options": [
+        "Cornershop",
+        "Rappi"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Lunch is the main meal of the day, often lasting two hours.",
+        "It's common to share dishes and try a bit of everything."
+      ],
+      "tipping_practices": "10-15% is customary in restaurants.",
+      "table_manners": [
+        "Keep your hands visible on the table.",
+        "It's polite to wait for the host to start eating."
+      ],
+      "cultural_notes": [
+        "Mexican cuisine is a source of national pride.",
+        "Food is often shared as a sign of hospitality."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Winter",
+        "foods": [
+          "Tamales",
+          "Ponche",
+          "Romeritos"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Elote",
+          "Agua Fresca",
+          "Ceviche"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Aura Cocina Mexicana",
+        "location": "Mexico City",
+        "focus": "Traditional Mexican cooking",
+        "price_range": "$$",
+        "languages_offered": [
+          "English",
+          "Spanish"
+        ]
+      },
+      {
+        "name": "Oaxaca Cooking Classes",
+        "location": "Oaxaca",
+        "focus": "Oaxacan cuisine",
+        "price_range": "$$",
+        "languages_offered": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Uber Eats",
+      "Rappi",
+      "Didi Food"
+    ]
+  },
+  "cultural": {
+    "country": "Mexico",
+    "summary": "Mexico is a country rich in cultural heritage, with a calendar full of vibrant festivals and traditions. Expats can immerse themselves in these events to better understand and integrate into Mexican society.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Día de la Independencia",
+        "description": "Celebrates Mexico's independence from Spanish rule, marked by patriotic displays and festivities.",
+        "date": {
+          "fixed_date": "09-16",
+          "date_description": "September 16th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates the start of the Mexican War of Independence.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Mexico City",
+            "Dolores Hidalgo"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local parades and events.",
+            "Be mindful of large crowds and safety."
+          ]
+        }
+      },
+      {
+        "name": "Day of the Dead",
+        "local_name": "Día de los Muertos",
+        "description": "A celebration to honor deceased loved ones with offerings and festivities.",
+        "date": {
+          "fixed_date": "11-02",
+          "date_description": "November 2nd"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Honors deceased family members and celebrates the cycle of life and death.",
+        "typical_activities": [
+          "Building altars",
+          "Visiting cemeteries",
+          "Traditional dances"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Oaxaca",
+            "Pátzcuaro"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect local customs and traditions.",
+            "Engage with local communities to learn more."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Guelaguetza",
+        "local_name": "La Guelaguetza",
+        "description": "A cultural festival in Oaxaca celebrating indigenous traditions and dances.",
+        "date": {
+          "date_description": "Last two Mondays of July"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Showcases the cultural diversity and heritage of Oaxaca's indigenous communities.",
+        "typical_activities": [
+          "Traditional dances",
+          "Music performances",
+          "Artisan markets"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Oaxaca"
+          ],
+          "main_celebration_locations": [
+            "Oaxaca City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Purchase tickets in advance for events.",
+            "Respect cultural performances and traditions."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Carnaval de Veracruz",
+        "local_name": "Carnaval de Veracruz",
+        "description": "A vibrant pre-Lenten festival featuring parades, music, and dancing.",
+        "date": {
+          "lunar_date": "Variable",
+          "date_description": "Week leading up to Ash Wednesday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 9,
+        "significance": "Celebrates the cultural and musical heritage of Veracruz.",
+        "typical_activities": [
+          "Parades",
+          "Costume contests",
+          "Live music"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Veracruz"
+          ],
+          "main_celebration_locations": [
+            "Veracruz City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join in the parades and festivities.",
+            "Be aware of crowded areas and personal belongings."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Holy Week",
+        "local_name": "Semana Santa",
+        "description": "A significant religious observance commemorating the Passion of Christ.",
+        "date": {
+          "lunar_date": "Variable",
+          "date_description": "Week before Easter Sunday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Marks the last week of Lent and the events leading up to Easter.",
+        "typical_activities": [
+          "Religious processions",
+          "Church services",
+          "Passion plays"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Iztapalapa",
+            "San Luis Potosí"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious customs and ceremonies.",
+            "Participate in community events if invited."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Participation in public holidays and festivals is generally open to all, but expats should respect local customs and traditions.",
+        "source": "Mexican Ministry of Culture"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Mexico's education system is diverse, offering both public and private schooling options. It includes a range of international schools that cater to expat families, providing various curricula such as American, British, and International Baccalaureate. The language of instruction in public schools is primarily Spanish, but many private and international schools offer bilingual or English programs.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "6 to 15 years",
+      "progression_path": "Students typically progress from preschool to primary school, followed by secondary education, which is divided into lower secondary (middle school) and upper secondary (high school)."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools offering education primarily in Spanish.",
+        "curriculum": [
+          "Mexican National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish"
+        ],
+        "age_range": "3-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded institutions offering a range of curricula, often including bilingual programs.",
+        "curriculum": [
+          "Mexican National Curriculum",
+          "Bilingual Programs"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "$2,000-$10,000 per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expat families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "American Curriculum",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Spanish"
+        ],
+        "age_range": "3-18",
+        "fees_range": "$5,000-$20,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Major cities",
+        "notable_examples": [
+          "The American School Foundation, Mexico City",
+          "Greengates School, Mexico City"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Mexican National Curriculum is mandated by the Secretariat of Public Education (SEP) and focuses on subjects such as mathematics, science, language, and social studies.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American Curriculum",
+        "British Curriculum"
+      ],
+      "language_requirements": "Spanish is the primary language of instruction in public schools, while international schools offer programs in English.",
+      "examination_systems": [
+        "National standardized tests",
+        "IB Exams",
+        "AP Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "August to June",
+      "terms": [
+        "Semester 1: August to December",
+        "Semester 2: January to June"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Vacation"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "National Autonomous University of Mexico (UNAM)",
+            "Monterrey Institute of Technology and Higher Education (ITESM)"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions known for specialized programs and international partnerships.",
+          "notable_examples": [
+            "Universidad Iberoamericana",
+            "Tecnológico de Monterrey"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exam",
+        "Language proficiency test for non-Spanish speakers"
+      ],
+      "visa_information": "International students require a student visa, which can be obtained with proof of enrollment and financial means.",
+      "scholarship_opportunities": [
+        "CONACYT Scholarships",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Specialized schools",
+        "Inclusive education programs",
+        "Therapy services"
+      ],
+      "schools": [
+        "Centro de Atención Múltiple",
+        "Instituto Nuevo Amanecer"
+      ],
+      "legal_rights": "Students with disabilities are entitled to education and support services under Mexican law."
+    },
+    "language_considerations": [
+      "Spanish is the primary language of instruction in public schools.",
+      "Many private and international schools offer bilingual or English programs."
+    ],
+    "registration_process": [
+      "Submit application",
+      "Provide necessary documents",
+      "Attend interview or entrance exam if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: $2,000-$10,000 per year",
+        "International schools: $5,000-$20,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and materials",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "Schools are accredited by the Secretariat of Public Education (SEP) or international accreditation bodies for international schools."
+    ],
+    "legal_notes": [
+      {
+        "title": "Education is compulsory for children between the ages of 6 and 15 in Mexico.",
+        "source": "Secretariat of Public Education (SEP)"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Mexico offers a dynamic job market with opportunities in various sectors such as manufacturing, IT, and tourism. Foreigners can work in Mexico, but they must comply with visa and work permit regulations. The country also provides opportunities for business startups, though certain restrictions apply.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Mexican employer",
+        "Employer submits application to the National Immigration Institute",
+        "Await approval and issuance of work permit"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Mexican company",
+        "Proof of qualifications and experience"
+      ],
+      "processing_time": "4-8 weeks",
+      "cost": "Approximately $200 USD",
+      "renewal_process": [
+        "Submit renewal application 30 days before expiration",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits are employer-specific and require a new application if changing jobs.",
+          "source": "National Immigration Institute"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Temporary Resident Visa",
+        "purpose": "For individuals who wish to stay in Mexico for more than 180 days and up to 4 years.",
+        "eligibility": [
+          "Employment offer",
+          "Family reunification",
+          "Economic solvency"
+        ],
+        "duration": "1 year, renewable up to 4 years",
+        "extendable": true,
+        "extension_duration": "1-3 years",
+        "work_rights": "Allowed with a work permit",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Temporary Resident Visa holders can apply for permanent residency after 4 years.",
+            "source": "Mexican Immigration Law"
+          }
+        ]
+      },
+      {
+        "name": "Permanent Resident Visa",
+        "purpose": "For individuals seeking to live in Mexico indefinitely.",
+        "eligibility": [
+          "4 years on a Temporary Resident Visa",
+          "Family ties to Mexican citizens",
+          "Retirement with sufficient income"
+        ],
+        "duration": "Indefinite",
+        "extendable": false,
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Permanent residents have the same work rights as Mexican citizens.",
+            "source": "Mexican Immigration Law"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals residing in Mexico for more than 183 days in a calendar year are considered tax residents."
+      ],
+      "income_tax_rates": "0% to 35% based on income brackets",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 30 for individuals",
+      "tax_treaties": [
+        "United States",
+        "Canada",
+        "United Kingdom"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt under certain conditions."
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "Canada",
+        "United Kingdom"
+      ],
+      "legal_notes": [
+        {
+          "title": "Mexico has double taxation agreements with over 50 countries.",
+          "source": "Mexican Tax Administration Service"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Retirement pension",
+        "Disability benefits"
+      ],
+      "contribution_rates": "Employer: 7.58% - 11.88%, Employee: 1.65% - 2.75%",
+      "legal_notes": [
+        {
+          "title": "Foreign employees must be registered with the Mexican Social Security Institute (IMSS).",
+          "source": "Mexican Social Security Institute"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Temporary Resident Visa",
+        "Permanent Resident Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Mexican Tax Administration Service (SAT)",
+        "Obtain a Tax ID (RFC)"
+      ],
+      "taxation": "Subject to income tax and VAT if applicable",
+      "legal_notes": [
+        {
+          "title": "Freelancers must comply with local tax regulations.",
+          "source": "Mexican Tax Administration Service"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Mexico does not have a specific digital nomad visa, but remote workers can use the Temporary Resident Visa.",
+          "source": "Mexican Immigration Law"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "Approximately $8.50 USD per day",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "Paid at double rate, triple on Sundays and holidays",
+      "paid_leave_entitlement": "6 days after the first year, increasing with seniority",
+      "maternity_paternity_leave": "12 weeks maternity, 5 days paternity",
+      "termination_rules": "Severance pay required unless for cause",
+      "legal_notes": [
+        {
+          "title": "Employment laws are governed by the Federal Labor Law.",
+          "source": "Federal Labor Law"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors restricted for foreign investment",
+        "Foreign Investment Law compliance"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Limited Liability Company (LLC)",
+        "Corporation"
+      ],
+      "minimum_capital_requirements": "No minimum for most company types",
+      "foreign_ownership_limits": "Up to 100% in most sectors",
+      "legal_notes": [
+        {
+          "title": "Foreigners can own 100% of a business in most sectors, except for restricted industries.",
+          "source": "Foreign Investment Law"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment and business operations in Mexico are subject to federal and state laws.",
+        "source": "Mexican Federal Government"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Mexico",
+    "summary": "Understanding Mexican etiquette is crucial for expats to integrate smoothly into society. Social customs emphasize respect, politeness, and family values, while business etiquette focuses on building relationships and trust. Communication styles are often indirect, with a preference for maintaining harmony.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet people with a handshake or a kiss on the cheek, depending on the level of familiarity.",
+          "Use formal titles such as Señor, Señora, or Señorita when addressing someone."
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Northern Mexico",
+            "variation": "Handshakes are more common than cheek kisses."
+          }
+        ]
+      },
+      {
+        "context": "Family and Community",
+        "practices": [
+          "Family is central to Mexican life, and gatherings often include extended family.",
+          "Community events and celebrations are important and widely attended."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Criticizing Mexican culture or traditions.",
+        "severity": "Severe",
+        "context": "Social and public settings",
+        "recommendation": "Show respect and appreciation for local customs."
+      },
+      {
+        "description": "Being late to social gatherings.",
+        "severity": "Mild",
+        "context": "Social events",
+        "recommendation": "Arriving 15-30 minutes late is generally acceptable."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but meetings often start late.",
+        "Begin with small talk before discussing business."
+      ],
+      "gift_giving": [
+        "Gifts are not expected but appreciated; avoid overly expensive items.",
+        "Present gifts with both hands."
+      ],
+      "negotiation_style": [
+        "Focus on building relationships and trust.",
+        "Decisions may take time as they often involve multiple levels of approval."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Take a moment to look at the card before putting it away."
+      ],
+      "dress_code": "Business attire is formal; suits for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Keep your hands visible on the table, but not your elbows.",
+        "Wait for the host to start eating before you begin."
+      ],
+      "common_dishes": [
+        "Tacos",
+        "Enchiladas",
+        "Mole"
+      ],
+      "dining_customs": [
+        "Lunch is the main meal of the day and can last several hours.",
+        "It's common to share dishes and try a bit of everything."
+      ],
+      "tipping_practices": "10-15% is customary in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Buenos días",
+          "pronunciation": "Bwe-nos dee-as",
+          "meaning": "Good morning",
+          "context": "Morning greetings"
+        },
+        {
+          "phrase": "Gracias",
+          "pronunciation": "Gra-see-as",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Señor",
+        "Señora",
+        "Señorita"
+      ],
+      "tone_and_volume": "Generally warm and friendly; avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal income"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Casual settings"
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid if possible",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Closer than in some cultures; expect less personal space.",
+      "touching": "Light touching on the arm or shoulder is common among friends.",
+      "eye_contact": "Direct eye contact is important for showing sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Roman Catholicism",
+        "Protestantism"
+      ],
+      "common_practices": [
+        "Attending mass",
+        "Celebrating religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Be respectful and quiet"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Family gatherings, church services"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Variable",
+          "significance": "Commemorates the resurrection of Jesus.",
+          "public_observances": "Religious processions, church services"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat; jeans and shirts are common.",
+      "business": "Formal; suits for men, conservative dresses or suits for women.",
+      "religious_sites": "Modest clothing; avoid shorts and sleeveless tops.",
+      "beaches_and_tourist_areas": "Casual; swimwear is acceptable on beaches.",
+      "regional_variations": [
+        {
+          "region": "Yucatan Peninsula",
+          "specific_guidance": "Lighter clothing due to the warm climate."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is customary in restaurants, bars, and for services such as haircuts and hotel staff.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected; avoid overly expensive gifts.",
+      "Bring a small gift if invited to a home, such as flowers or chocolates."
+    ],
+    "public_behavior": [
+      "Politeness and respect are highly valued.",
+      "Avoid loud or disruptive behavior in public."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift for the host.",
+      "It's polite to compliment the home and food."
+    ],
+    "regional_differences": [
+      {
+        "region": "Mexico City",
+        "notable_differences": [
+          "More formal business attire is expected.",
+          "Traffic can affect punctuality."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public behavior should adhere to local laws and customs to avoid legal issues.",
+        "source": "Mexican Legal System"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Mexico",
+    "summary": "Mexico offers a robust internet infrastructure with widespread mobile coverage and competitive internet speeds, making it a favorable destination for digital nomads and expats. The country has seen significant improvements in connectivity, especially in urban areas.",
+    "introduction": "Mexico's internet landscape is characterized by a mix of modern infrastructure and growing digital services. With increasing internet penetration and mobile usage, the country is becoming an attractive location for digital nomads and tech-savvy expats.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Mexico offer a range of services including high-speed broadband and fiber optics.",
+        "apps_websites": [
+          {
+            "name": "Telmex",
+            "type": "both",
+            "description": "Telmex is one of the largest telecommunications companies in Mexico, offering DSL and fiber optic internet services.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at approximately $20 USD per month.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across Mexico, especially in urban areas.",
+            "local_alternatives": [
+              {
+                "name": "Totalplay",
+                "type": "both",
+                "description": "Offers high-speed fiber optic internet with competitive pricing.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Plans start at approximately $25 USD per month.",
+                "popularity_score": 8,
+                "user_base_description": "Popular in major cities like Mexico City and Guadalajara.",
+                "links": {
+                  "website": "https://www.totalplay.com.mx"
+                }
+              }
+            ],
+            "international_alternatives": [
+              {
+                "name": "AT&T Mexico",
+                "type": "both",
+                "description": "Provides mobile internet services with extensive coverage.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "partial"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Mobile plans start at approximately $15 USD per month.",
+                "popularity_score": 7,
+                "user_base_description": "Preferred by expats for mobile internet services.",
+                "links": {
+                  "website": "https://www.att.com.mx"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.telmex.com",
+              "app_store": "https://apps.apple.com/mx/app/telmex/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.telmex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Providers",
+        "description": "Mexico has a competitive mobile network market with several providers offering extensive coverage.",
+        "apps_websites": [
+          {
+            "name": "Telcel",
+            "type": "both",
+            "description": "Telcel is the largest mobile network operator in Mexico, offering extensive 4G and growing 5G coverage.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Prepaid and postpaid plans available starting at $10 USD per month.",
+            "popularity_score": 10,
+            "user_base_description": "Most popular mobile network provider in Mexico.",
+            "local_alternatives": [
+              {
+                "name": "Movistar",
+                "type": "both",
+                "description": "Offers competitive mobile plans with good coverage in urban areas.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Plans start at approximately $8 USD per month.",
+                "popularity_score": 7,
+                "user_base_description": "Preferred by users looking for alternative providers.",
+                "links": {
+                  "website": "https://www.movistar.com.mx"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.telcel.com",
+              "app_store": "https://apps.apple.com/mx/app/telcel/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.telcel"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 70% of the population has internet access.",
+      "mobile_usage": "Mobile phone penetration is high, with over 120 million active mobile lines.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Urban areas have better internet infrastructure compared to rural regions.",
+        "Public Wi-Fi is commonly available in cafes and public spaces."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet service providers are regulated by the Federal Telecommunications Institute.",
+        "source": "Federal Telecommunications Institute"
+      }
+    ],
+    "cultural_notes": [
+      "Social media usage is prevalent, with platforms like Facebook and WhatsApp being widely used."
+    ],
+    "recent_trends": [
+      "Increasing adoption of fiber optic internet in major cities.",
+      "Growing interest in remote work and digital nomadism."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure internet access.",
+      "Choose a mobile plan with ample data if you rely heavily on mobile internet."
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language of Mexico and is spoken by the vast majority of the population. While English is commonly used in tourist areas and among business professionals, learning Spanish is highly recommended for expats to fully integrate and communicate effectively in daily life.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español",
+      "nativeScript": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Spanish grammar and pronunciation can be challenging for English speakers.",
+      "Verb conjugations and gendered nouns require practice."
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "Spanish is the primary language used in business settings, though English is also widely understood in international companies.",
+    "useInTourism": "Spanish is predominantly used, but English is common in tourist areas and hotels.",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "Oh-la",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "Gra-see-as",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Por favor",
+        "pronunciation": "Por fa-vor",
+        "meaning": "Please"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Mexican Spanish",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "Over 120 million",
+        "description": "The most widely spoken dialect, characterized by unique vocabulary and pronunciation."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Nahuatl",
+        "percentage": 1.5,
+        "regions": [
+          "Central Mexico"
+        ],
+        "usefulnessForExpats": "Limited usefulness unless living in indigenous communities."
+      },
+      {
+        "name": "Maya",
+        "percentage": 0.8,
+        "regions": [
+          "Yucatan Peninsula"
+        ],
+        "usefulnessForExpats": "Limited usefulness unless living in indigenous communities."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app with a comprehensive Spanish course.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo Website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Babbel",
+        "description": "An online platform offering structured Spanish lessons.",
+        "link": {
+          "url": "https://www.babbel.com",
+          "description": "Babbel Website"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Structured learning",
+          "Intermediate learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Rosetta Stone",
+        "description": "An immersive language learning program focusing on pronunciation and vocabulary.",
+        "link": {
+          "url": "https://www.rosettastone.com",
+          "description": "Rosetta Stone Website"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Immersive learning",
+          "All levels"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "ConversationExchange",
+        "description": "A platform to find language exchange partners for practicing Spanish.",
+        "link": {
+          "url": "https://www.conversationexchange.com",
+          "description": "ConversationExchange Website"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Speaking practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Spanish is the official language of Mexico, and proficiency may be required for certain legal processes.",
+        "source": "Mexican Constitution"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Mexico is recognized both civilly and religiously, with civil marriage being the only legally recognized form. Foreign marriages are recognized, and marrying a Mexican citizen can have implications for residency and property rights.",
+    "legal_notes": [
+      {
+        "title": "Civil marriage is the only legally recognized form of marriage in Mexico.",
+        "source": "Mexican Civil Code"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "2 years",
+    "naturalization_requirements": [
+      "Proof of marriage to a Mexican citizen",
+      "Two years of residency in Mexico"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Mexican marriages are generally recognized abroad, but it's advisable to check with the foreign country's regulations.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Certified copy of birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Tourist Visa or Resident Card",
+        "description": "Proof of legal stay in Mexico.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Visit Civil Registry Office",
+          "description": "Submit required documents and apply for marriage.",
+          "estimated_time": "1-2 hours",
+          "location": "Local Civil Registry Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Tourist Visa or Resident Card",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Attend Pre-Marital Course",
+          "description": "Some states require a pre-marital course.",
+          "estimated_time": "1 day",
+          "location": "Designated course centers",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Civil ceremony conducted by a judge.",
+          "estimated_time": "30 minutes",
+          "estimated_cost": "$50-$100 USD",
+          "location": "Civil Registry Office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "1-2 weeks",
+      "total_estimated_cost": "$100-$200 USD"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Jewish"
+      ],
+      "notes": "Religious ceremonies are not legally binding without a civil marriage."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be signed before the marriage",
+        "Notarized by a public notary"
+      ],
+      "notes": "Prenuptial agreements are recognized and enforceable in Mexico."
+    },
+    "property_rights": {
+      "joint_property": "Assets acquired during marriage are considered joint property unless otherwise specified.",
+      "separate_property": "Assets owned prior to marriage remain separate.",
+      "inheritance": "Spouses have inheritance rights unless a will specifies otherwise."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Temporary Resident Visa",
+      "duration": "1 year, renewable",
+      "extension_options": [
+        "Renewable up to 4 years",
+        "Can lead to Permanent Residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage to a Mexican citizen",
+        "Proof of financial means"
+      ]
+    },
+    "divorce_information": {
+      "process": "File a petition for divorce at the local family court.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Equitable distribution of joint property.",
+      "child_custody": "Determined based on the best interest of the child."
+    }
+  },
+  "media": {
+    "summary": "Mexico's media landscape is diverse, with a mix of state-owned, private, and independent outlets. The country has a vibrant press scene, but challenges such as violence against journalists and media ownership concentration persist. English-language media is available, catering primarily to expats and tourists.",
+    "media_landscape_overview": "Mexico's media is characterized by a variety of outlets, including newspapers, television, radio, and digital platforms. While there is a strong presence of Spanish-language media, English-language options are also available, particularly in areas with large expat communities. Press freedom is a concern, with journalists facing threats and violence.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Mexico faces significant challenges in press freedom, with journalists often targeted by criminal organizations and facing censorship pressures.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "El Universal",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.eluniversal.com.mx",
+        "description": "One of Mexico's leading newspapers, offering comprehensive national and international news coverage.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Subscription starts at $5 USD per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Web",
+          "Mobile App"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Televisa",
+        "type": "television",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.televisa.com",
+        "description": "The largest media company in the Spanish-speaking world, offering a wide range of programming.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-right",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Television",
+          "Web",
+          "Mobile App"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Mexico News Daily",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.mexiconewsdaily.com",
+        "description": "An English-language news source providing daily updates on Mexican news and events.",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The Yucatan Times",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.theyucatantimes.com",
+        "description": "An online news platform focusing on news from the Yucatan Peninsula, with a strong expat readership.",
+        "coverage": "regional",
+        "ownership": "Private",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Mexico City",
+        "description": "Mexico City hosts a wide range of media outlets, reflecting its status as the country's capital and largest city.",
+        "local_outlets": [
+          {
+            "name": "Reforma",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.reforma.com",
+            "description": "A major newspaper known for its investigative journalism and coverage of national and local issues.",
+            "coverage": "national",
+            "ownership": "Private",
+            "political_leaning": "center-right",
+            "subscription_info": {
+              "has_paywall": true,
+              "price_info": "Subscription starts at $10 USD per month",
+              "foreign_subscription_available": true
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Mobile App"
+            ],
+            "english_section": false
+          }
+        ]
+      },
+      {
+        "region_name": "Guadalajara",
+        "description": "Guadalajara, as a major cultural and economic hub, has a vibrant local media scene.",
+        "local_outlets": [
+          {
+            "name": "El Informador",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.informador.mx",
+            "description": "A leading newspaper in Guadalajara, offering comprehensive local news and analysis.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "center",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Web",
+              "Mobile App"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expats In Mexico",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatsinmexico.com",
+        "description": "A digital magazine providing information and resources for expats living in Mexico.",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Web"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Animal Político",
+          "type": "online",
+          "language": [
+            "Spanish"
+          ],
+          "website": "https://www.animalpolitico.com",
+          "description": "An independent digital news platform known for its investigative journalism.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Web",
+            "Social Media"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Mexico",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "A news aggregator providing a wide range of news from various Mexican sources.",
+          "coverage": "national",
+          "ownership": "Google",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Web",
+            "Mobile App"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatforum.com/expats/mexico-expat-forum-expats-living-mexico/",
+          "description": "A forum for expats living in Mexico to share experiences and advice."
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to both local and international news sources for a balanced perspective.",
+      "Use a VPN to access geo-restricted content if necessary.",
+      "Be aware of potential biases in media outlets and seek diverse viewpoints."
+    ],
+    "legal_notes": [
+      {
+        "title": "Media outlets in Mexico are subject to federal regulations and must adhere to laws governing press freedom and censorship.",
+        "source": "Mexican Federal Telecommunications Institute"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Mexico offers a vibrant social scene for expats, with numerous meetups and events that facilitate social integration and community building. From language exchanges to industry-specific networking, expats can find a variety of opportunities to connect with locals and other foreigners.",
+    "legal_notes": [
+      {
+        "title": "Participation in social events and meetups is generally open to all, but expats should be aware of local laws and customs.",
+        "source": "Mexican Ministry of Culture"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, offering a wide range of interest-based groups.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "Expats, locals, and travelers",
+        "cost": "Free to join; some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Numerous groups for expats and locals in Mexico, covering various interests and regions.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "Expats, locals, and travelers",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Cafebrería El Péndulo",
+        "type": "offline",
+        "description": "A popular bookstore and café in Mexico City, hosting various cultural and social events.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "Spanish"
+        ],
+        "typical_demographics": "Locals and expats",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Lucha Libre Arenas",
+        "type": "offline",
+        "description": "Venues for watching Lucha Libre wrestling, often hosting social gatherings and events.",
+        "popularity_score": 6,
+        "language_requirements": [
+          "Spanish"
+        ],
+        "typical_demographics": "Locals and tourists",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Mexico City Language Exchange",
+        "frequency": "Weekly",
+        "description": "A regular meetup for language enthusiasts to practice Spanish and English.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Mexico-City-Language-Exchange",
+            "description": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Condesa",
+          "Roma"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Guadalajara Tech Meetup",
+        "frequency": "Monthly",
+        "description": "A networking event for tech professionals and enthusiasts in Guadalajara.",
+        "typical_attendance": "30-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Guadalajara-Tech-Meetup",
+            "description": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Zapopan"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Mexico City Expats",
+        "focus": [
+          "Social Networking",
+          "Cultural Exchange"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expats living in Mexico City to connect and share experiences.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Social gatherings",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/MexicoCityExpats",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Amigos de la Cultura",
+        "focus": [
+          "Cultural Activities",
+          "Community Service"
+        ],
+        "size": "Medium",
+        "established": "2005",
+        "description": "A local community group focused on promoting cultural activities and community service in Mexico City.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural tours",
+          "Volunteer work"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/AmigosDeLaCultura",
+            "description": "Facebook Page"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "Spanish"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Mexico Business Network",
+        "industry": "Business",
+        "description": "A professional network for business professionals in Mexico, offering events and networking opportunities.",
+        "key_organizations": [
+          {
+            "name": "Mexican Chamber of Commerce",
+            "type": "Chamber of Commerce",
+            "description": "A key organization supporting business development in Mexico.",
+            "links": [
+              {
+                "url": "https://www.camaradecomercio.mx",
+                "description": "Official Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Breakfast",
+            "frequency": "Monthly",
+            "description": "A networking breakfast for business professionals to discuss industry trends.",
+            "typical_attendance": "20-30 people",
+            "links": [
+              {
+                "url": "https://www.camaradecomercio.mx/events",
+                "description": "Event Page"
+              }
+            ],
+            "platforms": [
+              "Chamber of Commerce"
+            ],
+            "neighborhoods": [
+              "Polanco"
+            ],
+            "entry_requirements": "RSVP required",
+            "cost_range": "$10-$20 USD"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social interactions in Mexico are often more personal and less formal than in some Western cultures.",
+        "Family and community are central to Mexican social life."
+      ],
+      "etiquette_tips": [
+        "Always greet people with a handshake or a kiss on the cheek.",
+        "Punctuality is appreciated but not strictly enforced in social settings."
+      ],
+      "common_misconceptions": [
+        "All Mexicans speak English fluently.",
+        "Mexican culture is homogeneous across the country."
+      ],
+      "friendship_formation": "Friendships in Mexico often develop through shared activities and regular social interactions.",
+      "business_networking": "Building personal relationships is key to successful business networking in Mexico."
+    },
+    "city_specific_info": [
+      {
+        "city": "Mexico City",
+        "description": "The capital city of Mexico, known for its vibrant cultural scene and diverse expat community.",
+        "popular_areas": [
+          "Condesa",
+          "Polanco",
+          "Roma"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Be cautious in crowded areas and use reputable transportation services.",
+        "transportation_tips": "The metro is an affordable and efficient way to get around the city."
+      },
+      {
+        "city": "Guadalajara",
+        "description": "A major city in western Mexico, known for its tech industry and cultural heritage.",
+        "popular_areas": [
+          "Zapopan",
+          "Tlaquepaque"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Stay informed about local safety advisories.",
+        "transportation_tips": "Consider using ride-sharing apps for convenience."
+      }
+    ],
+    "seasonal_considerations": [
+      "The rainy season (June to October) can affect travel and outdoor events.",
+      "Major holidays like Día de los Muertos and Christmas see increased social activity and events."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular in Mexico, offering opportunities to practice Spanish and other languages.",
+      "options": [
+        "Language cafes",
+        "Meetup groups",
+        "University programs"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Lake Chapala Society",
+          "focus": [
+            "Retirement",
+            "Community Support"
+          ],
+          "size": "Large",
+          "established": "1955",
+          "description": "A community organization supporting retirees and expats living in the Lake Chapala area.",
+          "membership_requirements": "Open to retirees and expats",
+          "typical_activities": [
+            "Social events",
+            "Workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.lakechapalasociety.com",
+              "description": "Official Website"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural tours",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Mexico City Family Network",
+          "focus": [
+            "Family Activities",
+            "Parent Support"
+          ],
+          "size": "Medium",
+          "established": "2012",
+          "description": "A network for families living in Mexico City, offering support and activities for parents and children.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/MexicoCityFamilyNetwork",
+              "description": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Educational workshops",
+        "Family-friendly events"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child-friendly amenities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Mexico",
+    "summary": "Mexico's real estate market offers diverse opportunities for expats, with options ranging from beachfront condos to urban apartments. Foreigners can buy property, but there are restrictions on purchasing land near the coast and borders. Popular expat areas include Mexico City, Playa del Carmen, and San Miguel de Allende.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-10 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Leasehold is common in coastal areas due to restrictions on foreign ownership."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreigners can purchase property within the restricted zones (50 km from the coast and 100 km from the borders) through a bank trust (fideicomiso).",
+        "source": "Mexican Constitution"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "$100,000-$500,000 USD",
+        "notes": [
+          "Common in urban and coastal areas.",
+          "Often come with amenities like pools and gyms."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None outside restricted zones"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "$150,000-$600,000 USD",
+        "notes": [
+          "Popular in suburban and rural areas.",
+          "Variety of architectural styles available."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None outside restricted zones"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "$300,000-$1,000,000 USD",
+        "notes": [
+          "Luxury option with large plots.",
+          "Often located in gated communities."
+        ],
+        "suitable_for": [
+          "Wealthy individuals",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "None outside restricted zones"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Mexico City",
+        "description": "The capital city offers a vibrant urban lifestyle with cultural attractions and business opportunities.",
+        "average_price_per_sqm": 2500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Restaurants",
+          "Museums",
+          "Shopping"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Playa del Carmen",
+        "description": "A popular beach destination known for its relaxed lifestyle and expat community.",
+        "average_price_per_sqm": 2000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Beaches",
+          "Nightlife",
+          "Water sports"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "San Miguel de Allende",
+        "description": "A charming colonial town with a large expat community and cultural events.",
+        "average_price_per_sqm": 1800,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Art galleries",
+          "Historic sites",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Sign a purchase agreement and pay a deposit.",
+        "Conduct due diligence and obtain a bank trust if necessary.",
+        "Finalize the purchase with a notary public."
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Fideicomiso (if applicable)"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Transfer tax",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%-30%",
+      "interest_rates": "5%-8%",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Some banks offer mortgages to foreigners with higher interest rates."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Temporary Resident Visa",
+        "duration": "1 year, renewable",
+        "requirements": [
+          "Proof of income",
+          "Proof of address in Mexico"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Can lead to permanent residency after 4 years."
+        ]
+      },
+      {
+        "visa_type": "Permanent Resident Visa",
+        "duration": "Indefinite",
+        "requirements": [
+          "4 years on a Temporary Resident Visa",
+          "Proof of financial means"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": false,
+        "notes": [
+          "Grants full work rights and property ownership."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 35,
+      "rental_income_tax": 25,
+      "stamp_duty": 0,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are relatively low compared to other countries."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Mexico Real Estate Group",
+        "website": "https://www.mexicorealestategroup.com",
+        "contact": "John Doe",
+        "email": "contact@mexicorealestategroup.com",
+        "phone": "+52 1 234 567 8900",
+        "legal_notes": [
+          {
+            "title": "Licensed by the Mexican Real Estate Association.",
+            "source": "Mexico Real Estate Group"
+          }
+        ],
+        "image_url": "https://www.mexicorealestategroup.com/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Luxury"
+        ],
+        "languages_spoken": [
+          "English",
+          "Spanish"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "MXN",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in Spanish.",
+        "Limited English proficiency among local agents."
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent.",
+        "Use translation services for legal documents."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.gob.mx/tramites/ficha/compra-de-inmuebles-para-extranjeros",
+        "description": "Official guide on property purchase for foreigners in Mexico."
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Mexico",
+    "summary": "Mexico offers a diverse range of transportation options suitable for expats, including extensive public transportation systems in major cities, reliable ride-hailing services, and a well-developed road network for driving. While public transport is affordable, driving offers flexibility for exploring the country.",
+    "majorCities": [
+      {
+        "name": "Mexico City",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Extensive metro system",
+          "EcoBici bike-sharing program"
+        ]
+      },
+      {
+        "name": "Guadalajara",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Modern light rail system",
+          "BRT system"
+        ]
+      },
+      {
+        "name": "Monterrey",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Metrorrey metro system",
+          "Well-connected bus network"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Sistema de Transporte Colectivo (STC) Metro",
+        "type": "metro",
+        "coverage": [
+          "Mexico City"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Cash",
+          "MetroCard"
+        ],
+        "fareEstimates": {
+          "basic": "$0.25 USD",
+          "monthly": "$12 USD"
+        },
+        "accessibility": "Varies by station, some have elevators and ramps",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.metro.cdmx",
+            "description": "Metro CDMX App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.metro.cdmx.gob.mx",
+            "description": "Official Metro Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride.",
+          "Keep an eye on your belongings."
+        ]
+      },
+      {
+        "name": "Metrobús",
+        "type": "bus",
+        "coverage": [
+          "Mexico City"
+        ],
+        "operatingHours": "4:30 AM - 12:00 AM",
+        "paymentOptions": [
+          "MetroCard"
+        ],
+        "fareEstimates": {
+          "basic": "$0.35 USD"
+        },
+        "accessibility": "Most stations are accessible",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.metrobus.cdmx",
+            "description": "Metrobús App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "http://www.metrobus.cdmx.gob.mx",
+            "description": "Official Metrobús Website"
+          }
+        ],
+        "tips": [
+          "Use the first two doors for women and children during peak hours.",
+          "Check the route map before boarding."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Nationwide"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "Debit Card",
+          "Cash"
+        ],
+        "averageCost": "$5-$10 USD for a 10 km ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com/mx/en/",
+            "description": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check the fare estimate before booking.",
+          "Verify the driver's identity before getting in."
+        ]
+      },
+      {
+        "name": "Didi",
+        "availability": [
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "Debit Card",
+          "Cash"
+        ],
+        "averageCost": "$4-$8 USD for a 10 km ride",
+        "apps": [
+          {
+            "url": "https://www.didiglobal.com/mx/",
+            "description": "Didi App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use promo codes for discounts.",
+          "Share your ride details with a friend for safety."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "Mexican driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good in urban areas, variable in rural regions",
+      "trafficLevels": "High in major cities, moderate elsewhere",
+      "parkingAvailability": "Limited in city centers, better in suburbs",
+      "fuelCost": "$1.20 USD per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Localiza"
+        ],
+        "averageCosts": "$30-$50 USD per day",
+        "insuranceRequirements": "Liability insurance mandatory"
+      },
+      "tips": [
+        "Use toll roads for faster travel between cities.",
+        "Be cautious of speed bumps (topes) on roads."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Mexico City to Guadalajara",
+            "Mexico City to Monterrey"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.ado.com.mx",
+              "description": "ADO Bus Booking"
+            }
+          ],
+          "averageCost": "$30-$50 USD",
+          "comfort": "High",
+          "duration": "6-12 hours"
+        },
+        {
+          "type": "Train",
+          "routes": [
+            "Chihuahua to Los Mochis (Chepe Express)"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.chepe.com.mx",
+              "description": "Chepe Express Booking"
+            }
+          ],
+          "averageCost": "$100-$150 USD",
+          "comfort": "High",
+          "duration": "9 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for better prices.",
+        "Choose first-class buses for added comfort."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Metro",
+        "Uber",
+        "Intercity Buses"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option.",
+      "safetyTips": [
+        "Avoid traveling alone at night.",
+        "Keep valuables secure and out of sight."
+      ],
+      "accessibilityNotes": "Major cities have accessible public transport options, but rural areas may lack facilities."
+    },
+    "seasonalConsiderations": [
+      "Rainy season (June to October) can cause delays and road closures.",
+      "High tourist season (December to April) may affect availability and prices."
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving in Mexico requires adherence to local traffic laws and possession of valid insurance.",
+        "source": "Mexican Transportation Authority"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Mexico's climate is diverse, ranging from tropical in the south to desert in the north. Expats can enjoy a variety of weather patterns depending on the region, with generally mild conditions in the central highlands and coastal areas experiencing more humidity and rain.",
+    "climate_classification": "Tropical, Desert, Temperate",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 60,
+          "evening_percent": 40
+        },
+        "description": "The dry season is characterized by sunny days and cooler nights, particularly in the central highlands.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and travel.",
+          "Less humidity makes it comfortable for those not accustomed to tropical climates."
+        ]
+      },
+      {
+        "name": "Rainy Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 150,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The rainy season brings frequent afternoon showers, especially in coastal and southern regions.",
+        "expat_considerations": [
+          "Plan indoor activities during peak rain months.",
+          "Be prepared for potential flooding in low-lying areas."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 60,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Rainy Season",
+          "average_aqi": 65,
+          "primary_pollutants": [
+            "PM10",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive individuals may experience respiratory issues during high pollution days.",
+        "Use air purifiers indoors to mitigate effects."
+      ],
+      "best_regions": [
+        "Yucatan Peninsula",
+        "Baja California"
+      ],
+      "worst_regions": [
+        "Mexico City",
+        "Guadalajara"
+      ]
+    },
+    "humidity_overview": "Humidity levels vary significantly, with coastal areas experiencing high humidity year-round, while central highlands remain drier.",
+    "natural_disasters": [
+      {
+        "type": "Hurricanes",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Yucatan Peninsula",
+          "Pacific Coast"
+        ],
+        "typical_season": [
+          "June",
+          "November"
+        ],
+        "preparation_tips": [
+          "Have an emergency kit ready.",
+          "Stay informed with local weather updates."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.gob.mx/proteccioncivil",
+            "description": "National Civil Protection"
+          }
+        ]
+      },
+      {
+        "type": "Earthquakes",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Mexico City",
+          "Oaxaca"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Identify safe spots in your home.",
+          "Practice earthquake drills regularly."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.cenapred.unam.mx",
+            "description": "National Center for Disaster Prevention"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Central Highlands",
+        "cities": [
+          "Mexico City",
+          "Guadalajara"
+        ],
+        "climate_type": "Temperate",
+        "description": "Mild temperatures year-round with a distinct dry and rainy season.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Cooler nights due to elevation.",
+          "Less humidity compared to coastal areas."
+        ]
+      },
+      {
+        "region": "Yucatan Peninsula",
+        "cities": [
+          "Cancun",
+          "Merida"
+        ],
+        "climate_type": "Tropical",
+        "description": "Hot and humid with a pronounced rainy season.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "High humidity levels year-round.",
+          "Prone to hurricanes during the rainy season."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Central Highlands"
+        ],
+        "why": "Comfortable temperatures and less humidity."
+      },
+      {
+        "preference": "Beach Lifestyle",
+        "regions": [
+          "Yucatan Peninsula"
+        ],
+        "why": "Access to beautiful beaches and a vibrant expat community."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light jacket",
+          "Long pants",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Insect repellent",
+          "Light sweater"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially in high humidity regions.",
+      "Use sunscreen to protect against strong UV rays.",
+      "Be aware of mosquito-borne illnesses in tropical areas."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-related emergencies are managed by the National Civil Protection System.",
+        "source": "Mexican Government"
+      }
+    ]
+  }
+}

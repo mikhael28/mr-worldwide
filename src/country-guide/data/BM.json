@@ -1,0 +1,2091 @@
+{
+  "country_code": "BM",
+  "country": "Bermuda",
+  "banking": {
+    "country_code": "BM",
+    "country": "Bermuda",
+    "summary": "A well-established banking system with local and international banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Permit Holder",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current",
+          "Fixed Deposit"
+        ],
+        "additional_documents": [
+          "Work permit approval letter",
+          "Letter of employment",
+          "Local address verification"
+        ]
+      },
+      {
+        "visa_type": "Permanent Resident (PRC)",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "PRC card",
+          "Proof of income"
+        ]
+      },
+      {
+        "visa_type": "Visitor/Tourist",
+        "eligible_for_accounts": [],
+        "additional_documents": [
+          "Most banks do not open accounts for short-term visitors"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address (utility bill, lease)",
+      "Employment letter or contract",
+      "Work permit/PRC (if applicable)",
+      "Bank reference or previous statements (often requested)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": false,
+      "tax_treaties": [
+        "CRS (information sharing)"
+      ],
+      "reporting_requirements": [
+        "No personal income tax in Bermuda; payroll tax handled by employers",
+        "Comply with home-country reporting (e.g., FATCA/CRS)"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "English (no translation needed)"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "English (no translation needed)"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 4:00 PM, Monday–Friday",
+      "Appointments are recommended for account opening",
+      "Strict KYC/AML checks; proof of source of funds may be required",
+      "International transfers typically settle in 1–3 business days"
+    ],
+    "legal_notes": [
+      {
+        "title": "KYC/AML Compliance",
+        "content": [
+          "Banks require proof of identity, address, and source of funds per AML laws."
+        ],
+        "links": [],
+        "importance": "critical"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Butterfield Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.butterfieldgroup.com/bermuda",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "BMD"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "USD accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter",
+          "Work permit/PRC (if applicable)"
+        ],
+        "branches_in_expat_areas": [
+          "Hamilton"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 35,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "BMD"
+        },
+        "locations": {
+          "headquarters": "Hamilton",
+          "branch_locator_url": "https://www.butterfieldgroup.com/bermuda/contacts/locations"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "HSBC Bermuda",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.bm/",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "BMD"
+        },
+        "account_types": [
+          "Everyday banking",
+          "Savings",
+          "Foreign currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Hamilton"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 40,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "BMD"
+        },
+        "locations": {
+          "headquarters": "Hamilton",
+          "branch_locator_url": "https://www.hsbc.bm/ways-to-bank/find-us/"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Clarien Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://clarienbank.com/",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "BMD"
+        },
+        "account_types": [
+          "Savings",
+          "Current"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Hamilton"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Small",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "currency": "BMD"
+        },
+        "locations": {
+          "headquarters": "Hamilton"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse cuisine influenced by British, African, and Caribbean flavors.",
+    "cost_of_living": {
+      "budget_meal": "BMD 15-25",
+      "mid_range_meal": "BMD 30-60",
+      "high_end_meal": "BMD 100+",
+      "grocery_comparison": "High"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Hamilton",
+        "description": "Urban dining hub with local seafood and international fare",
+        "signature_dishes": [
+          {
+            "name": "Bermuda Fish Chowder",
+            "description": "Spiced fish soup with black rum and sherry pepper sauce",
+            "typical_price_range": "BMD 12-20"
+          },
+          {
+            "name": "Codfish and Potatoes (Sunday Breakfast)",
+            "description": "Salted cod with potatoes, avocado, banana, and johnny bread",
+            "typical_price_range": "BMD 15-22"
+          }
+        ]
+      },
+      {
+        "region": "St. George's",
+        "description": "Historic town with traditional Bermudian cuisine",
+        "signature_dishes": [
+          {
+            "name": "Hoppin' John",
+            "description": "Peas and rice with pork, onions, and spices",
+            "typical_price_range": "BMD 10-16"
+          },
+          {
+            "name": "Spiny Lobster (seasonal)",
+            "description": "Local lobster available September–March",
+            "typical_price_range": "BMD 40-70"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Fish",
+      "Pork",
+      "Vegetables",
+      "Rice"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Baking",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Available in most restaurants, though menus skew to seafood",
+        "common_options": [
+          "Salads",
+          "Veggie burgers",
+          "Pasta",
+          "Sides"
+        ],
+        "challenges": [
+          "Limited dedicated vegetarian venues"
+        ],
+        "tips": [
+          "Ask for substitutions",
+          "Consider international restaurants"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Growing but limited options outside Hamilton",
+        "common_options": [
+          "Bowls",
+          "Salads",
+          "Fruit smoothies"
+        ],
+        "challenges": [
+          "Hidden dairy in baked goods"
+        ],
+        "tips": [
+          "Check ingredients",
+          "Use delivery apps to filter"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "No dedicated halal certification system; some imported products",
+        "common_options": [
+          "Seafood",
+          "Vegetarian dishes"
+        ],
+        "challenges": [
+          "Limited certified meat"
+        ],
+        "tips": [
+          "Cook at home when possible",
+          "Ask about sourcing"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is safe island-wide",
+        "Restaurants adhere to high hygiene standards"
+      ],
+      "street_food_guidance": [
+        "Street food scene is small; choose busy vendors",
+        "Ensure hot foods are served hot"
+      ],
+      "water_safety": "Safe to drink",
+      "common_issues": [
+        "Occasional shellfish allergies",
+        "Sun-related dehydration"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "King Edward VII Memorial Hospital: +1 441-236-2345"
+        ]
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "British/American",
+        "availability": "Widespread",
+        "price_comparison": "High"
+      },
+      {
+        "cuisine_type": "Caribbean",
+        "availability": "Common",
+        "price_comparison": "Moderate"
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Moderate",
+        "price_comparison": "Moderate to High"
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "MarketPlace",
+        "Lindo's",
+        "Miles Market",
+        "Supermart"
+      ],
+      "local_markets": [
+        {
+          "name": "Bermuda Farmers' Market",
+          "location": "Botanical Gardens, Paget",
+          "operating_hours": "Seasonal, Sat mornings"
+        }
+      ],
+      "imported_goods_availability": "Wide but expensive",
+      "cost_comparison": "High",
+      "online_options": [
+        "Sargasso Sea (delivery)",
+        "MarketPlace online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common",
+        "Tipping is appreciated (15%)"
+      ],
+      "tipping_practices": "Expected in restaurants",
+      "table_manners": [
+        "Use of utensils is standard"
+      ],
+      "cultural_notes": []
+    }
+  },
+  "cultural": {
+    "country": "Bermuda",
+    "summary": "A rich culture known for its music, festivals, and diverse heritage.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Bermuda Day",
+        "description": "Parades and start of summer season",
+        "date": {
+          "date_description": "Last Friday in May"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Cultural",
+        "typical_activities": [
+          "Parade",
+          "Road races",
+          "Boating"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": []
+        }
+      },
+      {
+        "name": "Cup Match (Emancipation Day & Mary Prince Day)",
+        "description": "Two-day cricket holiday celebrating emancipation",
+        "date": {
+          "date_description": "Last Thu–Fri in July or early August"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Historical",
+        "typical_activities": [
+          "Cricket",
+          "Camping",
+          "Beach gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": []
+        }
+      },
+      {
+        "name": "National Heroes Day",
+        "description": "Honoring Bermuda's national heroes",
+        "date": {
+          "date_description": "Third Monday in June"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National",
+        "typical_activities": [
+          "Ceremonies",
+          "Community events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": []
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Bermuda Carnival",
+        "description": "Parades, soca music, fetes",
+        "date": {
+          "date_description": "June (Heroes Weekend)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Cultural",
+        "typical_activities": [
+          "Road parade",
+          "Boat rides",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Hamilton"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": []
+        }
+      },
+      {
+        "name": "Gombey Festival",
+        "description": "Showcase of traditional Gombey dance",
+        "date": {
+          "date_description": "Autumn"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Cultural heritage",
+        "typical_activities": [
+          "Dance",
+          "Parade"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "City Hall, Hamilton"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": []
+        }
+      }
+    ],
+    "regional_celebrations": [],
+    "religious_observances": [
+      {
+        "name": "Good Friday Kite Flying",
+        "description": "Island-wide kite flying and codfish cakes",
+        "date": {
+          "date_description": "Good Friday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Religious/cultural",
+        "typical_activities": [
+          "Kite flying",
+          "Picnics"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": []
+        }
+      }
+    ],
+    "legal_notes": []
+  },
+  "education": {
+    "summary": "Compulsory education from 5–16. Public system with notable private and international schools.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Middle",
+        "Senior",
+        "Post-secondary"
+      ],
+      "compulsory_education": "Ages 5–16",
+      "progression_path": "Primary → Middle → Senior; pathways to IGCSE/IB/AP depending on school"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools across the island",
+        "curriculum": [
+          "Bermuda public curriculum",
+          "Cambridge-influenced"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "5–18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residency",
+          "Birth certificate",
+          "Vaccination records"
+        ],
+        "availability": "Island-wide"
+      },
+      {
+        "name": "Private/Independent Schools",
+        "description": "Fee-paying schools with UK/IB/US curricula",
+        "curriculum": [
+          "IGCSE",
+          "IB",
+          "AP/US"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "4–18",
+        "fees_range": "BMD 10,000–30,000+/year",
+        "admission_requirements": [
+          "Entrance assessment",
+          "Transcripts",
+          "Interview"
+        ],
+        "availability": "Hamilton & Warwick areas",
+        "notable_examples": [
+          "Saltus Grammar School",
+          "Warwick Academy",
+          "Somersfield Academy (IB)"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Bermuda public curriculum with UK influence",
+      "international_curricula": [
+        "Cambridge IGCSE",
+        "IB DP",
+        "US AP"
+      ],
+      "language_requirements": "English; ESL support varies by school",
+      "examination_systems": [
+        "IGCSE",
+        "IB",
+        "SAT/ACT (some schools)"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September–June",
+      "terms": [
+        "Term 1",
+        "Term 2",
+        "Term 3"
+      ],
+      "major_holidays": [
+        "Christmas",
+        "Easter/Spring Break",
+        "Summer"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Community College",
+          "description": "Bermuda College (associate degrees, certificates)",
+          "notable_examples": [
+            "Bermuda College"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Articulation agreements with UK/US/Canada"
+      ],
+      "admission_requirements": [
+        "High school diploma/IGCSEs",
+        "English proficiency"
+      ],
+      "visa_information": "Student authorization needed for non-residents",
+      "scholarship_opportunities": [
+        "Government and private scholarships for residents"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Individualized support",
+        "Resource teachers"
+      ],
+      "schools": [],
+      "legal_rights": "Support governed by Ministry of Education policy"
+    },
+    "language_considerations": [
+      "Instruction in English; ESL programs available at select schools"
+    ],
+    "registration_process": [
+      "Contact local school or admissions office",
+      "Submit documents (ID, address, immunizations)",
+      "Placement assessment (if required)"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public: Free",
+        "Private: BMD 10k–30k+/year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transport",
+        "Activities"
+      ]
+    },
+    "accreditation_information": [
+      "IBO",
+      "Cambridge Assessment",
+      "US regional accreditors (varies)"
+    ],
+    "legal_notes": []
+  },
+  "employment": {
+    "summary": "Competitive market centered on finance, insurance, tourism, and healthcare.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Employer advertises role locally (per policy)",
+        "Employer submits work permit application",
+        "Background checks and approvals",
+        "Permit issuance and onboarding"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Qualifications and references",
+        "Police clearance",
+        "Medical insurance"
+      ],
+      "processing_time": "4–8 weeks",
+      "cost": "Varies by permit length and category",
+      "linked_to_employer": true,
+      "legal_notes": []
+    },
+    "visa_types": [
+      {
+        "name": "Standard Work Permit",
+        "purpose": "Employment with a local company",
+        "eligibility": [
+          "Job offer",
+          "Skills not readily available locally"
+        ],
+        "duration": "Up to 1–5 years",
+        "extendable": true,
+        "extension_duration": "Varies",
+        "work_rights": "Full-time for sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Dependent Pass",
+        "purpose": "Family of permit holder",
+        "eligibility": [
+          "Spouse/children of permit holder"
+        ],
+        "duration": "Linked to principal permit",
+        "extendable": true,
+        "work_rights": "Work authorization required to work",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Work From Bermuda Certificate",
+        "purpose": "Remote work/study from Bermuda",
+        "eligibility": [
+          "Proof of income/study",
+          "Health insurance"
+        ],
+        "duration": "12 months",
+        "extendable": true,
+        "extension_duration": "Renewable",
+        "work_rights": "Remote only (no local employment)",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "No personal income tax; residency not tied to income taxation"
+      ],
+      "income_tax_rates": "No personal income tax",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "N/A for personal income tax",
+      "tax_treaties": [],
+      "special_expat_provisions": [
+        "Payroll tax is handled by employers"
+      ],
+      "double_taxation_agreements": [],
+      "legal_notes": []
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension/Social insurance",
+        "Healthcare (private)"
+      ],
+      "contribution_rates": "Mandatory social insurance contributions; employer/employee share",
+      "legal_notes": []
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Self-employment/business permit required"
+      ],
+      "business_registration_required": true,
+      "taxation": "No income tax; business fees and social insurance apply",
+      "legal_notes": []
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Work From Bermuda Certificate",
+      "requirements": [
+        "Proof of employment or enrollment",
+        "Health insurance"
+      ],
+      "duration": "12 months (renewable)",
+      "tax_implications": "No local income tax; must maintain home-country compliance",
+      "legal_notes": []
+    },
+    "employment_rights": {
+      "minimum_wage": "BMD 16.40/hour (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "At least 2 weeks/year (varies by employer)",
+      "maternity_paternity_leave": "Maternity leave provided; employer policies vary",
+      "termination_rules": "Notice period required",
+      "legal_notes": []
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreign ownership/control subject to approval"
+      ],
+      "company_types": [
+        "Limited Company",
+        "LLC",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "No statutory minimum (practical capitalization expected)",
+      "legal_notes": []
+    },
+    "legal_notes": []
+  },
+  "etiquette": {
+    "country": "Bermuda",
+    "summary": "Friendly and warm culture with strong community ties.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshake and smile",
+          "Use of titles in formal settings"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Punctuality",
+        "practices": [
+          "Arrive on time for business",
+          "Casual events are flexible"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Disrespecting local traditions (e.g., Gombey)",
+        "severity": "Moderate",
+        "context": "Public/cultural events",
+        "recommendation": "Be respectful and ask before photographing"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Schedule in advance",
+        "Build rapport before business"
+      ],
+      "gift_giving": [
+        "Not expected; small tokens acceptable"
+      ],
+      "negotiation_style": [
+        "Polite and relationship-focused",
+        "Direct but courteous"
+      ],
+      "business_card_etiquette": [
+        "Offer and receive with one hand",
+        "Keep cards in good condition"
+      ],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Use utensils; casual settings are common"
+      ],
+      "common_dishes": [
+        "Fish chowder",
+        "Peas & rice",
+        "Fish sandwiches"
+      ],
+      "dining_customs": [
+        "Tipping added in some bills; otherwise 15–17%"
+      ],
+      "tipping_practices": "Expected (15%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [],
+      "honorifics": [
+        "Mr./Ms."
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Immigration status",
+        "Sensitive politics"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement",
+          "appropriate_use": "Common"
+        }
+      ],
+      "personal_space": "Close",
+      "touching": "Common among same gender",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly in churches"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "Dec 25",
+          "significance": "Christian",
+          "public_observances": "Church services, family"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "March/April",
+          "significance": "Christian",
+          "public_observances": "Services, family meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Smart casual",
+      "business": "Formal or Bermuda shorts with blazer",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Expected (15%)",
+    "gift_giving": [
+      "Small gifts from home country are appreciated"
+    ],
+    "public_behavior": [
+      "Be courteous",
+      "Queue respectfully"
+    ],
+    "home_visit_customs": [
+      "Bring a small gift",
+      "Offer to remove shoes if asked"
+    ],
+    "legal_notes": []
+  },
+  "internet": {
+    "country": "Bermuda",
+    "summary": "Well-developed digital infrastructure with high internet access.",
+    "introduction": "Growing digital landscape",
+    "categories": [
+      {
+        "name": "Mobile Carriers",
+        "description": "Primary telecom providers",
+        "apps_websites": [
+          {
+            "name": "One Communications",
+            "type": "website",
+            "description": "Mobile and broadband services",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "subscription",
+            "popularity_score": 9,
+            "user_base_description": "Island-wide",
+            "links": {
+              "website": "https://onecomm.bm"
+            }
+          },
+          {
+            "name": "Digicel Bermuda",
+            "type": "both",
+            "description": "Mobile plans and apps",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "popularity_score": 8,
+            "user_base_description": "Island-wide",
+            "links": {
+              "website": "https://www.digicelgroup.com/bm/en.html"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Food Delivery",
+        "description": "Delivery platforms",
+        "apps_websites": [
+          {
+            "name": "Sargasso Sea",
+            "type": "both",
+            "description": "Local food and grocery delivery",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "paid",
+            "popularity_score": 8,
+            "user_base_description": "Greater Hamilton",
+            "links": {
+              "website": "https://www.sargassosea.app"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transport/Taxi",
+        "description": "Taxi-hailing apps",
+        "apps_websites": [
+          {
+            "name": "HITCH Bermuda",
+            "type": "both",
+            "description": "Taxi booking app",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 7,
+            "user_base_description": "Urban areas",
+            "links": {
+              "website": "https://hitch.bm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Messaging & Social",
+        "description": "Common communication tools",
+        "apps_websites": [
+          {
+            "name": "WhatsApp",
+            "type": "both",
+            "description": "Primary messaging app",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Nearly universal",
+            "links": {
+              "website": "https://www.whatsapp.com"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "4G coverage common; fibre in urban areas"
+      ]
+    },
+    "legal_notes": [],
+    "cultural_notes": [
+      "WhatsApp groups widely used for community updates"
+    ],
+    "recent_trends": [
+      "Growth in remote work programs"
+    ],
+    "expert_recommendations": [
+      "Use local SIM for best coverage"
+    ]
+  },
+  "language": {
+    "summary": "English is the official language, with Bermuda dialects spoken widely.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "Widely spoken",
+      "Familiar grammar"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "English required for most jobs",
+    "useInTourism": "English spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Good day",
+        "pronunciation": "good day",
+        "meaning": "Casual greeting"
+      },
+      {
+        "phrase": "Thanks",
+        "pronunciation": "thanks",
+        "meaning": "Gratitude"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Bermudian English",
+        "regions": [
+          "Island-wide"
+        ],
+        "speakers": "Most residents",
+        "description": "Caribbean and British-influenced variety of English"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Portuguese",
+        "percentage": 5,
+        "usefulnessForExpats": "Helpful in some communities"
+      },
+      {
+        "name": "Spanish",
+        "percentage": 2,
+        "usefulnessForExpats": "Service industry"
+      },
+      {
+        "name": "Tagalog",
+        "percentage": 2,
+        "usefulnessForExpats": "Service/healthcare"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo (English)",
+        "description": "Basic English practice"
+      },
+      {
+        "type": "Community",
+        "name": "Language exchange meetups",
+        "description": "Practice with locals"
+      }
+    ],
+    "legal_notes": []
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized; same-sex marriage recognition has varied by court rulings.",
+    "legal_notes": [],
+    "can_naturalize": false,
+    "naturalization_period": "",
+    "naturalization_requirements": [],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Generally recognized subject to destination law",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid identification for both parties",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth certificate",
+        "description": "Original or certified copy",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": false
+      },
+      {
+        "name": "Single-status affidavit / divorce decree (if applicable)",
+        "description": "Proof of capacity to marry",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Notice of Intended Marriage",
+          "description": "Submit to Registry General; notice is published",
+          "estimated_time": "1 day",
+          "location": "Registry General",
+          "documents_needed": [
+            "IDs",
+            "Supporting documents"
+          ]
+        },
+        {
+          "name": "Waiting Period",
+          "description": "Notice period before license issuance",
+          "estimated_time": "2 weeks",
+          "location": "Registry General",
+          "documents_needed": []
+        },
+        {
+          "name": "Ceremony",
+          "description": "Civil or religious ceremony by authorized celebrant",
+          "estimated_time": "Same day",
+          "location": "Approved venue or church",
+          "documents_needed": [
+            "Marriage license",
+            "IDs"
+          ]
+        },
+        {
+          "name": "Registration",
+          "description": "Marriage registered with government",
+          "estimated_time": "1–3 days",
+          "location": "Registry General",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "2–4 weeks",
+      "total_estimated_cost": "BMD 300–600"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Other recognized faiths"
+      ],
+      "notes": "Civil license required regardless of ceremony type"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Independent legal advice",
+        "Full financial disclosure"
+      ],
+      "notes": "Enforceability depends on fairness and process"
+    },
+    "property_rights": {
+      "joint_property": "Permitted",
+      "separate_property": "Permitted",
+      "inheritance": "Local succession law applies"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Dependent residency (spouse of PRC/citizen/permit holder)",
+      "duration": "Linked to sponsor status",
+      "extension_options": [
+        "Renewable"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of means"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Irretrievable breakdown",
+        "Separation"
+      ],
+      "property_division": "Equitable distribution",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A mix of local and international media outlets.",
+    "media_landscape_overview": "Diverse media landscape",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The Royal Gazette",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.royalgazette.com",
+        "description": "Daily news",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9
+      },
+      {
+        "name": "Bernews",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://bernews.com",
+        "description": "Online news portal",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9
+      },
+      {
+        "name": "Bermuda Broadcasting (ZBM TV9)",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.facebook.com/bermudabroadcasting/",
+        "description": "TV and radio",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 7
+      }
+    ],
+    "english_language_outlets": [],
+    "local_media_by_region": [],
+    "expat_focused_media": [],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Bernews Facebook",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://facebook.com/Bernews",
+          "description": "Social updates",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 7
+        }
+      ],
+      "news_aggregators": [],
+      "expat_forums": [
+        {
+          "title": "r/Bermuda",
+          "url": "https://www.reddit.com/r/Bermuda/"
+        }
+      ]
+    },
+    "media_consumption_tips": [],
+    "legal_notes": []
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for events"
+      },
+      {
+        "name": "InterNations",
+        "type": "online",
+        "description": "Expat networking"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Hamilton Princess & Beach Club",
+        "type": "offline",
+        "description": "Networking events"
+      },
+      {
+        "name": "Victoria Park",
+        "type": "offline",
+        "description": "Community gatherings"
+      },
+      {
+        "name": "The Robin Hood",
+        "type": "offline",
+        "description": "Pub meetups"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Monthly Expat Social",
+        "frequency": "Monthly",
+        "description": "Networking",
+        "typical_attendance": "20–50"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Bermuda Expats",
+        "focus": [
+          "Networking",
+          "Social"
+        ],
+        "size": "Medium",
+        "established": "Ongoing",
+        "description": "General expat group",
+        "links": [
+          {
+            "title": "Facebook",
+            "url": "https://www.facebook.com"
+          }
+        ]
+      }
+    ],
+    "local_communities": [],
+    "industry_networks": [
+      {
+        "name": "Bermuda Chamber of Commerce",
+        "industry": "Multi-industry",
+        "description": "Business networking and events",
+        "key_organizations": [
+          {
+            "name": "Chamber",
+            "type": "Chamber",
+            "description": "Business body"
+          }
+        ]
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Small-community feel",
+        "Relationship-driven"
+      ],
+      "etiquette_tips": [
+        "Be courteous",
+        "Follow local customs at events"
+      ],
+      "common_misconceptions": [
+        "That large-scale nightlife is common"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Informal meetups",
+        "Online exchanges"
+      ],
+      "platforms": [
+        "Facebook Groups",
+        "Tandem"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Bermuda",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [],
+      "renewal_options": [],
+      "notes": []
+    },
+    "legal_notes": [
+      {
+        "title": "Non-Bermudian Purchase Restrictions",
+        "content": [
+          "License required; properties must meet ARV thresholds; limited inventory"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50–150 sqm",
+        "average_price_range": "BMD 600k–1.5m",
+        "notes": [
+          "Easier for non-Bermudians (ARV thresholds apply)"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "License",
+          "ARV limits"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100–300+ sqm",
+        "average_price_range": "BMD 1.5m–5m+",
+        "notes": [
+          "Scarce and premium pricing"
+        ],
+        "suitable_for": [
+          "Families",
+          "Executives"
+        ],
+        "restrictions_for_foreigners": [
+          "License",
+          "ARV limits"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Hamilton",
+        "description": "Urban center close to amenities",
+        "average_price_per_sqm": 12000,
+        "currency": "BMD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shops",
+          "Dining",
+          "Ferries"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Warwick/Paget",
+        "description": "Residential with good access to beaches and schools",
+        "average_price_per_sqm": 10000,
+        "currency": "BMD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Engage licensed real estate agent",
+        "Offer and acceptance; hire local attorney",
+        "Apply for non-Bermudian purchase license (if applicable)",
+        "Due diligence and financing",
+        "Closing and registration"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Purchase license (if required)"
+      ],
+      "closing_costs": [
+        {
+          "description": "Stamp duty & fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "License fee (non-Bermudian, varies)",
+          "approximate_percentage": 0
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20–40%",
+      "interest_rates": "Market-linked",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Non-Bermudian borrowers may face stricter terms"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Work Permit/Resident",
+        "duration": "Varies",
+        "requirements": [
+          "Legal residency status"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Property purchase does not by itself grant residency"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 0,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "Duties and fees apply; confirm current rates"
+      ]
+    },
+    "real_estate_partners": [],
+    "currency": "BMD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Legal terminology"
+      ],
+      "tips": [
+        "Use a local attorney"
+      ]
+    },
+    "additional_resources": []
+  },
+  "transportation": {
+    "country": "Bermuda",
+    "summary": "Developing transportation infrastructure with various options.",
+    "majorCities": [
+      {
+        "name": "Hamilton",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Central ferry hub"
+        ]
+      },
+      {
+        "name": "St. George's",
+        "transportationQuality": "Good"
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Bermuda Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Island-wide routes"
+        ],
+        "operatingHours": "~6:30–23:45 (varies)",
+        "paymentOptions": [
+          "Tokens",
+          "Passes",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "BMD 3–5",
+          "daily": "BMD 19"
+        },
+        "accessibility": "Priority seating; some accessible buses",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "title": "Gov Bus Schedules",
+            "url": "https://www.gov.bm/bus"
+          }
+        ],
+        "tips": [
+          "Carry exact change",
+          "Check reduced schedules on holidays"
+        ]
+      },
+      {
+        "name": "Ferry Service",
+        "type": "boat",
+        "coverage": [
+          "Hamilton",
+          "Dockyard",
+          "Paget",
+          "Warwick",
+          "St. George's (seasonal)"
+        ],
+        "operatingHours": "Commuter & seasonal routes",
+        "paymentOptions": [
+          "Tokens",
+          "Passes"
+        ],
+        "fareEstimates": {
+          "basic": "BMD 3–5"
+        },
+        "accessibility": "Ramps at major terminals",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "title": "Ferry Info",
+            "url": "https://www.gov.bm/ferry-services"
+          }
+        ],
+        "tips": [
+          "Fastest cross-island option",
+          "Check weather advisories"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "HITCH Bermuda",
+        "availability": [
+          "Hamilton",
+          "Warwick",
+          "Paget"
+        ],
+        "paymentOptions": [
+          "Card",
+          "In-app"
+        ],
+        "averageCost": "Metered taxi fares",
+        "apps": [
+          {
+            "title": "HITCH",
+            "url": "https://hitch.bm"
+          }
+        ],
+        "requirementsForUse": [
+          "Phone number",
+          "Payment method"
+        ],
+        "tips": [
+          "Book ahead on weekends"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable",
+      "trafficLevels": "Moderate",
+      "parkingAvailability": "Limited",
+      "fuelCost": "BMD 2-3/liter",
+      "rentalOptions": {
+        "companies": [
+          "Current Vehicles (electric microcars)",
+          "Oleander Cycles (scooters)"
+        ],
+        "averageCosts": "BMD 50–120/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Tourists cannot rent full-sized cars",
+        "Watch narrow, winding roads",
+        "Consider scooters or electric microcars"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Ferry",
+          "routes": [
+            "Hamilton–Dockyard",
+            "Hamilton–Paget/Warwick"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Ferry",
+              "url": "https://www.gov.bm/ferry-services"
+            }
+          ],
+          "averageCost": "BMD 3–5",
+          "comfort": "Good",
+          "duration": "10–30 mins"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Island-wide"
+          ],
+          "bookingOptions": [],
+          "averageCost": "BMD 3–5",
+          "comfort": "Moderate",
+          "duration": "Varies"
+        }
+      ],
+      "tips": [
+        "Use ferries at peak times to avoid traffic"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Wear helmets on scooters",
+        "Avoid riding in heavy rain"
+      ],
+      "accessibilityNotes": "Good in urban areas"
+    },
+    "seasonalConsiderations": [
+      "Hurricanes may disrupt ferries and buses"
+    ],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "Subtropical climate with mild winters and warm summers.",
+    "climate_classification": "Subtropical",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 22,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 72,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Mild temperatures with occasional rain.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Warm and humid with frequent rain.",
+        "expat_considerations": [
+          "Stay hydrated",
+          "Plan outdoor activities for early morning or late evening"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 9
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Mild temperatures with increasing rainfall.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Fewer tourists"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 18,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 64,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 6
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Cool temperatures with occasional rain.",
+        "expat_considerations": [
+          "Dress warmly",
+          "Expect cooler evenings"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality"
+      ],
+      "best_regions": [
+        "Hamilton",
+        "St. George's"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [
+      {
+        "type": "Hurricanes",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "All regions"
+        ],
+        "typical_season": [
+          "June to November"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Bermuda Government Emergency Services",
+            "url": "https://www.gov.bm/",
+            "description": "Official emergency information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Hamilton",
+        "cities": [
+          "Hamilton"
+        ],
+        "climate_type": "Subtropical",
+        "description": "Warm summers and mild winters with urban amenities",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher temperatures in summer",
+          "Cultural diversity"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April to June for pleasant weather",
+      "September to October for cultural experiences"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Hamilton"
+        ],
+        "why": "Major city with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing"
+        ],
+        "optional": [
+          "Scarf",
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Gloves",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure"
+    ],
+    "legal_notes": []
+  }
+}

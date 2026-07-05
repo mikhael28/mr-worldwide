@@ -38,6 +38,18 @@ export { city_country_slugs } from "./cities/city-country-slugs.js";
 // Export immigration/visa data
 export { visa_travel, type VisaTravel } from "./immigration/visa-travel.js";
 
+// Export immigration program & documentation types (the shape of immigration_programs.json)
+export {
+  document_types,
+  type DocumentType,
+  type InformationalLink,
+  type FAQ,
+  type CoreNationalDocument,
+  type ImmigrationProgram,
+  type ImmigrationDocumentation,
+  type Immigration,
+} from "./immigration/programs.js";
+
 // Export rankings data
 export { legatum_2023, type Legatum2023 } from "./rankings/legatum_2023.js";
 

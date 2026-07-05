@@ -1,0 +1,3101 @@
+{
+  "country_code": "US",
+  "country": "United States of America",
+  "banking": {
+    "country_code": "US",
+    "country": "United States of America",
+    "summary": "The United States has a well-developed banking system with a wide range of services available for expats. Most banks offer online banking, international transfers, and have extensive ATM networks. However, opening an account may require several documents, and fees can vary significantly between banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": false,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [],
+        "additional_documents": []
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of employment"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of enrollment"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Social Security Number or ITIN"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "UK-US Tax Treaty",
+        "US-Canada Tax Treaty"
+      ],
+      "reporting_requirements": [
+        "FBAR",
+        "FATCA"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Me gustaría abrir una cuenta bancaria.",
+          "pronunciation": "Meh goos-tah-ree-ah ah-breer oo-nah kwen-tah bahn-kah-ree-ah."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "¿Cuáles son las tarifas?",
+          "pronunciation": "Kwah-les sohn las tah-ree-fas?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banks in the US typically operate from 9 AM to 5 PM, Monday through Friday.",
+      "Many banks offer special accounts for students and young professionals.",
+      "It's common for banks to charge fees for account maintenance and international transfers."
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking regulations in the US are governed by both federal and state laws.",
+        "source": "Federal Reserve"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank of America",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bankofamerica.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 300,
+          "checking": 1500,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Credit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "New York",
+          "Los Angeles",
+          "San Francisco"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 12,
+          "international_transfer_outgoing": 45,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 2.5,
+          "atm_withdrawal_international": 5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Charlotte, North Carolina",
+          "branch_locator_url": "https://locators.bankofamerica.com/"
+        },
+        "legal_notes": [
+          {
+            "title": "Bank of America is a member of the FDIC.",
+            "source": "Bank of America"
+          }
+        ]
+      },
+      {
+        "name": "Chase Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.chase.com",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 300,
+          "checking": 1500,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Credit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "New York",
+          "Chicago",
+          "Miami"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 40,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 2.5,
+          "atm_withdrawal_international": 5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "New York, New York",
+          "branch_locator_url": "https://locator.chase.com/"
+        },
+        "legal_notes": [
+          {
+            "title": "Chase Bank is a subsidiary of JPMorgan Chase & Co.",
+            "source": "Chase Bank"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "The United States offers a diverse culinary landscape influenced by a variety of cultures, making it a melting pot of flavors. From regional specialties to international cuisines, expats can find a wide range of dining options across the country.",
+    "cost_of_living": {
+      "budget_meal": "$10-$15",
+      "mid_range_meal": "$20-$50",
+      "high_end_meal": "$50 and above",
+      "grocery_comparison": "Grocery costs in the US can vary significantly depending on the region, with urban areas generally being more expensive than rural ones."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Southern",
+        "description": "Known for its comfort food, Southern cuisine features rich and flavorful dishes often influenced by African, French, and Native American cooking.",
+        "signature_dishes": [
+          {
+            "name": "Fried Chicken",
+            "description": "Crispy, seasoned chicken deep-fried to perfection.",
+            "typical_price_range": "$10-$20",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains gluten",
+              "High in calories"
+            ]
+          },
+          {
+            "name": "Gumbo",
+            "description": "A hearty stew made with seafood, sausage, and okra, served over rice.",
+            "typical_price_range": "$15-$25",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains shellfish",
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Northeastern",
+        "description": "The Northeastern US is known for its seafood, dairy products, and influences from Italian and Irish immigrants.",
+        "signature_dishes": [
+          {
+            "name": "Clam Chowder",
+            "description": "A creamy soup made with clams, potatoes, and onions.",
+            "typical_price_range": "$8-$15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains dairy",
+              "Gluten-free option available"
+            ]
+          },
+          {
+            "name": "Lobster Roll",
+            "description": "Fresh lobster meat served on a toasted bun, often with mayonnaise or butter.",
+            "typical_price_range": "$15-$30",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains shellfish"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Beef",
+      "Chicken",
+      "Corn",
+      "Potatoes",
+      "Wheat",
+      "Dairy"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Baking",
+      "Frying",
+      "Boiling",
+      "Roasting"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "A diet excluding meat and fish, but may include dairy and eggs.",
+        "common_options": [
+          "Salads",
+          "Vegetable stir-fry",
+          "Pasta"
+        ],
+        "challenges": [
+          "Limited options in some traditional restaurants"
+        ],
+        "tips": [
+          "Look for vegetarian-friendly restaurants or menu sections."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "A diet excluding all animal products.",
+        "common_options": [
+          "Vegan burgers",
+          "Tofu dishes",
+          "Plant-based milk"
+        ],
+        "challenges": [
+          "Limited options in rural areas"
+        ],
+        "tips": [
+          "Research vegan-friendly restaurants and grocery stores."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables before eating.",
+        "Ensure meat is cooked thoroughly."
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but ensure vendors have good hygiene practices."
+      ],
+      "water_safety": "Tap water is generally safe to drink across the US.",
+      "common_issues": [
+        "Food allergies",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "911 for emergencies"
+        ],
+        "poison_control": "1-800-222-1222"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "Comparable to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Eataly",
+            "location": "New York, NY",
+            "price_range": "$20-$50",
+            "description": "A vibrant Italian marketplace with restaurants and cafes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Mexican",
+        "availability": "Widely available",
+        "price_comparison": "Generally less expensive than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "El Farolito",
+            "location": "San Francisco, CA",
+            "price_range": "$10-$20",
+            "description": "Famous for its authentic Mexican street food."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Walmart",
+        "Kroger",
+        "Whole Foods"
+      ],
+      "local_markets": [
+        {
+          "name": "Union Square Greenmarket",
+          "location": "New York, NY",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "Monday, Wednesday, Friday, Saturday"
+        }
+      ],
+      "imported_goods_availability": "High availability in major cities, limited in rural areas.",
+      "cost_comparison": "Imported goods are generally more expensive than local products.",
+      "online_options": [
+        "Amazon Fresh",
+        "Instacart"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Wait to be seated in formal restaurants.",
+        "It's common to share appetizers."
+      ],
+      "tipping_practices": "Tipping is customary, typically 15-20% of the bill.",
+      "table_manners": [
+        "Keep elbows off the table.",
+        "Wait for everyone to be served before eating."
+      ],
+      "cultural_notes": [
+        "Dining out is a popular social activity.",
+        "Fast food is widely consumed."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Fall",
+        "foods": [
+          "Pumpkin pie",
+          "Apple cider",
+          "Butternut squash"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Barbecue ribs",
+          "Corn on the cob",
+          "Watermelon"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Sur La Table Cooking Class",
+        "location": "Various locations nationwide",
+        "focus": "Variety of cuisines and techniques",
+        "price_range": "$75-$150",
+        "languages_offered": [
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Uber Eats",
+      "DoorDash",
+      "Grubhub"
+    ]
+  },
+  "cultural": {
+    "country": "United States of America",
+    "summary": "The United States is a culturally diverse nation with a wide array of cultural events, holidays, and social customs. Expats have numerous opportunities to participate in local traditions and integrate into American society.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Fourth of July",
+        "description": "Celebrates the Declaration of Independence of the United States, on July 4, 1776.",
+        "date": {
+          "fixed_date": "07-04",
+          "date_description": "July 4th every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the birth of American independence.",
+        "typical_activities": [
+          "Fireworks",
+          "Parades",
+          "Barbecues"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local parades and fireworks displays.",
+            "Join community barbecues and picnics."
+          ]
+        }
+      },
+      {
+        "name": "Thanksgiving",
+        "local_name": "Thanksgiving Day",
+        "description": "A holiday to give thanks for the harvest and blessings of the past year.",
+        "date": {
+          "date_description": "Fourth Thursday in November"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "A time for family gatherings and gratitude.",
+        "typical_activities": [
+          "Family dinners",
+          "Watching football",
+          "Parades"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join a local family for a Thanksgiving meal.",
+            "Volunteer at community kitchens."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Mardi Gras",
+        "local_name": "Fat Tuesday",
+        "description": "A festive season celebrated with parades, masquerade balls, and parties.",
+        "date": {
+          "date_description": "Day before Ash Wednesday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Celebrates the last day before Lent in the Christian calendar.",
+        "typical_activities": [
+          "Parades",
+          "Costume parties",
+          "Street performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Louisiana"
+          ],
+          "main_celebration_locations": [
+            "New Orleans"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in parades and wear costumes.",
+            "Respect local traditions and customs."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Albuquerque International Balloon Fiesta",
+        "description": "An annual hot air balloon festival that takes place in Albuquerque, New Mexico.",
+        "date": {
+          "date_description": "First full week in October"
+        },
+        "is_public_holiday": false,
+        "duration_days": 9,
+        "significance": "Celebrates the art of ballooning.",
+        "typical_activities": [
+          "Balloon launches",
+          "Night glows",
+          "Balloon rides"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "New Mexico"
+          ],
+          "main_celebration_locations": [
+            "Albuquerque"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Attend balloon launches and events.",
+            "Participate in photography contests."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Christmas",
+        "description": "A Christian holiday celebrating the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "12-25",
+          "date_description": "December 25th every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the birth of Jesus Christ.",
+        "typical_activities": [
+          "Gift exchanges",
+          "Decorating Christmas trees",
+          "Attending church services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local Christmas events and services.",
+            "Participate in community gift exchanges."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public holidays may vary by state, and some holidays are not observed nationwide.",
+        "source": "U.S. Department of Labor"
+      }
+    ]
+  },
+  "education": {
+    "summary": "The United States offers a diverse and comprehensive education system with numerous options for expat families. From public and private schools to international institutions, expats can find suitable educational opportunities for their children. Higher education in the US is renowned globally, with a wide range of universities and colleges offering various programs.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Elementary School",
+        "Middle School",
+        "High School",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 18",
+      "progression_path": "Students typically progress from elementary to middle to high school, followed by higher education if desired."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Funded by the government, public schools are free for residents and follow state-mandated curricula.",
+        "curriculum": [
+          "State Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "5-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residency",
+          "Immunization records"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools that may offer specialized curricula and smaller class sizes.",
+        "curriculum": [
+          "Varies by school"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Spanish"
+        ],
+        "age_range": "5-18",
+        "fees_range": "$5,000-$50,000 per year",
+        "admission_requirements": [
+          "Entrance exams",
+          "Interviews"
+        ],
+        "availability": "Nationwide",
+        "notable_examples": [
+          "Phillips Exeter Academy",
+          "Harvard-Westlake School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools that offer international curricula, such as the IB or British curriculum, catering to expat families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French",
+          "Spanish"
+        ],
+        "age_range": "3-18",
+        "fees_range": "$10,000-$40,000 per year",
+        "admission_requirements": [
+          "Application forms",
+          "Interviews"
+        ],
+        "availability": "Major cities",
+        "notable_examples": [
+          "United Nations International School",
+          "British International School of Chicago"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Varies by state, generally includes core subjects like Math, Science, English, and Social Studies.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "French Curriculum"
+      ],
+      "language_requirements": "English is the primary language of instruction, with ESL support available.",
+      "examination_systems": [
+        "SAT",
+        "ACT",
+        "AP Exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "August to June",
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "major_holidays": [
+        "Thanksgiving",
+        "Winter Break",
+        "Spring Break"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of undergraduate and graduate programs.",
+          "notable_examples": [
+            "University of California, Berkeley",
+            "University of Michigan"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions known for their rigorous academic programs and prestigious reputations.",
+          "notable_examples": [
+            "Harvard University",
+            "Stanford University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Study abroad opportunities"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Standardized test scores",
+        "Essays"
+      ],
+      "visa_information": "F-1 student visa required for international students.",
+      "scholarship_opportunities": [
+        "Fulbright Program",
+        "Chevening Scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Individualized Education Programs (IEP)",
+        "Speech Therapy",
+        "Occupational Therapy"
+      ],
+      "schools": [
+        "The Lab School of Washington",
+        "The Summit School"
+      ],
+      "legal_rights": "Individuals with Disabilities Education Act (IDEA) ensures free and appropriate public education."
+    },
+    "language_considerations": [
+      "English is the primary language of instruction, but many schools offer ESL programs."
+    ],
+    "registration_process": [
+      "Contact school directly",
+      "Submit required documents",
+      "Attend orientation"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools are free",
+        "Private schools range from $5,000 to $50,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Grants",
+        "Student loans"
+      ]
+    },
+    "accreditation_information": [
+      "Accreditation by regional agencies such as the Middle States Association of Colleges and Schools"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education laws and regulations vary by state, and it's important for expats to understand local requirements.",
+        "source": "U.S. Department of Education"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "The United States offers a diverse job market with opportunities across various sectors, including technology, healthcare, finance, and education. Foreigners can work in the U.S. with the appropriate visas and work permits. The country also provides opportunities for entrepreneurship and business startups.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-3 years",
+      "application_process": [
+        "Employer sponsorship",
+        "USCIS petition",
+        "Visa application at U.S. consulate"
+      ],
+      "requirements": [
+        "Job offer from U.S. employer",
+        "Labor certification (if applicable)",
+        "Proof of qualifications"
+      ],
+      "processing_time": "3-6 months",
+      "cost": "Varies by visa type",
+      "renewal_process": [
+        "Employer re-sponsorship",
+        "USCIS petition for extension"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits are typically tied to a specific employer and job position.",
+          "source": "U.S. Citizenship and Immigration Services"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "H-1B Visa",
+        "purpose": "Specialty occupation employment",
+        "eligibility": [
+          "Bachelor's degree or higher",
+          "Job offer in a specialty occupation"
+        ],
+        "duration": "3 years",
+        "extendable": true,
+        "extension_duration": "3 years",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "H-1B visas are subject to annual caps.",
+            "source": "U.S. Department of Labor"
+          }
+        ]
+      },
+      {
+        "name": "L-1 Visa",
+        "purpose": "Intra-company transferee",
+        "eligibility": [
+          "Employment with a multinational company",
+          "Transfer to a U.S. office"
+        ],
+        "duration": "1-3 years",
+        "extendable": true,
+        "extension_duration": "Up to 7 years",
+        "work_rights": "Employment with the same company",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "L-1 visas are not subject to annual caps.",
+            "source": "U.S. Citizenship and Immigration Services"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Substantial presence test",
+        "Green card test"
+      ],
+      "income_tax_rates": "10% to 37% based on income bracket",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 15",
+      "tax_treaties": [
+        "UK-US Tax Treaty",
+        "US-Canada Tax Treaty"
+      ],
+      "special_expat_provisions": [
+        "Foreign Earned Income Exclusion"
+      ],
+      "double_taxation_agreements": [
+        "UK-US Tax Treaty",
+        "US-Canada Tax Treaty"
+      ],
+      "legal_notes": [
+        {
+          "title": "U.S. citizens and residents are taxed on worldwide income.",
+          "source": "Internal Revenue Service"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Retirement",
+        "Disability",
+        "Survivor benefits"
+      ],
+      "contribution_rates": "6.2% for employees, 6.2% for employers",
+      "exemptions": [
+        "Certain visa holders under totalization agreements"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security contributions are mandatory for most employees.",
+          "source": "Social Security Administration"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "O-1 Visa",
+        "E-2 Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with state",
+        "Obtain necessary licenses"
+      ],
+      "taxation": "Self-employment tax applies",
+      "legal_notes": [
+        {
+          "title": "Freelancers must comply with state and federal tax regulations.",
+          "source": "Internal Revenue Service"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "No specific digital nomad visa exists, but certain visas may allow remote work.",
+          "source": "U.S. Department of State"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "$7.25 per hour (federal)",
+      "working_hours": "Typically 40 hours per week",
+      "overtime_regulations": "1.5 times regular pay for hours over 40 per week",
+      "paid_leave_entitlement": "No federal mandate, varies by employer",
+      "maternity_paternity_leave": "12 weeks unpaid under FMLA",
+      "termination_rules": "At-will employment, except where contracts specify otherwise",
+      "legal_notes": [
+        {
+          "title": "Employment laws vary by state.",
+          "source": "U.S. Department of Labor"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain industries may have restrictions"
+      ],
+      "company_types": [
+        "LLC",
+        "Corporation",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "None for most business types",
+      "foreign_ownership_limits": "None for most industries",
+      "legal_notes": [
+        {
+          "title": "Foreigners can own and operate businesses in the U.S.",
+          "source": "U.S. Small Business Administration"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment and business regulations can vary significantly by state.",
+        "source": "U.S. Department of Labor"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "United States of America",
+    "summary": "The United States is a culturally diverse nation with a variety of social customs and etiquette rules. Understanding these can help expats integrate smoothly into American society.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet people with a handshake.",
+          "Use first names in casual settings.",
+          "Respect personal space."
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Southern United States",
+            "variation": "People may use 'sir' or 'ma'am' as a sign of respect."
+          }
+        ]
+      },
+      {
+        "context": "Public Behavior",
+        "practices": [
+          "Queue in lines patiently.",
+          "Be punctual for appointments."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing personal income or financial status.",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Avoid discussing personal finances unless necessary."
+      },
+      {
+        "description": "Making jokes about race or ethnicity.",
+        "severity": "Severe",
+        "context": "Any setting",
+        "recommendation": "Refrain from making any racially insensitive comments."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time.",
+        "Shake hands with everyone present.",
+        "Use formal titles unless invited to use first names."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings.",
+        "If giving a gift, ensure it is modest and not extravagant."
+      ],
+      "negotiation_style": [
+        "Direct and assertive communication is common.",
+        "Decisions are often made quickly."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning or end of meetings.",
+        "Treat business cards with respect."
+      ],
+      "dress_code": "Business casual is common, but formal attire may be required for important meetings."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for everyone to be served before starting to eat.",
+        "Keep elbows off the table."
+      ],
+      "common_dishes": [
+        "Hamburgers",
+        "Pizza",
+        "Barbecue"
+      ],
+      "dining_customs": [
+        "It's common to split the bill unless someone offers to pay.",
+        "Fast food is widely accepted as a casual dining option."
+      ],
+      "tipping_practices": "Tipping is customary, typically 15-20% of the bill."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "How are you?",
+          "pronunciation": "How ar yoo?",
+          "meaning": "A common greeting.",
+          "context": "Informal and formal settings."
+        },
+        {
+          "phrase": "Thank you.",
+          "pronunciation": "Thank yoo.",
+          "meaning": "Expression of gratitude.",
+          "context": "Any setting."
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Ms.",
+        "Dr."
+      ],
+      "tone_and_volume": "Americans generally speak at a moderate volume and use a friendly tone.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal finances"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Casual settings",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Indicating direction or object",
+          "appropriate_use": "Casual settings",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Americans typically maintain an arm's length of personal space.",
+      "touching": "Handshakes are common; hugging is reserved for close friends.",
+      "eye_contact": "Maintaining eye contact is seen as a sign of confidence and honesty."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "Judaism",
+        "Islam"
+      ],
+      "common_practices": [
+        "Attending religious services",
+        "Celebrating religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting religious sites.",
+        "Be respectful and quiet during services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Gift-giving, family gatherings."
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies (March/April)",
+          "significance": "Commemorates the resurrection of Jesus.",
+          "public_observances": "Church services, Easter egg hunts."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual attire such as jeans and t-shirts are common.",
+      "business": "Business casual is typical, with suits for formal occasions.",
+      "religious_sites": "Modest clothing is recommended.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches; casual attire at tourist sites.",
+      "regional_variations": [
+        {
+          "region": "New York City",
+          "specific_guidance": "Fashionable and trendy attire is common."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is expected in many service industries, including restaurants, taxis, and hair salons.",
+    "gift_giving": [
+      "Gifts are not expected in casual social settings.",
+      "If invited to someone's home, a small gift like wine or flowers is appreciated."
+    ],
+    "public_behavior": [
+      "Smoking is prohibited in most public places.",
+      "Littering is frowned upon and may incur fines."
+    ],
+    "home_visit_customs": [
+      "Remove shoes if the host does so.",
+      "Bring a small gift for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Midwest",
+        "notable_differences": [
+          "People are known for being particularly friendly and hospitable."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Etiquette and social norms can vary significantly across different regions of the United States.",
+        "source": "Cultural Studies Journal"
+      }
+    ]
+  },
+  "internet": {
+    "country": "United States of America",
+    "summary": "The United States boasts a robust internet infrastructure with widespread broadband and mobile coverage. Expats will find high-speed internet readily available in most urban and suburban areas, with numerous digital services catering to both residents and digital nomads.",
+    "introduction": "The United States is a leader in internet technology, offering extensive connectivity options for both residents and visitors. With a competitive market, users can choose from a variety of internet service providers offering different plans to suit their needs.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "A wide range of ISPs offer various plans, including fiber, cable, DSL, and satellite options.",
+        "apps_websites": [
+          {
+            "name": "Comcast Xfinity",
+            "type": "both",
+            "description": "One of the largest ISPs in the US, offering cable and fiber internet services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at $29.99 per month for basic internet.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across the US, especially in urban and suburban areas.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.xfinity.com",
+              "app_store": "https://apps.apple.com/us/app/xfinity/id1178765645",
+              "play_store": "https://play.google.com/store/apps/details?id=com.xfinity.digitalhome"
+            },
+            "media": [
+              {
+                "url": "https://example.com/xfinity.jpg",
+                "type": "image",
+                "caption": "Comcast Xfinity service areas",
+                "alt": "Map of Comcast Xfinity service areas"
+              }
+            ],
+            "legal_considerations": [
+              "Subject to data caps on certain plans."
+            ]
+          },
+          {
+            "name": "AT&T Internet",
+            "type": "both",
+            "description": "Provides DSL and fiber internet services with nationwide coverage.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Fiber plans start at $35 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Popular among both residential and business users.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.att.com/internet",
+              "app_store": "https://apps.apple.com/us/app/att/id309172177",
+              "play_store": "https://play.google.com/store/apps/details?id=com.att.myWireless"
+            },
+            "media": [
+              {
+                "url": "https://example.com/att.jpg",
+                "type": "image",
+                "caption": "AT&T Internet services",
+                "alt": "AT&T Internet service advertisement"
+              }
+            ],
+            "legal_considerations": [
+              "Contracts may include early termination fees."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Internet",
+        "description": "Mobile internet is widely available with 4G LTE and expanding 5G networks.",
+        "apps_websites": [
+          {
+            "name": "Verizon Wireless",
+            "type": "both",
+            "description": "Offers extensive 4G LTE and 5G coverage across the US.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Unlimited plans start at $70 per month.",
+            "popularity_score": 9,
+            "user_base_description": "Preferred by users seeking reliable nationwide coverage.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.verizon.com",
+              "app_store": "https://apps.apple.com/us/app/my-verizon/id416023011",
+              "play_store": "https://play.google.com/store/apps/details?id=com.vzw.hss.myverizon"
+            },
+            "media": [
+              {
+                "url": "https://example.com/verizon.jpg",
+                "type": "image",
+                "caption": "Verizon Wireless network coverage",
+                "alt": "Map of Verizon Wireless network coverage"
+              }
+            ],
+            "legal_considerations": [
+              "Data throttling may occur after a certain usage threshold."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 90% of the population has access to the internet.",
+      "mobile_usage": "Over 80% of the population uses smartphones.",
+      "popular_devices": [
+        "iPhone",
+        "Samsung Galaxy",
+        "Google Pixel"
+      ],
+      "connectivity_notes": [
+        "5G networks are rapidly expanding in major cities.",
+        "Rural areas may have limited high-speed internet options."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Net neutrality regulations have been a topic of debate and may affect service offerings.",
+        "source": "Federal Communications Commission"
+      }
+    ],
+    "cultural_notes": [
+      "Internet access is considered essential for daily activities such as work, education, and entertainment."
+    ],
+    "recent_trends": [
+      "Increased adoption of 5G technology.",
+      "Growing demand for remote work solutions."
+    ],
+    "expert_recommendations": [
+      "Consider fiber-optic plans for the fastest and most reliable internet.",
+      "Check for data caps and potential throttling when selecting a mobile plan."
+    ]
+  },
+  "language": {
+    "summary": "English is the predominant language spoken in the United States, serving as the primary language for business, education, and daily communication. While English is not the official language at the federal level, it is the de facto language used across the country. Expats will find that English proficiency is essential for integration into American society.",
+    "official": false,
+    "name": {
+      "english": "English",
+      "native": "English",
+      "nativeScript": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "English is widely taught around the world and many expats have prior exposure.",
+      "Extensive resources are available for learning and improving English skills."
+    ],
+    "percentageOfSpeakers": 78.2,
+    "useInBusiness": "English is the primary language of business communication in the United States.",
+    "useInTourism": "English is widely used in the tourism industry, with most services and attractions offering English-speaking staff.",
+    "keyPhrases": [
+      {
+        "phrase": "Hello",
+        "pronunciation": "həˈloʊ",
+        "meaning": "A common greeting."
+      },
+      {
+        "phrase": "Thank you",
+        "pronunciation": "ˈθæŋk juː",
+        "meaning": "Expression of gratitude."
+      },
+      {
+        "phrase": "How much does this cost?",
+        "pronunciation": "haʊ mʌtʃ dʌz ðɪs kɔst?",
+        "meaning": "Inquiry about the price of an item."
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Southern American English",
+        "regions": [
+          "Southeastern United States"
+        ],
+        "speakers": "Approximately 30 million",
+        "description": "Characterized by unique vocabulary and pronunciation, often associated with the Southern United States."
+      },
+      {
+        "name": "New York City English",
+        "regions": [
+          "New York City"
+        ],
+        "speakers": "Approximately 8 million",
+        "description": "Known for its distinctive accent and vocabulary influenced by the city's diverse immigrant population."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Spanish",
+        "percentage": 13.4,
+        "regions": [
+          "Southwest, Florida, New York"
+        ],
+        "usefulnessForExpats": "Highly useful in areas with large Hispanic populations and for interacting with Spanish-speaking communities."
+      },
+      {
+        "name": "Chinese",
+        "percentage": 1.1,
+        "regions": [
+          "California, New York"
+        ],
+        "usefulnessForExpats": "Useful in areas with significant Chinese communities and for business purposes."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering interactive English lessons.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Learning English",
+        "description": "Provides free resources and lessons for learning English.",
+        "link": {
+          "url": "https://www.bbc.co.uk/learningenglish",
+          "title": "BBC Learning English"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Intermediate learners",
+          "Advanced learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "ESL Classes at Community Colleges",
+        "description": "Offers structured English learning programs for non-native speakers.",
+        "cost": "Varies by institution",
+        "bestFor": [
+          "Immersive learning",
+          "Structured curriculum"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "While English is the de facto language, there is no official language at the federal level in the United States.",
+        "source": "U.S. Government"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in the United States is governed by state laws, which can vary significantly. Generally, both civil and religious ceremonies are recognized, but a civil marriage license is required. Foreign marriages are typically recognized, and marriage can have significant implications for visa status and property rights.",
+    "legal_notes": [
+      {
+        "title": "Marriage laws in the United States are determined by individual states, which means requirements and processes can vary.",
+        "source": "U.S. Department of State"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Permanent residency for 3 years",
+      "Continuous residence in the U.S.",
+      "Good moral character"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "U.S. marriages are generally recognized abroad, but it's advisable to check with the specific country's embassy or consulate.",
+    "required_documents": [
+      {
+        "name": "Marriage License",
+        "description": "A legal document obtained from a local government office authorizing the marriage.",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": false,
+        "translation_needed": false,
+        "expiration_period": "Varies by state"
+      },
+      {
+        "name": "Proof of Identity",
+        "description": "Government-issued ID such as a passport or driver's license.",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Proof of Termination of Previous Marriages",
+        "description": "Divorce decree or death certificate if applicable.",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Apply for Marriage License",
+          "description": "Submit application for a marriage license at the county clerk's office.",
+          "estimated_time": "1 day",
+          "estimated_cost": "$30-$100",
+          "location": "County Clerk's Office",
+          "documents_needed": [
+            "Proof of Identity",
+            "Proof of Termination of Previous Marriages"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct a civil or religious ceremony officiated by an authorized person.",
+          "estimated_time": "1 day",
+          "location": "Varies (church, courthouse, etc.)",
+          "documents_needed": [
+            "Marriage License"
+          ]
+        },
+        {
+          "name": "Return Marriage License",
+          "description": "Return the signed marriage license to the county clerk for registration.",
+          "estimated_time": "1-2 weeks",
+          "location": "County Clerk's Office",
+          "documents_needed": [
+            "Signed Marriage License"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 weeks",
+      "total_estimated_cost": "$30-$100"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Jewish",
+        "Muslim",
+        "Hindu"
+      ],
+      "notes": "A civil marriage license is required even if a religious ceremony is performed."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Full disclosure of assets"
+      ],
+      "notes": "Prenuptial agreements are enforceable as long as they meet state requirements."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is typically considered joint property.",
+      "separate_property": "Property owned before marriage or received as a gift or inheritance is considered separate.",
+      "inheritance": "Inheritance laws vary by state, but generally, a spouse is entitled to a portion of the estate."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "CR1/IR1 Spouse Visa",
+      "duration": "2 years for CR1, 10 years for IR1",
+      "extension_options": [
+        "Adjustment of Status to Permanent Resident"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of legal marriage",
+        "Sponsorship by U.S. citizen or permanent resident"
+      ]
+    },
+    "divorce_information": {
+      "process": "File a petition for divorce in the state court where you reside.",
+      "grounds": [
+        "Irreconcilable differences",
+        "Adultery",
+        "Abandonment"
+      ],
+      "property_division": "Equitable distribution or community property, depending on the state.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "The United States has a diverse and dynamic media landscape, with a wide range of national and local outlets providing news and information. The country is home to some of the world's most influential media organizations, and press freedom is protected under the First Amendment of the U.S. Constitution.",
+    "media_landscape_overview": "The U.S. media landscape is characterized by a mix of public and private ownership, with major corporations owning a significant share of the market. The media is highly competitive, with numerous outlets across print, broadcast, and digital platforms. English is the primary language of media, but there are also significant Spanish-language and other foreign-language media outlets.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "The United States is known for its strong legal protections for freedom of the press, though challenges such as media consolidation and political polarization exist.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The New York Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.nytimes.com",
+        "description": "A leading national newspaper known for its comprehensive news coverage and investigative journalism.",
+        "coverage": "national",
+        "ownership": "The New York Times Company",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Digital subscriptions start at $4 per week.",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "web",
+          "iOS",
+          "Android",
+          "print"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "CNN",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.cnn.com",
+        "description": "A major cable news network providing 24-hour news coverage and analysis.",
+        "coverage": "international",
+        "ownership": "Warner Bros. Discovery",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "web",
+          "iOS",
+          "Android",
+          "cable"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "NPR",
+        "type": "radio",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.npr.org",
+        "description": "National Public Radio is a nonprofit media organization that serves as a national syndicator to a network of public radio stations.",
+        "coverage": "national",
+        "ownership": "Nonprofit",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "web",
+          "iOS",
+          "Android",
+          "radio"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "BBC America",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bbcamerica.com",
+        "description": "A British-owned American television network that provides a mix of British and American programming.",
+        "coverage": "national",
+        "ownership": "BBC Studios",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "cable",
+          "web",
+          "iOS",
+          "Android"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "California",
+        "description": "California has a vibrant media scene with numerous local newspapers, television stations, and online outlets.",
+        "local_outlets": [
+          {
+            "name": "Los Angeles Times",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.latimes.com",
+            "description": "A major daily newspaper based in Los Angeles, known for its coverage of California and the Western United States.",
+            "coverage": "regional",
+            "ownership": "Nant Capital LLC",
+            "political_leaning": "center-left",
+            "subscription_info": {
+              "has_paywall": true,
+              "price_info": "Digital subscriptions start at $1 per week.",
+              "foreign_subscription_available": true
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "web",
+              "iOS",
+              "Android",
+              "print"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "New York",
+        "description": "New York is a media hub with a wide range of local and national media outlets.",
+        "local_outlets": [
+          {
+            "name": "New York Post",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.nypost.com",
+            "description": "A daily newspaper known for its sensationalist headlines and conservative editorial stance.",
+            "coverage": "local",
+            "ownership": "News Corp",
+            "political_leaning": "right",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "web",
+              "iOS",
+              "Android",
+              "print"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Expatriate's Guide to the USA",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatguideusa.com",
+        "description": "An online resource providing information and advice for expatriates living in the United States.",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Twitter",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.twitter.com",
+          "description": "A social media platform where users share news and information in real-time.",
+          "coverage": "international",
+          "ownership": "X Corp",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 8,
+          "available_platforms": [
+            "web",
+            "iOS",
+            "Android"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "A news aggregator that compiles headlines from various sources worldwide.",
+          "coverage": "international",
+          "ownership": "Google LLC",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 9,
+          "available_platforms": [
+            "web",
+            "iOS",
+            "Android"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatforum.com/expats/united-states-america-expat-forum-expats-living-usa/",
+          "title": "Expat Forum USA"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to a mix of national and local news outlets to get a comprehensive view of U.S. news.",
+      "Use news aggregators like Google News to customize your news feed based on your interests.",
+      "Be aware of the political leanings of different media outlets to understand potential biases in reporting."
+    ],
+    "legal_notes": [
+      {
+        "title": "The First Amendment of the U.S. Constitution protects freedom of the press, but there are ongoing debates about media bias and the impact of media consolidation.",
+        "source": "U.S. Constitution"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "The United States offers a vibrant array of meetups and social opportunities for expats, ranging from language exchange groups to industry-specific networking events. These gatherings are crucial for social integration and building a supportive community.",
+    "legal_notes": [
+      {
+        "title": "Meetup groups and events may require adherence to local laws and regulations, including health and safety guidelines.",
+        "source": "Local Government Regulations"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities. Users can create or join groups and attend events in their area.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Diverse, including locals and expats",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A feature of Facebook that allows users to create and join groups based on interests, including expat communities.",
+        "url": "https://www.facebook.com/groups",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Varied, depending on the group",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Public Libraries",
+        "type": "offline",
+        "description": "Libraries often host community events, language exchanges, and cultural activities.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Local residents and expats",
+        "cost": "Free"
+      },
+      {
+        "name": "Community Centers",
+        "type": "offline",
+        "description": "Venues for various social and cultural events, often organized by local communities.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Local residents and expats",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "International Meetup Day",
+        "frequency": "Monthly",
+        "description": "A gathering for expats and locals to meet, network, and share experiences.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com",
+            "title": "Meetup Event Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Various cities"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free to $10"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Weekly",
+        "description": "An event for practicing different languages with native speakers.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com",
+            "title": "Meetup Event Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "New York",
+          "San Francisco",
+          "Los Angeles"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free to $5"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "InterNations USA",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Expat Support"
+        ],
+        "size": "Large",
+        "established": "2007",
+        "description": "A global expat network offering events and activities for expatriates in the USA.",
+        "membership_requirements": "Registration on the website",
+        "typical_activities": [
+          "Networking events",
+          "Cultural outings",
+          "Workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org",
+            "title": "InterNations USA"
+          }
+        ],
+        "platforms": [
+          "Online",
+          "Offline"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "New York City Expats",
+        "focus": [
+          "Social Integration",
+          "Cultural Exchange"
+        ],
+        "size": "Medium",
+        "established": "2010",
+        "description": "A community for expats living in New York City to connect and share experiences.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Meetups",
+          "Cultural events",
+          "Language exchange"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/NYC-Expats",
+            "title": "NYC Expats Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tech Expats USA",
+        "industry": "Technology",
+        "description": "A network for expats working in the tech industry to share knowledge and opportunities.",
+        "key_organizations": [
+          {
+            "name": "TechCrunch",
+            "type": "Media",
+            "description": "A leading technology media property, dedicated to obsessively profiling startups, reviewing new Internet products, and breaking tech news.",
+            "links": [
+              {
+                "url": "https://techcrunch.com",
+                "title": "TechCrunch"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Networking Night",
+            "frequency": "Monthly",
+            "description": "An event for tech professionals to network and discuss industry trends.",
+            "typical_attendance": "100-200 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/Tech-Expats-USA",
+                "title": "Tech Expats Meetup"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "San Francisco",
+              "Seattle"
+            ],
+            "entry_requirements": "None",
+            "cost_range": "Free to $20"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Americans are generally informal and friendly.",
+        "Networking is a common practice in both social and professional settings."
+      ],
+      "etiquette_tips": [
+        "Be punctual for events and meetings.",
+        "Engage in small talk to build rapport."
+      ],
+      "common_misconceptions": [
+        "All Americans are extroverted.",
+        "The United States is culturally homogeneous."
+      ],
+      "friendship_formation": "Friendships often start through shared interests and activities.",
+      "business_networking": "Networking events are common and important for career growth."
+    },
+    "city_specific_info": [
+      {
+        "city": "New York",
+        "description": "A bustling metropolis with a diverse population and numerous opportunities for socializing and networking.",
+        "popular_areas": [
+          "Manhattan",
+          "Brooklyn",
+          "Queens"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Be aware of pickpocketing in crowded areas.",
+        "transportation_tips": "Use the subway for convenient and cost-effective travel."
+      },
+      {
+        "city": "San Francisco",
+        "description": "Known for its tech industry and vibrant cultural scene, San Francisco is a popular destination for expats.",
+        "popular_areas": [
+          "Mission District",
+          "SoMa",
+          "Nob Hill"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Be cautious in certain neighborhoods at night.",
+        "transportation_tips": "Public transportation is available, but many prefer biking or walking."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer events often include outdoor activities and festivals.",
+      "Winter may limit outdoor gatherings in colder regions."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange programs are popular among expats looking to improve their English skills or learn other languages.",
+      "options": [
+        "Language exchange meetups",
+        "Online language partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Tandem"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in the USA",
+          "focus": [
+            "Retirement Planning",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2015",
+          "description": "A community for retired expats to connect and share experiences.",
+          "membership_requirements": "Retired individuals",
+          "typical_activities": [
+            "Social gatherings",
+            "Travel planning"
+          ],
+          "links": [
+            {
+              "url": "https://www.meetup.com/Retirees-in-USA",
+              "title": "Retirees Meetup"
+            }
+          ],
+          "platforms": [
+            "Meetup"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Golf outings",
+        "Cultural tours"
+      ],
+      "considerations": [
+        "Access to healthcare",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Expat Families USA",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "Medium",
+          "established": "2012",
+          "description": "A group for expat families to connect and support each other.",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.meetup.com/Expat-Families-USA",
+              "title": "Expat Families Meetup"
+            }
+          ],
+          "platforms": [
+            "Meetup"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Park meetups",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Childcare availability"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "United States of America",
+    "summary": "The United States offers a diverse real estate market with a wide range of property types and locations. Expats can find suitable housing options whether they are looking to buy or rent. The process for purchasing property is straightforward, but it is important to understand the legal requirements and tax implications.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "50 years"
+      ],
+      "renewal_options": [
+        "Renewable upon negotiation"
+      ],
+      "notes": [
+        "Leasehold properties are common in certain states."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreigners can purchase property in the U.S. without restrictions, but financing options may be limited.",
+        "source": "U.S. Department of State"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-200 sqm",
+        "average_price_range": "$200,000-$1,000,000",
+        "notes": [
+          "HOA fees may apply",
+          "Popular in urban areas"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-400 sqm",
+        "average_price_range": "$300,000-$2,000,000",
+        "notes": [
+          "Variety of styles available",
+          "Yard space common"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Apartment",
+        "typical_size_range": "30-150 sqm",
+        "average_price_range": "$150,000-$800,000",
+        "notes": [
+          "Often located in city centers",
+          "May include amenities"
+        ],
+        "suitable_for": [
+          "Young professionals",
+          "Students"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "New York City",
+        "description": "A bustling metropolis known for its cultural diversity and iconic landmarks.",
+        "average_price_per_sqm": 15000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Restaurants",
+          "Theaters",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "San Francisco",
+        "description": "Known for its tech industry and scenic beauty, San Francisco offers a vibrant lifestyle.",
+        "average_price_per_sqm": 12000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Tech hubs",
+          "Museums",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Austin",
+        "description": "A fast-growing city known for its music scene and tech industry.",
+        "average_price_per_sqm": 5000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Live music venues",
+          "Parks",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a real estate agent",
+        "Get pre-approved for a mortgage",
+        "Search for properties",
+        "Make an offer",
+        "Conduct inspections",
+        "Close the deal"
+      ],
+      "typical_timeframe": "30-60 days",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Credit report"
+      ],
+      "closing_costs": [
+        {
+          "description": "Title insurance",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Attorney fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Property taxes",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "30 years"
+      ],
+      "notes": [
+        "Foreign buyers may face higher interest rates."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "B-1/B-2 Visitor Visa",
+        "duration": "6 months",
+        "requirements": [
+          "Proof of ties to home country",
+          "Sufficient funds"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Does not allow long-term residency."
+        ]
+      },
+      {
+        "visa_type": "E-2 Investor Visa",
+        "duration": "2 years",
+        "requirements": [
+          "Substantial investment in U.S. business"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Requires active involvement in business."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 1.1,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 24,
+      "stamp_duty": 0,
+      "inheritance_tax": 40,
+      "notes": [
+        "Tax rates may vary by state."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Realty USA",
+        "website": "https://www.realtyusa.com",
+        "contact": "John Doe",
+        "email": "contact@realtyusa.com",
+        "phone": "+1-800-555-1234",
+        "legal_notes": [
+          {
+            "title": "Licensed real estate broker in multiple states.",
+            "source": "Realty USA"
+          }
+        ],
+        "image_url": "https://example.com/realtyusa.jpg",
+        "specializes_in": [
+          "Residential",
+          "Commercial"
+        ],
+        "languages_spoken": [
+          "English",
+          "Spanish"
+        ],
+        "years_in_business": 25,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Understanding legal jargon"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent if needed."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.zillow.com",
+        "title": "Zillow - Real Estate Listings"
+      },
+      {
+        "url": "https://www.realtor.com",
+        "title": "Realtor.com - Find Real Estate"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "United States of America",
+    "summary": "The United States offers a comprehensive transportation network, including extensive public transport systems in major cities, a well-maintained road infrastructure, and numerous options for intercity travel. Expats will find a variety of transportation options to suit their needs, from public transit to ride-hailing services and car rentals.",
+    "majorCities": [
+      {
+        "name": "New York City",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "24/7 subway system",
+          "Extensive bus network"
+        ]
+      },
+      {
+        "name": "Los Angeles",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Metro Rail",
+          "Car-centric culture"
+        ]
+      },
+      {
+        "name": "Chicago",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "L Train",
+          "Bike-friendly"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "New York City Subway",
+        "type": "metro",
+        "coverage": [
+          "Manhattan",
+          "Brooklyn",
+          "Queens",
+          "Bronx",
+          "Staten Island"
+        ],
+        "operatingHours": "24/7",
+        "paymentOptions": [
+          "MetroCard",
+          "OMNY Contactless Payment"
+        ],
+        "fareEstimates": {
+          "basic": "$2.75",
+          "monthly": "$127"
+        },
+        "accessibility": "Most stations have elevators and ramps",
+        "apps": [
+          {
+            "url": "https://new.mta.info",
+            "title": "MTA App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://new.mta.info",
+            "title": "MTA Website"
+          }
+        ],
+        "tips": [
+          "Avoid rush hours for a more comfortable ride.",
+          "Use the MTA app for real-time updates."
+        ]
+      },
+      {
+        "name": "Los Angeles Metro",
+        "type": "train",
+        "coverage": [
+          "Los Angeles County"
+        ],
+        "operatingHours": "4:00 AM - 1:00 AM",
+        "paymentOptions": [
+          "TAP Card",
+          "Contactless Payment"
+        ],
+        "fareEstimates": {
+          "basic": "$1.75",
+          "daily": "$7",
+          "monthly": "$100"
+        },
+        "accessibility": "All stations are accessible",
+        "apps": [
+          {
+            "url": "https://www.metro.net",
+            "title": "LA Metro App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.metro.net",
+            "title": "LA Metro Website"
+          }
+        ],
+        "tips": [
+          "Check the schedule for weekend service changes.",
+          "Consider using park-and-ride facilities."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Nationwide"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "PayPal",
+          "Apple Pay"
+        ],
+        "averageCost": "Varies by city and distance",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check fare estimates before booking.",
+          "Use shared rides for cost savings."
+        ]
+      },
+      {
+        "name": "Lyft",
+        "availability": [
+          "Nationwide"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "PayPal",
+          "Google Pay"
+        ],
+        "averageCost": "Varies by city and distance",
+        "apps": [
+          {
+            "url": "https://www.lyft.com",
+            "title": "Lyft App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Look for promotions and discounts.",
+          "Consider Lyft Line for shared rides."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "State-issued driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "High in urban areas, moderate in rural areas",
+      "parkingAvailability": "Varies by city; limited in downtown areas",
+      "fuelCost": "$3.50 per gallon (average)",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Enterprise",
+          "Avis"
+        ],
+        "averageCosts": "$30-$70 per day",
+        "insuranceRequirements": "Liability insurance required"
+      },
+      "tips": [
+        "Consider renting a car for travel outside major cities.",
+        "Use apps like Waze for real-time traffic updates."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train",
+          "routes": [
+            "Amtrak Northeast Corridor",
+            "California Zephyr"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.amtrak.com",
+              "title": "Amtrak Website"
+            }
+          ],
+          "averageCost": "$50-$200",
+          "comfort": "High",
+          "duration": "Varies by route"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Greyhound",
+            "Megabus"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.greyhound.com",
+              "title": "Greyhound Website"
+            }
+          ],
+          "averageCost": "$20-$100",
+          "comfort": "Moderate",
+          "duration": "Varies by route"
+        },
+        {
+          "type": "Flight",
+          "routes": [
+            "Delta",
+            "American Airlines"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.delta.com",
+              "title": "Delta Website"
+            }
+          ],
+          "averageCost": "$100-$500",
+          "comfort": "High",
+          "duration": "1-6 hours"
+        }
+      ],
+      "tips": [
+        "Book in advance for the best prices.",
+        "Consider budget airlines for cost savings."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport in major cities",
+        "Ride-hailing services",
+        "Car rentals for road trips"
+      ],
+      "costEfficiency": "Public transport and ride-hailing are cost-effective for urban travel.",
+      "safetyTips": [
+        "Stay alert in crowded public transport stations.",
+        "Use reputable ride-hailing services."
+      ],
+      "accessibilityNotes": "Most public transport systems are accessible, but check specific routes for details."
+    },
+    "seasonalConsiderations": [
+      "Winter weather can affect travel in northern states.",
+      "Summer heat may impact vehicle performance in southern regions."
+    ],
+    "legal_notes": [
+      {
+        "title": "Traffic laws and regulations can vary by state.",
+        "source": "U.S. Department of Transportation"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "The United States experiences a wide range of climates due to its vast size and geographic diversity. From arid deserts to humid subtropical regions, expats can expect varied weather conditions depending on their location.",
+    "climate_classification": "Varies by region: humid continental, humid subtropical, arid, semi-arid, Mediterranean, and more.",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Winters can be cold and snowy in the northern and central regions, while milder in the southern states.",
+        "expat_considerations": [
+          "Prepare for snow and icy conditions in the north.",
+          "Heating costs can be significant in colder regions."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Spring is generally mild with increasing temperatures and frequent rain showers.",
+        "expat_considerations": [
+          "Allergy season can be intense due to pollen.",
+          "Flooding may occur in some regions."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 90,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 75,
+          "evening_percent": 55
+        },
+        "description": "Summers are hot and humid in the south, while the west can experience dry heat.",
+        "expat_considerations": [
+          "Air conditioning is essential in many areas.",
+          "Stay hydrated and use sunscreen."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Autumn brings cooler temperatures and vibrant foliage, especially in the northeast.",
+        "expat_considerations": [
+          "Prepare for hurricane season in the southeast.",
+          "Enjoy outdoor activities in mild weather."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 50,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "PM2.5",
+            "CO"
+          ]
+        },
+        {
+          "season": "Spring",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Ozone",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 70,
+          "primary_pollutants": [
+            "Ozone",
+            "PM2.5"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups may experience health effects.",
+        "Air quality can affect respiratory conditions."
+      ],
+      "best_regions": [
+        "Pacific Northwest",
+        "Northeast"
+      ],
+      "worst_regions": [
+        "California Central Valley",
+        "Industrial Midwest"
+      ]
+    },
+    "humidity_overview": "Humidity levels vary significantly across the country, with the southeast experiencing high humidity and the southwest being much drier.",
+    "natural_disasters": [
+      {
+        "type": "Hurricanes",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Southeast",
+          "Gulf Coast"
+        ],
+        "typical_season": [
+          "June",
+          "November"
+        ],
+        "preparation_tips": [
+          "Have an evacuation plan.",
+          "Stock emergency supplies."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ready.gov/hurricanes",
+            "title": "Ready.gov Hurricane Preparedness"
+          }
+        ]
+      },
+      {
+        "type": "Tornadoes",
+        "frequency": "Frequent",
+        "risk_level": "High",
+        "affected_regions": [
+          "Midwest",
+          "South"
+        ],
+        "typical_season": [
+          "March",
+          "June"
+        ],
+        "preparation_tips": [
+          "Identify a safe room.",
+          "Monitor weather alerts."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ready.gov/tornadoes",
+            "title": "Ready.gov Tornado Preparedness"
+          }
+        ]
+      },
+      {
+        "type": "Wildfires",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "West Coast",
+          "Southwest"
+        ],
+        "typical_season": [
+          "May",
+          "October"
+        ],
+        "preparation_tips": [
+          "Create a defensible space around your home.",
+          "Have an evacuation plan."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ready.gov/wildfires",
+            "title": "Ready.gov Wildfire Preparedness"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Northeast",
+        "cities": [
+          "New York",
+          "Boston",
+          "Philadelphia"
+        ],
+        "climate_type": "Humid Continental",
+        "description": "Cold winters with snow, warm and humid summers.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Distinct four seasons",
+          "Heavy snowfall in winter"
+        ]
+      },
+      {
+        "region": "Southeast",
+        "cities": [
+          "Miami",
+          "Atlanta",
+          "Charlotte"
+        ],
+        "climate_type": "Humid Subtropical",
+        "description": "Hot, humid summers and mild winters.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "High humidity",
+          "Hurricane risk"
+        ]
+      },
+      {
+        "region": "West Coast",
+        "cities": [
+          "Los Angeles",
+          "San Francisco",
+          "Seattle"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Mild, wet winters and dry summers.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Drier climate",
+          "Mild temperatures year-round"
+        ]
+      },
+      {
+        "region": "Midwest",
+        "cities": [
+          "Chicago",
+          "Detroit",
+          "Minneapolis"
+        ],
+        "climate_type": "Humid Continental",
+        "description": "Cold, snowy winters and hot, humid summers.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Severe winter weather",
+          "Tornado risk"
+        ]
+      },
+      {
+        "region": "Southwest",
+        "cities": [
+          "Phoenix",
+          "Las Vegas",
+          "Albuquerque"
+        ],
+        "climate_type": "Arid",
+        "description": "Hot, dry summers and mild winters.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Low humidity",
+          "Extreme heat in summer"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring",
+      "Autumn"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "West Coast",
+          "Pacific Northwest"
+        ],
+        "why": "Mild temperatures and less extreme weather conditions."
+      },
+      {
+        "preference": "Cultural Opportunities",
+        "regions": [
+          "Northeast",
+          "California"
+        ],
+        "why": "Rich cultural heritage and diverse communities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Heavy coat",
+          "Gloves",
+          "Thermal wear"
+        ],
+        "optional": [
+          "Snow boots",
+          "Scarf"
+        ]
+      },
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Raincoat",
+          "Umbrella"
+        ],
+        "optional": [
+          "Sweater",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Shorts",
+          "T-shirts",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Jacket",
+          "Long pants",
+          "Sweater"
+        ],
+        "optional": [
+          "Scarf",
+          "Boots"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Allergy sufferers should prepare for high pollen levels in spring.",
+      "Heat-related illnesses can occur in summer; stay hydrated."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-related emergencies may require adherence to local evacuation orders and safety guidelines.",
+        "source": "Federal Emergency Management Agency"
+      }
+    ]
+  }
+}

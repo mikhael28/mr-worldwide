@@ -1,0 +1,4518 @@
+{
+  "country_code": "BD",
+  "country": "Bangladesh",
+  "banking": {
+    "country_code": "BD",
+    "country": "Bangladesh",
+    "summary": "A developing banking system with a mix of local and international banks. The banking sector is regulated by Bangladesh Bank and offers various services for expatriates.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current",
+          "Foreign Currency"
+        ],
+        "additional_documents": [
+          "Employment letter",
+          "Work permit"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Student"
+        ],
+        "additional_documents": [
+          "University enrollment letter",
+          "Student ID"
+        ]
+      },
+      {
+        "visa_type": "Business Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current",
+          "Business"
+        ],
+        "additional_documents": [
+          "Business registration",
+          "Trade license"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Valid passport with visa",
+      "Proof of address (utility bill or rental agreement)",
+      "Employment letter or business registration",
+      "Two passport-sized photographs",
+      "Initial deposit (varies by bank)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "India",
+        "UK",
+        "Canada",
+        "Germany",
+        "France"
+      ],
+      "reporting_requirements": [
+        "Annual tax return required for residents",
+        "Foreign income must be declared",
+        "Bank interest is taxable"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "আমি একটি ব্যাংক অ্যাকাউন্ট খুলতে চাই",
+          "pronunciation": "Ami ekta bank account khulte chai"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "আমার কী কী কাগজপত্র লাগবে?",
+          "pronunciation": "Amar ki ki kagjopotro lagbe?"
+        },
+        {
+          "phrase": "Can I transfer money internationally?",
+          "translation": "আমি কি আন্তর্জাতিকভাবে টাকা পাঠাতে পারি?",
+          "pronunciation": "Ami ki antorjatikbhabe taka pathate pari?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 5:00 PM, Sunday-Thursday",
+      "Friday is a half-day (9:00 AM - 1:00 PM)",
+      "Bengali is the primary language used in banks, but English is widely spoken",
+      "Personal relationships are important in banking",
+      "Cash is still widely used, though digital payments are growing",
+      "Expect longer processing times for international transfers"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Exchange Regulations",
+        "content": [
+          "Bangladesh Bank regulates foreign exchange transactions",
+          "Large transfers may require approval",
+          "May delay international transfers"
+        ],
+        "links": []
+      },
+      {
+        "title": "Anti-Money Laundering",
+        "content": [
+          "Strict AML regulations require detailed documentation for large transactions",
+          "Additional paperwork for significant transfers"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Sonali Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.sonalibank.com.bd",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 5000,
+          "currency": "BDT"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Foreign Currency",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Employment letter",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Gulshan",
+          "Banani",
+          "Dhanmondi",
+          "Uttara"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 200,
+          "international_transfer_outgoing": 1000,
+          "international_transfer_incoming": 500,
+          "atm_withdrawal_domestic": 10,
+          "atm_withdrawal_international": 200,
+          "currency": "BDT"
+        },
+        "locations": {
+          "headquarters": "Dhaka",
+          "branch_locator_url": "https://www.sonalibank.com.bd/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Standard Chartered Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.sc.com/bd",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 100000,
+          "currency": "BDT"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Premium",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Employment letter",
+          "Proof of address",
+          "Income certificate"
+        ],
+        "branches_in_expat_areas": [
+          "Gulshan",
+          "Banani",
+          "Dhanmondi"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 500,
+          "international_transfer_outgoing": 2000,
+          "international_transfer_incoming": 1000,
+          "atm_withdrawal_domestic": 25,
+          "atm_withdrawal_international": 300,
+          "currency": "BDT"
+        },
+        "locations": {
+          "headquarters": "Dhaka",
+          "branch_locator_url": "https://www.sc.com/bd/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "HSBC Bangladesh",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.com.bd",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100000,
+          "checking": 200000,
+          "currency": "BDT"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Premium",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Employment letter",
+          "Proof of address",
+          "Income certificate"
+        ],
+        "branches_in_expat_areas": [
+          "Gulshan",
+          "Banani"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 800,
+          "international_transfer_outgoing": 2500,
+          "international_transfer_incoming": 1200,
+          "atm_withdrawal_domestic": 30,
+          "atm_withdrawal_international": 350,
+          "currency": "BDT"
+        },
+        "locations": {
+          "headquarters": "Dhaka",
+          "branch_locator_url": "https://www.hsbc.com.bd/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Dutch-Bangla Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.dutchbanglabank.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 5000,
+          "checking": 10000,
+          "currency": "BDT"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Student",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Employment letter",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Gulshan",
+          "Banani",
+          "Dhanmondi",
+          "Uttara"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 300,
+          "international_transfer_outgoing": 1200,
+          "international_transfer_incoming": 600,
+          "atm_withdrawal_domestic": 15,
+          "atm_withdrawal_international": 250,
+          "currency": "BDT"
+        },
+        "locations": {
+          "headquarters": "Dhaka",
+          "branch_locator_url": "https://www.dutchbanglabank.com/branch-locator"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A rich and diverse cuisine influenced by Bengali traditions, featuring rice, fish, and aromatic spices. The cuisine is known for its complex flavors and use of mustard oil and panch phoron spice blend.",
+    "cost_of_living": {
+      "budget_meal": "BDT 100-200",
+      "mid_range_meal": "BDT 300-600",
+      "high_end_meal": "BDT 800+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Dhaka",
+        "description": "Urban cuisine with Mughal influences, featuring rich curries and biryanis",
+        "signature_dishes": [
+          {
+            "name": "Dhaka Biryani",
+            "description": "Aromatic rice dish with meat, potatoes, and boiled eggs",
+            "typical_price_range": "BDT 150-300",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Kacchi Biryani",
+            "description": "Layered rice and meat dish cooked together",
+            "typical_price_range": "BDT 200-400",
+            "spice_level": "Medium-Hot",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Chittagong",
+        "description": "Coastal cuisine with emphasis on seafood and coconut",
+        "signature_dishes": [
+          {
+            "name": "Chittagong Fish Curry",
+            "description": "Spicy fish curry with coconut milk and local spices",
+            "typical_price_range": "BDT 120-250",
+            "spice_level": "Hot",
+            "dietary_notes": [
+              "Contains fish",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Mezbani Beef",
+            "description": "Traditional beef dish cooked with aromatic spices",
+            "typical_price_range": "BDT 180-350",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains beef",
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Sylhet",
+        "description": "Tea garden region with unique spice blends and tea-infused dishes",
+        "signature_dishes": [
+          {
+            "name": "Sylheti Pitha",
+            "description": "Traditional rice cakes with various fillings",
+            "typical_price_range": "BDT 50-100",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Sylheti Tea Fish",
+            "description": "Fish cooked with tea leaves and local spices",
+            "typical_price_range": "BDT 150-280",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains fish",
+              "Gluten-free"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice (especially aromatic varieties like Basmati)",
+      "Fish (especially hilsa, rohu, and catla)",
+      "Lentils (dal)",
+      "Mustard oil",
+      "Panch phoron (five-spice blend)",
+      "Turmeric",
+      "Cumin",
+      "Coriander",
+      "Ginger",
+      "Garlic",
+      "Onions",
+      "Green chilies"
+    ],
+    "common_cooking_methods": [
+      "Bhuna (slow cooking with spices)",
+      "Bhapa (steaming)",
+      "Jhol (watery curry)",
+      "Bhorta (mashed preparations)",
+      "Torkari (vegetable dishes)",
+      "Frying in mustard oil"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Widely available vegetarian options with rice and lentils",
+        "common_options": [
+          "Dal bhat",
+          "Vegetable curries",
+          "Pitha",
+          "Chutneys"
+        ],
+        "challenges": [
+          "Limited variety in some areas",
+          "Fish sauce used in some dishes"
+        ],
+        "tips": [
+          "Ask for 'shuddho' (pure vegetarian)",
+          "Check ingredients in processed foods"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Most meat is halal, with pork rarely available",
+        "common_options": [
+          "Beef",
+          "Chicken",
+          "Mutton",
+          "Fish"
+        ],
+        "challenges": [
+          "Some restaurants may not be certified halal"
+        ],
+        "tips": [
+          "Look for halal certification",
+          "Ask about meat sources"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Many traditional dishes are naturally gluten-free",
+        "common_options": [
+          "Rice dishes",
+          "Lentil curries",
+          "Fish preparations",
+          "Most vegetables"
+        ],
+        "challenges": [
+          "Some breads and snacks contain wheat"
+        ],
+        "tips": [
+          "Stick to rice-based dishes",
+          "Avoid bread and pastries"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally not safe to drink",
+        "High food safety standards in restaurants",
+        "Street food is generally safe in urban areas",
+        "Avoid raw vegetables unless properly washed"
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas",
+        "Choose busy stalls with high turnover",
+        "Avoid food that has been sitting out",
+        "Prefer hot, freshly cooked items"
+      ],
+      "water_safety": "Bottled water recommended",
+      "common_issues": [
+        "Occasional stomach upset from spicy food",
+        "Water-borne illnesses in rural areas"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Dhaka Medical College Hospital",
+          "Square Hospital",
+          "Apollo Hospital"
+        ],
+        "poison_control": "Emergency: 999"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Widely available",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Golden Dragon",
+            "location": "Gulshan, Dhaka",
+            "price_range": "BDT 500-1000",
+            "description": "Authentic Chinese cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Very common",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Kasturi",
+            "location": "Dhanmondi, Dhaka",
+            "price_range": "BDT 300-600",
+            "description": "North Indian specialties"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Thai",
+        "availability": "Available in major cities",
+        "price_comparison": "Expensive",
+        "notable_restaurants": [
+          {
+            "name": "Thai Garden",
+            "location": "Banani, Dhaka",
+            "price_range": "BDT 600-1200",
+            "description": "Authentic Thai cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Western",
+        "availability": "Available in major cities",
+        "price_comparison": "Expensive",
+        "notable_restaurants": [
+          {
+            "name": "Pizza Hut",
+            "location": "Multiple locations",
+            "price_range": "BDT 400-800",
+            "description": "International pizza chain"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Shwapno",
+        "Agora",
+        "Meena Bazar",
+        "Nandan"
+      ],
+      "local_markets": [
+        {
+          "name": "Kawran Bazar",
+          "location": "Dhaka",
+          "specialty": "Fresh vegetables and fruits",
+          "operating_hours": "6:00 AM - 8:00 PM"
+        },
+        {
+          "name": "Karwan Bazar Fish Market",
+          "location": "Dhaka",
+          "specialty": "Fresh fish and seafood",
+          "operating_hours": "5:00 AM - 7:00 PM"
+        },
+        {
+          "name": "New Market",
+          "location": "Dhaka",
+          "specialty": "General groceries and household items",
+          "operating_hours": "9:00 AM - 9:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Daraz",
+        "Foodpanda",
+        "HungryNaki"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common and expected",
+        "Eating with hands is traditional but utensils are also used",
+        "Guests are always offered food and drink",
+        "It's polite to try everything offered"
+      ],
+      "tipping_practices": "Expected in restaurants (10%)",
+      "table_manners": [
+        "Use of hands is common, but utensils are also used",
+        "Wash hands before eating",
+        "Don't waste food",
+        "Finish everything on your plate"
+      ],
+      "cultural_notes": [
+        "Food is central to social gatherings",
+        "Refusing food can be considered rude",
+        "Compliment the cook",
+        "Ask for recipes as a sign of appreciation"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Monsoon",
+        "foods": [
+          "Ilish fish",
+          "Panta bhat",
+          "Green mango chutney"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Pitha",
+          "Date palm juice",
+          "Winter vegetables"
+        ]
+      },
+      {
+        "season": "Spring",
+        "foods": [
+          "Fresh jackfruit",
+          "Mango",
+          "Lychee"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Bengal Spice Cooking School",
+        "location": "Gulshan, Dhaka",
+        "focus": "Traditional Bengali cuisine",
+        "price_range": "BDT 2000-5000",
+        "languages_offered": [
+          "English",
+          "Bengali"
+        ]
+      },
+      {
+        "name": "Dhaka Culinary Institute",
+        "location": "Banani, Dhaka",
+        "focus": "Modern and traditional cooking",
+        "price_range": "BDT 3000-8000",
+        "languages_offered": [
+          "English",
+          "Bengali"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Foodpanda",
+      "HungryNaki",
+      "Pathao Food",
+      "Shohoz Food"
+    ]
+  },
+  "cultural": {
+    "country": "Bangladesh",
+    "summary": "A vibrant culture known for its rich history, music, and festivals. Bangladesh has a diverse cultural heritage influenced by Bengali traditions, Islamic practices, and regional customs.",
+    "calendar_system": {
+      "primary": "Bengali",
+      "secondary": "Gregorian",
+      "offset": 593
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "স্বাধীনতা দিবস",
+        "description": "Commemorates the declaration of independence from Pakistan in 1971",
+        "date": {
+          "fixed_date": "March 26",
+          "date_description": "March 26th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National independence and sovereignty",
+        "typical_activities": [
+          "Flag hoisting ceremonies",
+          "Parades",
+          "Cultural programs",
+          "Political speeches"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Dhaka",
+            "Chittagong",
+            "Sylhet"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation recommended",
+            "Avoid political discussions"
+          ]
+        }
+      },
+      {
+        "name": "Victory Day",
+        "local_name": "বিজয় দিবস",
+        "description": "Celebrates the victory over Pakistan in the Liberation War",
+        "date": {
+          "fixed_date": "December 16",
+          "date_description": "December 16th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Victory in the Liberation War of 1971",
+        "typical_activities": [
+          "Victory parades",
+          "Memorial services",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Dhaka",
+            "Chittagong"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation",
+            "Learn about the historical significance"
+          ]
+        }
+      },
+      {
+        "name": "Language Martyrs' Day",
+        "local_name": "আন্তর্জাতিক মাতৃভাষা দিবস",
+        "description": "Honors those who died for the Bengali language movement",
+        "date": {
+          "fixed_date": "February 21",
+          "date_description": "February 21st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Recognition of Bengali language rights",
+        "typical_activities": [
+          "Flower offerings at Shaheed Minar",
+          "Cultural programs",
+          "Language competitions"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Dhaka",
+            "All district headquarters"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful participation in memorial services",
+            "Learn about language history"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Pohela Boishakh",
+        "local_name": "পহেলা বৈশাখ",
+        "description": "Bengali New Year celebration marking the first day of the Bengali calendar",
+        "date": {
+          "fixed_date": "April 14",
+          "date_description": "April 14th annually (Bengali New Year)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Cultural celebration of Bengali identity and heritage",
+        "typical_activities": [
+          "Mangal Shobhajatra parade",
+          "Traditional music and dance",
+          "Special meals",
+          "Wearing traditional attire"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Dhaka",
+            "Chittagong",
+            "Sylhet"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Wear traditional clothes if comfortable",
+            "Join in cultural activities",
+            "Try traditional foods"
+          ]
+        }
+      },
+      {
+        "name": "Eid-ul-Fitr",
+        "local_name": "ঈদুল ফিতর",
+        "description": "Islamic festival marking the end of Ramadan fasting month",
+        "date": {
+          "lunar_date": "1st Shawwal",
+          "date_description": "Varies annually based on Islamic lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Religious celebration and family gathering",
+        "typical_activities": [
+          "Eid prayers",
+          "Family gatherings",
+          "Feasting",
+          "Gift giving",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "All cities and villages"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect religious customs",
+            "Accept invitations to Eid celebrations",
+            "Dress modestly"
+          ]
+        }
+      },
+      {
+        "name": "Eid-ul-Adha",
+        "local_name": "ঈদুল আযহা",
+        "description": "Islamic festival of sacrifice commemorating Prophet Ibrahim's willingness to sacrifice his son",
+        "date": {
+          "lunar_date": "10th Dhul Hijjah",
+          "date_description": "Varies annually based on Islamic lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Religious sacrifice and charity",
+        "typical_activities": [
+          "Eid prayers",
+          "Animal sacrifice",
+          "Charity distribution",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "All cities and villages"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious practices",
+            "Avoid areas where sacrifices occur if uncomfortable"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Rash Mela",
+        "local_name": "রাস মেলা",
+        "description": "Traditional fair celebrating the love story of Radha and Krishna",
+        "date": {
+          "lunar_date": "Full moon of Kartik",
+          "date_description": "Varies annually based on Hindu lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Cultural and religious celebration",
+        "typical_activities": [
+          "Traditional fairs",
+          "Cultural performances",
+          "Religious ceremonies"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Dhaka",
+            "Chittagong",
+            "Sylhet"
+          ],
+          "main_celebration_locations": [
+            "Dhakeshwari Temple",
+            "Various Hindu temples"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious customs",
+            "Dress modestly",
+            "Ask permission before taking photos"
+          ]
+        }
+      },
+      {
+        "name": "Buddha Purnima",
+        "local_name": "বুদ্ধ পূর্ণিমা",
+        "description": "Buddhist festival celebrating the birth, enlightenment, and death of Buddha",
+        "date": {
+          "lunar_date": "Full moon of Baishakh",
+          "date_description": "Varies annually based on Buddhist lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Buddhist religious celebration",
+        "typical_activities": [
+          "Temple visits",
+          "Meditation",
+          "Charity",
+          "Cultural programs"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Chittagong Hill Tracts",
+            "Dhaka"
+          ],
+          "main_celebration_locations": [
+            "Buddhist temples",
+            "Ramu Buddhist Temple"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect Buddhist customs",
+            "Remove shoes before entering temples",
+            "Dress modestly"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "local_name": "রমজান",
+        "description": "Islamic month of fasting from dawn to sunset",
+        "date": {
+          "lunar_date": "9th month of Islamic calendar",
+          "date_description": "Varies annually based on Islamic lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Islamic month of fasting and spiritual reflection",
+        "typical_activities": [
+          "Fasting from dawn to sunset",
+          "Evening prayers",
+          "Charity",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "All cities and villages"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect fasting customs",
+            "Avoid eating in public during daylight",
+            "Business hours may be adjusted"
+          ]
+        }
+      },
+      {
+        "name": "Durga Puja",
+        "local_name": "দুর্গা পূজা",
+        "description": "Hindu festival celebrating the victory of Goddess Durga over evil",
+        "date": {
+          "lunar_date": "7th-10th day of Ashwin",
+          "date_description": "Varies annually based on Hindu lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Hindu religious celebration",
+        "typical_activities": [
+          "Temple ceremonies",
+          "Cultural programs",
+          "Processions",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Dhaka",
+            "Chittagong",
+            "Sylhet"
+          ],
+          "main_celebration_locations": [
+            "Dhakeshwari Temple",
+            "Various Hindu temples"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious customs",
+            "Dress modestly",
+            "Ask permission before entering temples"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Religious Observances",
+        "content": [
+          "Respect for all religious practices is expected",
+          "Business hours may be adjusted during major religious festivals",
+          "Public displays of affection should be avoided during religious events"
+        ],
+        "links": []
+      },
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Dress modestly, especially during religious events",
+          "Ask permission before taking photos of religious ceremonies",
+          "Respect local customs and traditions"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 14. The system follows a 5+5+2 structure with primary, secondary, and higher secondary levels. English-medium schools are popular among expatriates.",
+    "structure": {
+      "levels": [
+        "Primary (Class 1-5)",
+        "Secondary (Class 6-10)",
+        "Higher Secondary (Class 11-12)",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6-14",
+      "progression_path": "National curriculum with standardized examinations"
+    },
+    "school_types": [
+      {
+        "name": "Government Schools",
+        "description": "Free public schools following national curriculum",
+        "curriculum": [
+          "Bengali National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Bengali"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Birth certificate",
+          "Previous school records",
+          "Residence proof"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Dhaka Government High School",
+          "Chittagong Government High School"
+        ]
+      },
+      {
+        "name": "English Medium Schools",
+        "description": "Private schools with English instruction",
+        "curriculum": [
+          "Bengali National Curriculum",
+          "International Curricula"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Bengali"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BDT 50,000-200,000/year",
+        "admission_requirements": [
+          "Previous school records",
+          "English proficiency test",
+          "Interview"
+        ],
+        "availability": "Available in major cities",
+        "notable_examples": [
+          "Scholastica",
+          "Sunbeams",
+          "Mastermind"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula",
+        "curriculum": [
+          "IB",
+          "IGCSE",
+          "American High School Diploma"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BDT 300,000-800,000/year",
+        "admission_requirements": [
+          "Previous school records",
+          "English proficiency",
+          "Interview",
+          "Standardized tests"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "American International School",
+          "International School Dhaka",
+          "AISD"
+        ]
+      },
+      {
+        "name": "Madrasa",
+        "description": "Islamic religious schools",
+        "curriculum": [
+          "Religious Education",
+          "Bengali National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Bengali",
+          "Arabic"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "BDT 10,000-50,000/year",
+        "admission_requirements": [
+          "Birth certificate",
+          "Religious background",
+          "Interview"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Alia Madrasa",
+          "Qawmi Madrasa"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Bengali national curriculum with emphasis on Bengali language and culture",
+      "international_curricula": [
+        "IB (International Baccalaureate)",
+        "IGCSE",
+        "American High School Diploma",
+        "Cambridge International"
+      ],
+      "language_requirements": "Bengali required in public schools, English in private schools",
+      "examination_systems": [
+        "Primary Education Completion (PEC) - Required for secondary admission",
+        "Junior School Certificate (JSC) - Required for secondary admission",
+        "Secondary School Certificate (SSC) - Required for higher secondary admission",
+        "Higher Secondary Certificate (HSC) - Required for university admission"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January-December",
+      "terms": [
+        "First Term (January-June)",
+        "Second Term (July-December)"
+      ],
+      "major_holidays": [
+        "Summer vacation (June-July)",
+        "Winter vacation (December-January)",
+        "Eid holidays",
+        "Independence Day",
+        "Victory Day"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded universities with low fees",
+          "notable_examples": [
+            "University of Dhaka",
+            "University of Chittagong",
+            "Bangladesh University of Engineering and Technology"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions with modern facilities and higher fees",
+          "notable_examples": [
+            "BRAC University",
+            "North South University",
+            "American International University-Bangladesh"
+          ]
+        },
+        {
+          "name": "International Branch Campuses",
+          "description": "International university branches with global standards",
+          "notable_examples": [
+            "Monash University Malaysia",
+            "University of London International Programmes"
+          ]
+        }
+      ],
+      "international_programs": [
+        "BRAC University - Business, Engineering, Arts, Social Sciences",
+        "North South University - Business, Engineering, Pharmacy, Arts",
+        "American International University-Bangladesh - Business, Engineering, Arts, Sciences"
+      ],
+      "admission_requirements": [
+        "HSC certificate or equivalent",
+        "English proficiency (IELTS/TOEFL for international programs)",
+        "Entrance examination",
+        "Interview (for private universities)",
+        "Financial documentation"
+      ],
+      "visa_information": "Student visa required for non-Bangladeshi residents, valid for duration of study program"
+    },
+    "special_education": {
+      "services_available": [
+        "Limited special education programs",
+        "Some private schools offer support services",
+        "NGOs provide specialized education"
+      ],
+      "schools": [
+        "Proyash Institute of Special Education - Dhaka",
+        "Bangladesh Protibondhi Foundation - Dhaka",
+        "Society for the Welfare of the Intellectually Disabled - Chittagong"
+      ],
+      "legal_rights": "Limited legal framework for special education rights"
+    },
+    "language_considerations": [
+      "Bengali required for public schools",
+      "English instruction available in private schools",
+      "International schools offer English-only instruction",
+      "Language support available in major cities"
+    ],
+    "registration_process": [
+      "Submit application with required documents",
+      "Pay registration fees",
+      "Attend interview (if required)",
+      "Complete enrollment procedures",
+      "Obtain student ID and uniform"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: BDT 50,000-200,000/year",
+        "International schools: BDT 300,000-800,000/year"
+      ],
+      "additional_costs": [
+        "Books and supplies: BDT 5,000-20,000/year",
+        "Uniforms: BDT 2,000-5,000/year",
+        "Transportation: BDT 10,000-30,000/year",
+        "Meals: BDT 15,000-25,000/year"
+      ],
+      "financial_aid_options": [
+        "Government scholarships for meritorious students",
+        "Private school scholarships",
+        "International school financial aid",
+        "NGO support for underprivileged students"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education oversees all schools",
+      "International schools accredited by international bodies",
+      "University Grants Commission regulates higher education",
+      "Private universities require government approval"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Requirements",
+        "content": [
+          "Compulsory education until age 14",
+          "Foreign students need proper documentation",
+          "International schools require special permits"
+        ],
+        "links": []
+      },
+      {
+        "title": "Visa Requirements",
+        "content": [
+          "Student visa required for long-term study",
+          "Proper documentation needed for enrollment",
+          "Health insurance recommended"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Job market is growing, with opportunities in textiles, IT, and manufacturing. Foreign workers need proper permits and face some restrictions. The government is actively promoting foreign investment and skilled labor immigration.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years",
+      "application_process": [
+        "Employer must apply for work permit on behalf of foreign employee",
+        "Submit application to Bangladesh Investment Development Authority (BIDA)",
+        "Provide required documentation including employment contract",
+        "Pay application fees",
+        "Wait for approval from relevant ministries"
+      ],
+      "requirements": [
+        "Valid passport with minimum 6 months validity",
+        "Employment contract from Bangladeshi employer",
+        "Educational certificates and professional qualifications",
+        "Medical certificate",
+        "Police clearance certificate from home country",
+        "Proof of financial means"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "BDT 10,000-20,000",
+      "renewal_process": [
+        "Apply for renewal 3 months before expiry",
+        "Submit updated employment contract",
+        "Provide updated medical certificate",
+        "Pay renewal fees"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Restrictions",
+          "content": [
+            "Work permit is tied to specific employer and job",
+            "Cannot change jobs without new permit",
+            "Must leave country if permit expires"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Employment Visa",
+        "purpose": "For foreign workers with job offers",
+        "eligibility": [
+          "Job offer from Bangladeshi employer",
+          "Required qualifications and experience",
+          "Clean criminal record",
+          "Good health"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Full work rights for specified employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "For business activities and investment",
+        "eligibility": [
+          "Business invitation from Bangladeshi company",
+          "Proof of business activities",
+          "Financial capacity"
+        ],
+        "duration": "3-6 months",
+        "extendable": true,
+        "extension_duration": "3-6 months",
+        "work_rights": "Limited to business activities",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Investor Visa",
+        "purpose": "For foreign investors",
+        "eligibility": [
+          "Minimum investment of USD 75,000",
+          "Business plan approved by BIDA",
+          "Clean criminal record"
+        ],
+        "duration": "3-5 years",
+        "extendable": true,
+        "extension_duration": "3-5 years",
+        "work_rights": "Can work in own business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 182 days or more in a year",
+        "Non-resident if present for less than 182 days",
+        "Residents taxed on worldwide income",
+        "Non-residents taxed only on Bangladesh-sourced income"
+      ],
+      "income_tax_rates": "Progressive 10-30% for residents, 30% for non-residents",
+      "tax_year": "Calendar year (July 1 - June 30)",
+      "filing_deadlines": [
+        "September 30 for individuals",
+        "December 31 for companies"
+      ],
+      "tax_treaties": [
+        "India",
+        "UK",
+        "Canada",
+        "Germany",
+        "France",
+        "Sweden",
+        "Singapore",
+        "Malaysia"
+      ],
+      "special_expat_provisions": [
+        "Foreign income exemption for first 3 years",
+        "Special rates for certain professionals",
+        "Tax credit for foreign taxes paid"
+      ],
+      "double_taxation_agreements": [
+        "India",
+        "UK",
+        "Canada",
+        "Germany",
+        "France",
+        "Sweden",
+        "Singapore",
+        "Malaysia"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Compliance",
+          "content": [
+            "Annual tax return required for residents",
+            "Withholding tax on salary payments",
+            "Penalties for late filing"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Maternity benefits",
+        "Disability benefits",
+        "Old age pension"
+      ],
+      "contribution_rates": "5% employee, 10% employer",
+      "exemptions": [
+        "Diplomatic personnel",
+        "Short-term workers (less than 6 months)",
+        "Certain international organizations"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Benefits",
+          "content": [
+            "Benefits available after minimum contribution period",
+            "Healthcare coverage includes family members",
+            "Benefits portable to some countries"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business visa or work permit required",
+        "Must register as self-employed",
+        "Tax registration mandatory"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with Registrar of Joint Stock Companies",
+        "Obtain tax identification number",
+        "Register for VAT if applicable",
+        "Open business bank account"
+      ],
+      "taxation": "Self-employed tax rates apply (progressive 10-30%)",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Must maintain proper business records",
+            "Quarterly tax payments required",
+            "VAT registration if turnover exceeds threshold"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "Taxed on Bangladesh-sourced income only",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available",
+            "Tourist visa allows 90-day stay",
+            "Work permit required for any work activities"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "BDT 8,000/month (2024)",
+      "working_hours": "48 hours/week maximum",
+      "overtime_regulations": "Paid overtime for hours exceeding 48/week",
+      "paid_leave_entitlement": "14 days/year minimum",
+      "maternity_paternity_leave": "16 weeks maternity, 3 days paternity",
+      "termination_rules": "Notice period required (1-3 months depending on service length)",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "Equal pay for equal work",
+            "Protection against unfair dismissal",
+            "Right to join trade unions",
+            "Safe working conditions required"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors restricted to locals only",
+        "Foreign ownership limits in certain industries",
+        "Local partner required for some business types"
+      ],
+      "company_types": [
+        "Private Limited Company",
+        "Public Limited Company",
+        "Sole Proprietorship",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "BDT 50,000 for Private Limited Company",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Registration with Registrar of Joint Stock Companies required",
+            "Tax registration mandatory",
+            "VAT registration if applicable",
+            "Work permits required for foreign staff"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law Compliance",
+        "content": [
+          "Strict compliance with labor laws required",
+          "Regular audits by labor department",
+          "Penalties for non-compliance"
+        ],
+        "links": []
+      },
+      {
+        "title": "Work Visa Requirements",
+        "content": [
+          "Work permit must be obtained before arrival",
+          "Cannot work on tourist visa",
+          "Proper documentation essential"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Bangladesh",
+    "summary": "Polite and hospitable culture with strong family values. Respect for elders and religious practices is paramount. Personal relationships are crucial in both social and business contexts.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshake is common among men",
+          "Women may prefer verbal greetings",
+          "Elders are greeted first",
+          "Use 'Assalamu alaikum' (peace be upon you) for Muslims",
+          "Use 'Nomoshkar' for Hindus"
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Urban areas",
+            "variation": "More Western-style handshakes"
+          },
+          {
+            "region": "Rural areas",
+            "variation": "More traditional greetings with folded hands"
+          }
+        ]
+      },
+      {
+        "context": "Family and Relationships",
+        "practices": [
+          "Family is the center of social life",
+          "Respect for elders is mandatory",
+          "Extended family relationships are important",
+          "Personal relationships take precedence over business"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Guests are always offered food and drink",
+          "Refusing hospitality can be considered rude",
+          "It's polite to accept at least a drink",
+          "Compliment the host's cooking"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Showing the soles of your feet",
+        "severity": "Moderate",
+        "context": "General social interaction",
+        "recommendation": "Keep feet on the ground and avoid pointing them at people"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Avoid kissing, hugging, or holding hands in public"
+      },
+      {
+        "description": "Criticizing religion or religious practices",
+        "severity": "Severe",
+        "context": "Any social setting",
+        "recommendation": "Show respect for all religious practices and avoid criticism"
+      },
+      {
+        "description": "Using the left hand for eating or giving",
+        "severity": "Mild",
+        "context": "Dining and social interaction",
+        "recommendation": "Use right hand for eating and giving items to others"
+      },
+      {
+        "description": "Pointing with index finger",
+        "severity": "Mild",
+        "context": "General interaction",
+        "recommendation": "Use open hand or thumb to point"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Dress formally and conservatively",
+        "Greet the most senior person first",
+        "Exchange business cards with both hands",
+        "Allow time for relationship building before business"
+      ],
+      "gift_giving": [
+        "Gifts are appreciated but not expected",
+        "Avoid alcohol unless you know the person well",
+        "Flowers or sweets are good choices",
+        "Present gifts with both hands",
+        "Don't open gifts immediately"
+      ],
+      "negotiation_style": [
+        "Relationship-based rather than task-oriented",
+        "Patience is important",
+        "Avoid aggressive or confrontational approaches",
+        "Decisions may take time",
+        "Personal relationships influence business decisions"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Receive with both hands",
+        "Take time to read the card",
+        "Don't write on business cards",
+        "Keep cards in a proper holder"
+      ],
+      "dress_code": "Business formal - conservative suits, modest attire"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wash hands before eating",
+        "Use right hand for eating",
+        "Wait for the host to start eating",
+        "Don't waste food",
+        "Finish everything on your plate"
+      ],
+      "common_dishes": [
+        "Rice and dal (lentils)",
+        "Fish curry",
+        "Vegetable preparations",
+        "Biryani",
+        "Roti (bread)"
+      ],
+      "dining_customs": [
+        "Sharing food is common",
+        "Guests are served first",
+        "It's polite to try everything offered",
+        "Compliment the cook",
+        "Don't start eating until everyone is served"
+      ],
+      "tipping_practices": "Expected in restaurants (10%), not expected in homes"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Assalamu alaikum",
+          "pronunciation": "Ah-sah-lah-moo ah-lay-kum",
+          "meaning": "Peace be upon you",
+          "context": "Greeting among Muslims"
+        },
+        {
+          "phrase": "Nomoshkar",
+          "pronunciation": "No-mosh-kar",
+          "meaning": "Greetings",
+          "context": "Greeting among Hindus"
+        },
+        {
+          "phrase": "Ami bujhte parchi na",
+          "pronunciation": "Ah-mee boojh-teh par-chi na",
+          "meaning": "I don't understand",
+          "context": "When you don't understand something"
+        },
+        {
+          "phrase": "Dhonnobad",
+          "pronunciation": "Dhon-no-bad",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Apa (elder sister)",
+        "Bhai (elder brother)",
+        "Uncle/Aunty for elders",
+        "Sir/Madam in formal settings"
+      ],
+      "tone_and_volume": "Moderate volume, respectful tone, avoid loud speaking",
+      "taboo_topics": [
+        "Criticism of religion",
+        "Political controversies",
+        "Personal family matters",
+        "Negative comments about Bangladesh"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding head side to side",
+          "meaning": "Yes or agreement",
+          "appropriate_use": "When agreeing or acknowledging",
+          "avoid": false
+        },
+        {
+          "description": "Folded hands greeting",
+          "meaning": "Respectful greeting",
+          "appropriate_use": "When greeting elders or in religious contexts",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude gesture",
+          "appropriate_use": "Never",
+          "avoid": true
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Good or approval",
+          "appropriate_use": "Casual settings",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Close - people stand closer than in Western cultures",
+      "touching": "Common among same gender, avoid opposite gender touching",
+      "eye_contact": "Direct eye contact is respectful, but not too intense"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Hinduism",
+        "Buddhism",
+        "Christianity"
+      ],
+      "common_practices": [
+        "Daily prayers for Muslims",
+        "Temple visits for Hindus",
+        "Respect for all religious practices",
+        "Modest dress in religious places"
+      ],
+      "holy_sites_etiquette": [
+        "Remove shoes before entering",
+        "Dress modestly",
+        "Don't take photos without permission",
+        "Maintain silence",
+        "Follow local customs"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid-ul-Fitr",
+          "date_or_period": "Varies (end of Ramadan)",
+          "significance": "End of fasting month",
+          "public_observances": "Family gatherings, feasting, charity"
+        },
+        {
+          "name": "Eid-ul-Adha",
+          "date_or_period": "Varies (Islamic calendar)",
+          "significance": "Festival of sacrifice",
+          "public_observances": "Animal sacrifice, charity, family gatherings"
+        },
+        {
+          "name": "Durga Puja",
+          "date_or_period": "Varies (Hindu calendar)",
+          "significance": "Victory of good over evil",
+          "public_observances": "Temple ceremonies, processions, feasting"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing, avoid revealing attire",
+      "business": "Conservative suits, formal attire",
+      "religious_sites": "Modest dress, cover shoulders and knees",
+      "beaches_and_tourist_areas": "Modest swimwear, cover up when leaving beach"
+    },
+    "tipping_culture": "Expected in restaurants (10%), not expected in homes or taxis",
+    "gift_giving": [
+      "Flowers or sweets for hosts",
+      "Avoid alcohol unless you know the person",
+      "Present gifts with both hands",
+      "Don't open gifts immediately",
+      "Quality over quantity"
+    ],
+    "public_behavior": [
+      "Maintain modest behavior",
+      "Avoid public displays of affection",
+      "Respect queues and lines",
+      "Don't litter",
+      "Be patient with bureaucracy"
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering",
+      "Bring a small gift for the host",
+      "Greet elders first",
+      "Accept offered food and drink",
+      "Compliment the home and cooking"
+    ],
+    "regional_differences": [
+      {
+        "region": "Dhaka (Urban)",
+        "notable_differences": [
+          "More Western influences",
+          "Less conservative dress",
+          "English more commonly spoken"
+        ]
+      },
+      {
+        "region": "Rural areas",
+        "notable_differences": [
+          "More traditional customs",
+          "More conservative dress",
+          "Stronger emphasis on family hierarchy"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for all religions is legally protected",
+          "Public indecency laws exist",
+          "Religious discrimination is prohibited"
+        ],
+        "links": []
+      },
+      {
+        "title": "Business Regulations",
+        "content": [
+          "Business dress codes may be legally enforced",
+          "Religious holidays are official holidays",
+          "Workplace discrimination laws exist"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Bangladesh",
+    "summary": "Improving digital infrastructure with increasing internet access. Mobile internet is dominant, with growing adoption of digital services. Social media and messaging apps are widely used.",
+    "introduction": "Bangladesh has experienced rapid digital growth with mobile-first internet adoption. The government's Digital Bangladesh initiative has accelerated digital transformation across sectors.",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social media platforms and communication apps",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform in Bangladesh",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Bengali",
+                "code": "bn",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            }
+          },
+          {
+            "name": "WhatsApp",
+            "type": "app",
+            "description": "Primary messaging app for personal and business communication",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Bengali",
+                "code": "bn",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Essential for daily communication",
+            "links": {
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger/id310633997",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          },
+          {
+            "name": "YouTube",
+            "type": "both",
+            "description": "Popular video platform for entertainment and education",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Bengali",
+                "code": "bn",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 8,
+            "user_base_description": "Widely used for entertainment and learning",
+            "links": {
+              "website": "https://youtube.com",
+              "app_store": "https://apps.apple.com/app/youtube/id544007664",
+              "play_store": "https://play.google.com/store/apps/details?id=com.google.android.youtube"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E-commerce",
+        "description": "Online shopping and delivery platforms",
+        "apps_websites": [
+          {
+            "name": "Daraz",
+            "type": "both",
+            "description": "Leading e-commerce platform owned by Alibaba",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Bengali",
+                "code": "bn",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 8,
+            "user_base_description": "Popular among urban consumers",
+            "links": {
+              "website": "https://daraz.com.bd",
+              "app_store": "https://apps.apple.com/app/daraz-online-shopping/id1455804243",
+              "play_store": "https://play.google.com/store/apps/details?id=com.daraz.android"
+            }
+          },
+          {
+            "name": "Foodpanda",
+            "type": "both",
+            "description": "Food delivery service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 7,
+            "user_base_description": "Popular in major cities",
+            "links": {
+              "website": "https://foodpanda.com.bd",
+              "app_store": "https://apps.apple.com/app/foodpanda-food-delivery/id758103884",
+              "play_store": "https://play.google.com/store/apps/details?id=com.foodpanda.android"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Ride-hailing and transportation apps",
+        "apps_websites": [
+          {
+            "name": "Pathao",
+            "type": "app",
+            "description": "Popular ride-hailing and delivery service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Bengali",
+                "code": "bn",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 8,
+            "user_base_description": "Widely used in Dhaka and other major cities",
+            "links": {
+              "app_store": "https://apps.apple.com/app/pathao/id1180305717",
+              "play_store": "https://play.google.com/store/apps/details?id=com.pathao.user"
+            }
+          },
+          {
+            "name": "Uber",
+            "type": "app",
+            "description": "International ride-hailing service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 6,
+            "user_base_description": "Limited to major cities",
+            "links": {
+              "app_store": "https://apps.apple.com/app/uber/id368677368",
+              "play_store": "https://play.google.com/store/apps/details?id=com.ubercab"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Banking & Finance",
+        "description": "Digital banking and financial services",
+        "apps_websites": [
+          {
+            "name": "bKash",
+            "type": "app",
+            "description": "Leading mobile financial service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Bengali",
+                "code": "bn",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 9,
+            "user_base_description": "Essential for digital payments",
+            "links": {
+              "app_store": "https://apps.apple.com/app/bkash/id1031362449",
+              "play_store": "https://play.google.com/store/apps/details?id=com.bkash.userapp"
+            }
+          },
+          {
+            "name": "Nagad",
+            "type": "app",
+            "description": "Government-backed mobile financial service",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Bengali",
+                "code": "bn",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 8,
+            "user_base_description": "Growing user base",
+            "links": {
+              "app_store": "https://apps.apple.com/app/nagad/id1474347554",
+              "play_store": "https://play.google.com/store/apps/details?id=com.nagad.userapp"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Moderate (around 40% of population)",
+      "mobile_usage": "High (mobile-first internet access)",
+      "popular_devices": [
+        "Smartphones",
+        "Feature phones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "4G LTE widely available in urban areas",
+        "3G coverage in rural areas",
+        "Fiber optic internet in major cities",
+        "Public WiFi available in cafes and malls"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Digital Security",
+        "content": [
+          "Two-factor authentication recommended for financial apps",
+          "VPN usage may be monitored",
+          "Social media content subject to local laws"
+        ],
+        "links": []
+      },
+      {
+        "title": "Data Privacy",
+        "content": [
+          "Personal data protection laws in development",
+          "Financial apps require national ID verification",
+          "Social media accounts may require phone verification"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Social media is primary source of news for many",
+      "WhatsApp groups are common for community communication",
+      "Digital payments increasingly preferred over cash",
+      "Online shopping growing rapidly"
+    ],
+    "recent_trends": [
+      "Rapid growth in mobile financial services",
+      "Increasing adoption of digital government services",
+      "Growth in local content creation on social media",
+      "Rising popularity of online education platforms"
+    ],
+    "expert_recommendations": [
+      "Use local mobile financial services for convenience",
+      "Download offline maps for areas with poor connectivity",
+      "Have multiple payment apps for different services",
+      "Use VPN for secure browsing",
+      "Keep backup of important documents in cloud storage"
+    ]
+  },
+  "language": {
+    "summary": "Bengali is the official language, with English spoken widely in business and education. The language has a rich literary tradition and is essential for daily life and cultural integration.",
+    "official": true,
+    "name": {
+      "english": "Bengali",
+      "native": "বাংলা",
+      "nativeScript": "বাংলা"
+    },
+    "iso639Code": "bn",
+    "scriptType": "Bengali",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Unique script with 50+ characters",
+      "Complex grammar with verb conjugations",
+      "Different word order than English",
+      "Tonal aspects in pronunciation"
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "Bengali required for most local jobs, English acceptable in international companies",
+    "useInTourism": "English spoken in tourist areas, Bengali helpful for authentic experiences",
+    "keyPhrases": [
+      {
+        "phrase": "Assalamu alaikum",
+        "pronunciation": "Ah-sah-lah-moo ah-lay-kum",
+        "meaning": "Peace be upon you (Muslim greeting)"
+      },
+      {
+        "phrase": "Nomoshkar",
+        "pronunciation": "No-mosh-kar",
+        "meaning": "Greetings (Hindu greeting)"
+      },
+      {
+        "phrase": "Ami bujhte parchi na",
+        "pronunciation": "Ah-mee boojh-teh par-chi na",
+        "meaning": "I don't understand"
+      },
+      {
+        "phrase": "Dhonnobad",
+        "pronunciation": "Dhon-no-bad",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Kemon acho?",
+        "pronunciation": "Ke-mon ah-cho",
+        "meaning": "How are you?"
+      },
+      {
+        "phrase": "Ami bhalo achi",
+        "pronunciation": "Ah-mee bha-lo ah-chi",
+        "meaning": "I am fine"
+      },
+      {
+        "phrase": "Kothay jachcho?",
+        "pronunciation": "Ko-thay ja-cho",
+        "meaning": "Where are you going?"
+      },
+      {
+        "phrase": "Koto dam?",
+        "pronunciation": "Ko-to dam",
+        "meaning": "How much does it cost?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Standard Bengali",
+        "regions": [
+          "Dhaka",
+          "Major cities"
+        ],
+        "speakers": "Majority of urban population",
+        "description": "Modern standard Bengali used in media and education"
+      },
+      {
+        "name": "Sylheti",
+        "regions": [
+          "Sylhet",
+          "Sylhet Division"
+        ],
+        "speakers": "10 million",
+        "description": "Distinct dialect with unique vocabulary and pronunciation"
+      },
+      {
+        "name": "Chittagonian",
+        "regions": [
+          "Chittagong",
+          "Chittagong Division"
+        ],
+        "speakers": "16 million",
+        "description": "Dialect with significant differences from standard Bengali"
+      },
+      {
+        "name": "Rangpuri",
+        "regions": [
+          "Rangpur",
+          "Northern districts"
+        ],
+        "speakers": "15 million",
+        "description": "Dialect spoken in northern Bangladesh"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 2,
+        "regions": [
+          "Urban areas",
+          "Business districts"
+        ],
+        "usefulnessForExpats": "Essential for business and international communication"
+      },
+      {
+        "name": "Arabic",
+        "percentage": 1,
+        "regions": [
+          "Religious institutions",
+          "Islamic schools"
+        ],
+        "usefulnessForExpats": "Useful for religious contexts and Islamic studies"
+      },
+      {
+        "name": "Urdu",
+        "percentage": 0.5,
+        "regions": [
+          "Some urban areas"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly for historical context"
+      },
+      {
+        "name": "Indigenous languages",
+        "percentage": 0.5,
+        "regions": [
+          "Chittagong Hill Tracts"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly for specific regions"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo Bengali",
+        "description": "Free language learning app with Bengali course",
+        "link": {
+          "url": "https://www.duolingo.com/course/bn/en/Learn-Bengali",
+          "label": "Duolingo Bengali Course"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Daily practice",
+          "Vocabulary building"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Bengali Language Learning",
+        "description": "Comprehensive online resource for learning Bengali",
+        "link": {
+          "url": "https://www.bengali-language-learning.com",
+          "label": "Bengali Language Learning"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Grammar",
+          "Writing practice",
+          "Cultural context"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "University of Dhaka Language Center",
+        "description": "Intensive Bengali language courses for foreigners",
+        "cost": "BDT 20,000-50,000",
+        "bestFor": [
+          "Intensive learning",
+          "Academic setting",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Dhaka Language Exchange",
+        "description": "Language exchange meetups in Dhaka",
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Making friends",
+          "Cultural exchange"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Bengali: A Complete Course for Beginners",
+        "description": "Comprehensive textbook for learning Bengali",
+        "cost": "BDT 500-1000",
+        "bestFor": [
+          "Self-study",
+          "Grammar reference",
+          "Structured learning"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Bengali is the official language of Bangladesh",
+          "Government documents are primarily in Bengali",
+          "English is accepted in international business contexts",
+          "Language proficiency may be required for certain jobs"
+        ],
+        "links": []
+      },
+      {
+        "title": "Educational Language",
+        "content": [
+          "Bengali is the medium of instruction in public schools",
+          "English-medium schools are available in urban areas",
+          "International schools offer English-only instruction",
+          "Bengali language classes are available for foreigners"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized. Foreign nationals can marry Bangladeshi citizens with proper documentation. Marriage can lead to residency but not automatic citizenship.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "content": [
+          "Marriage is governed by personal laws based on religion",
+          "Muslim marriages follow Islamic law",
+          "Hindu marriages follow Hindu law",
+          "Civil marriages available for interfaith couples"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Marriage Requirements",
+        "content": [
+          "Foreign nationals need proper documentation",
+          "Marriage must be registered with local authorities",
+          "Translation of foreign documents required",
+          "Medical certificates may be required"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence for 5 years",
+      "Good character and conduct",
+      "Knowledge of Bengali language",
+      "Renunciation of previous citizenship",
+      "Oath of allegiance to Bangladesh"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Widely recognized, but check specific country requirements",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate from home country",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport with minimum 6 months validity",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Certificate proving single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate from approved doctor",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": false,
+        "translation_needed": false,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Police Clearance Certificate",
+        "description": "Criminal record check from home country",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "BDT 5,000-10,000",
+          "location": "Home country and Bangladesh",
+          "documents_needed": [
+            "Birth certificate",
+            "Passport",
+            "Single status certificate"
+          ]
+        },
+        {
+          "name": "Marriage Notice",
+          "description": "Submit marriage notice to local registrar",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "BDT 1,000-2,000",
+          "location": "Local marriage registrar office",
+          "documents_needed": [
+            "All authenticated documents",
+            "Marriage application form"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Civil or religious marriage ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "BDT 2,000-5,000",
+          "location": "Registrar office or religious institution",
+          "documents_needed": [
+            "Witnesses",
+            "Marriage certificate"
+          ]
+        },
+        {
+          "name": "Registration",
+          "description": "Register marriage with local authorities",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "BDT 1,000-2,000",
+          "location": "Local marriage registrar office",
+          "documents_needed": [
+            "Marriage certificate",
+            "All original documents"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "BDT 5,000-10,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islam",
+        "Hinduism",
+        "Christianity",
+        "Buddhism"
+      ],
+      "notes": "Civil registration is mandatory regardless of religious ceremony"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Both parties must have independent legal advice",
+        "Full disclosure of assets required",
+        "Must be notarized"
+      ],
+      "notes": "Prenuptial agreements are recognized but may be subject to court review"
+    },
+    "property_rights": {
+      "joint_property": "Default regime for marital property",
+      "separate_property": "Property owned before marriage remains separate",
+      "inheritance": "Bangladeshi inheritance laws apply, may vary by religion"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification visa",
+      "duration": "1 year initially",
+      "extension_options": [
+        "Annual extensions available",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of financial support",
+        "Medical examination",
+        "Police clearance certificate"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court proceedings",
+      "grounds": [
+        "Adultery",
+        "Cruelty",
+        "Desertion",
+        "Mental illness",
+        "Mutual consent"
+      ],
+      "property_division": "Equal division of marital property",
+      "child_custody": "Best interests of child standard, joint custody preferred"
+    }
+  },
+  "media": {
+    "summary": "A diverse media landscape with both state-owned and private outlets. Press freedom faces some challenges, but independent media continues to operate. English-language media is available for expatriates.",
+    "media_landscape_overview": "Bangladesh has a mix of state-owned and private media outlets. Television and online media are dominant, with newspapers still popular in urban areas. Social media is increasingly important for news consumption.",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media, but independent outlets continue to operate",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Prothom Alo",
+        "type": "newspaper",
+        "language": [
+          "Bengali"
+        ],
+        "website": "https://www.prothomalo.com",
+        "description": "Leading Bengali daily newspaper with extensive coverage",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "The Daily Star",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thedailystar.net",
+        "description": "Leading English-language daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Bangladesh Television (BTV)",
+        "type": "television",
+        "language": [
+          "Bengali",
+          "English"
+        ],
+        "website": "https://www.btv.gov.bd",
+        "description": "State-owned television broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "Terrestrial",
+          "Satellite",
+          "Online"
+        ]
+      },
+      {
+        "name": "Channel i",
+        "type": "television",
+        "language": [
+          "Bengali"
+        ],
+        "website": "https://www.channelionline.com",
+        "description": "Private television channel with news and entertainment",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Satellite",
+          "Online",
+          "Mobile app"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Daily Star",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thedailystar.net",
+        "description": "Leading English-language daily with comprehensive coverage",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Dhaka Tribune",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.dhakatribune.com",
+        "description": "English-language daily with focus on business and politics",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The Financial Express",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thefinancialexpress.com.bd",
+        "description": "English-language business and financial news",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Dhaka",
+        "description": "Capital city with highest concentration of media outlets",
+        "local_outlets": [
+          {
+            "name": "Dhaka Tribune",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.dhakatribune.com",
+            "description": "Local English-language daily",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 8,
+            "available_platforms": [
+              "Print",
+              "Online"
+            ]
+          }
+        ]
+      },
+      {
+        "region_name": "Chittagong",
+        "description": "Major port city with regional media presence",
+        "local_outlets": [
+          {
+            "name": "Daily Azadi",
+            "type": "newspaper",
+            "language": [
+              "Bengali"
+            ],
+            "website": "https://www.dailyazadi.net",
+            "description": "Regional Bengali daily",
+            "coverage": "regional",
+            "ownership": "Private",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "Print",
+              "Online"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Daily Star",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thedailystar.net",
+        "description": "Comprehensive English-language coverage for expatriates",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Dhaka Tribune",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.dhakatribune.com",
+        "description": "English-language news with expat-friendly content",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Prothom Alo Facebook",
+          "type": "online",
+          "language": [
+            "Bengali"
+          ],
+          "website": "https://www.facebook.com/ProthomAlo",
+          "description": "Social media presence of leading Bengali daily",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Facebook",
+            "Mobile app"
+          ]
+        },
+        {
+          "name": "The Daily Star Facebook",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/thedailystar",
+          "description": "Social media presence of leading English daily",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Facebook",
+            "Mobile app"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "BD News 24",
+          "type": "online",
+          "language": [
+            "English",
+            "Bengali"
+          ],
+          "website": "https://bdnews24.com",
+          "description": "Online news aggregator with comprehensive coverage",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Website",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?f=3",
+          "label": "Expat.com Bangladesh Forum",
+          "title": "Expat Community Forum",
+          "description": "Online forum for expatriates in Bangladesh"
+        },
+        {
+          "url": "https://www.interpals.net/penpals/country/BD",
+          "label": "InterPals Bangladesh",
+          "title": "Language Exchange Platform",
+          "description": "Platform for language exchange and cultural connection"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow multiple sources for balanced perspective",
+      "English-language media provides expat-friendly coverage",
+      "Social media is important for breaking news",
+      "Local Bengali media offers cultural insights",
+      "International news outlets available online"
+    ],
+    "legal_notes": [
+      {
+        "title": "Press Freedom",
+        "content": [
+          "Some restrictions on media content",
+          "Defamation laws may affect reporting",
+          "Government influence on state-owned media",
+          "Independent media continues to operate"
+        ],
+        "links": []
+      },
+      {
+        "title": "Media Access",
+        "content": [
+          "Most major outlets have online presence",
+          "English-language media widely available",
+          "Social media platforms accessible",
+          "International news available through VPN"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities, particularly Dhaka. Networking opportunities available through professional organizations and social groups. Language exchange and cultural activities are popular.",
+    "legal_notes": [
+      {
+        "title": "Assembly and Association",
+        "content": [
+          "Freedom of assembly generally respected",
+          "Large gatherings may require permits",
+          "Political activities may be restricted",
+          "Religious gatherings protected"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Organizations",
+        "content": [
+          "International organizations can operate freely",
+          "Registration may be required for formal groups",
+          "Cultural exchange activities encouraged",
+          "Business networking groups welcome"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat community organization",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Bengali"
+        ],
+        "typical_demographics": "Expatriates, professionals, students",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Popular for real-time communication and event coordination",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Bengali"
+        ],
+        "typical_demographics": "Expatriates, local professionals",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "hybrid",
+        "description": "International platform for organizing events",
+        "url": "https://www.meetup.com",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professionals, hobbyists",
+        "cost": "Free to join, some events may have fees"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "International Clubs",
+        "type": "offline",
+        "description": "Exclusive clubs for expatriates and professionals",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "High-income expatriates, business professionals",
+        "cost": "Membership fees required"
+      },
+      {
+        "name": "Coffee Shops and Cafes",
+        "type": "offline",
+        "description": "Popular meeting spots in urban areas",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Bengali"
+        ],
+        "typical_demographics": "Young professionals, students",
+        "cost": "Cost of food and drinks"
+      },
+      {
+        "name": "Hotels and Restaurants",
+        "type": "offline",
+        "description": "Venues for formal networking events",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Business professionals, executives",
+        "cost": "Event fees or minimum spending"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Dhaka Expat Meetup",
+        "frequency": "Monthly",
+        "description": "Regular social gathering for expatriates",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/dhakaexpats",
+            "label": "Dhaka Expats Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Gulshan",
+          "Banani",
+          "Dhanmondi"
+        ],
+        "entry_requirements": "Open to all expatriates",
+        "cost_range": "Free to BDT 500"
+      },
+      {
+        "name": "Language Exchange Meetup",
+        "frequency": "Weekly",
+        "description": "Bengali-English language exchange sessions",
+        "typical_attendance": "10-30 people",
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Dhanmondi",
+          "Gulshan"
+        ],
+        "entry_requirements": "Interest in language learning",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Business Networking Breakfast",
+        "frequency": "Bi-weekly",
+        "description": "Professional networking for business community",
+        "typical_attendance": "15-40 people",
+        "platforms": [
+          "LinkedIn",
+          "Email"
+        ],
+        "neighborhoods": [
+          "Gulshan",
+          "Banani"
+        ],
+        "entry_requirements": "Business professionals",
+        "cost_range": "BDT 1000-2000"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Dhaka Expatriate Community",
+        "focus": [
+          "Social networking",
+          "Cultural exchange",
+          "Support"
+        ],
+        "size": "500+ members",
+        "established": "2010",
+        "description": "Largest expat community in Bangladesh",
+        "membership_requirements": "Open to all expatriates",
+        "typical_activities": [
+          "Social events",
+          "Cultural celebrations",
+          "Support groups"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/dhakaexpats",
+            "label": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp",
+          "Email"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "International Women's Club",
+        "focus": [
+          "Women's networking",
+          "Cultural activities",
+          "Charity"
+        ],
+        "size": "100+ members",
+        "established": "2015",
+        "description": "Exclusive club for expatriate women",
+        "membership_requirements": "Women expatriates only",
+        "typical_activities": [
+          "Luncheons",
+          "Cultural events",
+          "Charity work"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/iwcdhaka",
+            "label": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Dhaka Young Professionals",
+        "focus": [
+          "Professional development",
+          "Networking",
+          "Social activities"
+        ],
+        "size": "200+ members",
+        "established": "2018",
+        "description": "Local professional networking group",
+        "membership_requirements": "Young professionals",
+        "typical_activities": [
+          "Networking events",
+          "Skill workshops",
+          "Social gatherings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/dhakayp",
+            "label": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "LinkedIn"
+        ],
+        "language_requirements": [
+          "English",
+          "Bengali"
+        ]
+      },
+      {
+        "name": "Dhaka Cultural Society",
+        "focus": [
+          "Cultural activities",
+          "Arts",
+          "Literature"
+        ],
+        "size": "150+ members",
+        "established": "2012",
+        "description": "Promotes local culture and arts",
+        "membership_requirements": "Interest in culture and arts",
+        "typical_activities": [
+          "Cultural events",
+          "Art exhibitions",
+          "Literary discussions"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/dhakacultural",
+            "label": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Instagram"
+        ],
+        "language_requirements": [
+          "Bengali",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Bangladesh IT Professionals",
+        "industry": "Information Technology",
+        "description": "Network for IT professionals and entrepreneurs",
+        "key_organizations": [
+          {
+            "name": "Bangladesh Association of Software and Information Services",
+            "type": "Industry Association",
+            "description": "National IT industry association"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Meetup",
+            "frequency": "Monthly",
+            "description": "Technology discussions and networking",
+            "typical_attendance": "30-80 people",
+            "cost_range": "Free to BDT 500"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      },
+      {
+        "name": "Bangladesh Business Network",
+        "industry": "Business and Finance",
+        "description": "Professional network for business leaders",
+        "key_organizations": [
+          {
+            "name": "American Chamber of Commerce",
+            "type": "Business Chamber",
+            "description": "US business community in Bangladesh"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Breakfast",
+            "frequency": "Monthly",
+            "description": "Business networking and discussions",
+            "typical_attendance": "20-50 people",
+            "cost_range": "BDT 1000-2000"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "High"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal initial interactions",
+        "Personal relationships crucial for business",
+        "Hierarchical social structure",
+        "Family-oriented social activities"
+      ],
+      "etiquette_tips": [
+        "Dress modestly and professionally",
+        "Show respect for elders and authority",
+        "Be patient with relationship building",
+        "Avoid controversial topics initially"
+      ],
+      "common_misconceptions": [
+        "All Bangladeshis speak English fluently",
+        "Social activities are always informal",
+        "Business and social life are completely separate"
+      ],
+      "friendship_formation": "Through shared activities and mutual friends",
+      "business_networking": "Formal and relationship-based, requires patience"
+    },
+    "city_specific_info": [
+      {
+        "city": "Dhaka",
+        "description": "Capital city with largest expat community",
+        "popular_areas": [
+          "Gulshan",
+          "Banani",
+          "Dhanmondi",
+          "Uttara"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, avoid isolated areas at night",
+        "transportation_tips": "Use ride-hailing apps or private transport"
+      },
+      {
+        "city": "Chittagong",
+        "description": "Major port city with smaller expat community",
+        "popular_areas": [
+          "Agrabad",
+          "Nasirabad",
+          "Halishahar"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Generally safe, standard precautions recommended",
+        "transportation_tips": "Limited public transport, use private transport"
+      }
+    ],
+    "seasonal_considerations": [
+      "Monsoon season (June-September) may affect outdoor events",
+      "Ramadan affects social activities and timing",
+      "Winter (December-February) is ideal for outdoor activities",
+      "Summer (March-May) events often held indoors"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available through various platforms",
+      "options": [
+        "Formal language exchange programs",
+        "Informal conversation groups",
+        "University language centers",
+        "Private tutoring arrangements"
+      ],
+      "platforms": [
+        "Facebook Groups",
+        "WhatsApp Groups",
+        "InterPals",
+        "Local universities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Bangladesh",
+    "summary": "Foreigners can buy property with some restrictions. Real estate market is growing, especially in urban areas. Foreign investment is encouraged but requires proper documentation and local partnerships.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year lease",
+        "Renewable leases",
+        "Commercial leases 20-50 years"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiated renewal",
+        "Purchase option"
+      ],
+      "notes": [
+        "Lease terms vary by property type",
+        "Government approval required for long-term leases"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Property Ownership",
+        "content": [
+          "Foreigners can own property in most areas",
+          "Some restrictions in border areas",
+          "Government approval required for large investments",
+          "Local partner may be required for certain transactions"
+        ],
+        "links": []
+      },
+      {
+        "title": "Property Registration",
+        "content": [
+          "All property transactions must be registered",
+          "Title verification is essential",
+          "Legal assistance recommended",
+          "Property tax registration required"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment/Condo",
+        "typical_size_range": "800-2000 sq ft",
+        "average_price_range": "BDT 5,000,000-20,000,000",
+        "notes": [
+          "Most common for expatriates",
+          "Good security",
+          "Amenities included"
+        ],
+        "suitable_for": [
+          "Single professionals",
+          "Small families",
+          "Short-term stays"
+        ],
+        "restrictions_for_foreigners": [
+          "Some buildings may have restrictions",
+          "Approval from building management"
+        ]
+      },
+      {
+        "type": "Villa/Townhouse",
+        "typical_size_range": "2000-5000 sq ft",
+        "average_price_range": "BDT 15,000,000-50,000,000",
+        "notes": [
+          "More privacy",
+          "Garden space",
+          "Higher maintenance costs"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents",
+          "Those seeking privacy"
+        ],
+        "restrictions_for_foreigners": [
+          "May require local partner",
+          "Higher security requirements"
+        ]
+      },
+      {
+        "type": "Commercial Property",
+        "typical_size_range": "1000-10000 sq ft",
+        "average_price_range": "BDT 10,000,000-100,000,000",
+        "notes": [
+          "Good investment potential",
+          "Rental income opportunities",
+          "Higher initial costs"
+        ],
+        "suitable_for": [
+          "Business owners",
+          "Investors",
+          "Companies"
+        ],
+        "restrictions_for_foreigners": [
+          "Business registration required",
+          "Local partner may be needed"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Gulshan",
+        "description": "Upscale residential area popular with expatriates",
+        "average_price_per_sqm": 150000,
+        "currency": "BDT",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Shopping malls",
+          "Restaurants",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Banani",
+        "description": "Affluent area with mix of residential and commercial properties",
+        "average_price_per_sqm": 140000,
+        "currency": "BDT",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Business offices",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Dhanmondi",
+        "description": "Established residential area with good amenities",
+        "average_price_per_sqm": 120000,
+        "currency": "BDT",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Schools",
+          "Hospitals",
+          "Shopping areas",
+          "Lake"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Uttara",
+        "description": "Growing residential area with modern developments",
+        "average_price_per_sqm": 100000,
+        "currency": "BDT",
+        "popular_with_expats": false,
+        "safety_rating": 7,
+        "amenities": [
+          "Schools",
+          "Shopping centers",
+          "Parks",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Title verification and legal due diligence",
+        "Negotiation and agreement on terms",
+        "Document preparation and authentication",
+        "Government approval (if required)",
+        "Property registration and transfer"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Valid passport and visa",
+        "Proof of funds",
+        "Property documents",
+        "Legal clearance certificates",
+        "Tax registration"
+      ],
+      "closing_costs": [
+        {
+          "description": "Registration fee",
+          "approximate_percentage": 3
+        },
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Agent commission",
+          "approximate_percentage": 2
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "8-10%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners",
+        "International banks may have special programs",
+        "Higher interest rates for foreigners",
+        "Collateral requirements may apply"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Work Permit",
+        "duration": "1-2 years",
+        "requirements": [
+          "Employment contract",
+          "Valid passport",
+          "Medical certificate"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Most common visa for property purchase",
+          "Stable status for long-term investment"
+        ]
+      },
+      {
+        "visa_type": "Business Visa",
+        "duration": "3-6 months",
+        "requirements": [
+          "Business invitation",
+          "Financial proof",
+          "Business plan"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Suitable for property investment",
+          "Limited work rights"
+        ]
+      },
+      {
+        "visa_type": "Investor Visa",
+        "duration": "3-5 years",
+        "requirements": [
+          "Minimum investment",
+          "Business registration",
+          "Financial proof"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Best option for property investors",
+          "Full work and business rights"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 10,
+      "stamp_duty": 3,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax varies by location",
+        "Capital gains tax on property sales",
+        "Rental income subject to income tax",
+        "Stamp duty on property transfers"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "REHAB (Real Estate & Housing Association of Bangladesh)",
+        "website": "https://www.rehab-bd.org",
+        "contact": "REHAB Secretariat",
+        "email": "info@rehab-bd.org",
+        "phone": "+880 2 955 1234",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties",
+          "Land development"
+        ],
+        "languages_spoken": [
+          "English",
+          "Bengali"
+        ],
+        "years_in_business": 30,
+        "client_reviews": {
+          "rating": 8,
+          "count": 150
+        }
+      },
+      {
+        "name": "Dhaka Real Estate",
+        "website": "https://www.dhakarealestate.com",
+        "contact": "Dhaka Real Estate",
+        "email": "info@dhakarealestate.com",
+        "phone": "+880 2 988 5678",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Luxury properties",
+          "Expatriate housing",
+          "Property management"
+        ],
+        "languages_spoken": [
+          "English",
+          "Bengali"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 9,
+          "count": 75
+        }
+      }
+    ],
+    "currency": "BDT",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Bengali",
+        "Complex property laws",
+        "Local terminology",
+        "Cultural differences in negotiation"
+      ],
+      "tips": [
+        "Hire a local lawyer",
+        "Use English-speaking agents",
+        "Get all documents translated",
+        "Learn basic property terms in Bengali"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.rehab-bd.org",
+        "label": "REHAB Official Website",
+        "title": "Real Estate Association",
+        "description": "Official website of Bangladesh real estate association"
+      },
+      {
+        "url": "https://www.land.gov.bd",
+        "label": "Land Ministry",
+        "title": "Government Land Portal",
+        "description": "Official government land and property information"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Bangladesh",
+    "summary": "Developing transportation infrastructure with various options. Traffic congestion is common in major cities. Public transport is affordable but crowded. Ride-hailing services are popular in urban areas.",
+    "majorCities": [
+      {
+        "name": "Dhaka",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Severe traffic congestion",
+          "Rickshaw culture",
+          "BRT system in development"
+        ]
+      },
+      {
+        "name": "Chittagong",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Port city",
+          "Hilly terrain",
+          "Limited public transport"
+        ]
+      },
+      {
+        "name": "Sylhet",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Tea gardens",
+          "Relatively less traffic",
+          "Scenic routes"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Dhaka Bus Rapid Transit (BRT)",
+        "type": "bus",
+        "coverage": [
+          "Dhaka city center",
+          "Airport road",
+          "Major corridors"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Smart card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "BDT 10-30",
+          "daily": "BDT 100",
+          "monthly": "BDT 2000"
+        },
+        "accessibility": "Limited accessibility for disabled",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.brt.dhaka",
+            "label": "BRT Dhaka App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.brt.dhaka.gov.bd",
+            "label": "BRT Official Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours",
+          "Have exact change",
+          "Be prepared for crowds"
+        ]
+      },
+      {
+        "name": "Dhaka Metro Rail",
+        "type": "metro",
+        "coverage": [
+          "Dhaka city",
+          "Airport area",
+          "Major business districts"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Smart card",
+          "Token"
+        ],
+        "fareEstimates": {
+          "basic": "BDT 20-60",
+          "daily": "BDT 150",
+          "monthly": "BDT 3000"
+        },
+        "accessibility": "Good accessibility features",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.metro.dhaka",
+            "label": "Dhaka Metro App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.dhaka-metro.com",
+            "label": "Dhaka Metro Official Website"
+          }
+        ],
+        "tips": [
+          "New and clean system",
+          "Reliable service",
+          "Air-conditioned"
+        ]
+      },
+      {
+        "name": "Local Buses",
+        "type": "bus",
+        "coverage": [
+          "All major cities",
+          "Intercity routes"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash only"
+        ],
+        "fareEstimates": {
+          "basic": "BDT 5-50",
+          "daily": "BDT 200",
+          "monthly": "BDT 4000"
+        },
+        "accessibility": "Limited accessibility",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Very crowded",
+          "No fixed schedules",
+          "Negotiate fares"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Pathao",
+        "availability": [
+          "Dhaka",
+          "Chittagong",
+          "Sylhet"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Mobile banking",
+          "Credit card"
+        ],
+        "averageCost": "BDT 50-200",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.pathao.user",
+            "label": "Pathao App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection",
+          "Local phone number"
+        ],
+        "tips": [
+          "Most popular service",
+          "Good coverage",
+          "Reliable drivers"
+        ]
+      },
+      {
+        "name": "Uber",
+        "availability": [
+          "Dhaka",
+          "Chittagong"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card",
+          "Digital wallet"
+        ],
+        "averageCost": "BDT 80-300",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.ubercab",
+            "label": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection",
+          "International payment method"
+        ],
+        "tips": [
+          "Limited coverage",
+          "Higher prices",
+          "International standard"
+        ]
+      },
+      {
+        "name": "Shohoz",
+        "availability": [
+          "Dhaka"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Mobile banking"
+        ],
+        "averageCost": "BDT 60-250",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.shohoz.user",
+            "label": "Shohoz App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection",
+          "Local phone number"
+        ],
+        "tips": [
+          "Local service",
+          "Competitive prices",
+          "Good customer service"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Local driving license",
+          "Medical certificate",
+          "Eye test"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable - good in cities, poor in rural areas",
+      "trafficLevels": "High congestion in major cities",
+      "parkingAvailability": "Limited, paid parking in urban areas",
+      "fuelCost": "BDT 80-100/liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Budget",
+          "Local rental companies"
+        ],
+        "averageCosts": "BDT 1,500-2,500/day",
+        "insuranceRequirements": "Comprehensive insurance required"
+      },
+      "tips": [
+        "Drive defensively",
+        "Avoid driving during rush hours",
+        "Use GPS navigation",
+        "Be patient with traffic",
+        "Watch for rickshaws and pedestrians"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train",
+          "routes": [
+            "Dhaka-Chittagong",
+            "Dhaka-Sylhet",
+            "Dhaka-Rajshahi"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.railway.gov.bd",
+              "label": "Bangladesh Railway"
+            }
+          ],
+          "averageCost": "BDT 200-800",
+          "comfort": "Basic to moderate",
+          "duration": "4-8 hours"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "All major cities",
+            "Rural areas"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.shohoz.com",
+              "label": "Shohoz Bus Booking"
+            }
+          ],
+          "averageCost": "BDT 300-1200",
+          "comfort": "Basic to moderate",
+          "duration": "3-10 hours"
+        },
+        {
+          "type": "Air",
+          "routes": [
+            "Dhaka-Chittagong",
+            "Dhaka-Sylhet",
+            "Dhaka-Cox's Bazar"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.biman-airlines.com",
+              "label": "Biman Bangladesh Airlines"
+            }
+          ],
+          "averageCost": "BDT 3000-8000",
+          "comfort": "Good",
+          "duration": "30 minutes - 1 hour"
+        }
+      ],
+      "tips": [
+        "Book train tickets in advance",
+        "Avoid travel during monsoon",
+        "Check weather conditions",
+        "Have backup travel plans"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing apps",
+        "Private car",
+        "Metro rail"
+      ],
+      "costEfficiency": "Moderate - public transport cheap, private transport expensive",
+      "safetyTips": [
+        "Use reputable ride-hailing services",
+        "Avoid traveling alone at night",
+        "Keep emergency contacts handy",
+        "Learn basic Bengali for directions"
+      ],
+      "accessibilityNotes": "Limited accessibility for disabled travelers"
+    },
+    "seasonalConsiderations": [
+      "Monsoon season affects road travel",
+      "Flooding may disrupt transportation",
+      "Summer heat affects comfort",
+      "Winter is best for travel"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Regulations",
+        "content": [
+          "Left-hand driving",
+          "International license valid for 3 months",
+          "Local license required for long-term stay",
+          "Helmet mandatory for motorcycles"
+        ],
+        "links": []
+      },
+      {
+        "title": "Public Transport",
+        "content": [
+          "Government regulates public transport",
+          "Fare controls in place",
+          "Safety standards improving",
+          "Environmental regulations for vehicles"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Tropical monsoon climate with distinct wet and dry seasons. High humidity year-round with heavy rainfall during monsoon. Air quality varies by season and location.",
+    "climate_classification": "Tropical Monsoon",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 35,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 95,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Hot and humid with occasional rain.",
+        "expat_considerations": [
+          "Stay hydrated and avoid outdoor activities during peak heat",
+          "Use air conditioning and fans",
+          "Wear light, breathable clothing",
+          "Plan outdoor activities for early morning or evening"
+        ]
+      },
+      {
+        "name": "Monsoon",
+        "months": [
+          "June",
+          "July",
+          "August",
+          "September"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 300,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Heavy rainfall and high humidity.",
+        "expat_considerations": [
+          "Prepare for flooding in some areas",
+          "Wear waterproof clothing and footwear",
+          "Keep emergency supplies ready",
+          "Monitor weather forecasts regularly"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 150,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Pleasant weather with moderate rainfall.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities",
+          "Good for travel and exploration",
+          "Comfortable temperatures for most activities"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Cool and dry weather.",
+        "expat_considerations": [
+          "Ideal for outdoor activities",
+          "Best time for tourism",
+          "Comfortable for most people"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 50,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Monsoon",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 70,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "May affect people with respiratory conditions",
+        "Dust can be problematic in dry seasons"
+      ],
+      "best_regions": [
+        "Sylhet",
+        "Chittagong Hill Tracts",
+        "Coastal areas"
+      ],
+      "worst_regions": [
+        "Dhaka city center",
+        "Industrial areas"
+      ]
+    },
+    "humidity_overview": "High humidity year-round, especially during monsoon season. Can be uncomfortable for those not used to tropical climates.",
+    "natural_disasters": [
+      {
+        "type": "Floods",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Coastal areas",
+          "Low-lying regions",
+          "River basins"
+        ],
+        "typical_season": [
+          "Monsoon"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes",
+          "Monitor weather forecasts"
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ffwc.gov.bd",
+            "label": "Flood Forecasting and Warning Centre"
+          }
+        ]
+      },
+      {
+        "type": "Cyclones",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas",
+          "Southern regions"
+        ],
+        "typical_season": [
+          "Pre-monsoon",
+          "Post-monsoon"
+        ],
+        "preparation_tips": [
+          "Follow evacuation orders",
+          "Secure outdoor items",
+          "Keep emergency kit ready",
+          "Monitor cyclone warnings"
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.bmd.gov.bd",
+            "label": "Bangladesh Meteorological Department"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Dhaka",
+        "cities": [
+          "Dhaka",
+          "Narayanganj",
+          "Gazipur"
+        ],
+        "climate_type": "Urban tropical",
+        "description": "Hot and humid with air pollution",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher temperatures due to urban heat island",
+          "More air pollution",
+          "Less rainfall than rural areas"
+        ]
+      },
+      {
+        "region": "Sylhet",
+        "cities": [
+          "Sylhet",
+          "Moulvibazar",
+          "Habiganj"
+        ],
+        "climate_type": "Highland tropical",
+        "description": "Cooler and more pleasant climate",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Lower temperatures",
+          "More rainfall",
+          "Tea garden climate"
+        ]
+      },
+      {
+        "region": "Chittagong",
+        "cities": [
+          "Chittagong",
+          "Cox's Bazar",
+          "Comilla"
+        ],
+        "climate_type": "Coastal tropical",
+        "description": "Maritime influence with sea breezes",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Moderate temperatures",
+          "Sea breezes",
+          "Higher humidity"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November to February for pleasant weather",
+      "Avoid monsoon season (June to September)",
+      "Spring (March-April) for moderate temperatures"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Dhaka",
+          "Chittagong"
+        ],
+        "why": "Major cities with international communities and amenities"
+      },
+      {
+        "preference": "Pleasant Climate",
+        "regions": [
+          "Sylhet",
+          "Chittagong Hill Tracts"
+        ],
+        "why": "Cooler temperatures and scenic beauty"
+      },
+      {
+        "preference": "Coastal Living",
+        "regions": [
+          "Cox's Bazar",
+          "Chittagong"
+        ],
+        "why": "Sea breezes and coastal lifestyle"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light cotton clothing",
+          "Sunscreen",
+          "Hat",
+          "Sunglasses"
+        ],
+        "optional": [
+          "Light jacket for air conditioning",
+          "Umbrella for rain"
+        ]
+      },
+      {
+        "season": "Monsoon",
+        "essentials": [
+          "Waterproof clothing",
+          "Umbrella",
+          "Waterproof footwear",
+          "Quick-dry clothes"
+        ],
+        "optional": [
+          "Rain jacket",
+          "Waterproof bag"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Light jacket",
+          "Sweater",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Scarf",
+          "Gloves",
+          "Warm socks"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against mosquito bites",
+      "Use air conditioning to avoid heat stress",
+      "Monitor air quality for respiratory health",
+      "Take precautions during monsoon season"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Regulations",
+        "content": [
+          "No specific weather-related legal requirements",
+          "Emergency procedures may be enforced during disasters",
+          "Air quality regulations in urban areas"
+        ],
+        "links": []
+      },
+      {
+        "title": "Health and Safety",
+        "content": [
+          "Heat stress prevention guidelines",
+          "Flood safety regulations",
+          "Cyclone preparedness requirements"
+        ],
+        "links": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,3671 @@
+{
+  "country_code": "PH",
+  "country": "Philippines",
+  "banking": {
+    "country_code": "PH",
+    "country": "Philippines",
+    "summary": "Modern banking system with English support. Digital banking growing rapidly.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Alien Certificate of Registration",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "TIN (tax number)",
+          "ACR I-Card"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings account",
+          "Time deposit"
+        ],
+        "additional_documents": [
+          "Proof of local address",
+          "Reference letter"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "All account types",
+          "Credit facilities"
+        ],
+        "additional_documents": [
+          "Employment certificate",
+          "Payslip"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "TIN (tax number)",
+      "ACR I-Card",
+      "Proof of address",
+      "Proof of income"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "US tax treaty",
+        "Japan tax treaty",
+        "Germany tax treaty"
+      ],
+      "reporting_requirements": [
+        "FATCA for US citizens",
+        "CRS reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Gusto ko pong magbukas ng bank account",
+          "pronunciation": "Goos-toh koh pohng mahg-boo-kahs nahng bahnk ah-kownt"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "Anong mga dokumento ang kailangan ko?",
+          "pronunciation": "Ah-nohng mahng doh-koo-mehn-toh ahng kah-ee-lah-ngahn koh"
+        },
+        {
+          "phrase": "Can I get an ATM card?",
+          "translation": "Pwede ba akong makakuha ng ATM card?",
+          "pronunciation": "Pweh-deh bah ah-kohng mah-kah-koo-hah nahng ATM kahrd"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 4:00 PM, Monday-Friday",
+      "Digital banking growing in popularity",
+      "English widely spoken in banks",
+      "Bring multiple forms of ID for account opening",
+      "Initial deposits typically required",
+      "Queue numbers are common in branches"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Currency Deposit Act",
+        "content": [
+          "Foreign currency deposits are protected by bank secrecy laws",
+          "Minimum deposit amounts vary by bank"
+        ],
+        "links": [
+          {
+            "title": "BSP Foreign Currency Regulations",
+            "url": "https://www.bsp.gov.ph/",
+            "description": "Official banking regulations"
+          }
+        ]
+      }
+    ],
+    "banks": [
+      {
+        "name": "BDO Unibank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.bdo.com.ph",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 10000,
+          "checking": 25000,
+          "currency": "PHP"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Time Deposit",
+          "USD Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "ACR I-Card",
+          "TIN",
+          "Proof of address",
+          "Employment certificate"
+        ],
+        "branches_in_expat_areas": [
+          "Makati CBD",
+          "BGC Taguig",
+          "Ortigas Center",
+          "Alabang",
+          "Cebu IT Park"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 300,
+          "international_transfer_outgoing": 1000,
+          "international_transfer_incoming": 200,
+          "atm_withdrawal_domestic": 11,
+          "atm_withdrawal_international": 200,
+          "currency": "PHP"
+        },
+        "locations": {
+          "headquarters": "Makati City",
+          "branch_locator_url": "https://www.bdo.com.ph/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Bank of the Philippine Islands (BPI)",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.bpi.com.ph",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 3000,
+          "checking": 25000,
+          "currency": "PHP"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Time Deposit",
+          "USD Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "ACR I-Card",
+          "TIN",
+          "Proof of address",
+          "Income documents"
+        ],
+        "branches_in_expat_areas": [
+          "Makati",
+          "BGC",
+          "Ortigas",
+          "Alabang",
+          "Cebu Business Park"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 300,
+          "international_transfer_outgoing": 1500,
+          "international_transfer_incoming": 300,
+          "atm_withdrawal_domestic": 15,
+          "atm_withdrawal_international": 250,
+          "currency": "PHP"
+        },
+        "locations": {
+          "headquarters": "Makati City",
+          "branch_locator_url": "https://www.bpi.com.ph/branch-atm-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Metrobank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.metrobank.com.ph",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 10000,
+          "checking": 25000,
+          "currency": "PHP"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Time Deposit",
+          "USD Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "ACR I-Card",
+          "TIN",
+          "Proof of address",
+          "Employment certificate"
+        ],
+        "branches_in_expat_areas": [
+          "Makati",
+          "BGC",
+          "Ortigas",
+          "Quezon City",
+          "Cebu City"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 350,
+          "international_transfer_outgoing": 1200,
+          "international_transfer_incoming": 250,
+          "atm_withdrawal_domestic": 12,
+          "atm_withdrawal_international": 200,
+          "currency": "PHP"
+        },
+        "locations": {
+          "headquarters": "Manila",
+          "branch_locator_url": "https://www.metrobank.com.ph/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Citibank Philippines",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.citibank.com.ph",
+        "expat_friendly_score": 10,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100000,
+          "checking": 100000,
+          "currency": "PHP"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Time Deposit",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "ACR I-Card",
+          "TIN",
+          "Proof of address",
+          "Income certification"
+        ],
+        "branches_in_expat_areas": [
+          "Makati CBD",
+          "BGC",
+          "Ortigas",
+          "Alabang",
+          "Cebu"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 1500,
+          "international_transfer_outgoing": 800,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 15,
+          "atm_withdrawal_international": 150,
+          "currency": "PHP"
+        },
+        "locations": {
+          "headquarters": "Makati City",
+          "branch_locator_url": "https://www.citibank.com.ph/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "HSBC Philippines",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.com.ph",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100000,
+          "checking": 100000,
+          "currency": "PHP"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Time Deposit",
+          "Premier Banking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "ACR I-Card",
+          "TIN",
+          "Proof of address",
+          "Income documents"
+        ],
+        "branches_in_expat_areas": [
+          "Makati",
+          "BGC",
+          "Ortigas",
+          "Alabang",
+          "Cebu"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 2000,
+          "international_transfer_outgoing": 1000,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 15,
+          "atm_withdrawal_international": 200,
+          "currency": "PHP"
+        },
+        "locations": {
+          "headquarters": "Makati City",
+          "branch_locator_url": "https://www.hsbc.com.ph/branch-locator"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Filipino cuisine blends indigenous, Spanish, Chinese, and American influences.",
+    "cost_of_living": {
+      "budget_meal": "₱100-150",
+      "mid_range_meal": "₱200-500",
+      "high_end_meal": "₱800+",
+      "grocery_comparison": "Low to moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Luzon",
+        "description": "Northern cuisine featuring hearty stews and grilled meats",
+        "signature_dishes": [
+          {
+            "name": "Adobo",
+            "description": "Pork or chicken braised in vinegar, soy sauce, and garlic",
+            "typical_price_range": "₱150-300",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Can be made vegetarian with tofu"
+            ]
+          },
+          {
+            "name": "Sisig",
+            "description": "Sizzling pork dish with onions and chili peppers",
+            "typical_price_range": "₱200-400",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains pork"
+            ]
+          },
+          {
+            "name": "Longganisa",
+            "description": "Filipino sweet sausage served with rice and egg",
+            "typical_price_range": "₱120-250",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains pork"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Visayas",
+        "description": "Central Philippines cuisine known for seafood and lechon",
+        "signature_dishes": [
+          {
+            "name": "Lechon",
+            "description": "Whole roasted pig, crispy skin and tender meat",
+            "typical_price_range": "₱300-600",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains pork"
+            ]
+          },
+          {
+            "name": "Kinilaw",
+            "description": "Raw fish cured in vinegar with onions and chili",
+            "typical_price_range": "₱200-400",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Raw fish",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Humba",
+            "description": "Sweet and savory pork belly stew",
+            "typical_price_range": "₱180-350",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains pork"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Mindanao",
+        "description": "Southern cuisine with Muslim influences and spicy flavors",
+        "signature_dishes": [
+          {
+            "name": "Rendang",
+            "description": "Spicy beef curry with coconut milk",
+            "typical_price_range": "₱250-450",
+            "spice_level": "Hot",
+            "dietary_notes": [
+              "Halal option available"
+            ]
+          },
+          {
+            "name": "Tiyula Itum",
+            "description": "Black soup with beef and burnt coconut",
+            "typical_price_range": "₱200-400",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Halal"
+            ]
+          },
+          {
+            "name": "Pastil",
+            "description": "Rice topped with shredded chicken or beef",
+            "typical_price_range": "₱80-150",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Halal option available"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Fish",
+      "Pork",
+      "Coconut",
+      "Vinegar"
+    ],
+    "common_cooking_methods": [
+      "Stewing",
+      "Grilling",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Limited traditional vegetarian options but growing availability",
+        "common_options": [
+          "Pinakbet",
+          "Ginataang gulay",
+          "Fresh lumpia"
+        ],
+        "challenges": [
+          "Pork/fish sauce in many dishes",
+          "Limited restaurant options"
+        ],
+        "tips": [
+          "Ask for 'walang karne' (no meat)",
+          "Check Buddhist temples for vegetarian food"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Very limited traditional options, mostly in urban areas",
+        "common_options": [
+          "Fresh fruits",
+          "Vegetable dishes",
+          "Rice"
+        ],
+        "challenges": [
+          "Coconut milk dishes may contain fish sauce",
+          "Very few dedicated restaurants"
+        ],
+        "tips": [
+          "Specify 'walang produktong hayop' (no animal products)",
+          "Shop at health food stores"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Available especially in Mindanao and Muslim communities",
+        "common_options": [
+          "Halal-certified restaurants",
+          "Muslim-owned establishments"
+        ],
+        "challenges": [
+          "Limited options outside Muslim areas"
+        ],
+        "tips": [
+          "Look for 'Halal' certification",
+          "Ask locals for recommendations"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Rice-based diet naturally gluten-free but soy sauce is common",
+        "common_options": [
+          "Rice dishes",
+          "Fresh seafood",
+          "Grilled meats"
+        ],
+        "challenges": [
+          "Soy sauce in many dishes",
+          "Limited awareness"
+        ],
+        "tips": [
+          "Ask about soy sauce ingredients",
+          "Stick to simple grilled items"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Drink bottled water",
+        "Eat at reputable establishments"
+      ],
+      "street_food_guidance": [
+        "Exercise caution",
+        "Choose busy vendors"
+      ],
+      "water_safety": "Not safe to drink",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Food poisoning from street food"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Philippine General Hospital: +63 2 8554 8400",
+          "St. Luke's Medical Center: +63 2 8789 7700"
+        ],
+        "poison_control": "+63 2 8524 1078"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Binondo Chinatown",
+            "location": "Manila",
+            "price_range": "₱200-500",
+            "description": "Authentic Chinese cuisine district"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Japanese",
+        "availability": "Common in cities",
+        "price_comparison": "More expensive than local",
+        "notable_restaurants": [
+          {
+            "name": "Little Tokyo",
+            "location": "Makati",
+            "price_range": "₱500-1500",
+            "description": "Japanese restaurant district"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Korean",
+        "availability": "Growing popularity",
+        "price_comparison": "Moderate premium",
+        "notable_restaurants": [
+          {
+            "name": "Koreatown",
+            "location": "Quezon City",
+            "price_range": "₱300-800",
+            "description": "Korean BBQ and traditional dishes"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Western",
+        "availability": "Common in expat areas",
+        "price_comparison": "Premium pricing",
+        "notable_restaurants": [
+          {
+            "name": "BGC Restaurants",
+            "location": "Bonifacio Global City",
+            "price_range": "₱800-2000",
+            "description": "International dining hub"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "SM Supermarket",
+        "Robinsons Supermarket",
+        "Puregold"
+      ],
+      "local_markets": [
+        {
+          "name": "Divisoria Market",
+          "location": "Manila",
+          "specialty": "Wholesale goods and fresh produce",
+          "operating_hours": "6:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Salcedo Saturday Market",
+          "location": "Makati",
+          "specialty": "Organic produce and artisanal foods",
+          "operating_hours": "Saturdays 7:00 AM - 2:00 PM"
+        },
+        {
+          "name": "Legazpi Sunday Market",
+          "location": "Makati",
+          "specialty": "Fresh produce and local delicacies",
+          "operating_hours": "Sundays 6:00 AM - 10:00 AM"
+        }
+      ],
+      "imported_goods_availability": "Limited",
+      "cost_comparison": "Imported goods expensive",
+      "online_options": [
+        "Lazada Fresh",
+        "GrabMart",
+        "MetroMart"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "No tipping required"
+      ],
+      "tipping_practices": "Optional",
+      "table_manners": [
+        "Family style sharing"
+      ],
+      "cultural_notes": [
+        "Use spoon and fork, not chopsticks",
+        "Wait for eldest to start eating",
+        "Finish everything on your plate",
+        "Sharing food is common and expected"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Summer (March-May)",
+        "foods": [
+          "Halo-halo",
+          "Fresh mangoes",
+          "Buko juice",
+          "Ice candy"
+        ]
+      },
+      {
+        "season": "Rainy Season (June-November)",
+        "foods": [
+          "Hot soups",
+          "Lugaw (rice porridge)",
+          "Champorado",
+          "Hot chocolate"
+        ]
+      },
+      {
+        "season": "Christmas Season (December-January)",
+        "foods": [
+          "Lechon",
+          "Bibingka",
+          "Puto bumbong",
+          "Queso de bola"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Maya Kitchen",
+        "location": "Multiple locations",
+        "focus": "Traditional Filipino cooking",
+        "price_range": "₱2,500-5,000",
+        "languages_offered": [
+          "English",
+          "Filipino"
+        ]
+      },
+      {
+        "name": "Hizon's Catering Culinary School",
+        "location": "Manila",
+        "focus": "Professional Filipino cuisine",
+        "price_range": "₱3,000-8,000",
+        "languages_offered": [
+          "English",
+          "Filipino"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "GrabFood",
+      "Foodpanda",
+      "LalaFood",
+      "McDonald's Delivery"
+    ]
+  },
+  "cultural": {
+    "country": "Philippines",
+    "summary": "Diverse cultural heritage with strong family values and hospitality.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Bagong Taon",
+        "description": "Celebration of the new year with fireworks and family gatherings",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Start of the new year",
+        "typical_activities": [
+          "Fireworks",
+          "Family reunions",
+          "Media Noche feast"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Very loud fireworks",
+            "Traffic congestion"
+          ]
+        }
+      },
+      {
+        "name": "People Power Anniversary",
+        "local_name": "EDSA Revolution Anniversary",
+        "description": "Commemoration of the 1986 peaceful revolution",
+        "date": {
+          "fixed_date": "February 25",
+          "date_description": "February 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Democratic revolution that ended martial law",
+        "typical_activities": [
+          "Commemorative events",
+          "Political rallies",
+          "Historical exhibits"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "EDSA Manila",
+            "Malacañang Palace"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Political significance",
+            "Possible demonstrations"
+          ]
+        }
+      },
+      {
+        "name": "Maundy Thursday",
+        "local_name": "Huwebes Santo",
+        "description": "Christian holy day before Easter",
+        "date": {
+          "date_description": "Thursday before Easter Sunday (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemoration of the Last Supper",
+        "typical_activities": [
+          "Church services",
+          "Visita Iglesia",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Many businesses closed",
+            "Religious observance"
+          ]
+        }
+      },
+      {
+        "name": "Good Friday",
+        "local_name": "Biyernes Santo",
+        "description": "Christian commemoration of Jesus Christ's crucifixion",
+        "date": {
+          "date_description": "Friday before Easter Sunday (varies annually)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Most solemn day in Christian calendar",
+        "typical_activities": [
+          "Church services",
+          "Passion plays",
+          "Processions"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Very quiet day",
+            "Most businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Araw ng Kalayaan",
+        "description": "Celebration of independence from Spain in 1898",
+        "date": {
+          "fixed_date": "June 12",
+          "date_description": "June 12th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National independence from Spanish colonial rule",
+        "typical_activities": [
+          "Flag ceremonies",
+          "Parades",
+          "Cultural shows"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Rizal Park Manila",
+            "Kawit Cavite"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Patriotic displays",
+            "Cultural performances"
+          ]
+        }
+      },
+      {
+        "name": "Christmas Day",
+        "local_name": "Pasko",
+        "description": "Christian celebration of the birth of Jesus Christ",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Most important holiday in the Philippines",
+        "typical_activities": [
+          "Family reunions",
+          "Gift giving",
+          "Noche Buena feast"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Extended family celebrations",
+            "Traffic congestion"
+          ]
+        }
+      },
+      {
+        "name": "Rizal Day",
+        "local_name": "Araw ni Rizal",
+        "description": "Commemoration of national hero Dr. José Rizal",
+        "date": {
+          "fixed_date": "December 30",
+          "date_description": "December 30th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Honor the national hero who inspired independence",
+        "typical_activities": [
+          "Wreath laying",
+          "Historical programs",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Rizal Park Manila",
+            "Calamba Laguna"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Historical significance",
+            "Educational events"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Sinulog Festival",
+        "local_name": "Sinulog",
+        "description": "Colorful festival honoring Santo Niño in Cebu",
+        "date": {
+          "fixed_date": "Third Sunday of January",
+          "date_description": "Third Sunday of January annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 9,
+        "significance": "Religious and cultural celebration of Santo Niño",
+        "typical_activities": [
+          "Street dancing",
+          "Parades",
+          "Religious processions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Cebu"
+          ],
+          "main_celebration_locations": [
+            "Cebu City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Very crowded",
+            "Book accommodations early"
+          ]
+        }
+      },
+      {
+        "name": "Ati-Atihan Festival",
+        "local_name": "Ati-Atihan",
+        "description": "Wild and colorful festival in Aklan",
+        "date": {
+          "fixed_date": "Third Sunday of January",
+          "date_description": "Third Sunday of January annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Celebration of Santo Niño and indigenous Ati people",
+        "typical_activities": [
+          "Street dancing",
+          "Face painting",
+          "Tribal costumes"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Aklan"
+          ],
+          "main_celebration_locations": [
+            "Kalibo"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Very energetic",
+            "Prepare for crowds"
+          ]
+        }
+      },
+      {
+        "name": "MassKara Festival",
+        "local_name": "MassKara",
+        "description": "Festival of smiles in Bacolod City",
+        "date": {
+          "fixed_date": "October",
+          "date_description": "Third weekend of October"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebration of resilience and optimism",
+        "typical_activities": [
+          "Mask competitions",
+          "Street dancing",
+          "Food festivals"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Negros Occidental"
+          ],
+          "main_celebration_locations": [
+            "Bacolod City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Colorful masks",
+            "Family-friendly"
+          ]
+        }
+      },
+      {
+        "name": "Pahiyas Festival",
+        "local_name": "Pahiyas",
+        "description": "Harvest festival with colorful house decorations",
+        "date": {
+          "fixed_date": "May 15",
+          "date_description": "May 15th annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Thanksgiving for good harvest",
+        "typical_activities": [
+          "House decorating",
+          "Food displays",
+          "Agricultural exhibits"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Quezon"
+          ],
+          "main_celebration_locations": [
+            "Lucban"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Photography opportunities",
+            "Local food tasting"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Kadayawan Festival",
+        "local_name": "Kadayawan",
+        "description": "Thanksgiving festival in Davao",
+        "date": {
+          "fixed_date": "August",
+          "date_description": "Third week of August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Celebration of life, nature, and cultural diversity",
+        "typical_activities": [
+          "Floral floats",
+          "Tribal dances",
+          "Fruit displays"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Davao"
+          ],
+          "main_celebration_locations": [
+            "Davao City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Cultural diversity",
+            "Indigenous performances"
+          ]
+        }
+      },
+      {
+        "name": "Panagbenga Festival",
+        "local_name": "Panagbenga",
+        "description": "Flower festival in Baguio City",
+        "date": {
+          "fixed_date": "February",
+          "date_description": "Throughout February"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Celebration of flowers and cool climate",
+        "typical_activities": [
+          "Flower floats",
+          "Garden tours",
+          "Street dancing"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Benguet"
+          ],
+          "main_celebration_locations": [
+            "Baguio City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Cool weather",
+            "Beautiful flowers"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Black Nazarene Procession",
+        "local_name": "Traslacion",
+        "description": "Massive religious procession in Manila",
+        "date": {
+          "fixed_date": "January 9",
+          "date_description": "January 9th annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Devotion to the Black Nazarene",
+        "typical_activities": [
+          "Religious procession",
+          "Prayer",
+          "Touching the statue"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Metro Manila"
+          ],
+          "main_celebration_locations": [
+            "Quiapo Manila"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Extremely crowded",
+            "Safety concerns",
+            "Religious devotion"
+          ]
+        }
+      },
+      {
+        "name": "Simbang Gabi",
+        "local_name": "Simbang Gabi",
+        "description": "Nine-day dawn masses before Christmas",
+        "date": {
+          "fixed_date": "December 16-24",
+          "date_description": "December 16-24 annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 9,
+        "significance": "Preparation for Christmas through prayer",
+        "typical_activities": [
+          "Dawn masses",
+          "Traditional foods",
+          "Community gathering"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Very early morning",
+            "Religious observance"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Regulations",
+        "content": [
+          "Regular holidays provide full pay for non-work",
+          "Special non-working days provide premium pay if worked",
+          "Some holidays may be moved to create long weekends"
+        ],
+        "links": [
+          {
+            "title": "Official Holiday Proclamations",
+            "url": "https://www.officialgazette.gov.ph/",
+            "description": "Government announcements of holidays"
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "summary": "Public education is free and compulsory until age 18.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 5-18",
+      "progression_path": "K-12 system"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following national curriculum",
+        "curriculum": [
+          "Philippine K-12 curriculum"
+        ],
+        "language_of_instruction": [
+          "Filipino",
+          "English"
+        ],
+        "age_range": "5-18 years",
+        "fees_range": "Free tuition",
+        "admission_requirements": [
+          "Birth certificate",
+          "Proof of residence",
+          "Previous school records"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Manila Science High School",
+          "Philippine Science High School"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately-funded schools with varied curricula",
+        "curriculum": [
+          "Philippine K-12",
+          "International curricula"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Filipino"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "₱50,000-500,000/year",
+        "admission_requirements": [
+          "Entrance exams",
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Common in urban areas",
+        "notable_examples": [
+          "Ateneo de Manila",
+          "La Salle Green Hills",
+          "Xavier School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula for expat families",
+        "curriculum": [
+          "IB",
+          "British",
+          "American",
+          "Australian"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "₱300,000-1,500,000/year",
+        "admission_requirements": [
+          "Previous school records",
+          "English proficiency",
+          "Entrance assessment"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "International School Manila",
+          "British School Manila",
+          "Brent International School"
+        ]
+      },
+      {
+        "name": "Chinese Schools",
+        "description": "Schools serving the Chinese-Filipino community",
+        "curriculum": [
+          "Philippine K-12",
+          "Chinese language and culture"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Filipino",
+          "Chinese"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "₱100,000-400,000/year",
+        "admission_requirements": [
+          "Previous school records",
+          "Language assessment"
+        ],
+        "availability": "Common in Metro Manila and Cebu",
+        "notable_examples": [
+          "Xavier School",
+          "Chiang Kai Shek College",
+          "Philippine Cultural College"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Philippine K-12 curriculum",
+      "international_curricula": [
+        "IB",
+        "British",
+        "American"
+      ],
+      "language_requirements": "English and Filipino required",
+      "examination_systems": [
+        "National exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "June-March",
+      "terms": [
+        "First",
+        "Second"
+      ],
+      "major_holidays": [
+        "Christmas",
+        "Easter",
+        "Summer"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "State Universities",
+          "description": "Government-funded universities with low tuition",
+          "notable_examples": [
+            "University of the Philippines",
+            "Polytechnic University of the Philippines"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately-funded universities with higher tuition",
+          "notable_examples": [
+            "Ateneo de Manila University",
+            "De La Salle University"
+          ]
+        },
+        {
+          "name": "Sectarian Universities",
+          "description": "Religious-affiliated universities",
+          "notable_examples": [
+            "University of Santo Tomas",
+            "Miriam College"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Dual degree programs",
+        "Study abroad partnerships"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "College entrance exams",
+        "English proficiency"
+      ],
+      "visa_information": "Student visa required for non-residents",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "University scholarships",
+        "Private foundation grants"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special education classes",
+        "Inclusive education",
+        "Therapy services"
+      ],
+      "schools": [
+        "SPED Centers",
+        "Inclusive schools",
+        "Private special schools"
+      ],
+      "legal_rights": "Equal access guaranteed"
+    },
+    "language_considerations": [
+      "English widely used in education"
+    ],
+    "registration_process": [
+      "Submit required documents",
+      "Take entrance exams (if required)",
+      "Attend interview (private schools)",
+      "Pay enrollment fees",
+      "Complete medical requirements"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools"
+      ],
+      "additional_costs": [
+        "Books",
+        "Uniforms"
+      ],
+      "financial_aid_options": [
+        "Government scholarships",
+        "School grants",
+        "Student loans"
+      ]
+    },
+    "accreditation_information": [
+      "PAASCU (Philippine Accrediting Association of Schools, Colleges and Universities)",
+      "PACU-COA (Philippine Association of Colleges and Universities Commission on Accreditation)",
+      "ACSCU-AAI (Association of Christian Schools, Colleges and Universities Accrediting Agency)"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Act of 1982",
+        "content": [
+          "Establishes the national education system",
+          "Guarantees free public education",
+          "Sets standards for private schools"
+        ],
+        "links": [
+          {
+            "title": "Department of Education",
+            "url": "https://www.deped.gov.ph/",
+            "description": "Official education department website"
+          }
+        ]
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Foreigners need work permit. English proficiency required for most jobs.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years",
+      "application_process": [
+        "Secure job offer from Philippine employer",
+        "Employer applies for Alien Employment Permit (AEP)",
+        "Submit required documents to DOLE",
+        "Pay processing fees",
+        "Await approval"
+      ],
+      "requirements": [
+        "Job offer from Philippine employer",
+        "Passport and visa",
+        "Educational credentials",
+        "Work experience certificates",
+        "Medical certificate",
+        "NBI clearance"
+      ],
+      "processing_time": "1-2 months",
+      "cost": "₱10,000-20,000",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Department of Labor and Employment (DOLE) Requirements",
+          "content": [
+            "AEP required for all foreign workers",
+            "Employer must prove no qualified Filipino available",
+            "Position must be supervisory, technical, or advisory"
+          ],
+          "links": [
+            {
+              "title": "DOLE Official Website",
+              "url": "https://www.dole.gov.ph/",
+              "description": "Official labor department information"
+            }
+          ]
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "9(g) Pre-arranged Employee Visa",
+        "purpose": "Employment with specific Philippine company",
+        "eligibility": [
+          "Job offer from Philippine employer",
+          "Professional qualifications"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Can work only for sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "47(a)(2) Special Investor's Resident Visa",
+        "purpose": "Investment and business management",
+        "eligibility": [
+          "Investment of at least $75,000",
+          "Business registration"
+        ],
+        "duration": "Indefinite",
+        "extendable": false,
+        "work_rights": "Can work in own business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "13(a) Quota Immigrant Visa",
+        "purpose": "Permanent residence through marriage",
+        "eligibility": [
+          "Marriage to Filipino citizen",
+          "Proof of relationship"
+        ],
+        "duration": "Permanent",
+        "extendable": false,
+        "work_rights": "Unrestricted work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days per year",
+        "Permanent home in Philippines",
+        "Center of vital interests in Philippines"
+      ],
+      "income_tax_rates": "Progressive 0-35%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 15th",
+      "tax_treaties": [
+        "United States",
+        "Japan",
+        "Germany",
+        "United Kingdom",
+        "Australia",
+        "Canada",
+        "Singapore"
+      ],
+      "special_expat_provisions": [
+        "Tax exemption for certain foreign executives",
+        "Special rates for PEZA employees"
+      ],
+      "double_taxation_agreements": [
+        "Comprehensive agreements with major countries",
+        "Relief from double taxation available"
+      ],
+      "legal_notes": [
+        {
+          "title": "Bureau of Internal Revenue (BIR) Requirements",
+          "content": [
+            "TIN (Tax Identification Number) required",
+            "Monthly withholding tax on salary",
+            "Annual income tax return filing required"
+          ],
+          "links": [
+            {
+              "title": "BIR Official Website",
+              "url": "https://www.bir.gov.ph/",
+              "description": "Official tax authority information"
+            }
+          ]
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Sickness benefits",
+        "Maternity benefits",
+        "Disability benefits",
+        "Retirement benefits",
+        "Death benefits"
+      ],
+      "contribution_rates": "9.5% employee, 7.5% employer",
+      "exemptions": [
+        "Diplomatic personnel",
+        "Certain international organization employees"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security System (SSS)",
+          "content": [
+            "Mandatory for all employees",
+            "Benefits portable across employers",
+            "Voluntary membership available for self-employed"
+          ],
+          "links": [
+            {
+              "title": "SSS Official Website",
+              "url": "https://www.sss.gov.ph/",
+              "description": "Social security information"
+            }
+          ]
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Tourist visa for short-term",
+        "Proper work visa for long-term"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with DTI (sole proprietorship)",
+        "Obtain business permits",
+        "Register with BIR for tax purposes",
+        "Obtain SSS and PhilHealth registration"
+      ],
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Work Regulations",
+          "content": [
+            "Must register as sole proprietorship",
+            "Subject to business taxes",
+            "Need proper visa for extended stays"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "Tourist visa extensions",
+      "requirements": [
+        "Valid passport",
+        "Proof of funds",
+        "Return ticket"
+      ],
+      "duration": "6 months maximum",
+      "tax_implications": "Tax resident after 183 days",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Considerations",
+          "content": [
+            "No specific digital nomad visa",
+            "Tourist visa can be extended",
+            "Working remotely for foreign companies in gray area"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "₱570-610/day (varies by region)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "5 days/year",
+      "maternity_paternity_leave": "105 days maternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": [
+        {
+          "title": "Labor Code of the Philippines",
+          "content": [
+            "Comprehensive labor protection laws",
+            "13th month pay mandatory",
+            "Security of tenure provisions"
+          ],
+          "links": [
+            {
+              "title": "Labor Code Information",
+              "url": "https://www.dole.gov.ph/labor-code/",
+              "description": "Official labor code details"
+            }
+          ]
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "60% Filipino ownership required"
+      ],
+      "company_types": [
+        "Corporation",
+        "Partnership",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "Varies by industry",
+      "foreign_ownership_limits": "40% maximum in most industries",
+      "legal_notes": [
+        {
+          "title": "Foreign Investment Act",
+          "content": [
+            "Negative list restricts foreign ownership in certain sectors",
+            "100% foreign ownership allowed in some industries",
+            "Minimum paid-up capital requirements vary"
+          ],
+          "links": [
+            {
+              "title": "Board of Investments",
+              "url": "https://www.boi.gov.ph/",
+              "description": "Investment promotion agency"
+            }
+          ]
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Worker Regulations",
+        "content": [
+          "Regular monitoring by DOLE",
+          "Compliance with labor standards required",
+          "Penalties for unauthorized employment"
+        ],
+        "links": [
+          {
+            "title": "DOLE Foreign Worker Guidelines",
+            "url": "https://www.dole.gov.ph/",
+            "description": "Official guidelines for foreign workers"
+          }
+        ]
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Philippines",
+    "summary": "Warm and hospitable culture. Respect for elders and authority.",
+    "social_customs": [],
+    "taboos_and_offenses": [],
+    "business_etiquette": {
+      "meeting_customs": [],
+      "gift_giving": [],
+      "negotiation_style": [],
+      "business_card_etiquette": [],
+      "dress_code": "Formal business attire"
+    },
+    "dining_etiquette": {
+      "table_manners": [],
+      "common_dishes": [],
+      "dining_customs": [],
+      "tipping_practices": "Optional"
+    },
+    "verbal_communication": {
+      "common_phrases": [],
+      "honorifics": [],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": []
+    },
+    "nonverbal_communication": {
+      "gestures": [],
+      "personal_space": "Close",
+      "touching": "Common",
+      "eye_contact": "Indirect"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Catholicism",
+        "Islam"
+      ],
+      "common_practices": [],
+      "holy_sites_etiquette": [],
+      "religious_holidays": []
+    },
+    "dress_code": {
+      "everyday": "Casual",
+      "business": "Formal",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual"
+    },
+    "tipping_culture": "Optional",
+    "gift_giving": [],
+    "public_behavior": [],
+    "home_visit_customs": [],
+    "legal_notes": []
+  },
+  "internet": {
+    "country": "Philippines",
+    "summary": "Internet available but speeds can be inconsistent. Mobile data widely used.",
+    "introduction": "Growing digital infrastructure",
+    "categories": [],
+    "digital_landscape": {
+      "internet_penetration": "Moderate",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": []
+    },
+    "legal_notes": [],
+    "cultural_notes": [],
+    "recent_trends": [],
+    "expert_recommendations": []
+  },
+  "language": {
+    "summary": "Filipino and English are official languages. English widely spoken.",
+    "official": true,
+    "name": {
+      "english": "Filipino",
+      "native": "Filipino"
+    },
+    "iso639Code": "fil",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "English widely spoken",
+      "Many English loanwords"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "English common in business",
+    "useInTourism": "English widely spoken",
+    "keyPhrases": [],
+    "majorDialects": [],
+    "otherSpokenLanguages": [],
+    "learningResources": [],
+    "legal_notes": []
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized. Foreign marriages valid if legal in country of origin.",
+    "legal_notes": [],
+    "can_naturalize": true,
+    "naturalization_period": "10 years",
+    "naturalization_requirements": [],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [],
+    "marriage_registration_process": {
+      "steps": [],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "₱5,000-10,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Muslim"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Forced heirship rules apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "13A visa",
+      "duration": "1 year",
+      "extension_options": [],
+      "work_permission": true,
+      "requirements": []
+    },
+    "divorce_information": {
+      "process": "Not legally recognized",
+      "grounds": [
+        "Annulment available"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "Highly connected, social-media-driven environment with wide availability of English-language news. Mix of private networks, independent digital outlets, and state media; press is active but faces legal and political pressures.",
+    "media_landscape_overview": "The Philippines has a dense media ecosystem: nationwide TV networks (GMA, TV5/One News), robust radio networks, large English-language broadsheets (Philippine Daily Inquirer, The Philippine Star, Manila Bulletin), and influential digital natives (Rappler, Interaksyon/OneNews.ph). Internet and smartphone penetration are high and much news is consumed via Facebook, YouTube, and TikTok. ABS-CBN lost its terrestrial franchise in 2020 but remains influential online and via partnerships. CNN Philippines ceased operations in 2024. State media (PTV, Radyo Pilipinas, PNA) amplify government messaging. English is widely used in national outlets; many regional papers publish in English as well. Ownership is concentrated among a few conglomerates, and politically sensitive issues can invite online harassment or legal actions (e.g., cyber libel).",
+    "press_freedom_info": {
+      "rating": "Partly Free / problematic environment",
+      "description": "Reporters Without Borders notes persistent risks including intimidation, online harassment, criminal libel/cyber-libel complaints, and concentrated media ownership. Conditions improved somewhat after 2022, but impunity in attacks on journalists and legal pressure remain concerns.",
+      "source": "Reporters Without Borders – World Press Freedom Index (Philippines country profile)"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Philippine Daily Inquirer (Inquirer.net)",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.inquirer.net/",
+        "description": "Leading English-language broadsheet and digital platform covering national politics, metro news, business, and lifestyle.",
+        "coverage": "national",
+        "ownership": "Philippine Daily Inquirer, Inc. (Prieto family)",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "ePaper available via Inquirer Plus subscription",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile apps",
+          "Print",
+          "Facebook",
+          "X",
+          "YouTube"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The Philippine Star (Philstar.com)",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.philstar.com/",
+        "description": "Major English broadsheet with strong online presence; broad coverage and opinion.",
+        "coverage": "national",
+        "ownership": "Philstar Media Group (MediaQuest Holdings)",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "ePaper subscriptions available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile apps",
+          "Print",
+          "Facebook",
+          "X"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Manila Bulletin (MB)",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://mb.com.ph/",
+        "description": "One of the oldest broadsheets, with extensive coverage of national news, business, classifieds, and community updates.",
+        "coverage": "national",
+        "ownership": "Manila Bulletin Publishing Corporation (Yap family)",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "Digital ePaper and print subscriptions available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Mobile",
+          "Print",
+          "Facebook",
+          "X"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "BusinessWorld",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bworldonline.com/",
+        "description": "Premier business and financial daily; markets, policy, and corporate news.",
+        "coverage": "national",
+        "ownership": "BusinessWorld Publishing Corp. (MediaQuest Holdings)",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Digital subscriptions available (monthly/annual)",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Mobile",
+          "Print",
+          "Facebook",
+          "X"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Rappler",
+        "type": "online",
+        "language": [
+          "English",
+          "Filipino"
+        ],
+        "website": "https://www.rappler.com/",
+        "description": "Independent digital newsroom known for investigative reporting, fact-checking, and explainers.",
+        "coverage": "national",
+        "ownership": "Rappler Holdings Corp.",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "Voluntary membership available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile",
+          "Facebook",
+          "X",
+          "YouTube",
+          "TikTok"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "GMA News",
+        "type": "television",
+        "language": [
+          "Filipino",
+          "English"
+        ],
+        "website": "https://www.gmanetwork.com/news/",
+        "description": "Top-rated TV network’s news division; strong nationwide reach and digital video.",
+        "coverage": "national",
+        "ownership": "GMA Network, Inc. (Gozon, Duavit, Jimenez families)",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Free-to-air TV",
+          "Web",
+          "Mobile apps",
+          "YouTube",
+          "Facebook"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "ABS-CBN News",
+        "type": "television",
+        "language": [
+          "Filipino",
+          "English"
+        ],
+        "website": "https://news.abs-cbn.com/",
+        "description": "Major news organization operating primarily online, cable, and partner channels after 2020 franchise loss.",
+        "coverage": "national",
+        "ownership": "ABS-CBN Corporation (Lopez family)",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "YouTube",
+          "Facebook",
+          "Cable/partner channels"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "One News PH",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.onenews.ph/",
+        "description": "24/7 news platform aggregating content from Cignal/TV5, BusinessWorld, and The Philippine Star.",
+        "coverage": "national",
+        "ownership": "Cignal TV / MediaQuest Holdings",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Cable TV",
+          "Web",
+          "Facebook",
+          "YouTube"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "People's Television Network (PTV)",
+        "type": "television",
+        "language": [
+          "Filipino",
+          "English"
+        ],
+        "website": "https://ptv.ph/",
+        "description": "State-owned broadcaster carrying government announcements and public affairs.",
+        "coverage": "national",
+        "ownership": "People's Television Network, Inc. (state-owned)",
+        "political_leaning": "state-owned",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Free-to-air TV",
+          "Web",
+          "Facebook",
+          "YouTube"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Philippine News Agency (PNA)",
+        "type": "online",
+        "language": [
+          "English",
+          "Filipino"
+        ],
+        "website": "https://www.pna.gov.ph/",
+        "description": "Government newswire service publishing official statements and agency news.",
+        "coverage": "national",
+        "ownership": "News and Information Bureau, Presidential Communications Office",
+        "political_leaning": "state-owned",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Web",
+          "Facebook",
+          "X"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The Manila Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.manilatimes.net/",
+        "description": "English broadsheet with conservative editorial line and extensive opinion pages.",
+        "coverage": "national",
+        "ownership": "The Manila Times Publishing Corp. (Dante Ang)",
+        "political_leaning": "right",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "Digital ePaper subscriptions available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web",
+          "Print",
+          "Facebook",
+          "X"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Philippine Daily Inquirer (Inquirer.net)",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.inquirer.net/",
+        "description": "Broad national coverage with strong investigative and metro beats; robust opinion and lifestyle.",
+        "coverage": "national",
+        "ownership": "Philippine Daily Inquirer, Inc.",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "price_info": "ePaper via Inquirer Plus"
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Apps",
+          "Social media"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The Philippine Star (Philstar.com)",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.philstar.com/",
+        "description": "Up-to-the-minute news and business; accessible writing and frequent live coverage.",
+        "coverage": "national",
+        "ownership": "Philstar Media Group (MediaQuest)",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Apps",
+          "Social media"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Manila Bulletin (MB)",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://mb.com.ph/",
+        "description": "General news with strong community and provincial reporting.",
+        "coverage": "national",
+        "ownership": "Manila Bulletin Publishing Corporation",
+        "political_leaning": "center-right",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Apps",
+          "Print"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "BusinessWorld",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bworldonline.com/",
+        "description": "Business, markets, and economic policy—useful for investors and retirees tracking costs.",
+        "coverage": "national",
+        "ownership": "BusinessWorld Publishing Corp. (MediaQuest)",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Digital subscriptions available"
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Apps"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Rappler",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.rappler.com/",
+        "description": "Explainers, fact checks, and investigative pieces helpful for context on governance and policy.",
+        "coverage": "national",
+        "ownership": "Rappler Holdings Corp.",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Apps",
+          "Social media"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "One News PH",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.onenews.ph/",
+        "description": "Aggregated TV5/Cignal news, business analysis, and explainers.",
+        "coverage": "national",
+        "ownership": "Cignal TV / MediaQuest",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Cable",
+          "YouTube"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "SunStar Philippines",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.sunstar.com.ph/",
+        "description": "Network of English regional news sites (Cebu, Davao, Baguio, Pampanga, etc.).",
+        "coverage": "national",
+        "ownership": "SunStar Publishing, Inc.",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web",
+          "Facebook"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "The Manila Times",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.manilatimes.net/",
+        "description": "Conservative-leaning broadsheet with strong opinion sections.",
+        "coverage": "national",
+        "ownership": "The Manila Times Publishing Corp.",
+        "political_leaning": "right",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web",
+          "Print"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Metro Manila (NCR)",
+        "description": "Media hub of the country; headquarters of national TV networks, broadsheets, and digital outlets.",
+        "local_outlets": [
+          {
+            "name": "DZBB Super Radyo (GMA)",
+            "type": "radio",
+            "language": [
+              "Filipino"
+            ],
+            "website": "https://www.gmanetwork.com/radio/dzbb/",
+            "description": "AM news/talk station with traffic, emergencies, and metro alerts.",
+            "coverage": "regional",
+            "ownership": "GMA Network, Inc.",
+            "political_leaning": "center",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "AM radio 594",
+              "Web stream",
+              "Facebook"
+            ],
+            "english_section": false
+          },
+          {
+            "name": "DZRH",
+            "type": "radio",
+            "language": [
+              "Filipino"
+            ],
+            "website": "https://dzrh.com.ph/",
+            "description": "Legacy AM station with breaking news and public-service announcements.",
+            "coverage": "regional",
+            "ownership": "Manila Broadcasting Company",
+            "political_leaning": "center-right",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "AM radio 666",
+              "Web stream",
+              "Facebook",
+              "YouTube"
+            ],
+            "english_section": false
+          },
+          {
+            "name": "TeleRadyo Serbisyo",
+            "type": "television",
+            "language": [
+              "Filipino"
+            ],
+            "website": "https://news.abs-cbn.com/teleradyo",
+            "description": "ABS-CBN’s news/talk channel available on cable/online with metro service updates.",
+            "coverage": "regional",
+            "ownership": "ABS-CBN Corporation/Partner network",
+            "political_leaning": "center-left",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Cable",
+              "Web stream",
+              "YouTube",
+              "Facebook"
+            ],
+            "english_section": false
+          }
+        ]
+      },
+      {
+        "region_name": "Cebu & Central Visayas",
+        "description": "Second media center with strong English local press and radio.",
+        "local_outlets": [
+          {
+            "name": "SunStar Cebu",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.sunstar.com.ph/cebu",
+            "description": "Local government, business, and community news in English.",
+            "coverage": "regional",
+            "ownership": "SunStar Publishing, Inc.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 8,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "The Freeman",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.philstar.com/the-freeman",
+            "description": "Historic Cebu daily under the Philstar group; strong local coverage.",
+            "coverage": "regional",
+            "ownership": "Philstar Media Group",
+            "political_leaning": "center-right",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "Cebu Daily News (CDN Digital)",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://cebudailynews.inquirer.net/",
+            "description": "Inquirer’s Cebu-focused digital outlet for breaking news and features.",
+            "coverage": "regional",
+            "ownership": "Philippine Daily Inquirer, Inc.",
+            "political_leaning": "center",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Facebook"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Davao & Mindanao",
+        "description": "Diverse regional media; English online outlets and community papers.",
+        "local_outlets": [
+          {
+            "name": "MindaNews",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.mindanews.com/",
+            "description": "Independent Mindanao-focused reporting and analysis in English.",
+            "coverage": "regional",
+            "ownership": "MindaNews Co-op",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 8,
+            "available_platforms": [
+              "Web",
+              "Facebook",
+              "X"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "SunStar Davao",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.sunstar.com.ph/davao",
+            "description": "Local English daily with city hall, business, and community news.",
+            "coverage": "regional",
+            "ownership": "SunStar Publishing, Inc.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "Mindanao Times",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://mindanaotimes.com.ph/",
+            "description": "Davao-based English paper with city and regional coverage.",
+            "coverage": "regional",
+            "ownership": "Mindanao Times Publications",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Western Visayas (Iloilo, Bacolod, Panay)",
+        "description": "Active English-language press serving Iloilo and Negros Occidental.",
+        "local_outlets": [
+          {
+            "name": "Daily Guardian (Iloilo)",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://dailyguardian.com.ph/",
+            "description": "Independent Iloilo-based English daily with strong local government coverage.",
+            "coverage": "regional",
+            "ownership": "Kayo and Partners Co.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "Panay News",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.panaynews.net/",
+            "description": "Regional English broadsheet covering Panay and Western Visayas.",
+            "coverage": "regional",
+            "ownership": "Panay News, Inc.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Northern Luzon (Baguio & Cordillera)",
+        "description": "Regional outlets cover tourism, environment, and local governance.",
+        "local_outlets": [
+          {
+            "name": "Baguio Midland Courier",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.baguiomidlandcourier.com.ph/",
+            "description": "Long-running English community paper for Baguio and Cordillera.",
+            "coverage": "regional",
+            "ownership": "Baguio Midland Publishing Corp.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "SunStar Baguio",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.sunstar.com.ph/baguio",
+            "description": "Local English news for Baguio and nearby towns.",
+            "coverage": "regional",
+            "ownership": "SunStar Publishing, Inc.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Web",
+              "Facebook"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Central Luzon (Pampanga, Subic, Clark)",
+        "description": "Media serves expat-heavy areas like Subic and Clark economic zones.",
+        "local_outlets": [
+          {
+            "name": "SunStar Pampanga",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.sunstar.com.ph/pampanga",
+            "description": "Regional English coverage including Clark/Subic business and local government.",
+            "coverage": "regional",
+            "ownership": "SunStar Publishing, Inc.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Print",
+              "Facebook"
+            ],
+            "english_section": true
+          },
+          {
+            "name": "CLTV36 News",
+            "type": "television",
+            "language": [
+              "Filipino",
+              "English",
+              "Kapampangan"
+            ],
+            "website": "https://cltv36.com/",
+            "description": "Regional TV channel with local news and public affairs.",
+            "coverage": "regional",
+            "ownership": "Central Luzon Media Network, Inc.",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Free TV",
+              "Web",
+              "Facebook",
+              "YouTube"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Palawan",
+        "description": "Tourism-heavy province with active English online news.",
+        "local_outlets": [
+          {
+            "name": "Palawan News",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://palawan-news.com/",
+            "description": "Local English news on Puerto Princesa and island municipalities.",
+            "coverage": "regional",
+            "ownership": "Palawan News Publications",
+            "political_leaning": "neutral",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "Web",
+              "Facebook"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Philippine Primer",
+        "type": "magazine",
+        "language": [
+          "English",
+          "Japanese"
+        ],
+        "website": "https://primer.com.ph/",
+        "description": "Lifestyle and service directory for Metro Manila and key cities (restaurants, healthcare, housing, schools).",
+        "coverage": "national",
+        "ownership": "Primer Media, Inc.",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Print",
+          "Facebook",
+          "Instagram"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Coconuts Manila",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://coconuts.co/manila/",
+        "description": "City news, lifestyle, and culture coverage in English with expat-friendly tone.",
+        "coverage": "regional",
+        "ownership": "Coconuts Media",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web",
+          "Facebook",
+          "X"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "When In Manila",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.wheninmanila.com/",
+        "description": "English lifestyle site featuring dining, events, travel deals, and practical city tips.",
+        "coverage": "regional",
+        "ownership": "WIM Publishing",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web",
+          "Facebook",
+          "Instagram",
+          "TikTok"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Esquire Philippines (digital)",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.esquiremag.ph/",
+        "description": "English features on culture, lifestyle, and city living; useful for trends and guides.",
+        "coverage": "national",
+        "ownership": "Summit Media",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Web",
+          "Facebook",
+          "Instagram"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "GMA News",
+          "type": "online",
+          "language": [
+            "English",
+            "Filipino"
+          ],
+          "website": "https://www.facebook.com/gmanews",
+          "description": "Highly followed social feeds with breaking news videos and live coverage.",
+          "coverage": "national",
+          "ownership": "GMA Network, Inc.",
+          "political_leaning": "center",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Facebook",
+            "YouTube",
+            "X",
+            "TikTok"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "ABS-CBN News",
+          "type": "online",
+          "language": [
+            "English",
+            "Filipino"
+          ],
+          "website": "https://www.facebook.com/abscbnNEWS/",
+          "description": "Large social audiences; frequent live updates and explainers.",
+          "coverage": "national",
+          "ownership": "ABS-CBN Corporation",
+          "political_leaning": "center-left",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Facebook",
+            "YouTube",
+            "X",
+            "TikTok"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "Rappler",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/rapplerdotcom",
+          "description": "Strong on fact-checks and context threads; active on TikTok and X.",
+          "coverage": "national",
+          "ownership": "Rappler Holdings Corp.",
+          "political_leaning": "center-left",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 9,
+          "available_platforms": [
+            "Facebook",
+            "X",
+            "TikTok",
+            "YouTube"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "Philstar.com",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://twitter.com/PhilippineStar",
+          "description": "Frequent short updates and links to full stories.",
+          "coverage": "national",
+          "ownership": "Philstar Media Group",
+          "political_leaning": "center-right",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 8,
+          "available_platforms": [
+            "X",
+            "Facebook",
+            "YouTube"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "One News PH",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.youtube.com/c/OneNewsPH",
+          "description": "Clips and full programs on policy, business, and national issues.",
+          "coverage": "national",
+          "ownership": "Cignal TV / MediaQuest",
+          "political_leaning": "center",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 7,
+          "available_platforms": [
+            "YouTube",
+            "Facebook"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "Vera Files",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.facebook.com/VeraFiles",
+          "description": "Independent fact-checking and investigative features in English.",
+          "coverage": "national",
+          "ownership": "Vera Files, Inc. (nonprofit)",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook",
+            "Website",
+            "YouTube"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News – Philippines",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FuTnpLQUFQAQ?hl=en-PH&gl=PH&ceid=PH:en",
+          "description": "Aggregates major Philippine outlets; customizable topics and local sections.",
+          "coverage": "national",
+          "ownership": "Google LLC",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 9,
+          "available_platforms": [
+            "Web",
+            "Apps"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "Yahoo News Philippines",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://ph.news.yahoo.com/",
+          "description": "Curates local news from partner publishers and wires.",
+          "coverage": "national",
+          "ownership": "Yahoo (Apollo Global Management)",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Web",
+            "Apps"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "MSN Philippines News",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.msn.com/en-ph/news",
+          "description": "Aggregated Philippine and international stories, including lifestyle and finance.",
+          "coverage": "national",
+          "ownership": "Microsoft",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Web",
+            "Apps"
+          ],
+          "english_section": true
+        },
+        {
+          "name": "PressReader (Philippines catalog)",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.pressreader.com/catalog",
+          "description": "Digital access to Philippine newspapers and magazines (Inquirer, Manila Times, etc.) for overseas readers.",
+          "coverage": "international",
+          "ownership": "PressReader Inc.",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": true,
+            "price_info": "Monthly subscription; varies by region",
+            "foreign_subscription_available": true
+          },
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Web",
+            "Apps"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "InterNations Manila",
+          "url": "https://www.internations.org/manila-expats",
+          "title": "InterNations Manila Community",
+          "description": "Events and advice for expats in Metro Manila."
+        },
+        {
+          "label": "InterNations Cebu",
+          "url": "https://www.internations.org/cebu-expats",
+          "title": "InterNations Cebu Community",
+          "description": "Network for expats in Cebu and Central Visayas."
+        },
+        {
+          "label": "Reddit r/Philippines",
+          "url": "https://www.reddit.com/r/Philippines/",
+          "title": "r/Philippines",
+          "description": "General subreddit; frequent news discussions and Q&A."
+        },
+        {
+          "label": "Reddit r/manila",
+          "url": "https://www.reddit.com/r/manila/",
+          "title": "r/manila",
+          "description": "City-focused tips, news, and local issues."
+        },
+        {
+          "label": "Reddit r/cebu",
+          "url": "https://www.reddit.com/r/cebu/",
+          "title": "r/cebu",
+          "description": "Local news and living tips for Cebu."
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "For fast national updates in English, follow Rappler, Philstar, Inquirer, and One News on Facebook/YouTube; enable notifications for breaking alerts.",
+      "For typhoon, earthquake, and volcano alerts, prioritize official sources: PAGASA (weather), PHIVOLCS (seismic/volcanic), and NDRRMC (disaster response).",
+      "Expect a social-first news cycle: many stories break on Facebook or X before full articles post. Verify with primary outlets or official agency pages.",
+      "English is widely used in national outlets; regional English coverage is strong in Cebu, Davao, Baguio, Iloilo, and Palawan.",
+      "Disinformation is common on Facebook and TikTok during elections or crises—cross-check with multiple outlets and fact-checkers (e.g., Vera Files, Rappler Fact Check, Tsek.ph during elections).",
+      "ABS-CBN content is primarily digital/partner-based; for free-to-air national TV, GMA is dominant and TV5/One News provides English programming.",
+      "Data is affordable; most telcos offer app-specific data packs for Facebook/YouTube. A local SIM (ID required) greatly improves access and streaming quality.",
+      "Some sites or streams may be geo-restricted; a reputable VPN can help while respecting local laws and content licenses.",
+      "Community AM radio is still valuable for hyperlocal alerts, power/transport disruptions, and severe weather updates.",
+      "If you rely on print delivery, availability may vary outside major cities; consider ePapers via PressReader or publishers’ own ePaper platforms."
+    ],
+    "legal_notes": [
+      {
+        "source": "Lawphil (Official repository of Philippine laws and jurisprudence)",
+        "title": "Criminal libel and cyber libel apply to online speech",
+        "content": [
+          "Libel remains a criminal offense under the Revised Penal Code; the Cybercrime Prevention Act (RA 10175) extends liability to online publications and social media.",
+          "Foreign residents operating blogs, newsletters, or public social pages can face complaints if posts are deemed defamatory.",
+          "Courts have upheld cyber libel provisions; venue and prescriptive periods can be complex—seek counsel before publishing accusatory content.",
+          "Truth, fair comment on matters of public interest, and absence of malice are key defenses but do not prevent being sued."
+        ],
+        "links": [
+          {
+            "label": "Revised Penal Code – Libel (Act No. 3815)",
+            "url": "https://lawphil.net/statutes/acts/act_1930_3815.html",
+            "title": "Act No. 3815 (Revised Penal Code)",
+            "description": "Articles 353–355 on libel and defamation"
+          },
+          {
+            "label": "Cybercrime Prevention Act of 2012 (RA 10175)",
+            "url": "https://lawphil.net/statutes/repacts/ra2012/ra_10175_2012.html"
+          },
+          {
+            "label": "Disini v. Secretary of Justice (2014)",
+            "url": "https://lawphil.net/judjuris/juri2014/feb2014/gr_203335_2014.html",
+            "description": "Supreme Court ruling upholding most cybercrime law provisions"
+          }
+        ],
+        "importance": "high",
+        "last_updated": "2026-07-05"
+      },
+      {
+        "source": "National Telecommunications Commission; Lawphil",
+        "title": "SIM registration and online anonymity",
+        "content": [
+          "The SIM Registration Act (RA 11934) requires all SIMs (including eSIMs) to be registered with a valid ID to activate and maintain service.",
+          "Tourists and residents registering SIMs should use their passport and local address; failure to register may result in deactivation.",
+          "Registration reduces anonymity for messaging and social media accounts tied to phone numbers; plan accordingly if operating public pages or marketplaces."
+        ],
+        "links": [
+          {
+            "label": "Republic Act No. 11934",
+            "url": "https://lawphil.net/statutes/repacts/ra2022/ra_11934_2022.html",
+            "title": "SIM Registration Act"
+          },
+          {
+            "label": "NTC advisories",
+            "url": "https://ntc.gov.ph/",
+            "description": "Implementation rules and public guidance"
+          }
+        ],
+        "importance": "high",
+        "last_updated": "2026-07-05"
+      },
+      {
+        "source": "MTRCB; NTC; Reporters Without Borders",
+        "title": "Content regulation, blocking, and classification",
+        "content": [
+          "The Movie and Television Review and Classification Board (MTRCB) rates films and TV programs; proposals to regulate streaming have been discussed—follow MTRCB advisories for changes.",
+          "The National Telecommunications Commission (NTC) has issued orders blocking certain websites in the past (e.g., for illegal content or national security grounds). Access to some news or activist sites may be intermittently restricted.",
+          "No general ‘fake news’ law exists as of last update, but other laws (libel, cybercrime, anti-terror) may be invoked depending on content."
+        ],
+        "links": [
+          {
+            "label": "MTRCB",
+            "url": "https://mtrcb.gov.ph/"
+          },
+          {
+            "label": "NTC",
+            "url": "https://ntc.gov.ph/"
+          },
+          {
+            "label": "RSF – Philippines profile",
+            "url": "https://rsf.org/en/country/philippines"
+          }
+        ],
+        "importance": "medium",
+        "last_updated": "2026-07-05"
+      },
+      {
+        "source": "National Privacy Commission; Lawphil",
+        "title": "Data privacy for publishers and community groups",
+        "content": [
+          "The Data Privacy Act (RA 10173) governs collection and processing of personal data, including newsletter subscribers or community members.",
+          "Organizations processing significant personal data may need to register with the National Privacy Commission and implement safeguards (privacy notices, consent, breach reporting).",
+          "Cross-border transfers must ensure adequate protection; many SaaS tools are acceptable if compliant with the Act."
+        ],
+        "links": [
+          {
+            "label": "Data Privacy Act of 2012 (RA 10173)",
+            "url": "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+          },
+          {
+            "label": "National Privacy Commission",
+            "url": "https://privacy.gov.ph/"
+          }
+        ],
+        "importance": "medium",
+        "last_updated": "2026-07-05"
+      },
+      {
+        "source": "FDCP; PCO; CAAP",
+        "title": "Foreign newsgathering, filming, and drones",
+        "content": [
+          "Routine blogging or vlogging for personal use is generally unrestricted, but professional filming, commercial shoots, or press coverage may require permits and/or accreditation.",
+          "For large productions, coordinate with the Film Philippines Office/FDCP and obtain local government location permits.",
+          "Accreditation may be needed for coverage of government facilities and events (through the Presidential Communications Office).",
+          "Drone use is regulated by the Civil Aviation Authority of the Philippines (CAAP); registration and a remote pilot license may be required for commercial use and in controlled airspace."
+        ],
+        "links": [
+          {
+            "label": "Film Philippines Office (FDCP)",
+            "url": "https://www.filmphilippines.com/"
+          },
+          {
+            "label": "Presidential Communications Office",
+            "url": "https://pco.gov.ph/"
+          },
+          {
+            "label": "Civil Aviation Authority of the Philippines – UAS",
+            "url": "https://caap.gov.ph/"
+          }
+        ],
+        "importance": "medium",
+        "last_updated": "2026-07-05"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [],
+    "popular_digital_platforms": [],
+    "popular_physical_venues": [],
+    "regular_events": [],
+    "expat_communities": [],
+    "local_communities": [],
+    "industry_networks": [],
+    "social_cultural_context": {
+      "key_differences": [],
+      "etiquette_tips": [],
+      "common_misconceptions": [],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [],
+      "platforms": []
+    }
+  },
+  "real_estate": {
+    "country": "Philippines",
+    "summary": "Foreigners can buy condos but not land. Prices vary by location.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [],
+      "renewal_options": [],
+      "notes": []
+    },
+    "legal_notes": [],
+    "property_types": [],
+    "popular_locations": [],
+    "purchase_process": {
+      "steps": [],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [],
+      "closing_costs": []
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "6-8%",
+      "term_lengths": [],
+      "notes": []
+    },
+    "visa_requirements": [],
+    "tax_information": {
+      "property_tax_rate": 1,
+      "capital_gains_tax": 6,
+      "rental_income_tax": 25,
+      "stamp_duty": 1.5,
+      "inheritance_tax": 6,
+      "notes": []
+    },
+    "real_estate_partners": [],
+    "currency": "PHP",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [],
+      "tips": []
+    },
+    "additional_resources": []
+  },
+  "transportation": {
+    "country": "Philippines",
+    "summary": "Public transport available but can be crowded. Traffic congestion common in cities.",
+    "majorCities": [],
+    "publicTransportation": [],
+    "rideHailingServices": [],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Variable",
+      "trafficLevels": "Heavy in cities",
+      "parkingAvailability": "Limited in cities",
+      "fuelCost": "₱60-65/liter",
+      "rentalOptions": {
+        "companies": [],
+        "averageCosts": "₱2,000-3,000/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": []
+    },
+    "intercityTravel": {
+      "options": [],
+      "tips": []
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing apps",
+        "Public transport"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [],
+      "accessibilityNotes": "Limited in some areas"
+    },
+    "seasonalConsiderations": [],
+    "legal_notes": []
+  },
+  "weather": {
+    "summary": "Tropical climate with distinct wet and dry seasons.",
+    "climate_classification": "Tropical (Af, Am)",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "December",
+          "January",
+          "February",
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "Hot and dry with occasional rain.",
+        "expat_considerations": [
+          "Best time for outdoor activities",
+          "Peak tourist season",
+          "Air conditioning essential"
+        ]
+      },
+      {
+        "name": "Wet Season",
+        "months": [
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 300,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Hot and humid with frequent rain.",
+        "expat_considerations": [
+          "Typhoon season",
+          "Flooding possible",
+          "Lower tourist numbers"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 50,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM10",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Moderate air quality",
+        "Can be poor in major cities",
+        "Dust levels high in dry season"
+      ],
+      "best_regions": [
+        "Bohol",
+        "Palawan",
+        "Batanes"
+      ],
+      "worst_regions": [
+        "Metro Manila",
+        "Cebu City",
+        "Davao City"
+      ]
+    },
+    "humidity_overview": "High humidity year-round, especially during wet season.",
+    "natural_disasters": [
+      {
+        "type": "Typhoons",
+        "frequency": "Frequent",
+        "risk_level": "High",
+        "affected_regions": [
+          "All coastal areas",
+          "Northern Luzon"
+        ],
+        "typical_season": [
+          "June to November"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Philippine Atmospheric, Geophysical and Astronomical Services Administration",
+            "url": "https://www.pagasa.dost.gov.ph/",
+            "description": "Official weather and disaster information"
+          }
+        ]
+      },
+      {
+        "type": "Earthquakes",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "All regions"
+        ],
+        "typical_season": [
+          "All year"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Philippine Institute of Volcanology and Seismology",
+            "url": "https://www.phivolcs.dost.gov.ph/",
+            "description": "Official earthquake information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Luzon",
+        "cities": [
+          "Manila",
+          "Baguio"
+        ],
+        "climate_type": "Tropical",
+        "description": "Hot and humid, cooler in highlands",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "More rainfall",
+          "Typhoon prone",
+          "Cooler in highlands"
+        ]
+      },
+      {
+        "region": "Visayas",
+        "cities": [
+          "Cebu",
+          "Iloilo"
+        ],
+        "climate_type": "Tropical",
+        "description": "Hot and humid year-round",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Moderate rainfall",
+          "Less typhoon prone",
+          "Consistent temperatures"
+        ]
+      },
+      {
+        "region": "Mindanao",
+        "cities": [
+          "Davao",
+          "Cagayan de Oro"
+        ],
+        "climate_type": "Tropical",
+        "description": "Hot and humid, less seasonal variation",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Less rainfall",
+          "Rarely affected by typhoons",
+          "More consistent weather"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "December to February for dry weather",
+      "March to May for beach activities",
+      "June to November for lower prices"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Baguio",
+          "Tagaytay",
+          "Bohol"
+        ],
+        "why": "Cooler temperatures in highlands"
+      },
+      {
+        "preference": "Coastal Living",
+        "regions": [
+          "Cebu",
+          "Palawan",
+          "Bohol"
+        ],
+        "why": "Beautiful beaches with good weather"
+      },
+      {
+        "preference": "Urban Lifestyle",
+        "regions": [
+          "Manila",
+          "Cebu City",
+          "Davao"
+        ],
+        "why": "Major cities with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Rain jacket",
+          "Umbrella",
+          "Quick-dry clothing"
+        ],
+        "optional": [
+          "Waterproof shoes",
+          "Light sweater"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated year-round",
+      "Protect against sun exposure",
+      "Be aware of dengue risk",
+      "Consider air quality when exercising"
+    ],
+    "legal_notes": [
+      {
+        "title": "Climate Change Impact",
+        "content": [
+          "Rising sea levels",
+          "More intense typhoons",
+          "Changing rainfall patterns"
+        ],
+        "links": [
+          {
+            "title": "Philippine Atmospheric, Geophysical and Astronomical Services Administration",
+            "url": "https://www.pagasa.dost.gov.ph/",
+            "description": "Official climate change information"
+          }
+        ]
+      }
+    ]
+  }
+}

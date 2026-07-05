@@ -1,0 +1,2771 @@
+{
+  "country_code": "PA",
+  "country": "Panama",
+  "banking": {
+    "country_code": "PA",
+    "country": "Panama",
+    "summary": "Panama offers a well-developed banking system with a variety of services tailored for expats. The country is known for its international banking presence and offers a range of account types, including foreign currency accounts. English is commonly spoken in major banks, making it easier for expats to manage their finances.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Proof of address in Panama",
+          "Reference letter from a foreign bank"
+        ]
+      },
+      {
+        "visa_type": "Pensionado Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account",
+          "Fixed Deposit"
+        ],
+        "additional_documents": [
+          "Proof of pension income"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Second form of ID",
+      "Proof of address",
+      "Bank reference letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign bank account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Me gustaría abrir una cuenta bancaria.",
+          "pronunciation": "Me goo-sta-ree-a a-breer oo-na coo-en-ta ban-ka-ree-a."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "¿Cuáles son las tarifas para transferencias internacionales?",
+          "pronunciation": "Koo-ah-les son las ta-ree-fas pa-ra trans-fe-ren-see-as in-ter-na-see-o-na-les?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Panama has a strong banking secrecy culture, though recent regulations have increased transparency.",
+      "Most banks offer bilingual services, but smaller branches may have limited English-speaking staff."
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking secrecy laws in Panama are strict, but international agreements have increased transparency.",
+        "source": "Panama Banking Law"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banco General",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bgeneral.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 500,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Fixed Deposit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Bank reference letter"
+        ],
+        "branches_in_expat_areas": [
+          "Panama City",
+          "Coronado",
+          "Boquete"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 3,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Panama City",
+          "branch_locator_url": "https://www.bgeneral.com/branches"
+        },
+        "legal_notes": [
+          {
+            "title": "Banco General operates under Panamanian banking regulations.",
+            "source": "Banco General Legal Department"
+          }
+        ]
+      },
+      {
+        "name": "Banistmo",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.banistmo.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 300,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-Currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of income",
+          "Bank reference letter"
+        ],
+        "branches_in_expat_areas": [
+          "Panama City",
+          "David",
+          "Bocas del Toro"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 20,
+          "atm_withdrawal_domestic": 1.5,
+          "atm_withdrawal_international": 4,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Panama City",
+          "branch_locator_url": "https://www.banistmo.com/branches"
+        },
+        "legal_notes": [
+          {
+            "title": "Banistmo is a subsidiary of Grupo Bancolombia and adheres to local banking laws.",
+            "source": "Banistmo Legal Department"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Panamanian cuisine is a vibrant mix of African, Spanish, and Native American influences, characterized by its use of fresh ingredients and bold flavors. Expats will find a variety of dining options, from local street food to international cuisines.",
+    "cost_of_living": {
+      "budget_meal": "$3-$7",
+      "mid_range_meal": "$10-$25",
+      "high_end_meal": "$30 and up",
+      "grocery_comparison": "Grocery prices are generally affordable, with local produce being particularly inexpensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Central Panama",
+        "description": "Known for its diverse culinary influences, Central Panama offers a mix of traditional and modern dishes.",
+        "signature_dishes": [
+          {
+            "name": "Sancocho",
+            "description": "A hearty chicken soup with root vegetables and herbs.",
+            "typical_price_range": "$5-$10",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Arroz con Pollo",
+            "description": "Rice cooked with chicken, vegetables, and spices.",
+            "typical_price_range": "$6-$12",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Caribbean Coast",
+        "description": "The Caribbean Coast is famous for its seafood and coconut-based dishes.",
+        "signature_dishes": [
+          {
+            "name": "Rondón",
+            "description": "A seafood stew made with coconut milk, plantains, and spices.",
+            "typical_price_range": "$8-$15",
+            "dietary_notes": [
+              "Dairy-free",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Patacones",
+            "description": "Fried green plantains, often served as a side dish.",
+            "typical_price_range": "$3-$5",
+            "dietary_notes": [
+              "Vegan",
+              "Gluten-free"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Corn",
+      "Plantains",
+      "Chicken",
+      "Seafood",
+      "Coconut"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Boiling",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While traditional Panamanian cuisine is meat-heavy, vegetarian options are available.",
+        "common_options": [
+          "Patacones",
+          "Yuca frita",
+          "Vegetable empanadas"
+        ],
+        "challenges": [
+          "Limited options in rural areas"
+        ],
+        "tips": [
+          "Look for international restaurants in urban areas for more variety."
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Many traditional dishes are naturally gluten-free.",
+        "common_options": [
+          "Sancocho",
+          "Arroz con Pollo",
+          "Patacones"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly when dining out."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly.",
+        "Ensure meat is cooked thoroughly."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Avoid raw or undercooked foods."
+      ],
+      "water_safety": "Tap water is generally safe in urban areas, but bottled water is recommended in rural regions.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Hospital Nacional: +507 207-8100",
+          "Hospital Punta Pacifica: +507 204-8000"
+        ]
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in urban areas",
+        "price_comparison": "Comparable to local mid-range restaurants",
+        "notable_restaurants": [
+          {
+            "name": "La Vespa Ristorante & Cocktail Bar",
+            "location": "Panama City",
+            "price_range": "$15-$30",
+            "description": "Known for its authentic Italian dishes and vibrant atmosphere."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Available in major cities",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Makoto",
+            "location": "Panama City",
+            "price_range": "$20-$50",
+            "description": "Offers a modern take on traditional Japanese cuisine."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Riba Smith",
+        "Super 99",
+        "El Rey"
+      ],
+      "local_markets": [
+        {
+          "name": "Mercado de Mariscos",
+          "location": "Panama City",
+          "specialty": "Fresh seafood",
+          "operating_hours": "6 AM - 5 PM"
+        },
+        {
+          "name": "Mercado de Abastos",
+          "location": "Panama City",
+          "specialty": "Fruits and vegetables",
+          "operating_hours": "5 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Widely available in supermarkets",
+      "cost_comparison": "Imported goods are generally more expensive than local products.",
+      "online_options": [
+        "Riba Smith Online",
+        "Super 99 Online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "It's common to greet with a handshake.",
+        "Meals are often shared family-style."
+      ],
+      "tipping_practices": "10% is customary in restaurants.",
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Keep hands visible above the table."
+      ],
+      "cultural_notes": [
+        "Lunch is the main meal of the day.",
+        "Dinner is typically lighter."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Dry Season (December to April)",
+        "foods": [
+          "Tamarind juice",
+          "Mango desserts"
+        ]
+      },
+      {
+        "season": "Rainy Season (May to November)",
+        "foods": [
+          "Chicha de Saril",
+          "Corn-based dishes"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "El Trapiche Cooking Class",
+        "location": "Panama City",
+        "focus": "Traditional Panamanian cuisine",
+        "price_range": "$50-$100",
+        "languages_offered": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Uber Eats",
+      "Appetito24"
+    ]
+  },
+  "cultural": {
+    "country": "Panama",
+    "summary": "Panama is a vibrant country with a rich cultural heritage influenced by its indigenous roots, Spanish colonization, and Afro-Caribbean traditions. Expats will find numerous opportunities to engage with local customs and participate in cultural events, enhancing their integration into Panamanian society.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Día de la Independencia",
+        "description": "Celebrates Panama's independence from Spain in 1821.",
+        "date": {
+          "fixed_date": "11-28",
+          "date_description": "November 28th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the country's liberation from Spanish rule.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local parades and festivities.",
+            "Respect national symbols and traditions."
+          ]
+        }
+      },
+      {
+        "name": "Carnival",
+        "local_name": "Carnaval",
+        "description": "A festive season that occurs before Lent, featuring parades, music, and dancing.",
+        "date": {
+          "lunar_date": "Variable",
+          "date_description": "Four days before Ash Wednesday"
+        },
+        "is_public_holiday": true,
+        "duration_days": 4,
+        "significance": "A time of celebration and indulgence before the Lenten season.",
+        "typical_activities": [
+          "Street parties",
+          "Costume parades",
+          "Live music and dancing"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Las Tablas",
+            "Panama City"
+          ],
+          "main_celebration_locations": [
+            "Las Tablas",
+            "Panama City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in costume parades.",
+            "Be mindful of crowded areas and safety."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Panama Jazz Festival",
+        "description": "An annual event that brings together international and local jazz musicians.",
+        "date": {
+          "fixed_date": "01-15",
+          "date_description": "Mid-January"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Promotes cultural exchange and appreciation of jazz music.",
+        "typical_activities": [
+          "Concerts",
+          "Workshops",
+          "Jam sessions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Panama City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Purchase tickets in advance.",
+            "Engage with local and international artists."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Pollera Festival",
+        "local_name": "Festival de la Pollera",
+        "description": "A celebration of Panama's national dress, the pollera, featuring traditional music and dance.",
+        "date": {
+          "fixed_date": "07-22",
+          "date_description": "July 22nd"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Showcases Panamanian cultural heritage and traditional attire.",
+        "typical_activities": [
+          "Parades",
+          "Dance performances",
+          "Pollera contests"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Las Tablas"
+          ],
+          "main_celebration_locations": [
+            "Las Tablas"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Observe traditional dances and attire.",
+            "Respect cultural significance of the pollera."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Semana Santa",
+        "local_name": "Holy Week",
+        "description": "A significant religious observance in the Christian calendar, commemorating the last week of Jesus' life.",
+        "date": {
+          "lunar_date": "Variable",
+          "date_description": "Week leading up to Easter Sunday"
+        },
+        "is_public_holiday": true,
+        "duration_days": 7,
+        "significance": "A time for religious reflection and community gatherings.",
+        "typical_activities": [
+          "Religious processions",
+          "Church services",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Attend public processions and services.",
+            "Respect religious practices and customs."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Participation in public holidays and cultural events is generally open to all, but it's important to respect local customs and traditions.",
+        "source": "Panamanian Cultural Affairs Office"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Panama's education system offers a mix of public, private, and international schools, catering to a diverse population. The country provides a range of educational opportunities for expat families, with several international schools offering globally recognized curricula.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "Ages 6 to 15",
+      "progression_path": "Students typically progress from primary to secondary education, followed by optional tertiary education."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, often catering to expat families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "American",
+          "British"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Spanish"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "$5,000 to $20,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance exam"
+        ],
+        "availability": "Widely available in major cities",
+        "notable_examples": [
+          "International School of Panama",
+          "Balboa Academy"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Panamanian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish"
+        ],
+        "age_range": "4 to 18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Available nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering various curricula.",
+        "curriculum": [
+          "Panamanian National Curriculum",
+          "Bilingual Programs"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "English"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "$2,000 to $10,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Interview"
+        ],
+        "availability": "Available in urban areas"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Panamanian National Curriculum focuses on core subjects such as mathematics, science, language arts, and social studies.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American",
+        "British"
+      ],
+      "language_requirements": "Spanish is the primary language of instruction in public schools, while international schools offer instruction in English.",
+      "examination_systems": [
+        "National exams for secondary school completion",
+        "International Baccalaureate exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "March to December",
+      "terms": [
+        "First Term: March to June",
+        "Second Term: July to December"
+      ],
+      "major_holidays": [
+        "Summer Break: December to February",
+        "Mid-year Break: June to July"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Panama",
+            "Technological University of Panama"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions offering diverse programs, often with international affiliations.",
+          "notable_examples": [
+            "Latin University of Panama",
+            "Santa Maria La Antigua Catholic University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with universities in the US and Europe",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exam"
+      ],
+      "visa_information": "Student visas are required for international students, with applications processed through the National Immigration Service.",
+      "scholarship_opportunities": [
+        "Government scholarships for Panamanian students",
+        "Institution-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs education programs",
+        "Inclusive education initiatives"
+      ],
+      "schools": [
+        "Instituto Panameño de Habilitación Especial",
+        "Centro Ann Sullivan Panamá"
+      ],
+      "legal_rights": "Panamanian law mandates inclusive education for students with disabilities, ensuring access to appropriate educational resources."
+    },
+    "language_considerations": [
+      "While Spanish is the official language, many international schools offer instruction in English.",
+      "Bilingual education is common in private schools."
+    ],
+    "registration_process": [
+      "Submit application forms to the chosen school",
+      "Provide necessary documentation such as birth certificate and previous school records",
+      "Attend interviews or entrance exams if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "$2,000 to $20,000 per year for private and international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and supplies",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships offered by individual schools",
+        "Government subsidies for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "International schools often hold accreditation from bodies such as the International Baccalaureate Organization or the Council of International Schools.",
+      "National accreditation is managed by the Ministry of Education of Panama."
+    ],
+    "legal_notes": [
+      {
+        "title": "The Panamanian education system is regulated by the Ministry of Education, which oversees curriculum standards and school operations.",
+        "source": "Ministry of Education of Panama"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Panama offers a dynamic job market with opportunities in sectors like finance, logistics, and tourism. The country is a popular destination for expats due to its favorable tax laws and strategic location. However, working in Panama requires navigating specific visa and work permit processes.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application through employer",
+        "Provide necessary documentation",
+        "Await approval from Ministry of Labor"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Panamanian company",
+        "Proof of professional qualifications"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "Approx. $250",
+      "renewal_process": [
+        "Submit renewal application",
+        "Provide updated documentation",
+        "Await approval"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits in Panama are typically tied to a specific employer, requiring a new application if changing jobs.",
+          "source": "Panamanian Ministry of Labor"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Friendly Nations Visa",
+        "purpose": "Residency and work",
+        "eligibility": [
+          "Citizens of specific countries",
+          "Proof of economic or professional ties"
+        ],
+        "duration": "Permanent residency",
+        "extendable": false,
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "The Friendly Nations Visa offers a streamlined path to residency and work rights for citizens of designated countries.",
+            "source": "Panamanian Immigration Office"
+          }
+        ]
+      },
+      {
+        "name": "Temporary Resident Visa",
+        "purpose": "Work",
+        "eligibility": [
+          "Job offer from a Panamanian company",
+          "Professional qualifications"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Restricted to sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Temporary Resident Visas are linked to employment and require renewal based on continued employment.",
+            "source": "Panamanian Immigration Office"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days rule",
+        "Permanent home in Panama"
+      ],
+      "income_tax_rates": "0% to 25%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "March 15 for individuals",
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "special_expat_provisions": [
+        "Territorial tax system",
+        "No tax on foreign income"
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "legal_notes": [
+        {
+          "title": "Panama operates a territorial tax system, meaning only income earned within Panama is subject to taxation.",
+          "source": "Panamanian Tax Authority"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension"
+      ],
+      "contribution_rates": "9.75% from employee, 12.25% from employer",
+      "exemptions": [
+        "Self-employed individuals"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social security contributions are mandatory for employees and employers, providing access to healthcare and pension benefits.",
+          "source": "Caja de Seguro Social"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Self-employed visa",
+        "Business registration"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with local authorities",
+        "Obtain necessary licenses"
+      ],
+      "taxation": "Subject to local income tax on Panama-sourced income",
+      "legal_notes": [
+        {
+          "title": "Freelancers must register their business and comply with local tax obligations.",
+          "source": "Panamanian Ministry of Commerce"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Short Stay Visa for Remote Workers",
+      "requirements": [
+        "Proof of employment with a foreign company",
+        "Minimum income requirement"
+      ],
+      "duration": "9 months",
+      "tax_implications": "No local tax on foreign income",
+      "legal_notes": [
+        {
+          "title": "The Short Stay Visa allows remote workers to live in Panama without local tax obligations on foreign income.",
+          "source": "Panamanian Immigration Office"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "$2.50 per hour",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "150% of regular pay",
+      "paid_leave_entitlement": "30 days per year",
+      "maternity_paternity_leave": "14 weeks maternity, 3 days paternity",
+      "termination_rules": "Severance pay required",
+      "legal_notes": [
+        {
+          "title": "Panamanian labor laws provide comprehensive protections for workers, including minimum wage and paid leave.",
+          "source": "Panamanian Labor Code"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain professions restricted to Panamanians"
+      ],
+      "company_types": [
+        "Corporation",
+        "Limited Liability Company",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "None for most business types",
+      "foreign_ownership_limits": "None for most sectors",
+      "legal_notes": [
+        {
+          "title": "Panama offers a business-friendly environment with no restrictions on foreign ownership in most sectors.",
+          "source": "Panamanian Ministry of Commerce"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment and business regulations in Panama are designed to encourage foreign investment while protecting local labor markets.",
+        "source": "Panamanian Ministry of Labor"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Panama",
+    "summary": "Panama is a culturally diverse country with a blend of indigenous, Spanish, and Afro-Caribbean influences. Understanding local customs and etiquette is essential for expats to integrate smoothly into Panamanian society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Use a handshake for formal greetings.",
+          "A kiss on the cheek is common among friends and acquaintances."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family",
+        "practices": [
+          "Family is central to Panamanian life.",
+          "Respect for elders is important."
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Punctuality",
+        "practices": [
+          "Being slightly late is generally acceptable in social settings.",
+          "Punctuality is more expected in business contexts."
+        ],
+        "importance_level": "Good to know"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Criticizing Panama or its culture.",
+        "severity": "Moderate",
+        "context": "Social and business settings",
+        "recommendation": "Express opinions diplomatically and show respect for local customs."
+      },
+      {
+        "description": "Using the 'OK' hand gesture.",
+        "severity": "Mild",
+        "context": "Social interactions",
+        "recommendation": "Avoid using this gesture as it can be considered offensive."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Begin with small talk before discussing business.",
+        "Meetings may start late; patience is appreciated."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but appreciated.",
+        "Avoid overly expensive gifts."
+      ],
+      "negotiation_style": [
+        "Expect a relaxed pace in negotiations.",
+        "Building personal relationships is key to successful business dealings."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Have one side of your card translated into Spanish."
+      ],
+      "dress_code": "Formal business attire is expected, especially in urban areas."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Keep hands visible above the table."
+      ],
+      "common_dishes": [
+        "Sancocho",
+        "Arroz con Pollo",
+        "Ceviche"
+      ],
+      "dining_customs": [
+        "Lunch is the main meal of the day.",
+        "It's common to share dishes family-style."
+      ],
+      "tipping_practices": "A 10% tip is customary in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Buenos días",
+          "pronunciation": "Bweh-nohs dee-ahs",
+          "meaning": "Good morning",
+          "context": "Greeting"
+        },
+        {
+          "phrase": "Gracias",
+          "pronunciation": "Grah-see-ahs",
+          "meaning": "Thank you",
+          "context": "Gratitude"
+        }
+      ],
+      "honorifics": [
+        "Señor",
+        "Señora",
+        "Señorita"
+      ],
+      "tone_and_volume": "Maintain a friendly and respectful tone; avoid speaking too loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal income"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Casual settings"
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid in formal settings",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Maintain an arm's length distance in formal settings.",
+      "touching": "Light touching on the arm or shoulder is common among friends.",
+      "eye_contact": "Maintain eye contact to show interest and respect."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Roman Catholicism",
+        "Protestantism"
+      ],
+      "common_practices": [
+        "Attending church services",
+        "Celebrating religious festivals"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Be respectful during services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Family gatherings and church services."
+        },
+        {
+          "name": "Semana Santa",
+          "date_or_period": "Week leading up to Easter",
+          "significance": "Commemorates the Passion of Christ.",
+          "public_observances": "Religious processions and services."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual, but neat and clean.",
+      "business": "Formal attire, such as suits for men and dresses or suits for women.",
+      "religious_sites": "Modest clothing covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is appropriate at beaches; cover up when leaving the beach."
+    },
+    "tipping_culture": "Tipping is appreciated in service industries, with 10% being standard in restaurants.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected in social settings.",
+      "Avoid giving sharp objects or overly expensive gifts."
+    ],
+    "public_behavior": [
+      "Public displays of affection should be moderate.",
+      "Avoid loud or disruptive behavior in public."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as flowers or chocolates, when visiting someone's home.",
+      "Remove shoes if requested by the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Bocas del Toro",
+        "notable_differences": [
+          "More relaxed and informal social interactions.",
+          "Greater influence of Afro-Caribbean culture."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Respect for local customs and traditions is important for legal and social integration.",
+        "source": "Panamanian Cultural Affairs Office"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Panama",
+    "summary": "Panama offers a robust internet infrastructure with widespread mobile coverage and competitive internet speeds, making it an attractive destination for digital nomads and expats. The country's digital landscape is continually evolving, with increasing investments in technology and connectivity.",
+    "introduction": "Panama's internet infrastructure is well-developed, with a range of services catering to both residents and expats. The country boasts high internet penetration rates and extensive mobile network coverage, providing reliable connectivity for work and leisure.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Panama has several internet service providers offering a range of plans suitable for different needs.",
+        "apps_websites": [
+          {
+            "name": "Cable & Wireless Panama",
+            "type": "both",
+            "description": "One of the largest telecommunications companies in Panama, offering broadband and mobile services.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at $25 per month for basic internet.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by both locals and expats for reliable internet services.",
+            "international_alternatives": [
+              {
+                "name": "Claro",
+                "type": "both",
+                "description": "A major telecommunications provider in Latin America, offering competitive internet and mobile services.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "popularity_score": 7,
+                "user_base_description": "Popular among expats and locals seeking affordable plans.",
+                "links": {
+                  "website": "https://www.claro.com.pa"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.cwpanama.com",
+              "app_store": "https://apps.apple.com/app/cable-wireless-panama/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.cwpanama"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Panama has a competitive mobile market with several operators providing extensive coverage and data plans.",
+        "apps_websites": [
+          {
+            "name": "Movistar Panama",
+            "type": "both",
+            "description": "A leading mobile network operator offering a wide range of prepaid and postpaid plans.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Prepaid plans start at $5 with data packages available.",
+            "popularity_score": 9,
+            "user_base_description": "Popular among expats for its reliable coverage and competitive pricing.",
+            "links": {
+              "website": "https://www.movistar.com.pa",
+              "app_store": "https://apps.apple.com/app/movistar-panama/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.movistar.pa"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 75% of the population has access to the internet.",
+      "mobile_usage": "Mobile phone penetration is high, with over 90% of the population using mobile services.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Fiber optic internet is available in major cities.",
+        "Rural areas may experience slower speeds and less reliable connections."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Panama has laws in place to protect consumer rights in telecommunications, ensuring fair practices and service quality.",
+        "source": "Panamanian Telecommunications Authority"
+      }
+    ],
+    "cultural_notes": [
+      "Internet cafes are popular in urban areas, providing affordable access to those without home connections.",
+      "Social media usage is widespread, with platforms like Facebook and WhatsApp being particularly popular."
+    ],
+    "recent_trends": [
+      "Increased investment in 5G infrastructure is expected to improve mobile internet speeds and connectivity.",
+      "The rise of remote work has led to greater demand for high-speed internet services."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure internet access, especially when using public Wi-Fi.",
+      "Choose an internet plan that offers sufficient data for streaming and video calls if working remotely."
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language of Panama, spoken by the majority of the population. English is also widely spoken, especially in business and tourist areas, making it easier for expats to communicate. Indigenous languages are spoken in certain regions, reflecting Panama's cultural diversity.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español",
+      "nativeScript": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Spanish grammar and pronunciation can be challenging for English speakers.",
+      "The use of gendered nouns and verb conjugations requires practice."
+    ],
+    "percentageOfSpeakers": 93,
+    "useInBusiness": "Spanish is the primary language used in business settings, though English is also commonly used, especially in international companies.",
+    "useInTourism": "English is widely spoken in tourist areas, and many signs and menus are bilingual.",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "Oh-la",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "Grah-see-ahs",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "¿Dónde está el baño?",
+        "pronunciation": "Don-deh es-tah el bah-nyo?",
+        "meaning": "Where is the bathroom?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Panamanian Spanish",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "3.5 million",
+        "description": "Panamanian Spanish is similar to other Central American dialects but has unique slang and expressions."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 14,
+        "regions": [
+          "Panama City",
+          "Tourist areas"
+        ],
+        "usefulnessForExpats": "Very useful for communication in business and tourist settings."
+      },
+      {
+        "name": "Ngäbere",
+        "percentage": 3,
+        "regions": [
+          "Ngäbe-Buglé Comarca"
+        ],
+        "usefulnessForExpats": "Limited, primarily spoken by the indigenous Ngäbe people."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Spanish courses for beginners and advanced learners.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Babbel",
+        "description": "An online platform providing structured Spanish lessons with a focus on conversation skills.",
+        "link": {
+          "url": "https://www.babbel.com",
+          "title": "Babbel"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Intermediate learners",
+          "Conversational practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Spanish Panama Language School",
+        "description": "Offers immersive Spanish courses in Panama City with experienced teachers.",
+        "link": {
+          "url": "https://www.spanishpanama.com",
+          "title": "Spanish Panama Language School"
+        },
+        "cost": "Varies by course length",
+        "bestFor": [
+          "Immersive learning",
+          "In-person instruction"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Spanish is the official language of Panama, and proficiency is required for most legal and governmental processes.",
+        "source": "Panamanian Constitution"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Panama is a straightforward process for both locals and foreigners, with civil ceremonies being the only legally recognized form. Foreign marriages are recognized, and marrying a Panamanian can have implications for residency and property rights.",
+    "legal_notes": [
+      {
+        "title": "Marriage in Panama is governed by the Family Code, which outlines the legal requirements and implications for both civil and religious ceremonies.",
+        "source": "Panamanian Family Code"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Panama",
+      "Basic knowledge of Spanish",
+      "Understanding of Panamanian culture and history"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Panamanian marriages are recognized internationally, provided they comply with the legal requirements of the foreign country.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification purposes.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "An official copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Single Status Affidavit",
+        "description": "A document proving that the individual is legally free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If applicable, proof of termination of previous marriages.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Required Documents",
+          "description": "Submit all necessary documents to the Civil Registry.",
+          "estimated_time": "1-2 days",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Single Status Affidavit",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Schedule Civil Ceremony",
+          "description": "Arrange a date for the civil marriage ceremony.",
+          "estimated_time": "1-2 weeks",
+          "location": "Civil Registry Office",
+          "documents_needed": []
+        },
+        {
+          "name": "Attend Civil Ceremony",
+          "description": "Attend the ceremony with two witnesses.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Passport"
+          ]
+        }
+      ],
+      "total_estimated_time": "2-3 weeks",
+      "total_estimated_cost": "$100-$200"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant"
+      ],
+      "notes": "Religious ceremonies are not legally binding unless followed by a civil ceremony."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be notarized",
+        "Must be registered with the Public Registry"
+      ],
+      "notes": "Prenuptial agreements are recognized and enforceable under Panamanian law."
+    },
+    "property_rights": {
+      "joint_property": "Assets acquired during marriage are considered joint property.",
+      "separate_property": "Assets owned prior to marriage remain separate.",
+      "inheritance": "Spouses have inheritance rights unless otherwise specified in a will."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spousal Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial stability"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be obtained through mutual consent or on specific grounds.",
+      "grounds": [
+        "Adultery",
+        "Abandonment",
+        "Mutual consent"
+      ],
+      "property_division": "Equitable distribution of marital assets.",
+      "child_custody": "Determined based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "Panama's media landscape is diverse, with a mix of traditional and digital outlets. The country offers a variety of news sources in both Spanish and English, catering to locals and the expat community. Press freedom is generally respected, although there are occasional concerns about media ownership and political influence.",
+    "media_landscape_overview": "Panama's media environment includes national newspapers, television stations, radio channels, and a growing number of online platforms. While most media outlets operate in Spanish, there are several English-language options available, particularly in digital formats. The media landscape is characterized by a mix of private and state-owned entities, with varying degrees of political alignment.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Panama generally respects press freedom, but there are occasional challenges related to political influence and media ownership. Journalists can face pressure when reporting on sensitive topics.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "La Prensa",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.prensa.com",
+        "description": "One of Panama's leading newspapers, known for its investigative journalism and coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Corporación La Prensa",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "$10/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Telemetro",
+        "type": "television",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.telemetro.com",
+        "description": "A major television network in Panama, offering news, entertainment, and sports programming.",
+        "coverage": "national",
+        "ownership": "Medcom",
+        "political_leaning": "neutral",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "TV",
+          "online",
+          "mobile app"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Panama News",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.thepanamanews.com",
+        "description": "An online news source providing coverage of Panamanian and international news in English.",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "center",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Newsroom Panama",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.newsroompanama.com",
+        "description": "An online platform offering news and analysis on Panamanian affairs, targeting the expat community.",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Panama City",
+        "description": "As the capital and largest city, Panama City hosts a variety of media outlets, including newspapers, radio stations, and television networks.",
+        "local_outlets": [
+          {
+            "name": "Mi Diario",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.midiario.com",
+            "description": "A popular tabloid-style newspaper focusing on local news and human interest stories.",
+            "coverage": "local",
+            "ownership": "Grupo EPASA",
+            "political_leaning": "right",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "print",
+              "online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Visitor",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.thevisitorpanama.com",
+        "description": "A weekly magazine providing news, events, and information for expats living in Panama.",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Panama Today",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.panamatoday.com",
+          "description": "An online news portal providing updates on Panamanian and international news, with a focus on the expat community.",
+          "coverage": "national",
+          "ownership": "Independent",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Panama",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "A news aggregator that compiles news articles from various Panamanian sources.",
+          "coverage": "national",
+          "ownership": "Google",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online",
+            "mobile app"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=501",
+          "title": "Expat Forum Panama"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to a VPN for unrestricted access to international news sites.",
+      "Follow multiple news sources to get a balanced view of current events.",
+      "Join expat forums and social media groups for community-driven news and discussions."
+    ],
+    "legal_notes": [
+      {
+        "title": "Panama's media is subject to laws that prohibit defamation and protect personal privacy.",
+        "source": "Panamanian Constitution"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Panama offers a vibrant expat community with numerous opportunities for social integration, language exchange, and networking. The country's diverse cultural landscape provides a welcoming environment for newcomers looking to connect with others.",
+    "legal_notes": [
+      {
+        "title": "Participation in social and community events is generally open to all, but it's important to respect local customs and traditions.",
+        "source": "Panamanian Cultural Affairs Office"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, offering a wide range of groups and events for expats in Panama.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "Expats, locals, and international visitors",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Internations",
+        "type": "online",
+        "description": "A global network for expats, offering events and activities to help newcomers integrate into the local community.",
+        "url": "https://www.internations.org",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "International professionals and expats",
+        "cost": "Free basic membership, paid premium options"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Casco Viejo",
+        "type": "offline",
+        "description": "A historic district in Panama City known for its vibrant nightlife and cultural events, popular among expats and locals alike.",
+        "popularity_score": 9,
+        "typical_demographics": "Young professionals, tourists, and expats",
+        "cost": "Varies by venue"
+      },
+      {
+        "name": "Boquete Community Players Theater and Events Center",
+        "type": "offline",
+        "description": "A hub for community events and performances in Boquete, offering a range of activities for expats and locals.",
+        "popularity_score": 7,
+        "typical_demographics": "Retirees, families, and expats",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Panama Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language learners to practice Spanish and English in a social setting.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Panama-Language-Exchange",
+            "title": "Panama Language Exchange Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "El Cangrejo",
+          "Casco Viejo"
+        ],
+        "entry_requirements": "None",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Expat Happy Hour",
+        "frequency": "Monthly",
+        "description": "A social gathering for expats to network and share experiences over drinks.",
+        "typical_attendance": "30-70 people",
+        "links": [
+          {
+            "url": "https://www.internations.org/panama-city-expats",
+            "title": "Internations Panama City"
+          }
+        ],
+        "platforms": [
+          "Internations"
+        ],
+        "neighborhoods": [
+          "Punta Pacifica",
+          "Costa del Este"
+        ],
+        "entry_requirements": "Internations membership",
+        "cost_range": "$10-$20"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Panama Expats",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community of expats living in Panama, offering support and organizing social events.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Meetups",
+          "Cultural events",
+          "Networking"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/PanamaExpats",
+            "title": "Panama Expats Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Boquete Community",
+        "focus": [
+          "Community Service",
+          "Cultural Events"
+        ],
+        "size": "Medium",
+        "established": "2005",
+        "description": "A community group in Boquete focused on integrating expats and locals through various activities.",
+        "membership_requirements": "Open to residents of Boquete",
+        "typical_activities": [
+          "Volunteer work",
+          "Cultural festivals"
+        ],
+        "links": [
+          {
+            "url": "https://www.boquetecommunityplayers.com",
+            "title": "Boquete Community Players"
+          }
+        ],
+        "platforms": [
+          "Website"
+        ],
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Panama Business Network",
+        "industry": "Business",
+        "description": "A network for business professionals in Panama, offering networking events and industry insights.",
+        "key_organizations": [
+          {
+            "name": "American Chamber of Commerce Panama",
+            "type": "Chamber of Commerce",
+            "description": "Promotes trade and investment between the US and Panama.",
+            "links": [
+              {
+                "url": "https://www.panamcham.com",
+                "title": "AmCham Panama"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Breakfast",
+            "frequency": "Monthly",
+            "description": "A networking event for business professionals to discuss industry trends.",
+            "typical_attendance": "50-100 people",
+            "links": [
+              {
+                "url": "https://www.panamcham.com/events",
+                "title": "AmCham Events"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Obarrio"
+            ],
+            "entry_requirements": "Membership or invitation",
+            "cost_range": "$15-$30"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Panama has a relaxed social culture with a strong emphasis on family and community.",
+        "Social gatherings often involve large groups and are family-friendly."
+      ],
+      "etiquette_tips": [
+        "Greet people with a handshake or a kiss on the cheek.",
+        "It's common to arrive a little late to social events."
+      ],
+      "common_misconceptions": [
+        "Panamanians are often perceived as being overly laid-back, but punctuality is important in business settings."
+      ],
+      "friendship_formation": "Building friendships in Panama often involves participating in community events and showing genuine interest in local culture.",
+      "business_networking": "Networking is key to business success in Panama, with a focus on building personal relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Panama City",
+        "description": "The capital city offers a bustling urban environment with a mix of modern and historic attractions.",
+        "popular_areas": [
+          "Casco Viejo",
+          "Punta Pacifica",
+          "El Cangrejo"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in certain areas at night.",
+        "transportation_tips": "Public transportation is available, but taxis and ride-sharing apps are more convenient."
+      },
+      {
+        "city": "Boquete",
+        "description": "A popular destination for retirees and expats, known for its cool climate and scenic landscapes.",
+        "popular_areas": [
+          "Downtown Boquete",
+          "Jaramillo"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Considered very safe, with a strong sense of community.",
+        "transportation_tips": "Walking and local buses are common, but a car is useful for exploring the area."
+      }
+    ],
+    "seasonal_considerations": [
+      "During the rainy season (May to November), outdoor events may be affected by weather conditions."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular in Panama, offering opportunities to practice Spanish and English in a social setting.",
+      "options": [
+        "Language exchange meetups",
+        "Tandem partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Tandem app"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retire in Panama",
+          "focus": [
+            "Retirement Planning",
+            "Community Building"
+          ],
+          "size": "Large",
+          "established": "2015",
+          "description": "A community for retirees in Panama, offering support and social activities.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Workshops",
+            "Social gatherings"
+          ],
+          "links": [
+            {
+              "url": "https://www.retireinpanama.com",
+              "title": "Retire in Panama"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Golf",
+        "Hiking",
+        "Cultural tours"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Panama Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "Medium",
+          "established": "2018",
+          "description": "A network for families in Panama, providing resources and organizing family-friendly events.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Educational workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.panamafamilynetwork.com",
+              "title": "Panama Family Network"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ],
+      "activities": [
+        "Zoo visits",
+        "Beach outings",
+        "Cultural festivals"
+      ],
+      "considerations": [
+        "School options",
+        "Childcare availability"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Panama",
+    "summary": "Panama offers a diverse real estate market with options ranging from urban apartments to beachfront properties. The country is attractive to expats due to its favorable foreign ownership laws and growing infrastructure.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5 years",
+        "10 years",
+        "20 years"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Automatic renewal"
+      ],
+      "notes": [
+        "Leasehold agreements are common in commercial real estate."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreigners have the same property ownership rights as Panamanian citizens, except for properties within 10 kilometers of the borders.",
+        "source": "Panamanian Property Law"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-200 sqm",
+        "average_price_range": "$100,000-$500,000",
+        "notes": [
+          "Popular in urban areas",
+          "Often include amenities like pools and gyms"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-500 sqm",
+        "average_price_range": "$300,000-$1,500,000",
+        "notes": [
+          "Common in coastal and suburban areas",
+          "Ideal for families"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-400 sqm",
+        "average_price_range": "$150,000-$800,000",
+        "notes": [
+          "Available in both urban and rural settings",
+          "Variety of architectural styles"
+        ],
+        "suitable_for": [
+          "Families",
+          "Expats"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Panama City",
+        "description": "The capital city with a mix of modern skyscrapers and colonial architecture.",
+        "average_price_per_sqm": 2200,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Boquete",
+        "description": "A mountain town known for its cool climate and coffee plantations.",
+        "average_price_per_sqm": 1500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Hiking trails",
+          "Coffee shops",
+          "Community events"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      },
+      {
+        "name": "Coronado",
+        "description": "A beach town popular for its relaxed lifestyle and golf courses.",
+        "average_price_per_sqm": 1800,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Golf courses",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer",
+        "Sign a promissory contract and pay a deposit",
+        "Conduct due diligence and property inspection",
+        "Sign the final purchase contract",
+        "Register the property with the Public Registry"
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Property title"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Transfer tax",
+          "approximate_percentage": 2
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "30 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners with certain conditions."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Friendly Nations Visa",
+        "duration": "Permanent residency",
+        "requirements": [
+          "Proof of economic ties",
+          "Police clearance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": false,
+        "notes": [
+          "Provides an easy path to residency for citizens of certain countries."
+        ]
+      },
+      {
+        "visa_type": "Pensionado Visa",
+        "duration": "Lifetime",
+        "requirements": [
+          "Proof of pension income",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Designed for retirees with a lifetime pension."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.6,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 12.5,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are relatively low compared to other countries."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Panama Realtor",
+        "website": "https://www.panamarealtor.com",
+        "contact": "info@panamarealtor.com",
+        "email": "info@panamarealtor.com",
+        "phone": "+507 227-6645",
+        "legal_notes": [
+          {
+            "title": "Panama Realtor is a licensed real estate agency in Panama.",
+            "source": "Panama Realtor Legal Department"
+          }
+        ],
+        "image_url": "https://www.panamarealtor.com/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Spanish"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in Spanish",
+        "Limited English in rural areas"
+      ],
+      "tips": [
+        "Hire a bilingual lawyer",
+        "Use translation apps for communication"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.panamarealtor.com/blog",
+        "title": "Panama Real Estate Blog"
+      },
+      {
+        "url": "https://www.investopedia.com/articles/investing/122315/real-estate-investment-panama.asp",
+        "title": "Investing in Panama Real Estate"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Panama",
+    "summary": "Panama offers a variety of transportation options suitable for expats, including a modern metro system in Panama City, extensive bus networks, and reliable ride-hailing services. The country's road infrastructure supports driving, although traffic can be heavy in urban areas. International travel is facilitated by the Tocumen International Airport, a major hub in the region.",
+    "majorCities": [
+      {
+        "name": "Panama City",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "First metro system in Central America",
+          "Extensive bus network"
+        ]
+      },
+      {
+        "name": "David",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Regional airport",
+          "Local bus services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Metro de Panama",
+        "type": "metro",
+        "coverage": [
+          "Panama City"
+        ],
+        "operatingHours": "5 AM - 10 PM",
+        "paymentOptions": [
+          "Metro card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "$0.35",
+          "monthly": "$21"
+        },
+        "accessibility": "Wheelchair accessible",
+        "apps": [
+          {
+            "url": "https://www.metrodepanama.com",
+            "title": "Metro de Panama App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.elmetrodepanama.com",
+            "title": "Metro de Panama Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride.",
+          "Purchase a metro card for convenience."
+        ]
+      },
+      {
+        "name": "MiBus",
+        "type": "bus",
+        "coverage": [
+          "Panama City",
+          "Surrounding areas"
+        ],
+        "operatingHours": "24/7",
+        "paymentOptions": [
+          "Metro card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "$0.25",
+          "monthly": "$15"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [
+          {
+            "url": "https://www.mibus.com.pa",
+            "title": "MiBus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.mibus.com.pa",
+            "title": "MiBus Website"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during rush hours.",
+          "Use the app to track bus routes and schedules."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Panama City",
+          "David",
+          "Colon"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "$5-$15 per ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Uber account"
+        ],
+        "tips": [
+          "Check fare estimates before booking.",
+          "Use promo codes for discounts."
+        ]
+      },
+      {
+        "name": "Cabify",
+        "availability": [
+          "Panama City"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "$4-$12 per ride",
+        "apps": [
+          {
+            "url": "https://www.cabify.com",
+            "title": "Cabify App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Cabify account"
+        ],
+        "tips": [
+          "Compare prices with Uber for the best deal.",
+          "Book in advance during peak hours."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "Panamanian driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good in urban areas, variable in rural regions",
+      "trafficLevels": "High in Panama City, moderate in other areas",
+      "parkingAvailability": "Limited in city centers, more available in suburbs",
+      "fuelCost": "$0.90 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Budget"
+        ],
+        "averageCosts": "$30-$50 per day",
+        "insuranceRequirements": "Mandatory third-party liability insurance"
+      },
+      "tips": [
+        "Avoid driving during rush hours in Panama City.",
+        "Use GPS for navigation in rural areas."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Panama City to David",
+            "Panama City to Colon"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.panapass.com",
+              "title": "Panapass Booking"
+            }
+          ],
+          "averageCost": "$15-$30",
+          "comfort": "Moderate",
+          "duration": "6-8 hours"
+        },
+        {
+          "type": "Domestic Flight",
+          "routes": [
+            "Panama City to David",
+            "Panama City to Bocas del Toro"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.copaair.com",
+              "title": "Copa Airlines"
+            }
+          ],
+          "averageCost": "$100-$150",
+          "comfort": "High",
+          "duration": "1 hour"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for better prices.",
+        "Consider flights for faster travel between distant cities."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Metro de Panama",
+        "Uber",
+        "Domestic flights"
+      ],
+      "costEfficiency": "Public transportation is the most cost-effective option.",
+      "safetyTips": [
+        "Be cautious of pickpockets in crowded areas.",
+        "Use official taxi services or ride-hailing apps."
+      ],
+      "accessibilityNotes": "Metro and some buses are wheelchair accessible, but options are limited in rural areas."
+    },
+    "seasonalConsiderations": [
+      "Heavy rains during the wet season (May to November) can cause delays.",
+      "Traffic increases during holiday periods."
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving in Panama requires a valid license and adherence to local traffic laws.",
+        "source": "Panamanian Traffic Authority"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Panama has a tropical climate with distinct wet and dry seasons. The country is known for its warm temperatures and high humidity, making it a popular destination for those seeking a warm climate year-round.",
+    "climate_classification": "Tropical rainforest climate (Köppen classification: Af)",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "The dry season is characterized by sunny days and minimal rainfall, making it the most popular time for tourists and expats.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and exploring the country.",
+          "Higher accommodation prices due to peak tourist season."
+        ]
+      },
+      {
+        "name": "Rainy Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 22,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 72
+        },
+        "precipitation": {
+          "average_mm": 300,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "The rainy season brings frequent showers and high humidity, with the heaviest rains occurring in October and November.",
+        "expat_considerations": [
+          "Prepare for potential flooding in low-lying areas.",
+          "Consider indoor activities and cultural events."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Rainy Season",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM10",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive groups may experience minor respiratory discomfort on high pollution days."
+      ],
+      "best_regions": [
+        "Boquete",
+        "El Valle de Antón"
+      ],
+      "worst_regions": [
+        "Panama City",
+        "Colón"
+      ]
+    },
+    "humidity_overview": "Panama experiences high humidity year-round, with levels averaging between 70% and 85%. The rainy season tends to be more humid than the dry season.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Panama City",
+          "Colón"
+        ],
+        "typical_season": [
+          "Rainy Season"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.sinaproc.gob.pa",
+            "title": "SINAPROC - National Civil Protection System"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Panama City",
+        "cities": [
+          "Panama City"
+        ],
+        "climate_type": "Tropical rainforest",
+        "description": "Panama City experiences high temperatures and humidity, with a distinct wet and dry season.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher urban heat due to city infrastructure."
+        ]
+      },
+      {
+        "region": "Boquete",
+        "cities": [
+          "Boquete"
+        ],
+        "climate_type": "Tropical highland",
+        "description": "Boquete offers a cooler climate with lower humidity, making it a popular destination for expats seeking a milder environment.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Cooler temperatures and less humidity compared to coastal areas."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Cooler climate",
+        "regions": [
+          "Boquete",
+          "El Valle de Antón"
+        ],
+        "why": "These regions offer a cooler and more comfortable climate year-round."
+      },
+      {
+        "preference": "Urban amenities",
+        "regions": [
+          "Panama City"
+        ],
+        "why": "Panama City provides a vibrant urban lifestyle with all modern amenities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunglasses",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Light jacket for cooler evenings"
+        ]
+      },
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Mosquito repellent"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated to cope with high temperatures and humidity.",
+      "Use sunscreen to protect against strong UV rays, especially during the dry season.",
+      "Be aware of mosquito-borne diseases and take preventive measures."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-related emergencies are managed by the National Civil Protection System (SINAPROC).",
+        "source": "SINAPROC"
+      }
+    ]
+  }
+}

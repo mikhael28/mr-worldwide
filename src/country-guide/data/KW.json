@@ -1,0 +1,2539 @@
+{
+  "country_code": "KW",
+  "country": "Kuwait",
+  "banking": {
+    "country_code": "KW",
+    "country": "Kuwait",
+    "summary": "Kuwait's banking system is modern and efficient, with a mix of local and international banks offering a range of services to expats. English is widely spoken in banks, and many offer online and mobile banking services in English.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Salary certificate"
+        ]
+      },
+      {
+        "visa_type": "Residence Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "additional_documents": [
+          "Proof of residence",
+          "Civil ID"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Civil ID",
+      "Proof of address",
+      "Employment letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": false,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "FATCA reporting for US citizens"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "أود فتح حساب مصرفي.",
+          "pronunciation": "Awad fath hasab masrafi."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "ما هي الرسوم للتحويلات الدولية؟",
+          "pronunciation": "Ma hiya al-rasoom lil tahweelat al-dawliya?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Kuwait banks are generally open from Sunday to Thursday, with shorter hours on Thursdays.",
+      "It is common for banks to require a minimum balance in accounts, especially for expats."
+    ],
+    "legal_notes": [
+      {
+        "note": "Banking services are regulated by the Central Bank of Kuwait, ensuring stability and security."
+      }
+    ],
+    "banks": [
+      {
+        "name": "National Bank of Kuwait",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.nbk.com",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 1000,
+          "currency": "KWD"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Civil ID",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Salmiya",
+          "Hawally",
+          "Fahaheel"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 2,
+          "international_transfer_outgoing": 10,
+          "international_transfer_incoming": 5,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "KWD"
+        },
+        "locations": {
+          "headquarters": "Kuwait City",
+          "branch_locator_url": "https://www.nbk.com/kuwait/personal/ways-to-bank/branches-and-atms.html"
+        },
+        "legal_notes": [
+          {
+            "note": "NBK offers Sharia-compliant banking options."
+          }
+        ]
+      },
+      {
+        "name": "Gulf Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.e-gulfbank.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 300,
+          "checking": 500,
+          "currency": "KWD"
+        },
+        "account_types": [
+          "Checking",
+          "Savings"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Civil ID"
+        ],
+        "branches_in_expat_areas": [
+          "Jabriya",
+          "Salwa",
+          "Mangaf"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 1,
+          "international_transfer_outgoing": 8,
+          "international_transfer_incoming": 4,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2.5,
+          "currency": "KWD"
+        },
+        "locations": {
+          "headquarters": "Kuwait City",
+          "branch_locator_url": "https://www.e-gulfbank.com/en/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "Gulf Bank provides both conventional and Islamic banking services."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Kuwaiti cuisine is a rich blend of Arabian, Persian, Indian, and Mediterranean influences, characterized by its use of spices, seafood, and rice. Dining in Kuwait is a social affair, often involving large gatherings and sharing of dishes.",
+    "cost_of_living": {
+      "budget_meal": "2-5 KWD",
+      "mid_range_meal": "10-20 KWD",
+      "high_end_meal": "30-50 KWD",
+      "grocery_comparison": "Grocery prices are generally moderate, with imported goods being more expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Kuwait",
+        "description": "Kuwaiti cuisine is known for its hearty and flavorful dishes, often featuring rice, meat, and seafood.",
+        "signature_dishes": [
+          {
+            "name": "Machboos",
+            "description": "A spiced rice dish with meat, typically chicken or lamb, cooked with a blend of spices.",
+            "typical_price_range": "3-8 KWD",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/machboos.jpg"
+          },
+          {
+            "name": "Mutabbaq Samak",
+            "description": "Grilled or fried fish served with rice and a tangy tomato sauce.",
+            "typical_price_range": "5-10 KWD",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains seafood",
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/mutabbaq_samak.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Lamb",
+      "Chicken",
+      "Fish",
+      "Saffron",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Boiling",
+      "Baking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are available but may be limited in traditional restaurants.",
+        "common_options": [
+          "Falafel",
+          "Hummus",
+          "Tabbouleh"
+        ],
+        "challenges": [
+          "Limited variety in traditional Kuwaiti cuisine"
+        ],
+        "tips": [
+          "Look for international restaurants or specific vegetarian eateries."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Vegan options are less common but can be found in international restaurants.",
+        "common_options": [
+          "Hummus",
+          "Grilled vegetables"
+        ],
+        "challenges": [
+          "Dairy and meat are prevalent in many dishes"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly when ordering."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Ensure food is cooked thoroughly",
+        "Avoid raw or undercooked seafood"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Ensure food is freshly prepared"
+      ],
+      "water_safety": "Tap water is generally safe but bottled water is recommended.",
+      "common_issues": [
+        "Occasional foodborne illnesses",
+        "Stomach upsets from street food"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Mubarak Al-Kabeer Hospital",
+          "Al-Amiri Hospital"
+        ],
+        "poison_control": "112"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "American",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "The Cheesecake Factory",
+            "location": "The Avenues Mall",
+            "price_range": "15-30 KWD",
+            "description": "Popular American chain known for its extensive menu and large portions."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Widely available",
+        "price_comparison": "Generally cheaper than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Mughal Mahal",
+            "location": "Salmiya",
+            "price_range": "5-15 KWD",
+            "description": "Authentic Indian cuisine with a wide variety of dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "The Sultan Center",
+        "Carrefour",
+        "Lulu Hypermarket"
+      ],
+      "local_markets": [
+        {
+          "name": "Souq Al-Mubarakiya",
+          "location": "Kuwait City",
+          "specialty": "Fresh produce and spices",
+          "operating_hours": "8 AM - 10 PM"
+        }
+      ],
+      "imported_goods_availability": "High availability of imported goods, especially from the US and Europe.",
+      "cost_comparison": "Imported goods are more expensive than local products.",
+      "online_options": [
+        "Talabat",
+        "Carriage",
+        "Deliveroo"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared",
+        "It is customary to offer food to guests"
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory, typically 10-15%.",
+      "table_manners": [
+        "Eat with the right hand",
+        "Wait for the host to start the meal"
+      ],
+      "cultural_notes": [
+        "Hospitality is highly valued",
+        "It is polite to accept food when offered"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Ramadan",
+        "foods": [
+          "Qatayef",
+          "Samboosa",
+          "Dates"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Kuwait Cooking Academy",
+        "location": "Salmiya",
+        "focus": "Traditional Kuwaiti dishes",
+        "price_range": "20-50 KWD",
+        "languages_offered": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Talabat",
+      "Carriage",
+      "Deliveroo"
+    ]
+  },
+  "cultural": {
+    "country": "Kuwait",
+    "summary": "Kuwait is a culturally rich country with a blend of traditional Arabian customs and modern influences. Expats can enjoy a variety of cultural events and festivals that offer opportunities for cultural integration and understanding.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic",
+      "offset": 622
+    },
+    "public_holidays": [
+      {
+        "name": "National Day",
+        "local_name": "اليوم الوطني",
+        "description": "Celebrates the independence of Kuwait from British rule.",
+        "date": {
+          "fixed_date": "02-25",
+          "date_description": "February 25th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the independence of Kuwait.",
+        "typical_activities": [
+          "Fireworks",
+          "Parades",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Expect large crowds and traffic disruptions."
+          ]
+        }
+      },
+      {
+        "name": "Liberation Day",
+        "local_name": "يوم التحرير",
+        "description": "Commemorates the liberation of Kuwait from Iraqi occupation.",
+        "date": {
+          "fixed_date": "02-26",
+          "date_description": "February 26th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the end of the Gulf War and liberation.",
+        "typical_activities": [
+          "Military parades",
+          "Public celebrations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join in public celebrations and learn about Kuwait's history."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Hala February Festival",
+        "local_name": "مهرجان هلا فبراير",
+        "description": "A month-long festival celebrating Kuwait's culture and heritage.",
+        "date": {
+          "fixed_date": "02-01",
+          "date_description": "Starts in February"
+        },
+        "is_public_holiday": false,
+        "duration_days": 28,
+        "significance": "Promotes tourism and cultural awareness.",
+        "typical_activities": [
+          "Concerts",
+          "Shopping festivals",
+          "Cultural exhibitions"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Kuwait City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great opportunity to experience local culture and entertainment."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "Celebration marking the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1 Shawwal",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "A time of feasting and giving thanks after a month of fasting.",
+        "typical_activities": [
+          "Family gatherings",
+          "Feasting",
+          "Charitable giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect local customs and dress modestly during celebrations."
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Adha",
+        "local_name": "عيد الأضحى",
+        "description": "Festival of Sacrifice, commemorating the willingness of Ibrahim to sacrifice his son.",
+        "date": {
+          "lunar_date": "10 Dhu al-Hijjah",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 4,
+        "significance": "A major religious holiday involving prayer and sacrifice.",
+        "typical_activities": [
+          "Animal sacrifice",
+          "Family meals",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Be aware of the significance of the holiday and respect local practices."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in Kuwait are governed by the Civil Service Commission and may vary for private sector employees."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Kuwait's education system is well-developed, offering a range of public and private schooling options. The country hosts numerous international schools catering to the expat community, with curricula from around the world. Education is compulsory for children aged 6 to 14.",
+    "structure": {
+      "levels": [
+        "Kindergarten",
+        "Primary",
+        "Intermediate",
+        "Secondary"
+      ],
+      "compulsory_education": "6 to 14 years",
+      "progression_path": "Students progress from primary to intermediate and then to secondary education, with options for higher education thereafter."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum, primarily attended by Kuwaiti nationals.",
+        "curriculum": [
+          "Kuwaiti National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Arabic"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Kuwaiti nationality",
+          "Proof of residence"
+        ],
+        "availability": "Limited for expats"
+      },
+      {
+        "name": "International Schools",
+        "description": "Private schools offering international curricula, popular among expat families.",
+        "curriculum": [
+          "British",
+          "American",
+          "IB",
+          "French"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3-18",
+        "fees_range": "2,000-10,000 KWD per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "High",
+        "notable_examples": [
+          "The British School of Kuwait",
+          "American School of Kuwait",
+          "Lycee Francais de Koweit"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Kuwaiti National Curriculum",
+      "international_curricula": [
+        "British",
+        "American",
+        "International Baccalaureate (IB)",
+        "French"
+      ],
+      "language_requirements": "Arabic is mandatory in public schools; English proficiency is required in most international schools.",
+      "examination_systems": [
+        "IGCSE",
+        "A-Levels",
+        "SAT",
+        "IB Diploma"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "Term 1: September to December",
+        "Term 2: January to March",
+        "Term 3: April to June"
+      ],
+      "major_holidays": [
+        "Winter Break",
+        "Spring Break",
+        "Summer Vacation",
+        "Eid Holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Kuwait University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions offering diverse programs, often in partnership with international universities.",
+          "notable_examples": [
+            "American University of Kuwait",
+            "Gulf University for Science and Technology"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with universities in the US, UK, and other countries"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Standardized test scores (e.g., SAT, TOEFL)"
+      ],
+      "visa_information": "Student visas are required for non-Kuwaiti students, typically sponsored by the educational institution.",
+      "scholarship_opportunities": [
+        "Government scholarships for Kuwaiti nationals",
+        "Merit-based scholarships at private universities"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized learning support"
+      ],
+      "schools": [
+        "Kuwait Center for Autism",
+        "Al-Razi School for Special Needs"
+      ],
+      "legal_rights": "Children with special needs are entitled to appropriate educational support under Kuwaiti law."
+    },
+    "language_considerations": [
+      "Arabic is the official language of instruction in public schools.",
+      "English is widely used in international schools and higher education."
+    ],
+    "registration_process": [
+      "Submit application forms to the chosen school.",
+      "Provide previous school records and identification documents.",
+      "Complete any required entrance assessments."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "2,000-10,000 KWD per year for international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Some schools offer financial aid or scholarships based on need or merit."
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as the Council of International Schools (CIS) or the New England Association of Schools and Colleges (NEASC)."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is regulated by the Ministry of Education in Kuwait, ensuring standards are met across all institutions."
+      }
+    ]
+  },
+  "employment": {
+    "country": "Kuwait",
+    "summary": "Kuwait offers a dynamic job market with opportunities primarily in the oil and gas sector, finance, healthcare, and education. Foreigners can work in Kuwait, but they must secure a work permit and a residency visa. The business environment is favorable, with opportunities for entrepreneurship, although there are restrictions on foreign ownership in certain sectors.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Secure a job offer from a Kuwaiti employer",
+        "Employer applies for a work permit on behalf of the employee",
+        "Undergo medical examination",
+        "Obtain a residency visa"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Kuwaiti employer",
+        "Medical examination certificate",
+        "Police clearance certificate"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "200-300 KWD",
+      "renewal_process": [
+        "Employer submits renewal application",
+        "Medical examination",
+        "Renew residency visa"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are tied to the sponsoring employer, and changing jobs requires a new permit."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Kuwaiti employer",
+          "Valid passport"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work visas are specific to the employer and job role."
+          }
+        ]
+      },
+      {
+        "name": "Residence Visa",
+        "purpose": "Long-term stay",
+        "eligibility": [
+          "Sponsorship by employer or family member",
+          "Valid work permit or family ties"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Depends on work permit",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Residence visas are required for all expatriates residing in Kuwait."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Residency is determined by physical presence in Kuwait for more than 183 days in a calendar year."
+      ],
+      "income_tax_rates": "No personal income tax",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "N/A",
+      "tax_treaties": [
+        "United Kingdom",
+        "France",
+        "Germany"
+      ],
+      "special_expat_provisions": [
+        "No personal income tax for expatriates"
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "India",
+        "China"
+      ],
+      "legal_notes": [
+        {
+          "note": "Kuwait does not levy personal income tax on individuals."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": false,
+      "benefits_available": [
+        "N/A for expatriates"
+      ],
+      "contribution_rates": "N/A",
+      "exemptions": [
+        "Expatriates are not required to contribute to social security"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are not applicable to expatriates."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": false,
+      "visa_requirements": [],
+      "business_registration_required": false,
+      "taxation": "N/A",
+      "legal_notes": [
+        {
+          "note": "Freelance work is not typically permitted for expatriates without a sponsoring employer."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Kuwait does not offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "No official minimum wage for expatriates",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "Overtime is paid at 1.25 times the normal rate",
+      "paid_leave_entitlement": "30 days per year",
+      "maternity_paternity_leave": "70 days maternity leave",
+      "termination_rules": "Notice period of 3 months for indefinite contracts",
+      "legal_notes": [
+        {
+          "note": "Employment rights are governed by the Kuwait Labor Law."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreign ownership limited to 49% in certain sectors"
+      ],
+      "company_types": [
+        "Limited Liability Company (LLC)",
+        "Joint Stock Company",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "10,000 KWD for LLC",
+      "foreign_ownership_limits": "51% local ownership required in most sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investors may need a local partner for certain business types."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment and business activities in Kuwait are regulated by the Ministry of Social Affairs and Labor."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Kuwait",
+    "summary": "Kuwait is a country with a rich cultural heritage and a blend of traditional and modern influences. Understanding the local etiquette is essential for expats to integrate smoothly into Kuwaiti society. Respect for Islamic traditions and customs is paramount.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Greet with a handshake and a smile.",
+          "Use the right hand for giving and receiving items.",
+          "Respect elders by standing when they enter a room."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family gatherings",
+        "practices": [
+          "Remove shoes before entering a home.",
+          "Bring a small gift, such as sweets or dates, when visiting."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public places",
+        "recommendation": "Avoid public displays of affection as it is considered inappropriate."
+      },
+      {
+        "description": "Criticizing the Emir or government",
+        "severity": "Severe",
+        "context": "Public discussions",
+        "recommendation": "Avoid discussing or criticizing the Emir or government policies."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time, but expect meetings to start late.",
+        "Exchange business cards at the beginning of meetings."
+      ],
+      "gift_giving": [
+        "Gifts are not expected, but appreciated.",
+        "Avoid giving alcohol or pork products."
+      ],
+      "negotiation_style": [
+        "Expect indirect communication and a focus on building relationships.",
+        "Decisions may take time as consensus is often sought."
+      ],
+      "business_card_etiquette": [
+        "Present your card with the right hand.",
+        "Take a moment to examine the card you receive."
+      ],
+      "dress_code": "Conservative business attire is recommended. Men should wear suits, and women should dress modestly."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Eat with the right hand.",
+        "Wait for the host to start the meal."
+      ],
+      "common_dishes": [
+        "Machboos",
+        "Mutabbaq Samak"
+      ],
+      "dining_customs": [
+        "Meals are often shared.",
+        "It is customary to offer food to guests."
+      ],
+      "tipping_practices": "Tipping is appreciated but not mandatory, typically 10-15%."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "As-salamu alaykum",
+          "pronunciation": "As-sa-la-mu a-lay-kum",
+          "meaning": "Peace be upon you",
+          "context": "Greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "Shook-ran",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Sheikh",
+        "Hajji"
+      ],
+      "tone_and_volume": "Polite and moderate tone is preferred. Loudness can be perceived as rude.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal wealth"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use to show agreement or approval",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid pointing directly at people",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Kuwaitis may stand closer than Westerners are accustomed to.",
+      "touching": "Same-gender handshakes are common; avoid touching the opposite gender.",
+      "eye_contact": "Direct eye contact is important, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Remove shoes before entering mosques"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Ramadan",
+          "date_or_period": "9th month of the Islamic calendar",
+          "significance": "Month of fasting and reflection",
+          "public_observances": "Fasting from dawn to sunset"
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1st Shawwal",
+          "significance": "Celebration marking the end of Ramadan",
+          "public_observances": "Feasting and giving thanks"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing is recommended. Avoid revealing attire.",
+      "business": "Conservative business attire is expected.",
+      "religious_sites": "Women should cover their heads; both genders should wear long sleeves and trousers.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at private beaches and pools, but modesty is advised in public areas."
+    },
+    "tipping_culture": "Tipping is appreciated but not mandatory. A 10-15% tip is customary in restaurants.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected.",
+      "Avoid giving alcohol or items made of pigskin."
+    ],
+    "public_behavior": [
+      "Avoid public displays of affection.",
+      "Respect local customs and traditions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering.",
+      "Bring a small gift, such as sweets or dates."
+    ],
+    "regional_differences": [],
+    "legal_notes": [
+      {
+        "note": "Kuwait has strict laws regarding public behavior and dress, particularly during religious observances."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Kuwait",
+    "summary": "Kuwait offers a robust internet infrastructure with high-speed connectivity and extensive mobile coverage. The country is well-suited for digital nomads and expats, although there are some considerations regarding digital services and censorship.",
+    "introduction": "Kuwait's internet landscape is characterized by fast broadband speeds, widespread mobile coverage, and a growing digital services sector. The country is continually investing in its telecommunications infrastructure to support its tech-savvy population and expat community.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Kuwait has several major internet service providers offering a range of broadband and mobile internet services.",
+        "apps_websites": [
+          {
+            "name": "Zain",
+            "type": "both",
+            "description": "Zain is a leading telecommunications company in Kuwait, offering a variety of mobile and internet services.",
+            "languages": [
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on speed and data limits.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by locals and expats for reliable internet services.",
+            "local_alternatives": [
+              {
+                "name": "Ooredoo",
+                "type": "both",
+                "description": "Another major telecom provider in Kuwait, offering competitive internet packages.",
+                "languages": [
+                  {
+                    "name": "Arabic",
+                    "code": "ar",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android",
+                  "Web"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Offers a range of plans for different needs.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among both locals and expats.",
+                "links": {
+                  "website": "https://www.ooredoo.com.kw"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.kw.zain.com",
+              "app_store": "https://apps.apple.com/kw/app/zain/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.zain"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "98%",
+      "mobile_usage": "High, with over 200% mobile penetration rate.",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Kuwait has one of the highest internet penetration rates in the region.",
+        "Mobile internet is widely used, with 4G and 5G networks available."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet content is subject to government regulation and censorship, particularly regarding political and religious topics."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used in Kuwait, with platforms like Instagram and Snapchat being particularly popular."
+    ],
+    "recent_trends": [
+      "Increasing adoption of 5G technology.",
+      "Growth in e-commerce and digital payment solutions."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for unrestricted internet access.",
+      "Choose a reliable ISP with good customer service for seamless connectivity."
+    ]
+  },
+  "language": {
+    "summary": "Arabic is the official language of Kuwait, used in government, education, and media. English is widely spoken, especially in business and among the expat community, making it relatively easy for English-speaking expats to communicate.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية",
+      "nativeScript": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Arabic",
+    "writingDirection": "RTL",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Arabic has a complex script and grammar.",
+      "Pronunciation can be challenging for non-native speakers.",
+      "It is a Semitic language, different from Indo-European languages."
+    ],
+    "percentageOfSpeakers": 95,
+    "useInBusiness": "Arabic is used in official business settings, but English is commonly used in multinational companies and among expats.",
+    "useInTourism": "English is widely used in tourism, with most signs and information available in both Arabic and English.",
+    "keyPhrases": [
+      {
+        "phrase": "As-salamu alaykum",
+        "pronunciation": "As-sa-la-mu a-lay-kum",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "Shook-ran",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Ma ismuka?",
+        "pronunciation": "Ma is-mu-ka?",
+        "meaning": "What is your name?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Gulf Arabic",
+        "regions": [
+          "Kuwait",
+          "Eastern Saudi Arabia",
+          "Bahrain"
+        ],
+        "speakers": "Approximately 5 million",
+        "description": "Gulf Arabic is the dialect spoken in Kuwait and surrounding Gulf countries, characterized by unique vocabulary and pronunciation."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 50,
+        "usefulnessForExpats": "English is widely spoken and understood, especially in business, education, and among the expat community."
+      },
+      {
+        "name": "Hindi",
+        "percentage": 5,
+        "usefulnessForExpats": "Useful for communication within the Indian community and in certain business contexts."
+      },
+      {
+        "name": "Urdu",
+        "percentage": 5,
+        "usefulnessForExpats": "Commonly spoken among the Pakistani community and useful in specific social and business settings."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app that offers Arabic courses for beginners.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Rosetta Stone",
+        "description": "Comprehensive language learning software with interactive Arabic lessons.",
+        "link": {
+          "url": "https://www.rosettastone.com",
+          "description": "Rosetta Stone website"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Serious learners",
+          "Long-term study"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Meetup Language Exchange",
+        "description": "Local language exchange meetups where you can practice Arabic with native speakers.",
+        "link": {
+          "url": "https://www.meetup.com",
+          "description": "Meetup website"
+        },
+        "cost": "Free or low-cost",
+        "bestFor": [
+          "Conversational practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Arabic is the official language of Kuwait, and proficiency may be required for certain government-related processes."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Kuwait is governed by Islamic law, and the process can vary depending on the nationality and religion of the individuals involved. Expatriates must adhere to specific procedures to ensure their marriage is recognized legally.",
+    "legal_notes": [
+      {
+        "note": "Marriage laws in Kuwait are primarily based on Islamic Sharia law, and civil marriages are not recognized."
+      }
+    ],
+    "can_naturalize": false,
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Kuwait are generally recognized abroad, but it is advisable to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Civil ID",
+        "description": "Kuwaiti Civil ID for residents.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "No Objection Certificate",
+        "description": "Certificate from the embassy stating no objection to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Proof of Termination of Previous Marriages",
+        "description": "Divorce decree or death certificate if applicable.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain No Objection Certificate",
+          "description": "Visit the embassy to obtain a No Objection Certificate.",
+          "estimated_time": "1-2 days",
+          "location": "Respective embassy in Kuwait",
+          "documents_needed": [
+            "Passport"
+          ]
+        },
+        {
+          "name": "Submit Documents to Ministry of Justice",
+          "description": "Submit all required documents to the Ministry of Justice for marriage registration.",
+          "estimated_time": "1 week",
+          "location": "Ministry of Justice, Kuwait City",
+          "documents_needed": [
+            "Passport",
+            "Civil ID",
+            "No Objection Certificate",
+            "Proof of Termination of Previous Marriages"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony as per Islamic traditions.",
+          "estimated_time": "1 day",
+          "location": "Authorized marriage registrar",
+          "documents_needed": [
+            "Marriage registration approval from Ministry of Justice"
+          ]
+        }
+      ],
+      "total_estimated_time": "2-3 weeks",
+      "total_estimated_cost": "Variable, depending on embassy fees and other charges"
+    },
+    "religious_vs_civil": {
+      "civil_required": false,
+      "recognized_religious_ceremonies": [
+        "Islamic"
+      ],
+      "notes": "Civil marriages are not recognized in Kuwait; all marriages must be conducted according to religious laws."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be drafted in accordance with Islamic law",
+        "Should be notarized"
+      ],
+      "notes": "Prenuptial agreements are recognized if they comply with Sharia law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is not automatically considered joint property.",
+      "separate_property": "Each spouse retains ownership of property acquired before marriage.",
+      "inheritance": "Inheritance is governed by Islamic law, which may differ from Western practices."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Dependent Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Marriage certificate",
+        "Sponsor's residency permit"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce is processed through the Kuwaiti Family Court under Islamic law.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Abuse"
+      ],
+      "property_division": "Property division is based on Islamic law and may not involve equal division.",
+      "child_custody": "Child custody decisions are made based on the best interests of the child, with preference often given to the mother for young children."
+    }
+  },
+  "media": {
+    "summary": "Kuwait's media landscape is diverse, with a mix of state-owned and private outlets. The country has a variety of newspapers, television channels, and online platforms, catering to both Arabic and English-speaking audiences. While there is a significant presence of English-language media, content is often subject to government regulation and censorship.",
+    "media_landscape_overview": "Kuwait's media is characterized by a combination of traditional and digital platforms, with a strong emphasis on news and entertainment. The government maintains control over major media outlets, but there is a growing presence of independent and online media. English-language media is particularly relevant for the expat community, providing news and information in a familiar language.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Kuwait has some restrictions on press freedom, with laws that limit criticism of the government and the Emir. Journalists face challenges in reporting on sensitive topics, and self-censorship is common.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Kuwait Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.kuwaittimes.net",
+        "description": "Kuwait Times is the first English-language daily newspaper in the Gulf region, offering comprehensive coverage of local and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Al-Qabas",
+        "type": "newspaper",
+        "language": [
+          "Arabic"
+        ],
+        "website": "http://www.alqabas.com",
+        "description": "Al-Qabas is one of Kuwait's leading Arabic-language newspapers, known for its investigative journalism and in-depth analysis.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Arab Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.arabtimesonline.com",
+        "description": "Arab Times is a prominent English-language newspaper in Kuwait, providing news coverage and opinion pieces relevant to the expat community.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Kuwait City",
+        "description": "As the capital and largest city, Kuwait City hosts a variety of media outlets, including newspapers, television stations, and online platforms.",
+        "local_outlets": [
+          {
+            "name": "Kuwait TV",
+            "type": "television",
+            "language": [
+              "Arabic"
+            ],
+            "website": "http://www.media.gov.kw",
+            "description": "Kuwait TV is the state-owned television broadcaster, offering a range of programs including news, entertainment, and cultural shows.",
+            "coverage": "national",
+            "ownership": "State-owned",
+            "political_leaning": "state-owned",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Broadcast",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Kuwait Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.kuwaittimes.net",
+        "description": "Kuwait Times provides news and information relevant to the expat community, with a focus on local events and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Kuwait Times",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "http://www.kuwaittimes.net",
+          "description": "Kuwait Times offers digital news updates and articles through its website and social media channels.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 9,
+          "available_platforms": [
+            "Website",
+            "Social Media"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Kuwait News",
+          "type": "online",
+          "language": [
+            "Arabic",
+            "English"
+          ],
+          "website": "http://www.kuwaitnews.com",
+          "description": "Kuwait News aggregates news from various sources, providing a comprehensive overview of current events in Kuwait.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Website"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=425",
+          "description": "Expat.com - Kuwait Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to both English and Arabic outlets for a well-rounded perspective.",
+      "Be aware of potential censorship on sensitive topics such as politics and religion.",
+      "Use a VPN to access unrestricted content if needed."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Kuwait is subject to the Press and Publications Law, which regulates content and imposes restrictions on criticism of the government and religious figures."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Kuwait offers a vibrant expat community with numerous opportunities for social integration and networking. Expats can engage in various meetups, language exchanges, and community events to build connections and integrate into the local culture.",
+    "legal_notes": [
+      {
+        "note": "Meetups and social gatherings in Kuwait should respect local customs and laws, including dress codes and public behavior."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities. Expats can join groups based on interests and participate in events.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange and social activities",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Internations",
+        "type": "online",
+        "description": "A global network for expats to connect, share experiences, and attend events.",
+        "url": "https://www.internations.org",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "International professionals and expats",
+        "cost": "Free basic membership, premium membership available"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "The Avenues Mall",
+        "type": "offline",
+        "description": "A popular venue for social gatherings and events, offering a variety of dining and entertainment options.",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Sadu House",
+        "type": "offline",
+        "description": "A cultural center promoting traditional Kuwaiti crafts, often hosting workshops and cultural events.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ],
+        "typical_demographics": "Culture enthusiasts and expats",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Kuwait Expat Meet & Greet",
+        "frequency": "Monthly",
+        "description": "A regular meetup for expats to network, share experiences, and learn about living in Kuwait.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/kuwait-expat-meet-greet",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Salmiya"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Weekly",
+        "description": "A casual event for practicing languages and meeting new people.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.internations.org/kuwait-expats/events",
+            "description": "Internations events page"
+          }
+        ],
+        "platforms": [
+          "Internations"
+        ],
+        "neighborhoods": [
+          "Kuwait City"
+        ],
+        "entry_requirements": "Open to all, basic English recommended",
+        "cost_range": "Free or low-cost"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Kuwait Expat Network",
+        "focus": [
+          "Networking",
+          "Social Events",
+          "Cultural Exchange"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expats in Kuwait to connect, share experiences, and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural events",
+          "Networking sessions"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/kuwaitexpatnetwork",
+            "description": "Facebook page"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Kuwait Cultural Society",
+        "focus": [
+          "Cultural Events",
+          "Workshops"
+        ],
+        "size": "Medium",
+        "established": "2005",
+        "description": "A society dedicated to promoting Kuwaiti culture through events and workshops.",
+        "membership_requirements": "Open to all interested in Kuwaiti culture",
+        "typical_activities": [
+          "Cultural workshops",
+          "Exhibitions"
+        ],
+        "links": [
+          {
+            "url": "https://www.saduhouse.org",
+            "description": "Sadu House website"
+          }
+        ],
+        "platforms": [
+          "Website"
+        ],
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Kuwait Business Council",
+        "industry": "Business",
+        "description": "A network for professionals in Kuwait to connect and collaborate on business opportunities.",
+        "key_organizations": [
+          {
+            "name": "Kuwait Chamber of Commerce",
+            "type": "Chamber of Commerce",
+            "description": "An organization supporting business development and networking in Kuwait.",
+            "links": [
+              {
+                "url": "https://www.kuwaitchamber.org.kw",
+                "description": "Official website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Networking",
+            "frequency": "Monthly",
+            "description": "Networking event for business professionals to connect and explore opportunities.",
+            "typical_attendance": "100-200 people",
+            "links": [
+              {
+                "url": "https://www.kuwaitchamber.org.kw/events",
+                "description": "Event page"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Kuwait City"
+            ],
+            "entry_requirements": "Business professionals",
+            "cost_range": "Varies"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Kuwait has a more conservative social environment compared to Western countries.",
+        "Social gatherings often separate men and women."
+      ],
+      "etiquette_tips": [
+        "Dress modestly in public spaces.",
+        "Respect local customs and traditions."
+      ],
+      "common_misconceptions": [
+        "Kuwait is often perceived as less welcoming to expats, but it has a vibrant expat community."
+      ],
+      "friendship_formation": "Friendships often develop through work or community events, with a focus on trust and mutual respect.",
+      "business_networking": "Networking is key in Kuwait, with a strong emphasis on building personal relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Kuwait City",
+        "description": "The capital and largest city, offering a mix of modern amenities and traditional culture.",
+        "popular_areas": [
+          "Salmiya",
+          "Hawally",
+          "Fahaheel"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be aware of traffic and adhere to local laws.",
+        "transportation_tips": "Taxis and ride-sharing apps are popular; public transportation is limited."
+      }
+    ],
+    "seasonal_considerations": [
+      "During Ramadan, social activities may be limited, and it's important to respect fasting practices."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchanges are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "Language Exchange Night",
+        "Private language tutors"
+      ],
+      "platforms": [
+        "Meetup",
+        "Internations"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Kuwait Retiree Club",
+          "focus": [
+            "Social Activities",
+            "Cultural Events"
+          ],
+          "size": "Small",
+          "established": "2015",
+          "description": "A community for retirees to engage in social and cultural activities.",
+          "membership_requirements": "Retirees aged 55 and above",
+          "typical_activities": [
+            "Coffee mornings",
+            "Cultural outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.retireeclubkw.org",
+              "description": "Official website"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural tours"
+      ],
+      "considerations": [
+        "Limited healthcare facilities for retirees"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Kuwait Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "Medium",
+          "established": "2012",
+          "description": "A network for families to connect and participate in family-friendly activities.",
+          "membership_requirements": "Open to families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.familynetworkkw.org",
+              "description": "Official website"
+            }
+          ],
+          "platforms": [
+            "Website"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Ensure activities are suitable for children of all ages"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Kuwait",
+    "summary": "The real estate market in Kuwait is characterized by a mix of modern high-rise apartments and traditional villas. While foreigners face restrictions on property ownership, there are ample rental opportunities in expat-friendly areas.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": false,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": false,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-10 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable terms",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Lease agreements are common for expatriates due to ownership restrictions."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners are generally not allowed to own property in Kuwait, except in specific cases approved by the government."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-200 sqm",
+        "average_price_range": "500-1500 KWD/month",
+        "notes": [
+          "Apartments are popular among expats for their modern amenities."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "Ownership not permitted, rental only"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "1500-4000 KWD/month",
+        "notes": [
+          "Villas offer more space and privacy, suitable for larger families."
+        ],
+        "suitable_for": [
+          "Families",
+          "High-income expats"
+        ],
+        "restrictions_for_foreigners": [
+          "Ownership not permitted, rental only"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Salmiya",
+        "description": "A vibrant area popular with expats, offering a mix of shopping, dining, and entertainment options.",
+        "average_price_per_sqm": 1200,
+        "currency": "KWD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Jabriya",
+        "description": "A residential area known for its quiet environment and proximity to international schools.",
+        "average_price_per_sqm": 1000,
+        "currency": "KWD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Parks",
+          "Local markets"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Identify a property through a real estate agent.",
+        "Negotiate terms and sign a lease agreement.",
+        "Submit necessary documents for residency and rental approval."
+      ],
+      "typical_timeframe": "1-2 months",
+      "required_documents": [
+        "Passport",
+        "Residency Visa",
+        "Proof of Income"
+      ],
+      "closing_costs": [
+        {
+          "description": "Agency fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "N/A",
+      "interest_rates": "N/A",
+      "term_lengths": [],
+      "notes": [
+        "Mortgages are not typically available to foreigners in Kuwait."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Sponsorship by employer or family",
+          "Valid passport"
+        ],
+        "allows_property_purchase": false,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Residence visa is required for renting property."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 0,
+      "stamp_duty": 0,
+      "inheritance_tax": 0,
+      "notes": [
+        "Kuwait does not impose property or capital gains taxes."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Kuwait Real Estate Company",
+        "website": "https://www.krec.com.kw",
+        "contact": "info@krec.com.kw",
+        "email": "info@krec.com.kw",
+        "phone": "+965 1234 5678",
+        "legal_notes": [
+          {
+            "note": "KREC is a licensed real estate agency in Kuwait."
+          }
+        ],
+        "image_url": "https://example.com/krec.jpg",
+        "specializes_in": [
+          "Residential rentals",
+          "Property management"
+        ],
+        "languages_spoken": [
+          "Arabic",
+          "English"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "KWD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are often in Arabic"
+      ],
+      "tips": [
+        "Hire a translator for legal processes",
+        "Use a bilingual real estate agent"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.expat.com/en/guide/middle-east/kuwait/8-accommodation.html",
+        "description": "Expat guide to accommodation in Kuwait"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Kuwait",
+    "summary": "Kuwait offers a variety of transportation options, including public buses, taxis, and ride-hailing services. While there is no train or metro system, the road infrastructure is well-developed, making driving a popular choice. Expats can rely on taxis and ride-hailing apps for convenient local travel, while international travel is facilitated by Kuwait International Airport.",
+    "majorCities": [
+      {
+        "name": "Kuwait City",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Extensive road network",
+          "Frequent taxi availability"
+        ]
+      },
+      {
+        "name": "Salmiya",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Proximity to major shopping and dining areas"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Kuwait Public Transport Company (KPTC)",
+        "type": "bus",
+        "coverage": [
+          "Kuwait City",
+          "Salmiya",
+          "Hawally",
+          "Fahaheel"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "KPTC Card"
+        ],
+        "fareEstimates": {
+          "basic": "0.25 KWD",
+          "monthly": "10 KWD"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://www.kptc.com.kw",
+            "description": "KPTC Official Website"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.kptc.com.kw",
+            "description": "KPTC Official Website"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Check the bus schedule in advance as frequency varies."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Careem",
+        "availability": [
+          "Kuwait City",
+          "Salmiya",
+          "Hawally"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card",
+          "Careem Wallet"
+        ],
+        "averageCost": "2-5 KWD per ride",
+        "apps": [
+          {
+            "url": "https://www.careem.com",
+            "description": "Careem App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use promo codes for discounts.",
+          "Check the estimated fare before booking."
+        ]
+      },
+      {
+        "name": "Uber",
+        "availability": [
+          "Kuwait City",
+          "Salmiya",
+          "Hawally"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "PayPal"
+        ],
+        "averageCost": "2-6 KWD per ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "description": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Compare prices with local taxis for short distances.",
+          "Ensure your pickup location is accurate."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Home country license"
+        ],
+        "residents": [
+          "Kuwaiti driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "High during peak hours",
+      "parkingAvailability": "Limited in busy areas",
+      "fuelCost": "0.11 KWD per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Budget"
+        ],
+        "averageCosts": "15-30 KWD per day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Avoid driving during rush hours to minimize delays.",
+        "Ensure your vehicle has proper insurance coverage."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Kuwait City to Fahaheel",
+            "Kuwait City to Jahra"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.kptc.com.kw",
+              "description": "KPTC Booking"
+            }
+          ],
+          "averageCost": "1-3 KWD",
+          "comfort": "Basic",
+          "duration": "30-60 minutes"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for popular routes.",
+        "Check the schedule as intercity buses may have limited frequency."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Always wear seat belts.",
+        "Be cautious of aggressive driving behaviors."
+      ],
+      "accessibilityNotes": "Public transport has limited accessibility features."
+    },
+    "seasonalConsiderations": [
+      "During summer, ensure your vehicle's air conditioning is functional.",
+      "Traffic may increase during major holidays."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving without a valid license is illegal and can result in fines."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Kuwait has a desert climate characterized by extremely hot summers and mild winters. The country experiences minimal rainfall, with most precipitation occurring between November and April. Dust storms are common, especially during the summer months.",
+    "climate_classification": "BWh (Hot desert climate)",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 45,
+          "average_low_celsius": 30,
+          "average_high_fahrenheit": 113,
+          "average_low_fahrenheit": 86
+        },
+        "precipitation": {
+          "average_mm": 0,
+          "rainy_days": 0
+        },
+        "humidity": {
+          "average_percent": 20,
+          "morning_percent": 15,
+          "evening_percent": 25
+        },
+        "description": "Extremely hot with temperatures often exceeding 45°C (113°F). Dust storms are frequent.",
+        "expat_considerations": [
+          "Stay hydrated and avoid outdoor activities during peak heat.",
+          "Ensure air conditioning is functional."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 35,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 95,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 10,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 40,
+          "morning_percent": 35,
+          "evening_percent": 45
+        },
+        "description": "Temperatures begin to cool, with occasional rain showers.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities.",
+          "Be prepared for sudden weather changes."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 8,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 46
+        },
+        "precipitation": {
+          "average_mm": 25,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 55,
+          "evening_percent": 65
+        },
+        "description": "Mild and pleasant with occasional rain.",
+        "expat_considerations": [
+          "A light jacket may be needed during cooler evenings.",
+          "Monitor weather forecasts for rain."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 15,
+          "rainy_days": 3
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 45,
+          "evening_percent": 55
+        },
+        "description": "Warm and dry, with increasing temperatures towards the end of the season.",
+        "expat_considerations": [
+          "Good time for outdoor activities before the summer heat.",
+          "Be aware of potential dust storms."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 80,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 100,
+          "primary_pollutants": [
+            "Dust",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 70,
+          "primary_pollutants": [
+            "Particulate Matter",
+            "Nitrogen Dioxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Respiratory issues during dust storms.",
+        "Increased risk for individuals with asthma or allergies."
+      ],
+      "best_regions": [
+        "Coastal areas"
+      ],
+      "worst_regions": [
+        "Urban centers"
+      ]
+    },
+    "humidity_overview": "Humidity levels vary significantly throughout the year, with the highest levels during winter and the lowest during summer.",
+    "natural_disasters": [
+      {
+        "type": "Dust Storms",
+        "frequency": "Frequent",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Nationwide"
+        ],
+        "typical_season": [
+          "Summer",
+          "Spring"
+        ],
+        "preparation_tips": [
+          "Stay indoors during storms.",
+          "Use air purifiers to maintain indoor air quality."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.moh.gov.kw",
+            "description": "Ministry of Health"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Coastal Areas",
+        "cities": [
+          "Kuwait City",
+          "Salmiya"
+        ],
+        "climate_type": "Hot desert",
+        "description": "Slightly milder temperatures due to proximity to the sea.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher humidity levels compared to inland areas."
+        ]
+      },
+      {
+        "region": "Inland Areas",
+        "cities": [
+          "Jahra"
+        ],
+        "climate_type": "Hot desert",
+        "description": "Hotter and drier compared to coastal regions.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "More extreme temperature variations between day and night."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Milder climate",
+        "regions": [
+          "Coastal Areas"
+        ],
+        "why": "More moderate temperatures and higher humidity levels."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunglasses",
+          "Hat"
+        ],
+        "optional": [
+          "Sunscreen",
+          "Sandals"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Light jacket",
+          "Long pants",
+          "Closed shoes"
+        ],
+        "optional": [
+          "Scarf",
+          "Sweater"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially during the summer months.",
+      "Use sunscreen to protect against UV rays.",
+      "Consider air purifiers to combat dust and allergens."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related disruptions, such as dust storms, may affect travel and outdoor activities."
+      }
+    ]
+  }
+}

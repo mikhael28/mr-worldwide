@@ -1,0 +1,3092 @@
+{
+  "country_code": "ES",
+  "country": "Spain",
+  "banking": {
+    "country_code": "ES",
+    "country": "Spain",
+    "summary": "Spain has a well-developed banking system with a variety of options for expats. Major banks offer services in English and have branches in popular expat areas. Foreign currency accounts are available, and online banking is widely used.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Non-Lucrative Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of Address",
+          "Visa Documentation"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student Account",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of Enrollment",
+          "Visa Documentation"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "NIE (Foreigner Identification Number)",
+      "Proof of Address",
+      "Employment Contract or Proof of Income"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "USA-Spain Tax Treaty",
+        "UK-Spain Tax Treaty"
+      ],
+      "reporting_requirements": [
+        "Annual Tax Declaration",
+        "Foreign Account Reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Me gustaría abrir una cuenta bancaria.",
+          "pronunciation": "Me goo-sta-ree-a ah-breer oo-na kwen-ta ban-ka-ree-a."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "¿Cuáles son las tarifas para transferencias internacionales?",
+          "pronunciation": "Koo-ah-les son las ta-ree-fas pa-ra trans-fe-ren-see-as in-ter-na-see-o-na-les?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Spanish banks typically close early in the afternoon.",
+      "Appointments may be required for opening accounts.",
+      "Many banks offer special services for expats."
+    ],
+    "legal_notes": [
+      {
+        "note": "Banking regulations in Spain require all account holders to have a NIE number."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banco Santander",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bancosantander.es",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 500,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "NIE",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Madrid",
+          "Barcelona",
+          "Valencia"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Madrid",
+          "branch_locator_url": "https://www.bancosantander.es/en/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "All transactions are subject to Spanish banking regulations."
+          }
+        ]
+      },
+      {
+        "name": "BBVA",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bbva.es",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 800,
+          "checking": 300,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "NIE",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Seville",
+          "Bilbao",
+          "Alicante"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 12,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 8,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 4,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Bilbao",
+          "branch_locator_url": "https://www.bbva.es/en/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "BBVA complies with all EU banking regulations."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Spanish cuisine is diverse and rich, reflecting the country's varied geography and history. Known for its use of fresh ingredients, olive oil, and a wide range of seafood, Spain offers a culinary experience that is both traditional and modern. Tapas, paella, and jamón are just a few of the iconic dishes that define Spanish food culture.",
+    "cost_of_living": {
+      "budget_meal": "€8-€15",
+      "mid_range_meal": "€20-€35",
+      "high_end_meal": "€50 and up",
+      "grocery_comparison": "Grocery prices in Spain are generally lower than in Northern Europe, with fresh produce and local products being particularly affordable."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Andalusia",
+        "description": "Known for its fried fish, gazpacho, and tapas culture.",
+        "signature_dishes": [
+          {
+            "name": "Gazpacho",
+            "description": "A cold soup made from tomatoes, peppers, cucumbers, and garlic.",
+            "typical_price_range": "€3-€6",
+            "dietary_notes": [
+              "Vegetarian",
+              "Vegan"
+            ]
+          },
+          {
+            "name": "Pescaíto Frito",
+            "description": "Assorted small fish, battered and fried.",
+            "typical_price_range": "€8-€15"
+          }
+        ]
+      },
+      {
+        "region": "Catalonia",
+        "description": "Features a mix of seafood and mountain cuisine, with a strong emphasis on fresh, local ingredients.",
+        "signature_dishes": [
+          {
+            "name": "Escudella i Carn d'Olla",
+            "description": "A traditional Catalan stew made with meat and vegetables.",
+            "typical_price_range": "€10-€20"
+          },
+          {
+            "name": "Crema Catalana",
+            "description": "A dessert similar to crème brûlée, with a caramelized sugar topping.",
+            "typical_price_range": "€4-€7"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Olive oil",
+      "Garlic",
+      "Tomatoes",
+      "Seafood",
+      "Jamón",
+      "Saffron"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Baking",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are widely available, especially in larger cities.",
+        "common_options": [
+          "Tortilla Española",
+          "Pisto",
+          "Gazpacho"
+        ],
+        "challenges": [
+          "Limited options in traditional meat-heavy regions"
+        ],
+        "tips": [
+          "Look for vegetarian tapas or ask for dishes sin carne (without meat)."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Awareness of gluten-free diets is increasing in Spain.",
+        "common_options": [
+          "Paella",
+          "Grilled fish",
+          "Salads"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Ask for sin gluten options and look for gluten-free certifications in restaurants."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables before consumption.",
+        "Check expiration dates on packaged goods."
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but ensure it is freshly prepared."
+      ],
+      "water_safety": "Tap water is safe to drink in most areas, but bottled water is recommended in rural regions.",
+      "common_issues": [
+        "Occasional food allergies due to unfamiliar ingredients."
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Hospital Universitario La Paz, Madrid",
+          "Hospital Clínic de Barcelona"
+        ],
+        "poison_control": "112"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in major cities.",
+        "price_comparison": "Similar to local mid-range dining.",
+        "notable_restaurants": [
+          {
+            "name": "Trattoria Sant Arcangelo",
+            "location": "Madrid",
+            "price_range": "€20-€40"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Increasingly popular, especially in urban areas.",
+        "price_comparison": "Slightly higher than local cuisine.",
+        "notable_restaurants": [
+          {
+            "name": "Ramen Kagura",
+            "location": "Madrid",
+            "price_range": "€15-€30"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Mercadona",
+        "Carrefour",
+        "Lidl"
+      ],
+      "local_markets": [
+        {
+          "name": "Mercado de San Miguel",
+          "location": "Madrid",
+          "specialty": "Gourmet foods",
+          "operating_hours": "10:00-22:00"
+        },
+        {
+          "name": "La Boqueria",
+          "location": "Barcelona",
+          "specialty": "Fresh produce and seafood",
+          "operating_hours": "08:00-20:30"
+        }
+      ],
+      "imported_goods_availability": "Widely available in supermarkets and specialty stores.",
+      "cost_comparison": "Imported goods are generally more expensive than local products.",
+      "online_options": [
+        "Amazon Pantry",
+        "Carrefour Online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Lunch is the main meal of the day, often followed by a siesta.",
+        "Dinner is typically eaten late, around 9-10 PM."
+      ],
+      "tipping_practices": "Tipping is not obligatory but appreciated; rounding up the bill or leaving small change is common.",
+      "table_manners": [
+        "Keep hands visible above the table.",
+        "Use utensils for most foods, even fruit."
+      ],
+      "cultural_notes": [
+        "Sharing food is common, especially with tapas.",
+        "It's polite to try a bit of everything offered."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Calçots",
+          "Artichokes",
+          "Fava beans"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Mushrooms",
+          "Chestnuts",
+          "Quince"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Barcelona Cooking",
+        "location": "Barcelona",
+        "focus": "Traditional Catalan dishes",
+        "price_range": "€60-€100",
+        "languages_offered": [
+          "English",
+          "Spanish"
+        ]
+      },
+      {
+        "name": "A Taste of Spain",
+        "location": "Seville",
+        "focus": "Andalusian cuisine",
+        "price_range": "€70-€120",
+        "languages_offered": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Glovo",
+      "Deliveroo",
+      "Just Eat"
+    ]
+  },
+  "cultural": {
+    "country": "Spain",
+    "summary": "Spain is known for its vibrant cultural scene, which includes a rich tapestry of festivals, public holidays, and unique social customs. The country offers numerous opportunities for expats to immerse themselves in local traditions and celebrations, fostering cultural integration and understanding.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Año Nuevo",
+        "description": "Celebration of the first day of the year with family gatherings and public festivities.",
+        "date": {
+          "fixed_date": "01-01",
+          "date_description": "January 1st"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the beginning of the new year.",
+        "typical_activities": [
+          "Family meals",
+          "Fireworks",
+          "Public celebrations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Public transport may be limited.",
+            "Shops and businesses are usually closed."
+          ]
+        }
+      },
+      {
+        "name": "National Day of Spain",
+        "local_name": "Fiesta Nacional de España",
+        "description": "A day to celebrate Spanish heritage and history.",
+        "date": {
+          "fixed_date": "10-12",
+          "date_description": "October 12th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates the arrival of Columbus in the Americas.",
+        "typical_activities": [
+          "Parades",
+          "Military displays",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Madrid"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Large crowds in major cities.",
+            "Security measures may be heightened."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "La Tomatina",
+        "local_name": "La Tomatina",
+        "description": "A famous tomato-throwing festival held annually.",
+        "date": {
+          "date_description": "Last Wednesday of August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Celebrates the local tomato harvest.",
+        "typical_activities": [
+          "Tomato fight",
+          "Street parties"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Valencia"
+          ],
+          "main_celebration_locations": [
+            "Buñol"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Wear old clothes.",
+            "Protective eyewear is recommended."
+          ]
+        }
+      },
+      {
+        "name": "Running of the Bulls",
+        "local_name": "Encierro",
+        "description": "A traditional event where bulls are run through the streets.",
+        "date": {
+          "date_description": "July 6th to 14th"
+        },
+        "is_public_holiday": false,
+        "duration_days": 9,
+        "significance": "Part of the San Fermín festival.",
+        "typical_activities": [
+          "Bull runs",
+          "Street festivals",
+          "Traditional music"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Navarre"
+          ],
+          "main_celebration_locations": [
+            "Pamplona"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "High risk of injury.",
+            "Spectating is safer than participating."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Las Fallas",
+        "local_name": "Las Fallas",
+        "description": "A traditional celebration with large papier-mâché figures.",
+        "date": {
+          "date_description": "March 15th to 19th"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Celebrates Saint Joseph, the patron saint of carpenters.",
+        "typical_activities": [
+          "Burning of figures",
+          "Fireworks",
+          "Parades"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Valencia"
+          ],
+          "main_celebration_locations": [
+            "Valencia City"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Loud noises from fireworks.",
+            "Large crowds in the city center."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Semana Santa",
+        "local_name": "Semana Santa",
+        "description": "Holy Week leading up to Easter, marked by processions and religious events.",
+        "date": {
+          "lunar_date": "Varies",
+          "date_description": "Week before Easter Sunday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Commemorates the Passion of Jesus Christ.",
+        "typical_activities": [
+          "Religious processions",
+          "Church services",
+          "Traditional music"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Seville",
+            "Málaga"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful attire is required.",
+            "Expect road closures during processions."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Participation in some cultural events may require prior registration or ticket purchase."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Spain offers a diverse education system with public, private, and international schools. The country is known for its high-quality education and offers various options for expat families, including international schools with English and bilingual programs.",
+    "structure": {
+      "levels": [
+        "Infantil (Preschool)",
+        "Primaria (Primary School)",
+        "Secundaria (Secondary School)",
+        "Bachillerato (High School)",
+        "Universidad (University)"
+      ],
+      "compulsory_education": "Ages 6 to 16",
+      "progression_path": "Students progress from primary to secondary education, followed by optional high school (Bachillerato) or vocational training."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, often in English or bilingual, catering to expat families.",
+        "curriculum": [
+          "International Baccalaureate (IB)",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Spanish",
+          "Bilingual"
+        ],
+        "age_range": "3-18",
+        "fees_range": "€5,000-€20,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "Widely available in major cities",
+        "notable_examples": [
+          "The British School of Barcelona",
+          "American School of Madrid",
+          "International College Spain"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the Spanish national curriculum.",
+        "curriculum": [
+          "Spanish National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "Regional languages"
+        ],
+        "age_range": "3-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools that may offer specialized curricula.",
+        "curriculum": [
+          "Spanish National Curriculum",
+          "International Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "Bilingual"
+        ],
+        "age_range": "3-18",
+        "fees_range": "€3,000-€10,000 per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Spanish national curriculum is structured to provide a comprehensive education, focusing on core subjects such as mathematics, science, language, and humanities.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "Spanish is the primary language of instruction in public schools, while international schools may offer English or bilingual programs.",
+      "examination_systems": [
+        "Selectividad (University entrance exam)",
+        "International Baccalaureate exams"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "First Term: September to December",
+        "Second Term: January to March",
+        "Third Term: April to June"
+      ],
+      "major_holidays": [
+        "Christmas Break: Late December to early January",
+        "Easter Break: One to two weeks in March or April",
+        "Summer Break: Late June to early September"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Barcelona",
+            "Complutense University of Madrid"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions, often with specialized programs and smaller class sizes.",
+          "notable_examples": [
+            "IE University",
+            "Universidad de Navarra"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+",
+        "International Baccalaureate Diploma Program"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Selectividad or equivalent entrance exam"
+      ],
+      "visa_information": "Non-EU students require a student visa for courses longer than 90 days.",
+      "scholarship_opportunities": [
+        "Erasmus+ scholarships",
+        "Spanish Ministry of Education scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support",
+        "Individualized education plans",
+        "Speech and language therapy"
+      ],
+      "schools": [
+        "Centro de Educación Especial María Soriano",
+        "Colegio de Educación Especial Alborada"
+      ],
+      "legal_rights": "Students with special needs are entitled to appropriate educational accommodations under Spanish law."
+    },
+    "language_considerations": [
+      "Spanish is the primary language of instruction in public schools.",
+      "International schools often offer instruction in English or bilingual programs.",
+      "Regional languages such as Catalan, Basque, and Galician may be used in their respective regions."
+    ],
+    "registration_process": [
+      "Submit application to the school of choice.",
+      "Provide necessary documentation (e.g., birth certificate, proof of residence).",
+      "Attend interviews or assessments if required."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: €3,000-€10,000 per year",
+        "International schools: €5,000-€20,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and materials",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international students",
+        "Government grants for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "International schools may be accredited by organizations such as the Council of International Schools (CIS) or the International Baccalaureate Organization (IBO).",
+      "Public and private schools follow the standards set by the Spanish Ministry of Education."
+    ],
+    "legal_notes": [
+      {
+        "note": "Compulsory education in Spain is from ages 6 to 16, and all children have the right to free education in public schools."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Spain offers a dynamic job market with opportunities in sectors such as tourism, education, technology, and healthcare. While the country has faced economic challenges, it remains an attractive destination for expats due to its quality of life and cultural richness.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Spanish employer",
+        "Submit application to the Spanish consulate",
+        "Provide necessary documentation including passport, job contract, and proof of qualifications"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Spanish employer",
+        "Proof of qualifications and experience",
+        "Medical certificate"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "€60-€100",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract and proof of continued employment"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are typically tied to a specific employer and job position."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Spain",
+        "eligibility": [
+          "Non-EU citizens with a job offer from a Spanish company"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Work visas require a valid work permit and are subject to labor market tests."
+          }
+        ]
+      },
+      {
+        "name": "Non-Lucrative Visa",
+        "purpose": "Residency without employment",
+        "eligibility": [
+          "Non-EU citizens with sufficient financial means"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "2 years",
+        "work_rights": "No work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Holders cannot engage in any professional or economic activities."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Spain for more than 183 days in a calendar year",
+        "Center of economic interests in Spain"
+      ],
+      "income_tax_rates": "19% to 47% depending on income level",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "June 30",
+      "tax_treaties": [
+        "Spain-USA Tax Treaty",
+        "Spain-UK Tax Treaty"
+      ],
+      "special_expat_provisions": [
+        "Beckham Law for high-earning expats, offering a flat tax rate of 24% for six years"
+      ],
+      "double_taxation_agreements": [
+        "Spain-Germany Tax Treaty",
+        "Spain-France Tax Treaty"
+      ],
+      "legal_notes": [
+        {
+          "note": "Tax residents are taxed on worldwide income, while non-residents are taxed only on Spanish income."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "6.35% for employees, 29.9% for employers",
+      "exemptions": [
+        "EU citizens with an A1 certificate from their home country"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees and self-employed individuals."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Self-Employed Work Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Spanish Tax Agency",
+        "Register with the Social Security System"
+      ],
+      "taxation": "Progressive income tax rates apply",
+      "legal_notes": [
+        {
+          "note": "Freelancers must submit quarterly tax returns and pay social security contributions."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Spain does not currently offer a specific digital nomad visa, but remote work is possible under certain visa types."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "€1,080 per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime is limited to 80 hours per year, paid at a higher rate",
+      "paid_leave_entitlement": "30 calendar days per year",
+      "maternity_paternity_leave": "16 weeks for maternity, 16 weeks for paternity",
+      "termination_rules": "Severance pay required, amount depends on length of service",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with Spanish labor laws, including provisions for leave and termination."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Non-EU citizens need a residence permit to start a business"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Limited Liability Company (SL)",
+        "Public Limited Company (SA)"
+      ],
+      "minimum_capital_requirements": "€3,000 for SL, €60,000 for SA",
+      "foreign_ownership_limits": "No limits for EU citizens, restrictions may apply for non-EU citizens",
+      "legal_notes": [
+        {
+          "note": "Business registration requires a NIE (Foreigner Identification Number) and compliance with local regulations."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment laws in Spain are governed by both national and EU regulations, providing comprehensive rights and protections for workers."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Spain",
+    "summary": "Spain is known for its warm and welcoming culture, with a strong emphasis on family, social gatherings, and enjoying life. Understanding local customs and etiquette is essential for expats to integrate smoothly into Spanish society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "A common greeting is a light kiss on both cheeks, starting with the right cheek.",
+          "Handshakes are also common in formal settings."
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Catalonia",
+            "variation": "A single kiss on the cheek may be more common."
+          }
+        ]
+      },
+      {
+        "context": "Social Gatherings",
+        "practices": [
+          "It's customary to arrive 15-30 minutes late to social events.",
+          "Bringing a small gift, such as wine or dessert, is appreciated when invited to someone's home."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing politics or the Spanish Civil War",
+        "severity": "Moderate",
+        "context": "Social and business settings",
+        "recommendation": "Avoid these topics unless you know the views of those present."
+      },
+      {
+        "description": "Criticizing Spanish culture or traditions",
+        "severity": "Severe",
+        "context": "Social and public settings",
+        "recommendation": "Be respectful and open-minded about local customs."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may start late.",
+        "Expect a degree of formality in initial meetings."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings, but appreciated if given.",
+        "Avoid overly expensive gifts, as they may be seen as a bribe."
+      ],
+      "negotiation_style": [
+        "Negotiations can be lengthy; patience is key.",
+        "Building personal relationships is important for successful business dealings."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Cards should be presented with the Spanish side facing the recipient."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Keep hands visible above the table, but elbows off.",
+        "Wait for the host to start eating before you begin."
+      ],
+      "common_dishes": [
+        "Paella",
+        "Tapas",
+        "Jamón Ibérico"
+      ],
+      "dining_customs": [
+        "Lunch is the main meal of the day, often followed by a siesta.",
+        "Dinner is served late, typically around 9-10 PM."
+      ],
+      "tipping_practices": "Tipping is not obligatory but appreciated; rounding up the bill or leaving small change is common."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Hola",
+          "pronunciation": "oh-lah",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Gracias",
+          "pronunciation": "grah-see-ahs",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Señor",
+        "Señora",
+        "Don",
+        "Doña"
+      ],
+      "tone_and_volume": "Spaniards often speak with enthusiasm and a moderate to loud volume.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Catalonia independence"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Casual settings"
+        },
+        {
+          "description": "Tapping your nose",
+          "meaning": "It's a secret",
+          "appropriate_use": "Informal settings",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Personal space is closer than in Northern Europe; expect more physical proximity.",
+      "touching": "Touching is common, such as pats on the back or shoulder.",
+      "eye_contact": "Direct eye contact is important and shows confidence."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Roman Catholicism"
+      ],
+      "common_practices": [
+        "Attending mass",
+        "Celebrating religious festivals"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting churches.",
+        "Be respectful and quiet during services."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Semana Santa",
+          "date_or_period": "Week before Easter Sunday",
+          "significance": "Commemorates the Passion of Jesus Christ.",
+          "public_observances": "Religious processions and events."
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25th",
+          "significance": "Celebration of the birth of Jesus Christ.",
+          "public_observances": "Family gatherings and church services."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but stylish; jeans and a nice top are common.",
+      "business": "Formal, with suits and ties for men and conservative dresses or suits for women.",
+      "religious_sites": "Modest clothing, covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is appropriate on beaches; cover up when leaving the beach.",
+      "regional_variations": [
+        {
+          "region": "Andalusia",
+          "specific_guidance": "Traditional dress is more common during festivals."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is not mandatory but appreciated; rounding up the bill or leaving small change is common.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings; wine, chocolates, or flowers are common choices.",
+      "Avoid giving knives or scissors, as they are considered bad luck."
+    ],
+    "public_behavior": [
+      "Spaniards are generally open and expressive; don't be surprised by animated conversations.",
+      "Respect for elders is important, and it's customary to offer your seat to older people on public transport."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as wine or dessert, when invited to someone's home.",
+      "Complimenting the home and food is appreciated."
+    ],
+    "regional_differences": [
+      {
+        "region": "Catalonia",
+        "notable_differences": [
+          "Catalan is widely spoken alongside Spanish.",
+          "There is a strong regional identity and pride."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public intoxication is frowned upon and can lead to fines."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Spain",
+    "summary": "Spain offers robust internet infrastructure with widespread availability of high-speed broadband and extensive mobile coverage, making it an attractive destination for digital nomads and expats. The country is well-connected, with competitive pricing for internet services.",
+    "introduction": "Spain's internet landscape is characterized by a high level of connectivity and a variety of digital services. With a strong focus on improving digital infrastructure, Spain provides excellent opportunities for both residents and digital nomads seeking reliable internet access.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major providers offering broadband and fiber-optic services across Spain.",
+        "apps_websites": [
+          {
+            "name": "Movistar",
+            "type": "both",
+            "description": "Spain's largest telecommunications provider, offering a range of internet and mobile services.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at €30 per month for basic broadband.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by locals and expats for reliable internet services.",
+            "local_alternatives": [
+              {
+                "name": "Orange Spain",
+                "type": "both",
+                "description": "A major competitor offering similar services to Movistar.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "partial"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Competitive pricing with various packages.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among urban residents.",
+                "links": {
+                  "website": "https://www.orange.es"
+                }
+              }
+            ],
+            "international_alternatives": [
+              {
+                "name": "Vodafone",
+                "type": "both",
+                "description": "International provider with a strong presence in Spain.",
+                "languages": [
+                  {
+                    "name": "Spanish",
+                    "code": "es",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "partial"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Offers competitive plans for both internet and mobile.",
+                "popularity_score": 8,
+                "user_base_description": "Preferred by expats and international residents.",
+                "links": {
+                  "website": "https://www.vodafone.es"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.movistar.es",
+              "app_store": "https://apps.apple.com/es/app/movistar/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.movistar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Internet",
+        "description": "Mobile network operators providing extensive coverage and data plans.",
+        "apps_websites": [
+          {
+            "name": "Yoigo",
+            "type": "both",
+            "description": "Known for affordable mobile plans and good coverage.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at €10 per month for basic data packages.",
+            "popularity_score": 7,
+            "user_base_description": "Popular among budget-conscious users and students.",
+            "links": {
+              "website": "https://www.yoigo.com",
+              "app_store": "https://apps.apple.com/es/app/yoigo/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.yoigo"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "93% of the population",
+      "mobile_usage": "High, with over 120% mobile penetration rate",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Fiber-optic internet is available in most urban areas.",
+        "Rural areas may experience slower speeds and less reliable connections."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Data protection is governed by the EU's GDPR regulations."
+      }
+    ],
+    "cultural_notes": [
+      "Wi-Fi is commonly available in cafes and public spaces, often free of charge."
+    ],
+    "recent_trends": [
+      "Increasing demand for remote work solutions and co-working spaces."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure internet access, especially when using public Wi-Fi.",
+      "For digital nomads, cities like Barcelona and Madrid offer excellent co-working facilities."
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language of Spain, spoken by the majority of the population. While many Spaniards speak English, especially in tourist areas, learning Spanish is highly beneficial for expats to fully integrate into local life and culture.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español",
+      "nativeScript": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Spanish grammar can be complex, with verb conjugations and gendered nouns.",
+      "Pronunciation is generally straightforward, but regional accents can vary."
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "Spanish is the primary language used in business settings, although English is increasingly common in international companies.",
+    "useInTourism": "Spanish is widely used in tourism, but English is also commonly spoken in tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "oh-lah",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "grah-see-ahs",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Por favor",
+        "pronunciation": "por fah-vor",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "¿Dónde está el baño?",
+        "pronunciation": "dohn-deh ehs-tah ehl bah-nyo",
+        "meaning": "Where is the bathroom?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Castilian",
+        "regions": [
+          "Central Spain",
+          "Northern Spain"
+        ],
+        "speakers": "40 million",
+        "description": "Considered the standard form of Spanish, used in media and education."
+      },
+      {
+        "name": "Andalusian",
+        "regions": [
+          "Andalusia",
+          "Southern Spain"
+        ],
+        "speakers": "8 million",
+        "description": "Characterized by dropping final consonants and merging sounds."
+      },
+      {
+        "name": "Catalan",
+        "regions": [
+          "Catalonia",
+          "Balearic Islands"
+        ],
+        "speakers": "4 million",
+        "description": "A co-official language in Catalonia, distinct from Spanish."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Catalan",
+        "percentage": 17,
+        "regions": [
+          "Catalonia",
+          "Balearic Islands"
+        ],
+        "usefulnessForExpats": "Useful for integration in Catalonia and understanding local culture."
+      },
+      {
+        "name": "Galician",
+        "percentage": 7,
+        "regions": [
+          "Galicia"
+        ],
+        "usefulnessForExpats": "Useful for integration in Galicia, similar to Portuguese."
+      },
+      {
+        "name": "Basque",
+        "percentage": 2,
+        "regions": [
+          "Basque Country"
+        ],
+        "usefulnessForExpats": "Useful for integration in the Basque Country, unrelated to Spanish."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Spanish courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers free resources for learning Spanish, including audio and video materials.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages/spanish/",
+          "title": "BBC Languages - Spanish"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Intermediate learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Instituto Cervantes",
+        "description": "Offers Spanish language courses worldwide, with a focus on cultural immersion.",
+        "link": {
+          "url": "https://www.cervantes.es",
+          "title": "Instituto Cervantes"
+        },
+        "cost": "Varies by location and course level",
+        "bestFor": [
+          "Serious learners",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Meetup",
+        "description": "Join local language exchange groups to practice Spanish with native speakers.",
+        "link": {
+          "url": "https://www.meetup.com",
+          "title": "Meetup"
+        },
+        "cost": "Free to join, some events may have a fee",
+        "bestFor": [
+          "Social learners",
+          "Conversational practice"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Spanish is the official language of Spain, and all official documents and communications are conducted in Spanish."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Spain can be conducted as either a civil or religious ceremony, both of which are legally recognized. Foreigners can marry in Spain, but must meet certain legal requirements and provide specific documentation.",
+    "legal_notes": [
+      {
+        "note": "All marriages in Spain must be registered with the local Civil Registry to be legally recognized."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "1 year",
+    "naturalization_requirements": [
+      "Continuous residence in Spain",
+      "Basic knowledge of Spanish language",
+      "Integration into Spanish society"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Spain are generally recognized abroad, but it's advisable to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "An original or certified copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that the individual is free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Passport",
+        "description": "A valid passport for identification purposes.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Proof of Residence",
+        "description": "Document proving legal residence in Spain.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Application",
+          "description": "Submit a marriage application to the local Civil Registry.",
+          "estimated_time": "1-2 weeks",
+          "location": "Local Civil Registry",
+          "documents_needed": [
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Passport",
+            "Proof of Residence"
+          ]
+        },
+        {
+          "name": "Attend Interview",
+          "description": "Attend an interview with a registrar to verify the details of the application.",
+          "estimated_time": "1 day",
+          "location": "Local Civil Registry",
+          "documents_needed": []
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Conduct the civil marriage ceremony.",
+          "estimated_time": "1 day",
+          "location": "Local Civil Registry or Town Hall",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "€100-€200"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Jewish",
+        "Muslim"
+      ],
+      "notes": "Religious ceremonies must be followed by a civil registration to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be notarized",
+        "Both parties must agree and sign"
+      ],
+      "notes": "Prenuptial agreements are recognized in Spain and can cover property and financial arrangements."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during the marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Spouses have inheritance rights, but these can be modified by a will."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "2 years",
+        "5 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Proof of financial means",
+        "Health insurance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by mutual consent or through a contested process in court.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equitable distribution of marital property, considering contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "Spain has a diverse media landscape with a mix of national and regional outlets. The country offers a variety of English-language media options catering to expats and tourists. Press freedom is generally respected, though challenges remain.",
+    "media_landscape_overview": "Spain's media landscape includes a wide range of newspapers, television channels, radio stations, and online platforms. The media is predominantly in Spanish, but there are several English-language outlets that cater to the expatriate community.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Spain enjoys a relatively free press environment, though there are concerns about political influence and economic pressures on media outlets.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "El País",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://elpais.com",
+        "description": "One of Spain's most influential newspapers, known for its comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Grupo PRISA",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "€10/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "ABC",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.abc.es",
+        "description": "A major daily newspaper with a conservative perspective, offering news and opinion pieces.",
+        "coverage": "national",
+        "ownership": "Vocento",
+        "political_leaning": "right",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "€9/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Local Spain",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thelocal.es",
+        "description": "An online news platform providing news and information about Spain in English, focusing on expat-related content.",
+        "coverage": "national",
+        "ownership": "The Local Europe AB",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "€4/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Spain in English",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.spainenglish.com",
+        "description": "An English-language news site offering coverage of Spanish news, culture, and lifestyle.",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Catalonia",
+        "description": "Catalonia has a vibrant media scene with outlets in both Catalan and Spanish.",
+        "local_outlets": [
+          {
+            "name": "La Vanguardia",
+            "type": "newspaper",
+            "language": [
+              "Spanish",
+              "Catalan"
+            ],
+            "website": "https://www.lavanguardia.com",
+            "description": "A leading newspaper in Catalonia, offering news in both Spanish and Catalan.",
+            "coverage": "regional",
+            "ownership": "Grupo Godó",
+            "political_leaning": "center",
+            "subscription_info": {
+              "has_paywall": true,
+              "price_info": "€7/month",
+              "foreign_subscription_available": true
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "print",
+              "online",
+              "mobile app"
+            ],
+            "english_section": false
+          }
+        ]
+      },
+      {
+        "region_name": "Andalusia",
+        "description": "Andalusia's media includes regional newspapers and radio stations, often focusing on local news and culture.",
+        "local_outlets": [
+          {
+            "name": "Diario de Sevilla",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.diariodesevilla.es",
+            "description": "A regional newspaper covering news and events in Seville and Andalusia.",
+            "coverage": "regional",
+            "ownership": "Grupo Joly",
+            "political_leaning": "center-right",
+            "subscription_info": {
+              "has_paywall": true,
+              "price_info": "€6/month",
+              "foreign_subscription_available": true
+            },
+            "expat_relevance": 5,
+            "available_platforms": [
+              "print",
+              "online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Costa Blanca News",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.costa-news.com",
+        "description": "A newspaper catering to the English-speaking community in the Costa Blanca region.",
+        "coverage": "regional",
+        "ownership": "EWN Media Group",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "El País on Twitter",
+          "type": "online",
+          "language": [
+            "Spanish"
+          ],
+          "website": "https://twitter.com/el_pais",
+          "description": "El País provides news updates and articles through its Twitter account.",
+          "coverage": "international",
+          "ownership": "Grupo PRISA",
+          "political_leaning": "center-left",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Twitter"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Spain",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "Aggregates news from various Spanish and international sources.",
+          "coverage": "national",
+          "ownership": "Google",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online",
+            "mobile app"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatforum.com/expats/spain-expat-forum-expats-living-spain/",
+          "title": "Spain Expat Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to a VPN to access international content.",
+      "Use news aggregators to get a balanced view of news from different perspectives.",
+      "Follow local English-language media for updates relevant to expats."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Spain is subject to regulations that protect freedom of expression, but defamation and privacy laws are strictly enforced."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Spain offers a vibrant social scene with numerous opportunities for expats to integrate into local communities. From language exchanges to industry-specific networks, there are various platforms and events to help newcomers connect and build a social network.",
+    "legal_notes": [
+      {
+        "note": "Participation in some events may require registration or a fee."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities. People use Meetup to meet new people, learn new things, find support, and pursue their passions.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ],
+        "typical_demographics": "Expats, locals, professionals",
+        "cost": "Free to join, some events may have a fee"
+      },
+      {
+        "name": "Internations",
+        "type": "online",
+        "description": "A global network for expats to connect and share experiences. Offers events and activities for members to meet in person.",
+        "url": "https://www.internations.org",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, international professionals",
+        "cost": "Free basic membership, premium membership available"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Café del Arte",
+        "type": "offline",
+        "description": "A popular café in Madrid known for hosting language exchange events and social gatherings.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats, students, locals",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "La Pedrera",
+        "type": "offline",
+        "description": "A cultural center in Barcelona that hosts various social and cultural events, including art exhibitions and networking events.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish",
+          "Catalan"
+        ],
+        "typical_demographics": "Art enthusiasts, expats, locals",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Madrid Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language learners to practice Spanish and English with native speakers.",
+        "typical_attendance": "30-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Madrid-Language-Exchange/",
+            "title": "Madrid Language Exchange on Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Malasaña",
+          "La Latina"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free to €5"
+      },
+      {
+        "name": "Barcelona Tech Meetup",
+        "frequency": "Monthly",
+        "description": "A networking event for tech professionals and enthusiasts in Barcelona.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Barcelona-Tech-Meetup/",
+            "title": "Barcelona Tech Meetup on Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Eixample",
+          "Poblenou"
+        ],
+        "entry_requirements": "Open to tech enthusiasts",
+        "cost_range": "Free to €10"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Madrid Expats",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expats living in Madrid to connect, share experiences, and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Social gatherings",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org/madrid-expats",
+            "title": "Madrid Expats on Internations"
+          }
+        ],
+        "platforms": [
+          "Internations"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Barcelona International Community",
+        "focus": [
+          "Cultural Exchange",
+          "Networking"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group for international residents in Barcelona to meet and engage in cultural and social activities.",
+        "membership_requirements": "Open to international residents",
+        "typical_activities": [
+          "Cultural tours",
+          "Networking events"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Barcelona-International-Community/",
+            "title": "Barcelona International Community on Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English",
+          "Spanish"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Seville Language Lovers",
+        "focus": [
+          "Language Exchange",
+          "Cultural Activities"
+        ],
+        "size": "Small",
+        "established": "2018",
+        "description": "A community in Seville for language enthusiasts to practice and improve their language skills.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Language meetups",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Seville-Language-Lovers/",
+            "title": "Seville Language Lovers on Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tech Entrepreneurs Spain",
+        "industry": "Technology",
+        "description": "A network for tech entrepreneurs and startups in Spain to connect and collaborate.",
+        "key_organizations": [
+          {
+            "name": "Startup Spain",
+            "type": "Non-profit",
+            "description": "An organization supporting tech startups across Spain.",
+            "links": [
+              {
+                "url": "https://www.startupspain.com",
+                "title": "Startup Spain"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Startup Pitch Night",
+            "frequency": "Quarterly",
+            "description": "An event for startups to pitch their ideas to investors and industry experts.",
+            "typical_attendance": "100-150 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/Startup-Pitch-Night/",
+                "title": "Startup Pitch Night on Meetup"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Chamartín",
+              "Salamanca"
+            ],
+            "entry_requirements": "Open to entrepreneurs and investors",
+            "cost_range": "Free to €20"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Spanish culture places a strong emphasis on socializing and community.",
+        "Punctuality is more relaxed compared to Northern European countries."
+      ],
+      "etiquette_tips": [
+        "Greet people with a kiss on both cheeks in social settings.",
+        "It's polite to bring a small gift when visiting someone's home."
+      ],
+      "common_misconceptions": [
+        "All Spaniards take a siesta every day.",
+        "Spanish cuisine is only about tapas and paella."
+      ],
+      "friendship_formation": "Friendships in Spain often develop through shared activities and regular social gatherings.",
+      "business_networking": "Building personal relationships is crucial for successful business networking in Spain."
+    },
+    "city_specific_info": [
+      {
+        "city": "Madrid",
+        "description": "The capital city of Spain, known for its vibrant cultural scene and diverse expat community.",
+        "popular_areas": [
+          "Malasaña",
+          "Chueca",
+          "Salamanca"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious of pickpockets in crowded areas.",
+        "transportation_tips": "The metro is efficient and covers most parts of the city."
+      },
+      {
+        "city": "Barcelona",
+        "description": "A cosmopolitan city with a rich cultural heritage and a large international community.",
+        "popular_areas": [
+          "Eixample",
+          "Gràcia",
+          "Barceloneta"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Be aware of pickpockets, especially in tourist areas.",
+        "transportation_tips": "Public transport is reliable, and cycling is popular."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer months can be very hot, especially in southern Spain.",
+      "Many locals take vacations in August, leading to quieter cities."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchanges are a popular way for expats to improve their Spanish skills while meeting new people.",
+      "options": [
+        "Language exchange meetups",
+        "Tandem language partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Tandem app"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Costa del Sol Retirees",
+          "focus": [
+            "Retirement",
+            "Social Activities"
+          ],
+          "size": "Medium",
+          "established": "2012",
+          "description": "A community for retirees living in the Costa del Sol area to connect and enjoy their retirement.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Golf outings",
+            "Social dinners"
+          ],
+          "links": [
+            {
+              "url": "https://www.meetup.com/Costa-del-Sol-Retirees/",
+              "title": "Costa del Sol Retirees on Meetup"
+            }
+          ],
+          "platforms": [
+            "Meetup"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Golf",
+        "Wine tasting",
+        "Cultural tours"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Barcelona Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "Large",
+          "established": "2015",
+          "description": "A network for families in Barcelona to connect and support each other.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.meetup.com/Barcelona-Family-Network/",
+              "title": "Barcelona Family Network on Meetup"
+            }
+          ],
+          "platforms": [
+            "Meetup"
+          ],
+          "language_requirements": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ],
+      "activities": [
+        "Playgroups",
+        "Educational workshops",
+        "Family excursions"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child-friendly amenities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Spain",
+    "summary": "Spain offers a diverse real estate market with options ranging from urban apartments to rural villas. Foreigners can buy property with few restrictions, making it an attractive destination for expats. Popular areas for expats include major cities like Madrid and Barcelona, as well as coastal regions.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5 years",
+        "10 years"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Automatic renewal"
+      ],
+      "notes": [
+        "Leasehold agreements are common in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners must obtain a NIE (Foreigner Identification Number) to purchase property in Spain."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "€150,000-€500,000",
+        "notes": [
+          "Common in urban areas",
+          "Variety of styles available"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-400 sqm",
+        "average_price_range": "€300,000-€1,500,000",
+        "notes": [
+          "Popular in coastal and rural areas",
+          "Often include gardens and pools"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "100-250 sqm",
+        "average_price_range": "€200,000-€800,000",
+        "notes": [
+          "Common in suburban areas",
+          "Often part of a community"
+        ],
+        "suitable_for": [
+          "Families",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Madrid",
+        "description": "The capital city, known for its vibrant culture and business opportunities.",
+        "average_price_per_sqm": 4000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Restaurants",
+          "Museums",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Barcelona",
+        "description": "A cosmopolitan city with a rich cultural heritage and a large international community.",
+        "average_price_per_sqm": 4500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Beaches",
+          "Art galleries",
+          "Nightlife"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Valencia",
+        "description": "Known for its beaches, arts, and the City of Arts and Sciences.",
+        "average_price_per_sqm": 2500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Parks",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Obtain a NIE (Foreigner Identification Number)",
+        "Open a Spanish bank account",
+        "Find a property and make an offer",
+        "Sign a preliminary contract and pay a deposit",
+        "Complete due diligence and sign the final contract",
+        "Register the property with the Land Registry"
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "NIE (Foreigner Identification Number)",
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Land registry fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Transfer tax",
+          "approximate_percentage": 6
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "30 years"
+      ],
+      "notes": [
+        "Spanish banks offer mortgages to non-residents with specific conditions."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Golden Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Investment of €500,000 in real estate"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Provides residency for investors and their families."
+        ]
+      },
+      {
+        "visa_type": "Non-Lucrative Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of sufficient financial means",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Ideal for retirees and individuals not seeking employment."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.4,
+      "capital_gains_tax": 19,
+      "rental_income_tax": 24,
+      "stamp_duty": 1.5,
+      "inheritance_tax": 7.65,
+      "notes": [
+        "Tax rates may vary by region.",
+        "Non-residents are subject to different tax rates."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Lucas Fox",
+        "website": "https://www.lucasfox.com",
+        "contact": "info@lucasfox.com",
+        "email": "info@lucasfox.com",
+        "phone": "+34 933 562 989",
+        "legal_notes": [
+          {
+            "note": "Lucas Fox specializes in luxury real estate in Spain."
+          }
+        ],
+        "image_url": "https://www.lucasfox.com/images/logo.png",
+        "specializes_in": [
+          "Luxury properties",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Spanish",
+          "French"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.8,
+          "count": 250
+        }
+      }
+    ],
+    "currency": "EUR",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are often in Spanish",
+        "Limited English in rural areas"
+      ],
+      "tips": [
+        "Hire a bilingual lawyer",
+        "Use translation apps for basic communication"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.idealista.com/en/",
+        "title": "Idealista - Real Estate in Spain"
+      },
+      {
+        "url": "https://www.spanishpropertyinsight.com/",
+        "title": "Spanish Property Insight"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Spain",
+    "summary": "Spain offers a comprehensive transportation network with extensive public transport systems, well-maintained roads, and numerous options for intercity travel. Expats will find it easy to navigate both urban and rural areas, with options catering to various needs and budgets.",
+    "majorCities": [
+      {
+        "name": "Madrid",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Extensive metro system",
+          "High-speed train connections"
+        ]
+      },
+      {
+        "name": "Barcelona",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Integrated public transport",
+          "Bike-friendly infrastructure"
+        ]
+      },
+      {
+        "name": "Valencia",
+        "transportationQuality": "Medium",
+        "uniqueFeatures": [
+          "Efficient bus network",
+          "Tram services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Madrid Metro",
+        "type": "metro",
+        "coverage": [
+          "Madrid",
+          "Suburbs"
+        ],
+        "operatingHours": "06:00-01:30",
+        "paymentOptions": [
+          "Cash",
+          "Credit/Debit Card",
+          "Contactless"
+        ],
+        "fareEstimates": {
+          "basic": "€1.50",
+          "monthly": "€54.60"
+        },
+        "accessibility": "High, with elevators and ramps available",
+        "apps": [
+          {
+            "url": "https://www.metromadrid.es/en",
+            "title": "Metro Madrid App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.metromadrid.es/en",
+            "title": "Metro Madrid"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride.",
+          "Purchase a monthly pass for cost savings if commuting daily."
+        ]
+      },
+      {
+        "name": "Barcelona TMB",
+        "type": "bus",
+        "coverage": [
+          "Barcelona",
+          "Metropolitan Area"
+        ],
+        "operatingHours": "05:00-00:00",
+        "paymentOptions": [
+          "Cash",
+          "Credit/Debit Card",
+          "Contactless"
+        ],
+        "fareEstimates": {
+          "basic": "€2.40",
+          "monthly": "€40"
+        },
+        "accessibility": "Good, with low-floor buses and priority seating",
+        "apps": [
+          {
+            "url": "https://www.tmb.cat/en/home",
+            "title": "TMB App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.tmb.cat/en/home",
+            "title": "TMB Barcelona"
+          }
+        ],
+        "tips": [
+          "Use the TMB app for real-time bus schedules.",
+          "Consider a T-Casual ticket for multiple trips."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Madrid",
+          "Barcelona",
+          "Valencia"
+        ],
+        "paymentOptions": [
+          "Credit/Debit Card",
+          "PayPal"
+        ],
+        "averageCost": "€10-€20 per ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with internet access",
+          "Valid payment method"
+        ],
+        "tips": [
+          "Check for surge pricing during peak hours.",
+          "Use promo codes for discounts on your first ride."
+        ]
+      },
+      {
+        "name": "Cabify",
+        "availability": [
+          "Madrid",
+          "Barcelona",
+          "Seville"
+        ],
+        "paymentOptions": [
+          "Credit/Debit Card",
+          "PayPal"
+        ],
+        "averageCost": "€8-€18 per ride",
+        "apps": [
+          {
+            "url": "https://www.cabify.com",
+            "title": "Cabify App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with internet access",
+          "Valid payment method"
+        ],
+        "tips": [
+          "Book in advance to avoid waiting times.",
+          "Compare prices with other ride-hailing apps."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driving license",
+          "International Driving Permit (recommended)"
+        ],
+        "residents": [
+          "Spanish driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "Moderate to heavy in urban areas",
+      "parkingAvailability": "Limited in city centers, better in suburbs",
+      "fuelCost": "€1.50 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Europcar"
+        ],
+        "averageCosts": "€30-€60 per day",
+        "insuranceRequirements": "Basic insurance required, additional coverage recommended"
+      },
+      "tips": [
+        "Consider using public transport in city centers to avoid traffic.",
+        "Check for toll roads when planning long-distance travel."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "train",
+          "routes": [
+            "Madrid-Barcelona",
+            "Madrid-Seville",
+            "Barcelona-Valencia"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.renfe.com",
+              "title": "Renfe"
+            }
+          ],
+          "averageCost": "€50-€120",
+          "comfort": "High, with spacious seating and amenities",
+          "duration": "2-3 hours"
+        },
+        {
+          "type": "bus",
+          "routes": [
+            "Madrid-Valencia",
+            "Barcelona-Zaragoza",
+            "Seville-Granada"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.alsa.es",
+              "title": "ALSA"
+            }
+          ],
+          "averageCost": "€20-€40",
+          "comfort": "Moderate, with basic amenities",
+          "duration": "4-6 hours"
+        }
+      ],
+      "tips": [
+        "Book train tickets in advance for discounts.",
+        "Consider overnight buses for budget travel."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Metro for city travel",
+        "High-speed trains for intercity travel"
+      ],
+      "costEfficiency": "Public transport is generally cost-effective, especially with travel passes.",
+      "safetyTips": [
+        "Keep an eye on personal belongings in crowded areas.",
+        "Use official taxi services or ride-hailing apps for safety."
+      ],
+      "accessibilityNotes": "Most public transport systems are equipped for accessibility, but check specific routes in advance."
+    },
+    "seasonalConsiderations": [
+      "Tourist areas may be crowded in summer, affecting travel times.",
+      "Winter weather can impact travel in northern regions."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving under the influence of alcohol is strictly prohibited and heavily penalized."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Spain has a diverse climate, ranging from Mediterranean along the coast to continental in the interior, and oceanic in the north. This diversity offers a variety of weather experiences, making it an attractive destination for expats. The best time for expats depends on their regional preferences and tolerance for heat or cold.",
+    "climate_classification": "Mediterranean, Continental, Oceanic",
+    "seasons": [
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 12,
+          "average_low_celsius": 4,
+          "average_high_fahrenheit": 54,
+          "average_low_fahrenheit": 39
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "Winters are mild in the coastal regions but can be cold in the interior, especially in the northern parts.",
+        "expat_considerations": [
+          "Prepare for colder temperatures in the interior.",
+          "Coastal areas remain relatively mild."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 18,
+          "average_low_celsius": 8,
+          "average_high_fahrenheit": 64,
+          "average_low_fahrenheit": 46
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Spring is pleasant with moderate temperatures and blooming landscapes, making it a popular time for expats to explore.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities.",
+          "Allergy sufferers should be prepared for pollen."
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 20,
+          "rainy_days": 3
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Summers are hot and dry, especially in the southern and interior regions. Coastal areas are cooler due to sea breezes.",
+        "expat_considerations": [
+          "Stay hydrated and use sun protection.",
+          "Consider coastal regions for cooler temperatures."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 22,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 72,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 9
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "Autumn is mild and wet, especially in the north. It's a great time for expats to enjoy cultural festivals.",
+        "expat_considerations": [
+          "Pack an umbrella for rainy days.",
+          "Enjoy the cultural events and festivals."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 50,
+      "seasonal_variations": [
+        {
+          "season": "Winter",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM2.5",
+            "NO2"
+          ]
+        },
+        {
+          "season": "Spring",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "Ozone",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Summer",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "Ozone",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Autumn",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "PM2.5",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive individuals should limit outdoor activities on high AQI days.",
+        "Use air purifiers indoors if necessary."
+      ],
+      "best_regions": [
+        "Galicia",
+        "Asturias"
+      ],
+      "worst_regions": [
+        "Madrid",
+        "Barcelona"
+      ]
+    },
+    "humidity_overview": "Humidity levels vary across regions, with coastal areas experiencing higher humidity due to proximity to the sea, while interior regions have drier air.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Valencia",
+          "Murcia"
+        ],
+        "typical_season": [
+          "Autumn",
+          "Winter"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather alerts.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.proteccioncivil.es",
+            "title": "Protección Civil"
+          }
+        ]
+      },
+      {
+        "type": "Wildfires",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Andalusia",
+          "Catalonia"
+        ],
+        "typical_season": [
+          "Summer"
+        ],
+        "preparation_tips": [
+          "Avoid outdoor fires during dry periods.",
+          "Follow local fire safety regulations."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.bomberos.es",
+            "title": "Bomberos de España"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Andalusia",
+        "cities": [
+          "Seville",
+          "Malaga"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Hot summers and mild winters with low rainfall.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "High summer temperatures",
+          "Cultural richness and festivals"
+        ]
+      },
+      {
+        "region": "Catalonia",
+        "cities": [
+          "Barcelona",
+          "Girona"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Warm summers and cool, wet winters.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Proximity to beaches",
+          "Cultural diversity"
+        ]
+      },
+      {
+        "region": "Basque Country",
+        "cities": [
+          "Bilbao",
+          "San Sebastian"
+        ],
+        "climate_type": "Oceanic",
+        "description": "Mild temperatures with high rainfall throughout the year.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Lush green landscapes",
+          "Frequent rain"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring",
+      "Autumn"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Galicia",
+          "Asturias"
+        ],
+        "why": "These regions offer moderate temperatures and lush landscapes."
+      },
+      {
+        "preference": "Cultural experiences",
+        "regions": [
+          "Andalusia",
+          "Catalonia"
+        ],
+        "why": "Rich in cultural heritage and festivals."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Scarves",
+          "Boots"
+        ],
+        "optional": [
+          "Thermal wear"
+        ]
+      },
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Umbrella",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Jacket",
+          "Raincoat",
+          "Sturdy shoes"
+        ],
+        "optional": [
+          "Layered clothing"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot summer months.",
+      "Use sunscreen to protect against UV rays.",
+      "Be aware of pollen levels in spring if you have allergies."
+    ],
+    "legal_notes": [
+      {
+        "note": "Spain's climate can vary significantly by region, so it's important to research specific areas when planning a move."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2380 @@
+{
+  "country_code": "MR",
+  "country": "Mauritania",
+  "banking": {
+    "country_code": "MR",
+    "country": "Mauritania",
+    "summary": "Mauritania's banking system is relatively underdeveloped compared to Western standards. Expats may face challenges due to language barriers and limited banking services. However, several banks offer services tailored to foreigners, including foreign currency accounts and international transfers.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "2-3 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Work contract",
+          "Proof of residence"
+        ]
+      },
+      {
+        "visa_type": "Residence Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings",
+          "Foreign Currency"
+        ],
+        "additional_documents": [
+          "Residence permit",
+          "Proof of address"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Employment contract"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "Senegal"
+      ],
+      "reporting_requirements": [
+        "Annual tax return"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "zhuh vuh-dray oo-vreer uh kon-tuh ban-kair"
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "Quels sont les frais pour les transferts internationaux?",
+          "pronunciation": "kel sohn lay fray poor lay trahn-sfer in-ter-nah-see-oh-naux"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours are typically from 8:00 AM to 3:00 PM, Sunday to Thursday.",
+      "It is common for banks to close for a break during midday prayers."
+    ],
+    "legal_notes": [
+      {
+        "title": "All financial transactions are subject to local regulations and may require approval from the Central Bank of Mauritania.",
+        "source": "Central Bank of Mauritania"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banque Mauritanienne pour le Commerce International (BMCI)",
+        "international": true,
+        "english_support": false,
+        "website": "http://www.bmci.mr",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 10000,
+          "currency": "MRO"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Nouakchott",
+          "Nouadhibou"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 500,
+          "international_transfer_outgoing": 2000,
+          "international_transfer_incoming": 1500,
+          "atm_withdrawal_domestic": 100,
+          "atm_withdrawal_international": 500,
+          "currency": "MRO"
+        },
+        "locations": {
+          "headquarters": "Nouakchott",
+          "branch_locator_url": "http://www.bmci.mr/branches"
+        },
+        "legal_notes": [
+          {
+            "title": "Account holders must comply with Mauritanian financial regulations.",
+            "source": "BMCI Terms and Conditions"
+          }
+        ]
+      },
+      {
+        "name": "Attijari Bank Mauritanie",
+        "international": true,
+        "english_support": false,
+        "website": "http://www.attijaribank.mr",
+        "expat_friendly_score": 5,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 30000,
+          "checking": 5000,
+          "currency": "MRO"
+        },
+        "account_types": [
+          "Checking",
+          "Savings"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of income"
+        ],
+        "branches_in_expat_areas": [
+          "Nouakchott"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 400,
+          "international_transfer_outgoing": 2500,
+          "international_transfer_incoming": 1000,
+          "atm_withdrawal_domestic": 80,
+          "atm_withdrawal_international": 450,
+          "currency": "MRO"
+        },
+        "locations": {
+          "headquarters": "Nouakchott",
+          "branch_locator_url": "http://www.attijaribank.mr/branches"
+        },
+        "legal_notes": [
+          {
+            "title": "Foreign currency accounts are subject to additional scrutiny.",
+            "source": "Attijari Bank Mauritanie Policy"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Mauritanian cuisine is a blend of Arab, Berber, and African influences, characterized by hearty stews, grilled meats, and a reliance on staple grains like millet and rice. The food culture is communal, with meals often shared from a large central plate, using the right hand to eat.",
+    "cost_of_living": {
+      "budget_meal": "150-300 MRO",
+      "mid_range_meal": "500-1000 MRO",
+      "high_end_meal": "1500-3000 MRO",
+      "grocery_comparison": "Groceries are generally affordable, with local produce being cheaper than imported goods."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Nouakchott",
+        "description": "The capital city offers a mix of traditional Mauritanian dishes and international cuisine.",
+        "signature_dishes": [
+          {
+            "name": "Thieboudienne",
+            "description": "A flavorful fish and rice dish, often considered the national dish.",
+            "typical_price_range": "300-600 MRO",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains fish",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Mechoui",
+            "description": "Slow-roasted lamb, seasoned with spices and herbs.",
+            "typical_price_range": "500-1000 MRO",
+            "spice_level": "Low",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Millet",
+      "Rice",
+      "Fish",
+      "Lamb",
+      "Dates",
+      "Mint"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Boiling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are limited but available, often consisting of rice, vegetables, and legumes.",
+        "common_options": [
+          "Rice with vegetables",
+          "Lentil stew"
+        ],
+        "challenges": [
+          "Limited variety",
+          "Cross-contamination"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly",
+          "Seek out Indian or Middle Eastern restaurants for more options"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is well-cooked"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Avoid raw or undercooked foods"
+      ],
+      "water_safety": "Tap water is not safe to drink; use bottled or filtered water.",
+      "common_issues": [
+        "Foodborne illnesses",
+        "Stomach upsets"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "National Hospital of Nouakchott",
+          "Clinique Chiva"
+        ],
+        "poison_control": "191 (National Emergency Number)"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "French",
+        "availability": "Moderate",
+        "price_comparison": "Higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Le Petit Café",
+            "location": "Nouakchott",
+            "price_range": "1000-2000 MRO",
+            "description": "Offers a selection of French pastries and light meals."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Supermarché Al-Mourabitoune",
+        "Marche Capitale"
+      ],
+      "local_markets": [
+        {
+          "name": "Marché Capitale",
+          "location": "Nouakchott",
+          "specialty": "Fresh produce",
+          "operating_hours": "8:00 AM - 6:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Limited",
+      "cost_comparison": "Imported goods are significantly more expensive than local products.",
+      "online_options": [
+        "Yassir Express"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared from a communal plate",
+        "Use the right hand for eating"
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated for good service.",
+      "table_manners": [
+        "Wait for the host to start the meal",
+        "Do not reach across the plate"
+      ],
+      "cultural_notes": [
+        "Tea is an important part of hospitality",
+        "Meals can be lengthy social occasions"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Ramadan",
+        "foods": [
+          "Dates",
+          "Harira soup",
+          "Sweet pastries"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Mauritanian Cooking Experience",
+        "location": "Nouakchott",
+        "focus": "Traditional Mauritanian dishes",
+        "price_range": "1000-2000 MRO",
+        "languages_offered": [
+          "French",
+          "Arabic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Yassir Express",
+      "Jumia Food"
+    ]
+  },
+  "cultural": {
+    "country": "Mauritania",
+    "summary": "Mauritania's culture is a rich tapestry of Arab, Berber, and African influences. The country observes a variety of cultural events and religious holidays, which offer expats opportunities to engage with local traditions and customs.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Fête de l'Indépendance",
+        "description": "Celebrates Mauritania's independence from France in 1960.",
+        "date": {
+          "fixed_date": "November 28",
+          "date_description": "Fixed annual date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the country's independence and national pride.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Public events are open to all, but language barriers may exist."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Festival of Nomadism",
+        "local_name": "Festival des Nomades",
+        "description": "A celebration of nomadic culture, featuring music, dance, and traditional crafts.",
+        "date": {
+          "date_description": "Typically held in March"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Showcases the heritage and lifestyle of Mauritania's nomadic communities.",
+        "typical_activities": [
+          "Camel races",
+          "Traditional music and dance",
+          "Craft exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Adrar"
+          ],
+          "main_celebration_locations": [
+            "Atar"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participation is encouraged, but respect for local customs is important."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Guelb Er Richat Festival",
+        "description": "A regional festival celebrating the unique geological formation known as the Eye of the Sahara.",
+        "date": {
+          "date_description": "Held annually, date varies"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Promotes tourism and local culture in the region.",
+        "typical_activities": [
+          "Guided tours",
+          "Cultural exhibitions",
+          "Local food tastings"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Adrar"
+          ],
+          "main_celebration_locations": [
+            "Ouadane"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Travel arrangements may be necessary; local guides recommended."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "A religious holiday marking the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1 Shawwal",
+          "date_description": "Varies based on the Islamic lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the conclusion of fasting, with a focus on family and community.",
+        "typical_activities": [
+          "Special prayers",
+          "Family gatherings",
+          "Charitable giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Non-Muslims are welcome to observe but should be respectful of the religious nature."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public holidays and religious observances may affect business hours and public services.",
+        "source": "Mauritanian Ministry of Culture"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Mauritania's education system is based on the French model, with Arabic as the primary language of instruction. The system faces challenges such as limited resources and varying quality, but there are international schools available for expatriates.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "6 to 14 years",
+      "progression_path": "Primary to Secondary to Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, often catering to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "French Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3 to 18 years",
+        "fees_range": "2,000 to 10,000 USD per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "Limited, primarily in Nouakchott",
+        "notable_examples": [
+          "American International School of Nouakchott",
+          "Lycée Français Théodore Monod"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Arabic",
+          "French"
+        ],
+        "age_range": "6 to 18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Widespread across the country"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Based on the French system, with a focus on Arabic and Islamic studies.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "French Baccalaureate"
+      ],
+      "language_requirements": "Proficiency in Arabic and French for national schools; English or French for international schools.",
+      "examination_systems": [
+        "Brevet de Collège",
+        "Baccalauréat"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "First Term",
+        "Second Term",
+        "Third Term"
+      ],
+      "major_holidays": [
+        "Summer Break",
+        "Winter Break",
+        "Spring Break"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Nouakchott Al Aasriya"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions with a focus on specific fields such as business and technology."
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with universities in France and other Francophone countries"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination"
+      ],
+      "visa_information": "Student visa required for international students, with proof of enrollment and financial means.",
+      "scholarship_opportunities": [
+        "Government scholarships for top-performing students"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Specialized support in select schools",
+        "Inclusive education initiatives"
+      ],
+      "schools": [
+        "Centre for Special Education in Nouakchott"
+      ],
+      "legal_rights": "Children with disabilities have the right to education under national law."
+    },
+    "language_considerations": [
+      "Arabic is the primary language of instruction in public schools.",
+      "French is widely used, especially in higher education.",
+      "English is primarily used in international schools."
+    ],
+    "registration_process": [
+      "Submit application to the school",
+      "Provide necessary documentation",
+      "Attend an interview or assessment if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "2,000 to 10,000 USD per year for international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international schools",
+        "Government assistance for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as the Council of International Schools (CIS).",
+      "Public schools follow the national accreditation standards set by the Ministry of Education."
+    ],
+    "legal_notes": [
+      {
+        "title": "Education is compulsory for children aged 6 to 14 years.",
+        "source": "Mauritanian Ministry of Education"
+      }
+    ]
+  },
+  "employment": {
+    "country": "Mauritania",
+    "summary": "Mauritania offers limited employment opportunities for expatriates, primarily in sectors such as mining, oil, and gas. The job market is competitive, and proficiency in French or Arabic is often required. Work permits are necessary for foreign workers, and the process can be complex.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Mauritanian employer",
+        "Submit application to the Ministry of Employment",
+        "Provide necessary documentation including passport, employment contract, and proof of qualifications"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications",
+        "Medical certificate"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "Approximately 50,000 MRO",
+      "renewal_process": [
+        "Submit renewal application 2 months before expiry",
+        "Provide updated employment contract and medical certificate"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work permits are employer-specific and must be renewed annually.",
+          "source": "Mauritanian Ministry of Employment"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Must have a job offer from a Mauritanian company"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Allows full-time employment with the sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Work visas are contingent upon securing a work permit.",
+            "source": "Mauritanian Immigration Authority"
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business meetings and negotiations",
+        "eligibility": [
+          "Invitation from a Mauritanian business",
+          "Proof of business activities"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Does not permit employment",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Business visas do not allow for employment in Mauritania.",
+            "source": "Mauritanian Immigration Authority"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals residing in Mauritania for more than 183 days in a year are considered tax residents."
+      ],
+      "income_tax_rates": "Progressive rates from 15% to 40%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "France",
+        "Senegal"
+      ],
+      "special_expat_provisions": [
+        "Foreign workers may be eligible for certain tax exemptions under specific conditions."
+      ],
+      "double_taxation_agreements": [
+        "France",
+        "Senegal"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax residents are subject to Mauritanian income tax on their worldwide income.",
+          "source": "Mauritanian Tax Authority"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment insurance"
+      ],
+      "contribution_rates": "Employer: 15%, Employee: 5%",
+      "exemptions": [
+        "Short-term assignments may be exempt under bilateral agreements."
+      ],
+      "legal_notes": [
+        {
+          "title": "Social security contributions are mandatory for all employees.",
+          "source": "Mauritanian Social Security Fund"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Residence Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Mauritanian Chamber of Commerce",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Subject to income tax and VAT",
+      "legal_notes": [
+        {
+          "title": "Freelancers must comply with local business registration and tax obligations.",
+          "source": "Mauritanian Chamber of Commerce"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Mauritania does not currently offer a specific visa for digital nomads.",
+          "source": "Mauritanian Immigration Authority"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "3,000 MRO per day",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime is paid at 125% of the regular rate",
+      "paid_leave_entitlement": "20 days per year",
+      "maternity_paternity_leave": "14 weeks maternity leave, no statutory paternity leave",
+      "termination_rules": "Notice period of 1 month required for termination",
+      "legal_notes": [
+        {
+          "title": "Employment contracts must comply with the Labor Code of Mauritania.",
+          "source": "Mauritanian Labor Code"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreigners must partner with a local entity for certain sectors"
+      ],
+      "company_types": [
+        "LLC",
+        "Joint Stock Company",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "1,000,000 MRO for LLC",
+      "foreign_ownership_limits": "Certain sectors may have restrictions on foreign ownership",
+      "legal_notes": [
+        {
+          "title": "Foreign investors are encouraged but must comply with local regulations.",
+          "source": "Mauritanian Investment Promotion Agency"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "All foreign workers must comply with Mauritanian labor and immigration laws.",
+        "source": "Mauritanian Ministry of Employment"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Mauritania",
+    "summary": "Mauritania is a culturally rich country with deep-rooted traditions influenced by Arab, Berber, and African customs. Understanding local etiquette is essential for expats to integrate smoothly into society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Greet with a handshake using the right hand.",
+          "It's common to ask about health and family during greetings."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "It's customary to offer tea to guests.",
+          "Refusing hospitality can be considered rude."
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Dress",
+        "practices": [
+          "Dress modestly, especially in rural areas.",
+          "Women should cover their shoulders and knees."
+        ],
+        "importance_level": "Essential"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing sensitive topics such as politics or religion.",
+        "severity": "Severe",
+        "context": "Social gatherings",
+        "recommendation": "Avoid these topics unless you are certain it is appropriate."
+      },
+      {
+        "description": "Using the left hand for eating or giving items.",
+        "severity": "Moderate",
+        "context": "Dining and social interactions",
+        "recommendation": "Always use your right hand."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but not strictly observed.",
+        "Begin meetings with small talk."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings.",
+        "If giving a gift, ensure it is modest and not extravagant."
+      ],
+      "negotiation_style": [
+        "Expect lengthy negotiations.",
+        "Building personal relationships is crucial."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Present and receive cards with the right hand."
+      ],
+      "dress_code": "Business attire should be conservative; suits for men and modest dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Eat with your right hand.",
+        "Wait for the host to start eating."
+      ],
+      "common_dishes": [
+        "Thieboudienne",
+        "Mechoui"
+      ],
+      "dining_customs": [
+        "Meals are often communal.",
+        "It's polite to try all dishes offered."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated for good service."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "As-salamu alaykum",
+          "pronunciation": "Ah-sah-lahm ah-lay-koom",
+          "meaning": "Peace be upon you",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "Shoo-krahn",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Use 'Sidi' for men and 'Lalla' for women as a sign of respect."
+      ],
+      "tone_and_volume": "Maintain a moderate tone; loudness can be perceived as aggressive.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal wealth"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use in informal settings",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid using; gesture with the whole hand instead",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Maintain a respectful distance, especially with the opposite gender.",
+      "touching": "Handshakes are common; avoid touching the opposite gender.",
+      "eye_contact": "Direct eye contact is acceptable but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Remove shoes before entering"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1 Shawwal",
+          "significance": "Marks the end of Ramadan",
+          "public_observances": "Special prayers and family gatherings"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing is recommended for both men and women.",
+      "business": "Conservative business attire is expected.",
+      "religious_sites": "Long sleeves and pants or skirts for both genders.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at private beaches; modest attire elsewhere."
+    },
+    "tipping_culture": "Tipping is not a common practice but is appreciated for good service.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected.",
+      "Avoid extravagant gifts."
+    ],
+    "public_behavior": [
+      "Avoid public displays of affection.",
+      "Respect local customs and traditions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering.",
+      "Bring a small gift, such as sweets or tea."
+    ],
+    "regional_differences": [
+      {
+        "region": "Nouakchott",
+        "notable_differences": [
+          "More Western influences in dress and behavior."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public behavior should comply with Islamic laws and customs.",
+        "source": "Mauritanian Ministry of Culture"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Mauritania",
+    "summary": "Mauritania's internet infrastructure is developing, with increasing availability of mobile and broadband services. However, connectivity can be inconsistent, especially in rural areas. Expats should be prepared for varying internet speeds and limited digital services.",
+    "introduction": "Mauritania is gradually improving its internet infrastructure, with a focus on expanding mobile networks and broadband access. While the major cities like Nouakchott and Nouadhibou have better connectivity, rural areas may still face challenges.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering internet services in Mauritania.",
+        "apps_websites": [
+          {
+            "name": "Mauritel",
+            "type": "both",
+            "description": "The leading telecommunications provider in Mauritania, offering mobile and broadband services.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on data usage.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by locals and expats in urban areas.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "http://www.mauritel.mr",
+              "app_store": "https://apps.apple.com/app/mauritel",
+              "play_store": "https://play.google.com/store/apps/details?id=com.mauritel"
+            },
+            "media": [
+              {
+                "url": "http://www.mauritel.mr/logo.png",
+                "type": "image",
+                "caption": "Mauritel Logo",
+                "alt": "Mauritel"
+              }
+            ],
+            "legal_considerations": [
+              "Subject to local telecommunications regulations."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Networks",
+        "description": "Mobile network operators providing coverage across Mauritania.",
+        "apps_websites": [
+          {
+            "name": "Chinguitel",
+            "type": "both",
+            "description": "A major mobile network operator in Mauritania, offering competitive data plans.",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Prepaid and postpaid plans available.",
+            "popularity_score": 7,
+            "user_base_description": "Popular among locals for its affordable plans.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "http://www.chinguitel.mr",
+              "app_store": "https://apps.apple.com/app/chinguitel",
+              "play_store": "https://play.google.com/store/apps/details?id=com.chinguitel"
+            },
+            "media": [
+              {
+                "url": "http://www.chinguitel.mr/logo.png",
+                "type": "image",
+                "caption": "Chinguitel Logo",
+                "alt": "Chinguitel"
+              }
+            ],
+            "legal_considerations": [
+              "Compliance with national telecommunication laws required."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 21% as of 2023",
+      "mobile_usage": "High, with over 90% of the population using mobile phones",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Internet speeds can vary significantly between urban and rural areas.",
+        "Fiber optic connections are available in major cities but limited elsewhere."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet usage is regulated by the Mauritanian Authority for Regulation.",
+        "source": "Mauritanian Authority for Regulation"
+      }
+    ],
+    "cultural_notes": [
+      "Social media is popular among the youth, but usage is often limited by data costs."
+    ],
+    "recent_trends": [
+      "Increasing investment in 4G networks to improve mobile internet speeds.",
+      "Growing interest in e-commerce platforms despite logistical challenges."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for better mobile data rates.",
+      "Invest in a reliable VPN service to ensure secure internet access."
+    ]
+  },
+  "language": {
+    "summary": "Mauritania is a multilingual country with Arabic as the official language. French is widely used in business and education, while local languages like Pulaar, Soninke, and Wolof are also spoken.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية",
+      "nativeScript": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Arabic",
+    "writingDirection": "RTL",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Arabic script is different from Latin alphabets.",
+      "Complex grammar and pronunciation."
+    ],
+    "percentageOfSpeakers": 70,
+    "useInBusiness": "French is more commonly used in business settings, but Arabic is essential for government and legal matters.",
+    "useInTourism": "French and Arabic are both used in tourism, but English is not widely spoken.",
+    "keyPhrases": [
+      {
+        "phrase": "As-salamu alaykum",
+        "pronunciation": "Ah-sah-lahm ah-lay-koom",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "Shoo-krahn",
+        "meaning": "Thank you"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Hassaniya",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "2 million",
+        "description": "A variety of Arabic spoken by the majority of Mauritanians."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 20,
+        "usefulnessForExpats": "Very useful for business and education."
+      },
+      {
+        "name": "Pulaar",
+        "percentage": 10,
+        "regions": [
+          "Southern Mauritania"
+        ],
+        "usefulnessForExpats": "Useful in specific regions for cultural integration."
+      },
+      {
+        "name": "Soninke",
+        "percentage": 9,
+        "regions": [
+          "Southeastern Mauritania"
+        ],
+        "usefulnessForExpats": "Useful in specific regions for cultural integration."
+      },
+      {
+        "name": "Wolof",
+        "percentage": 5,
+        "regions": [
+          "Western Mauritania"
+        ],
+        "usefulnessForExpats": "Useful in specific regions for cultural integration."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular app for learning Arabic with interactive lessons.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Interactive learning"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers free resources for learning Arabic, including audio and video materials.",
+        "link": {
+          "url": "http://www.bbc.co.uk/languages/arabic/",
+          "description": "BBC Languages Arabic"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-study",
+          "Audio-visual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Rosetta Stone",
+        "description": "Comprehensive language learning software with a focus on immersion.",
+        "link": {
+          "url": "https://www.rosettastone.com",
+          "description": "Rosetta Stone website"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Immersive learning",
+          "All levels"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Arabic is the official language of Mauritania and is required for all legal and governmental proceedings.",
+        "source": "Mauritanian Constitution"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Mauritania is governed by Islamic law, and both civil and religious ceremonies are recognized. Foreigners can marry in Mauritania, but must adhere to specific legal requirements. The recognition of foreign marriages and the implications on property and visas are important considerations for expats.",
+    "legal_notes": [
+      {
+        "title": "Marriage laws in Mauritania are based on Islamic principles and are regulated by the Family Code.",
+        "source": "Mauritanian Family Code"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Mauritania",
+      "Proficiency in Arabic",
+      "Knowledge of Mauritanian culture and laws"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Mauritania are generally recognized abroad, but it is advisable to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of the foreign national.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that the individual is free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Documents",
+          "description": "Submit all required documents to the local civil registry office.",
+          "estimated_time": "1 week",
+          "location": "Local Civil Registry Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Attend Ceremony",
+          "description": "Attend the marriage ceremony conducted by a recognized officiant.",
+          "estimated_time": "1 day",
+          "location": "Mosque or Civil Registry Office",
+          "documents_needed": []
+        },
+        {
+          "name": "Receive Marriage Certificate",
+          "description": "Obtain the official marriage certificate from the registry office.",
+          "estimated_time": "2 weeks",
+          "location": "Local Civil Registry Office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "3-4 weeks",
+      "total_estimated_cost": "Approximately 10,000 MRO"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic Nikah"
+      ],
+      "notes": "While civil registration is mandatory, religious ceremonies are also widely recognized and often performed."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be drafted before marriage",
+        "Requires legal consultation"
+      ],
+      "notes": "Prenuptial agreements are recognized but must comply with Islamic law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate.",
+      "inheritance": "Inheritance is governed by Islamic law, with specific shares allocated to heirs."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Financial means to support spouse"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce is conducted under Islamic law and can be initiated by either spouse.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Property division follows Islamic principles, with consideration for prenuptial agreements.",
+      "child_custody": "Custody is determined based on the best interests of the child, following Islamic guidelines."
+    }
+  },
+  "media": {
+    "summary": "Mauritania's media landscape is characterized by a mix of state-controlled and private outlets, with limited English-language content available. The media environment is evolving, with increasing digital presence, but challenges remain in terms of press freedom and access to diverse information.",
+    "media_landscape_overview": "Mauritania's media landscape includes state-owned and private newspapers, radio, and television stations. The government maintains significant control over the media, although private outlets have been growing. Digital media is on the rise, but internet access remains limited outside urban areas.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Press freedom in Mauritania is limited, with government influence over media content and occasional harassment of journalists. Self-censorship is common due to political and social pressures.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Al Akhbar",
+        "type": "online",
+        "language": [
+          "Arabic",
+          "French"
+        ],
+        "website": "http://www.alakhbar.info",
+        "description": "A leading Mauritanian news website offering coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Web",
+          "Mobile"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Radio Mauritanie",
+        "type": "radio",
+        "language": [
+          "Arabic",
+          "French"
+        ],
+        "website": "http://www.radiomauritanie.mr",
+        "description": "The national radio broadcaster providing news, music, and cultural programs.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 4,
+        "available_platforms": [
+          "FM",
+          "Online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Sahara Media",
+        "type": "online",
+        "language": [
+          "Arabic",
+          "French",
+          "English"
+        ],
+        "website": "http://www.saharamedias.net",
+        "description": "An online news platform offering coverage in Arabic, French, and English, focusing on Saharan and Mauritanian news.",
+        "coverage": "international",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web",
+          "Mobile"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Nouakchott",
+        "description": "The capital city has a concentration of media outlets, including newspapers, radio, and television stations.",
+        "local_outlets": [
+          {
+            "name": "Le Calame",
+            "type": "newspaper",
+            "language": [
+              "French"
+            ],
+            "website": "http://www.lecalame.info",
+            "description": "A weekly newspaper providing in-depth analysis of Mauritanian politics and society.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "center",
+            "subscription_info": {
+              "has_paywall": false
+            },
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Print",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Mauritania Today",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.mauritania-today.com",
+        "description": "An online platform providing news and information relevant to expatriates living in Mauritania.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Mobile"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Mauritania News Network",
+          "type": "online",
+          "language": [
+            "Arabic",
+            "French"
+          ],
+          "website": "http://www.mauritanianewsnetwork.com",
+          "description": "A social media-based news platform providing updates on Mauritanian affairs.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Facebook",
+            "Twitter"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Mauritania News Aggregator",
+          "type": "online",
+          "language": [
+            "Arabic",
+            "French"
+          ],
+          "website": "http://www.mauritanianewsaggregator.com",
+          "description": "An aggregator that compiles news from various Mauritanian sources.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "subscription_info": {
+            "has_paywall": false
+          },
+          "expat_relevance": 4,
+          "available_platforms": [
+            "Web"
+          ],
+          "english_section": false
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "http://www.expat.com/en/network/africa/mauritania/",
+          "description": "Expat.com Mauritania Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider using a VPN to access a broader range of international news websites.",
+      "Follow local social media pages for real-time updates and community news.",
+      "Be aware of potential biases in state-owned media outlets."
+    ],
+    "legal_notes": [
+      {
+        "title": "Media outlets must comply with Mauritanian laws, which include restrictions on content deemed offensive to Islam or the government.",
+        "source": "Mauritanian Ministry of Communication"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Mauritania offers a variety of social and networking opportunities for expats, focusing on community building, language exchange, and cultural integration. While the expat community is relatively small, there are several platforms and events that facilitate social connections.",
+    "legal_notes": [
+      {
+        "title": "All gatherings and events must comply with local laws and regulations, including those related to public assembly and conduct.",
+        "source": "Mauritanian Ministry of Interior"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Expat.com",
+        "type": "online",
+        "description": "A global platform for expats to connect, share experiences, and find information about living in Mauritania.",
+        "url": "https://www.expat.com/en/network/africa/mauritania/",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats from various countries",
+        "cost": "Free"
+      },
+      {
+        "name": "Internations",
+        "type": "online",
+        "description": "A community platform for expatriates to network and participate in events in Mauritania.",
+        "url": "https://www.internations.org/mauritania-expats",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "International professionals",
+        "cost": "Free with premium options"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Café Liban",
+        "type": "offline",
+        "description": "A popular café in Nouakchott where expats and locals gather for socializing and networking.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "French",
+          "Arabic"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Varies"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Nouakchott Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular gathering for expats living in Nouakchott to network and share experiences.",
+        "typical_attendance": "20-30 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Nouakchott-Expat-Meetup/",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Tevragh Zeina"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Mauritania Expat Group",
+        "focus": [
+          "Networking",
+          "Cultural Exchange"
+        ],
+        "size": "Small",
+        "established": "2015",
+        "description": "A group for expatriates in Mauritania to connect and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Social gatherings",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/mauritaniaexpatgroup",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Nouakchott Language Exchange",
+        "focus": [
+          "Language Learning",
+          "Cultural Exchange"
+        ],
+        "size": "Medium",
+        "established": "2018",
+        "description": "A community for language enthusiasts to practice and learn new languages.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Language meetups",
+          "Cultural discussions"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Nouakchott-Language-Exchange/",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "French",
+          "Arabic",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Mauritania Business Network",
+        "industry": "Business",
+        "description": "A network for professionals in Mauritania to connect and explore business opportunities.",
+        "key_organizations": [
+          {
+            "name": "Mauritanian Chamber of Commerce",
+            "type": "Government",
+            "description": "The official chamber for business networking and support in Mauritania.",
+            "links": [
+              {
+                "url": "http://www.cci.mr",
+                "description": "Official website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Breakfast",
+            "frequency": "Quarterly",
+            "description": "A networking event for business professionals to discuss industry trends and opportunities.",
+            "typical_attendance": "50-60 people",
+            "links": [
+              {
+                "url": "http://www.cci.mr/events",
+                "description": "Event details"
+              }
+            ],
+            "platforms": [
+              "Website"
+            ],
+            "neighborhoods": [
+              "Ksar"
+            ],
+            "entry_requirements": "Registration required",
+            "cost_range": "500-1000 MRO"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social interactions are more formal compared to Western cultures.",
+        "Community and family are central to social life."
+      ],
+      "etiquette_tips": [
+        "Always greet with a handshake using the right hand.",
+        "Dress modestly, especially in public settings."
+      ],
+      "common_misconceptions": [
+        "Mauritania is often perceived as less welcoming to foreigners, but expats find the community warm and hospitable."
+      ],
+      "friendship_formation": "Friendships are often formed through mutual acquaintances and community events.",
+      "business_networking": "Building personal relationships is crucial for successful business networking."
+    },
+    "city_specific_info": [
+      {
+        "city": "Nouakchott",
+        "description": "The capital city and the center of expat life in Mauritania.",
+        "popular_areas": [
+          "Tevragh Zeina",
+          "Ksar",
+          "Sebkha"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Exercise caution in crowded areas and avoid walking alone at night.",
+        "transportation_tips": "Taxis are the most common form of transport; negotiate fares in advance."
+      }
+    ],
+    "seasonal_considerations": [
+      "During Ramadan, social events may be limited and business hours reduced."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange opportunities are available through community groups and online platforms.",
+      "options": [
+        "French-Arabic exchange",
+        "English-French exchange"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [],
+      "activities": [],
+      "considerations": []
+    },
+    "family_friendly": {
+      "communities": [],
+      "activities": [],
+      "considerations": []
+    }
+  },
+  "real_estate": {
+    "country": "Mauritania",
+    "summary": "Mauritania's real estate market is relatively underdeveloped, with limited options for expats. Foreign ownership is restricted, and most expats opt to rent properties in the capital, Nouakchott. The legal process for purchasing property can be complex, and it is advisable to work with a local real estate agent.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "1-3 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Lease agreements should be reviewed by a legal professional."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreigners must obtain government approval to purchase property.",
+        "source": "Mauritanian Ministry of Housing"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "10,000-30,000 MRO per month",
+        "notes": [
+          "Apartments are common in urban areas.",
+          "Furnished options are available."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "30,000-60,000 MRO per month",
+        "notes": [
+          "Villas often come with gardens.",
+          "Popular among families."
+        ],
+        "suitable_for": [
+          "Families",
+          "Executives"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Nouakchott",
+        "description": "The capital city and the most expat-friendly area in Mauritania.",
+        "average_price_per_sqm": 5000,
+        "currency": "MRO",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Restaurants",
+          "Shopping malls",
+          "International schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Nouadhibou",
+        "description": "A coastal city known for its fishing industry.",
+        "average_price_per_sqm": 4000,
+        "currency": "MRO",
+        "popular_with_expats": false,
+        "safety_rating": 5,
+        "amenities": [
+          "Local markets",
+          "Beaches"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Obtain government approval for purchase.",
+        "Sign a preliminary contract.",
+        "Complete due diligence and finalize the contract.",
+        "Register the property with local authorities."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Government approval"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "30% of the property value",
+      "interest_rates": "N/A",
+      "term_lengths": [
+        "N/A"
+      ],
+      "notes": [
+        "Most purchases are made in cash due to limited mortgage options."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of residence",
+          "Financial means"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Residence visa holders can purchase property with approval."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 15,
+      "stamp_duty": 3,
+      "inheritance_tax": 5,
+      "notes": [
+        "Taxes are subject to change and should be confirmed with a local tax advisor."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Mauritania Real Estate Agency",
+        "website": "http://www.mauritaniarealestate.mr",
+        "contact": "info@mauritaniarealestate.mr",
+        "email": "info@mauritaniarealestate.mr",
+        "phone": "+222 45 25 30 40",
+        "legal_notes": [
+          {
+            "title": "All transactions must comply with Mauritanian property laws.",
+            "source": "Mauritania Real Estate Agency"
+          }
+        ],
+        "image_url": "http://www.mauritaniarealestate.mr/logo.png",
+        "specializes_in": [
+          "Residential properties",
+          "Expat rentals"
+        ],
+        "languages_spoken": [
+          "French",
+          "Arabic"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "MRO",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in French or Arabic.",
+        "Limited English-speaking agents."
+      ],
+      "tips": [
+        "Hire a translator for important meetings.",
+        "Learn basic French or Arabic phrases."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "http://www.mauritaniarealestateguide.com",
+        "description": "Comprehensive guide to real estate in Mauritania."
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Mauritania",
+    "summary": "Mauritania's transportation infrastructure is developing, with limited public transport options. Expats often rely on private vehicles or taxis for local travel. International travel is primarily through Nouakchott's international airport.",
+    "majorCities": [
+      {
+        "name": "Nouakchott",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Limited public transport",
+          "Frequent use of taxis"
+        ]
+      },
+      {
+        "name": "Nouadhibou",
+        "transportationQuality": "Limited",
+        "uniqueFeatures": [
+          "Focus on fishing industry transport"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Nouakchott Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Nouakchott"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "50 MRO"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses can be crowded during peak hours",
+          "Schedules are not always reliable"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yassir",
+        "availability": [
+          "Nouakchott"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Mobile payment"
+        ],
+        "averageCost": "100-300 MRO per ride",
+        "apps": [
+          {
+            "url": "https://www.yassir.com",
+            "description": "Yassir App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with the app installed",
+          "Internet connection"
+        ],
+        "tips": [
+          "Negotiate fare in advance if using cash",
+          "Ensure the driver knows your destination"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Home country license"
+        ],
+        "residents": [
+          "Mauritanian driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies from good in cities to poor in rural areas",
+      "trafficLevels": "Moderate in cities, light in rural areas",
+      "parkingAvailability": "Limited in city centers",
+      "fuelCost": "Approximately 40 MRO per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz"
+        ],
+        "averageCosts": "5000-10000 MRO per day",
+        "insuranceRequirements": "Basic insurance required"
+      },
+      "tips": [
+        "Drive defensively",
+        "Watch out for livestock on roads"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Nouakchott to Nouadhibou",
+            "Nouakchott to Atar"
+          ],
+          "bookingOptions": [
+            {
+              "url": "http://www.mauritania-bus.com",
+              "description": "Mauritania Bus Booking"
+            }
+          ],
+          "averageCost": "2000-5000 MRO",
+          "comfort": "Basic",
+          "duration": "5-10 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance",
+        "Carry snacks and water for long journeys"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Taxis",
+        "Ride-hailing apps",
+        "Car rentals"
+      ],
+      "costEfficiency": "Moderate, with taxis and buses being the most affordable",
+      "safetyTips": [
+        "Avoid traveling at night",
+        "Use reputable taxi services"
+      ],
+      "accessibilityNotes": "Limited options for disabled travelers"
+    },
+    "seasonalConsiderations": [
+      "Roads can be affected by sandstorms",
+      "Travel may be disrupted during rainy season"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving without a valid license is illegal and subject to fines.",
+        "source": "Mauritanian Traffic Authority"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Mauritania has a predominantly desert climate, characterized by hot temperatures and minimal rainfall. The country experiences significant temperature variations between day and night, especially in the desert regions. While the coastal areas have milder temperatures due to the Atlantic Ocean's influence, the interior is much hotter and drier.",
+    "climate_classification": "Hot desert climate (BWh)",
+    "seasons": [
+      {
+        "name": "Hot Season",
+        "months": [
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September"
+        ],
+        "temperature": {
+          "average_high_celsius": 40,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 104,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 10,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 40,
+          "morning_percent": 50,
+          "evening_percent": 30
+        },
+        "description": "The hot season in Mauritania is characterized by extremely high temperatures, especially in the interior regions. Coastal areas experience slightly cooler temperatures due to ocean breezes.",
+        "expat_considerations": [
+          "Stay hydrated and avoid outdoor activities during peak heat.",
+          "Air conditioning is essential for comfort.",
+          "Be aware of potential heat-related illnesses."
+        ]
+      },
+      {
+        "name": "Cool Season",
+        "months": [
+          "October",
+          "November",
+          "December",
+          "January",
+          "February",
+          "March"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 60,
+          "evening_percent": 40
+        },
+        "description": "The cool season offers more moderate temperatures, making it a more comfortable time for outdoor activities. Nights can be significantly cooler, especially in the desert.",
+        "expat_considerations": [
+          "Ideal time for travel and outdoor exploration.",
+          "Pack layers for cooler evenings.",
+          "This is the best time to acclimate to the local climate."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 80,
+      "seasonal_variations": [
+        {
+          "season": "Hot Season",
+          "average_aqi": 90,
+          "primary_pollutants": [
+            "Dust",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Cool Season",
+          "average_aqi": 70,
+          "primary_pollutants": [
+            "Dust",
+            "PM10"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Dust storms can exacerbate respiratory issues.",
+        "Sensitive individuals should take precautions during high dust periods."
+      ],
+      "best_regions": [
+        "Nouakchott",
+        "Nouadhibou"
+      ],
+      "worst_regions": [
+        "Interior desert areas"
+      ]
+    },
+    "humidity_overview": "Humidity levels in Mauritania are generally low, especially in the desert regions. Coastal areas experience higher humidity due to proximity to the ocean.",
+    "natural_disasters": [
+      {
+        "type": "Sandstorms",
+        "frequency": "Frequent",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Desert regions",
+          "Nouakchott"
+        ],
+        "typical_season": [
+          "Hot Season"
+        ],
+        "preparation_tips": [
+          "Stay indoors during sandstorms.",
+          "Seal windows and doors to prevent dust entry.",
+          "Wear protective eyewear and masks if outside."
+        ],
+        "emergency_resources": [
+          {
+            "url": "http://www.mauritaniaemergency.mr",
+            "description": "Mauritania Emergency Services"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Nouakchott",
+        "cities": [
+          "Nouakchott"
+        ],
+        "climate_type": "Coastal desert",
+        "description": "Nouakchott experiences milder temperatures compared to the interior, with cooler breezes from the Atlantic Ocean.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher humidity",
+          "More moderate temperatures"
+        ]
+      },
+      {
+        "region": "Interior Desert",
+        "cities": [
+          "Atar",
+          "Chinguetti"
+        ],
+        "climate_type": "Arid desert",
+        "description": "The interior desert regions are extremely hot and dry, with significant temperature fluctuations between day and night.",
+        "expat_popularity": 4,
+        "notable_differences": [
+          "Extreme heat",
+          "Low humidity"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Milder climate",
+        "regions": [
+          "Nouakchott"
+        ],
+        "why": "Coastal location offers more moderate temperatures and higher humidity, making it more comfortable for living."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Hot Season",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunglasses",
+          "Hat"
+        ],
+        "optional": [
+          "Sunscreen",
+          "Portable fan"
+        ]
+      },
+      {
+        "season": "Cool Season",
+        "essentials": [
+          "Layers",
+          "Light jacket",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Scarf for cooler evenings"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated to prevent heat exhaustion.",
+      "Use sunscreen to protect against strong UV rays.",
+      "Be aware of dust-related allergies or respiratory issues."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-related emergencies should be reported to local authorities.",
+        "source": "Mauritanian Meteorological Office"
+      }
+    ]
+  }
+}

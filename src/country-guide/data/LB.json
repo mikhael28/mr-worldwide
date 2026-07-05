@@ -1,0 +1,2664 @@
+{
+  "country_code": "LB",
+  "country": "Lebanon",
+  "banking": {
+    "country_code": "LB",
+    "country": "Lebanon",
+    "summary": "Lebanon's banking sector is well-developed, with a range of services catering to both locals and expatriates. The banking system is characterized by a high degree of confidentiality and a strong tradition of banking secrecy. However, recent economic challenges have affected the sector, leading to increased scrutiny and regulatory changes.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Proof of address in Lebanon",
+          "Reference letter from home bank"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Multi-currency"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Proof of income"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Residence permit",
+      "Proof of address",
+      "Proof of income",
+      "Reference letter from home bank"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "United Kingdom",
+        "United States"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Declaration of foreign assets"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "أود فتح حساب مصرفي.",
+          "pronunciation": "Awad fatah hisab masrafi."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "ما هي الرسوم للتحويلات الدولية؟",
+          "pronunciation": "Ma hiya alrusum lil tahwilat aldawliya?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Lebanon has a strong tradition of banking secrecy, although recent reforms are changing this.",
+      "Cash is commonly used, but credit and debit cards are widely accepted in urban areas.",
+      "It is common to encounter long queues in banks, especially during peak hours."
+    ],
+    "legal_notes": [
+      {
+        "note": "Banking secrecy laws have been amended to comply with international standards."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank Audi",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bankaudi.com.lb",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 500,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Reference letter"
+        ],
+        "branches_in_expat_areas": [
+          "Beirut",
+          "Jounieh",
+          "Tripoli"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Beirut",
+          "branch_locator_url": "https://www.bankaudi.com.lb/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "Subject to Lebanese banking regulations and international compliance standards."
+          }
+        ]
+      },
+      {
+        "name": "Fransabank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.fransabank.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 250,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit"
+        ],
+        "branches_in_expat_areas": [
+          "Beirut",
+          "Sidon",
+          "Byblos"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 8,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 1,
+          "atm_withdrawal_international": 4,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Beirut",
+          "branch_locator_url": "https://www.fransabank.com/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "Complies with local and international banking regulations."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Lebanese cuisine is a rich tapestry of flavors, influenced by the country's diverse cultural heritage. Known for its use of fresh ingredients, aromatic spices, and healthy cooking methods, Lebanese food offers a variety of dishes that cater to different tastes and dietary needs.",
+    "cost_of_living": {
+      "budget_meal": "5-10 USD",
+      "mid_range_meal": "15-30 USD",
+      "high_end_meal": "50-100 USD",
+      "grocery_comparison": "Grocery prices are generally lower than in Western countries, with local produce being particularly affordable."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Beirut",
+        "description": "As the capital city, Beirut offers a cosmopolitan mix of traditional and modern Lebanese dishes.",
+        "signature_dishes": [
+          {
+            "name": "Kibbeh Nayeh",
+            "description": "A traditional Lebanese dish made of raw minced lamb mixed with bulgur and spices.",
+            "typical_price_range": "10-15 USD",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten"
+            ]
+          },
+          {
+            "name": "Manakish",
+            "description": "A popular Lebanese flatbread topped with za'atar, cheese, or minced meat.",
+            "typical_price_range": "2-5 USD",
+            "dietary_notes": [
+              "Vegetarian options available"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Tripoli",
+        "description": "Known for its sweets and traditional Lebanese dishes, Tripoli offers a unique culinary experience.",
+        "signature_dishes": [
+          {
+            "name": "Sfiha",
+            "description": "Open-faced meat pies seasoned with spices.",
+            "typical_price_range": "5-8 USD",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          },
+          {
+            "name": "Halawet el Jibn",
+            "description": "A sweet dessert made from cheese dough filled with cream.",
+            "typical_price_range": "3-6 USD",
+            "dietary_notes": [
+              "Contains dairy"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Olive oil",
+      "Garlic",
+      "Lemon",
+      "Parsley",
+      "Mint",
+      "Chickpeas",
+      "Tahini",
+      "Eggplant"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Baking",
+      "Stewing",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Lebanese cuisine offers a variety of vegetarian options, often using legumes and vegetables.",
+        "common_options": [
+          "Falafel",
+          "Hummus",
+          "Tabbouleh"
+        ],
+        "challenges": [
+          "Limited vegan options in traditional dishes"
+        ],
+        "tips": [
+          "Request dishes without dairy or meat-based broths."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "While many Lebanese dishes contain gluten, there are gluten-free options available.",
+        "common_options": [
+          "Grilled meats",
+          "Rice dishes",
+          "Salads"
+        ],
+        "challenges": [
+          "Bread and pastries are common in meals"
+        ],
+        "tips": [
+          "Ask for gluten-free alternatives or avoid bread-based dishes."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is well-cooked"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Avoid raw or undercooked foods"
+      ],
+      "water_safety": "Tap water is not recommended for drinking; use bottled water.",
+      "common_issues": [
+        "Foodborne illnesses",
+        "Stomach upsets from unfamiliar spices"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "American University of Beirut Medical Center",
+          "Saint George Hospital University Medical Center"
+        ],
+        "poison_control": "140"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Similar to local mid-range dining",
+        "notable_restaurants": [
+          {
+            "name": "Toto",
+            "location": "Beirut",
+            "price_range": "20-40 USD",
+            "description": "Offers a variety of authentic Italian dishes in a modern setting."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Available in urban areas",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Le Sushi Bar",
+            "location": "Beirut",
+            "price_range": "30-50 USD",
+            "description": "Known for its sushi and Japanese cuisine."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Spinneys",
+        "Carrefour",
+        "Le Charcutier"
+      ],
+      "local_markets": [
+        {
+          "name": "Souk el Tayeb",
+          "location": "Beirut",
+          "specialty": "Organic and local produce",
+          "operating_hours": "Saturday 9 AM - 2 PM"
+        },
+        {
+          "name": "Tripoli Souks",
+          "location": "Tripoli",
+          "specialty": "Traditional Lebanese goods"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are widely available, though at a premium.",
+      "cost_comparison": "Local products are cheaper than imported goods.",
+      "online_options": [
+        "Toters",
+        "Zomato"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common",
+        "Meals are often social events"
+      ],
+      "tipping_practices": "10-15% is customary in restaurants.",
+      "table_manners": [
+        "Wait for the host to start eating",
+        "Use your right hand for eating"
+      ],
+      "cultural_notes": [
+        "Hospitality is a key aspect of Lebanese culture",
+        "It's polite to try all dishes offered"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Fattoush",
+          "Stuffed grape leaves"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Kibbeh",
+          "Lentil soup"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Beirut Cooking Class",
+        "location": "Beirut",
+        "focus": "Traditional Lebanese dishes",
+        "price_range": "50-100 USD",
+        "languages_offered": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Zomato",
+      "Toters",
+      "Talabat"
+    ]
+  },
+  "cultural": {
+    "country": "Lebanon",
+    "summary": "Lebanon is a country rich in cultural heritage, with a diverse mix of religious and ethnic communities. This diversity is reflected in its cultural events, festivals, and social customs, offering expatriates numerous opportunities to engage and integrate into local life.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "عيد الاستقلال",
+        "description": "Celebrates Lebanon's independence from France in 1943.",
+        "date": {
+          "fixed_date": "November 22",
+          "date_description": "Fixed annual date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the day Lebanon gained independence from French colonial rule.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Expect road closures and large crowds during parades."
+          ]
+        }
+      },
+      {
+        "name": "Labor Day",
+        "local_name": "عيد العمال",
+        "description": "International Workers' Day, celebrating laborers and the working classes.",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "Fixed annual date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Recognizes the contributions of workers to society.",
+        "typical_activities": [
+          "Rallies",
+          "Public gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Many businesses and services may be closed."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Beirut International Film Festival",
+        "description": "An annual film festival showcasing international and local films.",
+        "date": {
+          "date_description": "Held annually in October"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Promotes cultural exchange and showcases Lebanese cinema.",
+        "typical_activities": [
+          "Film screenings",
+          "Workshops",
+          "Panel discussions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Beirut"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tickets may be required for screenings."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Tripoli International Festival",
+        "description": "A cultural festival featuring music, dance, and art from around the world.",
+        "date": {
+          "date_description": "Held annually in summer"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Celebrates cultural diversity and promotes tourism in Tripoli.",
+        "typical_activities": [
+          "Concerts",
+          "Art exhibitions",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Tripoli"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Check local listings for event schedules."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "A Muslim holiday marking the end of Ramadan, the holy month of fasting.",
+        "date": {
+          "lunar_date": "1st of Shawwal",
+          "date_description": "Varies based on lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Celebrates the conclusion of Ramadan with feasting and family gatherings.",
+        "typical_activities": [
+          "Family meals",
+          "Charity donations",
+          "Community prayers"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect local customs and dress modestly during celebrations."
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "local_name": "عيد الميلاد",
+        "description": "Christian holiday celebrating the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "Fixed annual date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "A major religious and cultural celebration for Christians.",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift exchanges"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local church services and community events."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays may vary based on religious observances and lunar calendar adjustments."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Lebanon's education system is a blend of public and private institutions, offering a variety of curricula to cater to its diverse population. The country has a strong tradition of academic excellence, with many schools and universities recognized internationally.",
+    "structure": {
+      "levels": [
+        "Pre-primary",
+        "Primary",
+        "Intermediate",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 14",
+      "progression_path": "Students typically progress from primary to secondary education, followed by higher education or vocational training."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, often catering to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum",
+          "French Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French",
+          "Arabic"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "5,000 to 20,000 USD per year",
+        "admission_requirements": [
+          "Previous academic records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "Widely available in major cities",
+        "notable_examples": [
+          "International College Beirut",
+          "American Community School Beirut",
+          "Lycée Français de Beyrouth"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Lebanese National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Arabic",
+          "French",
+          "English"
+        ],
+        "age_range": "6 to 18",
+        "fees_range": "Free or nominal fees",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Available nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Lebanese National Curriculum emphasizes Arabic, French, and English languages, along with mathematics, sciences, and humanities.",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum",
+        "French Baccalaureate"
+      ],
+      "language_requirements": "Proficiency in Arabic is essential for public schools, while international schools may require proficiency in English or French.",
+      "examination_systems": [
+        "Brevet (Grade 9)",
+        "Baccalaureate (Grade 12)"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "First Term: September to December",
+        "Second Term: January to March",
+        "Third Term: April to June"
+      ],
+      "major_holidays": [
+        "Winter Break",
+        "Spring Break",
+        "Summer Vacation"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Lebanese University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions, often with international affiliations.",
+          "notable_examples": [
+            "American University of Beirut",
+            "Lebanese American University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with European and American universities",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exam",
+        "Language proficiency test"
+      ],
+      "visa_information": "International students require a student visa, which can be obtained through the Lebanese embassy or consulate.",
+      "scholarship_opportunities": [
+        "Merit-based scholarships",
+        "Need-based financial aid"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized learning support"
+      ],
+      "schools": [
+        "Al-Kafaàt Foundation",
+        "SESOBEL"
+      ],
+      "legal_rights": "Lebanese law mandates the inclusion of children with disabilities in mainstream education where possible."
+    },
+    "language_considerations": [
+      "Arabic is the primary language of instruction in public schools.",
+      "International schools offer instruction in English or French.",
+      "Bilingual education is common, with many students fluent in at least two languages."
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide previous academic records",
+      "Attend an interview or assessment"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free or nominal fees",
+        "International schools: 5,000 to 20,000 USD per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books and supplies",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international students",
+        "Need-based financial aid"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as the Council of International Schools (CIS) or the International Baccalaureate Organization (IBO).",
+      "Higher education institutions may be accredited by the Lebanese Ministry of Education and Higher Education."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is compulsory for children aged 6 to 14."
+      },
+      {
+        "note": "International schools must adhere to Lebanese educational regulations and obtain necessary licenses."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Lebanon's job market is diverse but challenging due to economic instability. Opportunities exist in sectors such as education, healthcare, and technology. Foreigners can work in Lebanon, but they must navigate complex visa and work permit requirements.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Obtain a job offer from a Lebanese employer",
+        "Submit application through the Ministry of Labor",
+        "Provide necessary documentation including passport, employment contract, and medical records"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Medical examination",
+        "Proof of qualifications"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "200-300 USD",
+      "renewal_process": [
+        "Submit renewal application 1 month before expiration",
+        "Provide updated employment contract and medical records"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed annually."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Lebanese employer",
+          "Sufficient qualifications"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work visas are tied to the employer and must be renewed annually."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business meetings and conferences",
+        "eligibility": [
+          "Invitation from a Lebanese company",
+          "Proof of business activities"
+        ],
+        "duration": "3 months",
+        "extendable": false,
+        "work_rights": "No employment rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not allow for employment in Lebanon."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Residency is determined by physical presence of 183 days or more in a calendar year."
+      ],
+      "income_tax_rates": "Progressive rates from 2% to 25%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "France",
+        "United Kingdom",
+        "United States"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt if taxed abroad"
+      ],
+      "double_taxation_agreements": [
+        "France",
+        "United Kingdom",
+        "United States"
+      ],
+      "legal_notes": [
+        {
+          "note": "Lebanon has agreements to avoid double taxation with several countries."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Pension",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "Employer: 23.5%, Employee: 2%",
+      "exemptions": [
+        "Diplomatic staff",
+        "Certain international organization employees"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreign employees must contribute to the National Social Security Fund unless exempted."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Freelancer visa or work permit"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with the Ministry of Economy and Trade",
+        "Obtain necessary permits"
+      ],
+      "taxation": "Subject to income tax and VAT",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration and tax laws."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Lebanon does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "675,000 LBP per month",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "Overtime paid at 1.5 times the regular rate",
+      "paid_leave_entitlement": "15 days per year",
+      "maternity_paternity_leave": "Maternity leave: 10 weeks, Paternity leave: Not specified",
+      "termination_rules": "Notice period required, severance pay based on years of service",
+      "legal_notes": [
+        {
+          "note": "Employment laws provide basic protections, but enforcement can be inconsistent."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreign ownership limited in certain sectors",
+        "Some sectors require local partnership"
+      ],
+      "company_types": [
+        "Limited Liability Company (LLC)",
+        "Joint Stock Company (JSC)",
+        "Branch of a foreign company"
+      ],
+      "minimum_capital_requirements": "5,000,000 LBP for LLC",
+      "foreign_ownership_limits": "49% in certain sectors",
+      "legal_notes": [
+        {
+          "note": "Foreign investors should consult local legal experts to navigate restrictions."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Lebanese labor laws apply to all workers, but enforcement may vary."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Lebanon",
+    "summary": "Lebanon is a culturally rich country with diverse social customs and traditions. Understanding local etiquette is crucial for expats to integrate smoothly into Lebanese society. From social interactions to business dealings, being aware of the cultural norms can greatly enhance your experience in Lebanon.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "A handshake is common in business settings.",
+          "Kissing on both cheeks is a common greeting among friends and family.",
+          "Use the right hand or both hands when shaking hands."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "It is customary to bring a small gift when visiting someone's home.",
+          "Expect to be offered coffee or tea during visits."
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Social Gatherings",
+        "practices": [
+          "Arrive on time, but being slightly late is generally acceptable.",
+          "Dress modestly, especially in rural areas."
+        ],
+        "importance_level": "Good to know"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing politics or religion with strangers.",
+        "severity": "Moderate",
+        "context": "Social interactions",
+        "recommendation": "Avoid sensitive topics unless you know the person well."
+      },
+      {
+        "description": "Using the left hand for eating or giving items.",
+        "severity": "Mild",
+        "context": "Dining and social interactions",
+        "recommendation": "Use your right hand whenever possible."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but not always strictly observed.",
+        "Business meetings often start with small talk."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but are appreciated.",
+        "Avoid overly expensive gifts."
+      ],
+      "negotiation_style": [
+        "Expect lengthy negotiations.",
+        "Building personal relationships is important."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards after introductions.",
+        "Present and receive cards with the right hand."
+      ],
+      "dress_code": "Business attire is formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Use your right hand for eating."
+      ],
+      "common_dishes": [
+        "Mezze",
+        "Kibbeh",
+        "Tabbouleh"
+      ],
+      "dining_customs": [
+        "Meals are often shared.",
+        "It's polite to try all dishes offered."
+      ],
+      "tipping_practices": "10-15% is customary in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Marhaba",
+          "pronunciation": "Mar-ha-ba",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "Shook-ran",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Dr."
+      ],
+      "tone_and_volume": "Lebanese people are generally expressive and may speak loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal income"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Casual settings"
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Lebanese people stand closer than Westerners during conversations.",
+      "touching": "Touching is common among friends and family.",
+      "eye_contact": "Direct eye contact is important and shows sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Christianity"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly.",
+        "Remove shoes when entering mosques."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1st of Shawwal",
+          "significance": "End of Ramadan",
+          "public_observances": "Family gatherings and feasting"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Birth of Jesus Christ",
+          "public_observances": "Church services and family gatherings"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest, especially in rural areas.",
+      "business": "Formal, with suits for men and conservative attire for women.",
+      "religious_sites": "Modest clothing, covering arms and legs.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches, but modesty is appreciated elsewhere."
+    },
+    "tipping_culture": "Tipping is common in restaurants, taxis, and for service staff, typically 10-15%.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings.",
+      "Avoid overly expensive gifts."
+    ],
+    "public_behavior": [
+      "Public displays of affection are frowned upon.",
+      "Respectful behavior is expected in public places."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as sweets or flowers.",
+      "Remove shoes if the host does so."
+    ],
+    "regional_differences": [
+      {
+        "region": "Beirut",
+        "notable_differences": [
+          "More liberal and cosmopolitan compared to rural areas."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public behavior and dress codes may be subject to local laws and cultural expectations."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Lebanon",
+    "summary": "Lebanon's internet infrastructure is developing, with a growing focus on improving connectivity and digital services. While urban areas have better access to high-speed internet, rural regions may experience slower speeds and less reliable connections.",
+    "introduction": "Lebanon offers a mix of internet services, with ongoing efforts to expand and enhance digital connectivity. Expats and digital nomads will find a range of options for staying connected, though challenges remain in terms of speed and coverage in certain areas.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major providers offering broadband and mobile internet services.",
+        "apps_websites": [
+          {
+            "name": "Ogero",
+            "type": "website",
+            "description": "The primary provider of fixed-line and broadband internet services in Lebanon.",
+            "languages": [
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Varies based on plan and speed.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by residents and businesses for fixed-line internet.",
+            "links": {
+              "website": "https://www.ogero.gov.lb"
+            }
+          },
+          {
+            "name": "Touch",
+            "type": "both",
+            "description": "One of the leading mobile network operators in Lebanon, offering mobile internet services.",
+            "languages": [
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Prepaid and postpaid plans available.",
+            "popularity_score": 9,
+            "user_base_description": "Popular among mobile users for internet and communication services.",
+            "links": {
+              "website": "https://www.touch.com.lb",
+              "app_store": "https://apps.apple.com/app/touch-lebanon/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.touch.lebanon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Digital Services",
+        "description": "Online platforms and services commonly used in Lebanon.",
+        "apps_websites": [
+          {
+            "name": "Zomato",
+            "type": "both",
+            "description": "A popular food delivery and restaurant discovery app in Lebanon.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "web"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Free to use with optional premium features.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by residents for food delivery and dining options.",
+            "links": {
+              "website": "https://www.zomato.com/lebanon",
+              "app_store": "https://apps.apple.com/app/zomato/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.zomato"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 80% of the population has access to the internet.",
+      "mobile_usage": "High mobile phone penetration with widespread use of smartphones.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Urban areas like Beirut have better internet speeds and coverage.",
+        "Rural areas may experience slower speeds and less reliable connections."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet censorship exists, with some websites and content being restricted."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for communication and news.",
+      "WhatsApp and Facebook are among the most popular platforms."
+    ],
+    "recent_trends": [
+      "Increasing investment in fiber optic infrastructure to improve internet speeds.",
+      "Growing interest in digital entrepreneurship and tech startups."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for unrestricted internet access.",
+      "Choose a mobile plan with sufficient data for reliable connectivity."
+    ]
+  },
+  "language": {
+    "summary": "Lebanon is a multilingual country with Arabic as the official language. French and English are also widely spoken, especially in business and education. Expats will find that many Lebanese are fluent in at least one foreign language, making communication relatively easy.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية",
+      "nativeScript": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Abjad",
+    "writingDirection": "RTL",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Arabic has a complex script and grammar.",
+      "Pronunciation can be challenging for non-native speakers.",
+      "The language uses a different alphabet."
+    ],
+    "percentageOfSpeakers": 95,
+    "useInBusiness": "Arabic is commonly used in business, but English and French are also prevalent, especially in international companies.",
+    "useInTourism": "Arabic is used in tourism, but English and French are widely understood in tourist areas.",
+    "keyPhrases": [
+      {
+        "phrase": "Marhaba",
+        "pronunciation": "Mar-ha-ba",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "Shook-ran",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Kam al-thaman?",
+        "pronunciation": "Kam al-tha-man?",
+        "meaning": "How much does it cost?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Lebanese Arabic",
+        "regions": [
+          "Beirut",
+          "Mount Lebanon",
+          "North Lebanon"
+        ],
+        "speakers": "4 million",
+        "description": "A Levantine Arabic dialect characterized by its unique phonetic and lexical features."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 45,
+        "regions": [
+          "Beirut",
+          "Mount Lebanon"
+        ],
+        "usefulnessForExpats": "French is widely used in education and some business sectors, making it useful for expats."
+      },
+      {
+        "name": "English",
+        "percentage": 30,
+        "regions": [
+          "Urban areas"
+        ],
+        "usefulnessForExpats": "English is commonly used in business, education, and tourism, making it very useful for expats."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Arabic courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Memrise",
+        "description": "An online platform offering courses in Arabic with a focus on vocabulary and grammar.",
+        "link": {
+          "url": "https://www.memrise.com",
+          "description": "Memrise website"
+        },
+        "cost": "Free with premium subscription options",
+        "bestFor": [
+          "Visual learners",
+          "Vocabulary building"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Lebanese Arabic Institute",
+        "description": "Offers in-depth courses in Lebanese Arabic, both online and in-person.",
+        "link": {
+          "url": "https://www.lebanesearabicinstitute.com",
+          "description": "Lebanese Arabic Institute website"
+        },
+        "cost": "Varies by course",
+        "bestFor": [
+          "Serious learners",
+          "Expats living in Lebanon"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Arabic is the official language of Lebanon, and government documents are primarily in Arabic."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Lebanon is governed by religious laws, with each religious community having its own regulations. Civil marriage is not conducted in Lebanon, but foreign civil marriages are recognized. Expatriates should be aware of the religious requirements and implications of marriage in Lebanon.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Lebanon is regulated by religious authorities, and civil marriage is not available within the country."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Residency in Lebanon",
+      "Proficiency in Arabic",
+      "Integration into Lebanese society"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Marriages conducted in Lebanon are recognized abroad if registered with the appropriate Lebanese religious authority.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate from the country of origin.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Certificate proving single status or capacity to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Religious Approval",
+          "description": "Seek approval from the relevant religious authority for marriage.",
+          "estimated_time": "1-2 weeks",
+          "location": "Local religious authority",
+          "documents_needed": [
+            "Birth Certificate",
+            "Single Status Certificate"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony as per religious customs.",
+          "estimated_time": "1 day",
+          "location": "Religious institution",
+          "documents_needed": [
+            "Religious Approval",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Register Marriage",
+          "description": "Register the marriage with the civil registry for official recognition.",
+          "estimated_time": "2-3 weeks",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "Marriage Certificate from Religious Authority"
+          ]
+        }
+      ],
+      "total_estimated_time": "4-6 weeks",
+      "total_estimated_cost": "200-500 USD"
+    },
+    "religious_vs_civil": {
+      "civil_required": false,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Muslim",
+        "Druze"
+      ],
+      "notes": "Civil marriages conducted abroad are recognized in Lebanon."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Legal consultation"
+      ],
+      "notes": "Prenuptial agreements must be drafted in accordance with Lebanese law and registered with the relevant religious authority."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is typically considered joint property.",
+      "separate_property": "Property owned before marriage remains separate unless otherwise agreed.",
+      "inheritance": "Inheritance laws are governed by religious laws, with variations among different communities."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunion Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of financial support"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce is governed by religious laws and varies by religious community.",
+      "grounds": [
+        "Adultery",
+        "Abandonment",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Property division is determined by religious laws and may vary.",
+      "child_custody": "Child custody decisions are made by religious courts and prioritize the child's welfare."
+    }
+  },
+  "media": {
+    "summary": "Lebanon's media landscape is diverse, with a mix of traditional and digital outlets. The country has a vibrant press scene, though it faces challenges related to political influence and press freedom. English-language media is available, catering to both locals and expatriates.",
+    "media_landscape_overview": "Lebanon's media landscape includes a variety of newspapers, television channels, radio stations, and online platforms. The media is characterized by its political affiliations, with many outlets owned or influenced by political parties. Despite these challenges, Lebanon remains one of the more media-rich countries in the Middle East.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Lebanon's press freedom is constrained by political pressures and legal restrictions. Journalists often face harassment and censorship, particularly when covering sensitive topics.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "An-Nahar",
+        "type": "newspaper",
+        "language": [
+          "Arabic"
+        ],
+        "website": "https://www.annahar.com",
+        "description": "A leading Lebanese daily newspaper known for its independent stance and comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Privately owned",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Monthly subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "LBCI",
+        "type": "television",
+        "language": [
+          "Arabic"
+        ],
+        "website": "https://www.lbcgroup.tv",
+        "description": "Lebanese Broadcasting Corporation International is a major television network offering a variety of news, entertainment, and cultural programming.",
+        "coverage": "national",
+        "ownership": "Privately owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "television",
+          "online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Daily Star",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.dailystar.com.lb",
+        "description": "Lebanon's leading English-language newspaper, offering news coverage on Lebanese and regional affairs.",
+        "coverage": "national",
+        "ownership": "Privately owned",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Executive Magazine",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.executive-magazine.com",
+        "description": "A business magazine providing in-depth analysis and reports on the Lebanese economy and business environment.",
+        "coverage": "national",
+        "ownership": "Privately owned",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "Annual subscription available",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Beirut",
+        "description": "Beirut is the media hub of Lebanon, hosting a variety of national and international media outlets.",
+        "local_outlets": [
+          {
+            "name": "Beirut Today",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://beirut-today.com",
+            "description": "An independent online news platform focusing on social issues and civic engagement in Lebanon.",
+            "coverage": "local",
+            "ownership": "Independent",
+            "political_leaning": "center-left",
+            "expat_relevance": 7,
+            "available_platforms": [
+              "online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Lebanon Traveler",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.lebanontraveler.com",
+        "description": "A magazine dedicated to promoting tourism and cultural experiences in Lebanon, catering to expatriates and tourists.",
+        "coverage": "national",
+        "ownership": "Privately owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Now Lebanon",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://nowlebanon.com",
+          "description": "An online platform offering news and analysis on Lebanese politics and society.",
+          "coverage": "national",
+          "ownership": "Privately owned",
+          "political_leaning": "center-right",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Lebanon News",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.lebanonnews.net",
+          "description": "An aggregator providing a compilation of news stories from various Lebanese sources.",
+          "coverage": "national",
+          "ownership": "Independent",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/destination/middle-east/lebanon/",
+          "description": "A forum for expatriates in Lebanon to share experiences and advice."
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Be aware of the political affiliations of media outlets when consuming news.",
+      "Use a variety of sources to get a balanced view of current events.",
+      "Consider using a VPN for unrestricted access to international news websites."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media in Lebanon is subject to laws that can restrict freedom of expression, particularly in relation to defamation and criticism of government officials."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Lebanon offers a vibrant scene for expats looking to connect through social groups, language exchanges, and community-building activities. From bustling cities like Beirut to smaller towns, there are numerous opportunities for networking and social integration.",
+    "legal_notes": [
+      {
+        "note": "Participation in meetups and social groups should comply with local laws and cultural norms."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for organizing and joining local groups and events based on interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ],
+        "typical_demographics": "Expats and locals interested in social and professional networking",
+        "cost": "Free to join, some groups may charge fees for events"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A social media platform with various groups for expats and locals in Lebanon.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Arabic",
+          "French"
+        ],
+        "typical_demographics": "Diverse, including expats, locals, and tourists",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "The Grand Factory",
+        "type": "offline",
+        "description": "A popular venue in Beirut for social events, concerts, and networking gatherings.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ],
+        "typical_demographics": "Young professionals and creatives",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Antwork",
+        "type": "offline",
+        "description": "A coworking space in Beirut that hosts networking events and workshops.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Entrepreneurs, freelancers, and digital nomads",
+        "cost": "Membership fees apply"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Beirut Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A casual gathering for expats to meet, network, and share experiences.",
+        "typical_attendance": "30-50 people",
+        "platforms": [
+          "Meetup",
+          "Facebook"
+        ],
+        "neighborhoods": [
+          "Hamra",
+          "Gemmayze"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free to low cost"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Weekly",
+        "description": "An event for language enthusiasts to practice different languages in a social setting.",
+        "typical_attendance": "20-40 people",
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Mar Mikhael"
+        ],
+        "entry_requirements": "Open to all language levels",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Internations Beirut",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A global expat community with a local chapter in Beirut, offering networking events and social activities.",
+        "membership_requirements": "Registration on the Internations website",
+        "typical_activities": [
+          "Monthly networking events",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org/beirut-expats",
+            "description": "Internations Beirut"
+          }
+        ],
+        "platforms": [
+          "Internations"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Beirut Digital District Community",
+        "focus": [
+          "Technology",
+          "Entrepreneurship"
+        ],
+        "size": "Medium",
+        "established": "2012",
+        "description": "A community for tech enthusiasts and entrepreneurs, offering events and workshops.",
+        "membership_requirements": "Interest in technology or entrepreneurship",
+        "typical_activities": [
+          "Tech talks",
+          "Startup workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.beirutdigitaldistrict.com",
+            "description": "Beirut Digital District"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "LinkedIn"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Lebanon Business Network",
+        "industry": "Business",
+        "description": "A network for business professionals in Lebanon to connect and collaborate.",
+        "key_organizations": [
+          {
+            "name": "Lebanese Chamber of Commerce",
+            "type": "Chamber of Commerce",
+            "description": "Supports business development and networking in Lebanon.",
+            "links": [
+              {
+                "url": "https://www.ccib.org.lb",
+                "description": "Lebanese Chamber of Commerce"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Breakfast",
+            "frequency": "Monthly",
+            "description": "A morning event for business professionals to network and discuss industry trends.",
+            "typical_attendance": "50-100 people",
+            "platforms": [
+              "LinkedIn"
+            ],
+            "neighborhoods": [
+              "Downtown Beirut"
+            ],
+            "entry_requirements": "Business attire",
+            "cost_range": "Moderate"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Lebanon has a diverse cultural landscape with multiple religious and ethnic communities.",
+        "Social gatherings often include a mix of languages, primarily Arabic, French, and English."
+      ],
+      "etiquette_tips": [
+        "Be punctual for meetings, but expect some flexibility in social settings.",
+        "Dress modestly, especially when visiting religious sites."
+      ],
+      "common_misconceptions": [
+        "Lebanon is often perceived as unsafe, but many areas are secure and welcoming to expats."
+      ],
+      "friendship_formation": "Friendships are often formed through social gatherings and shared interests.",
+      "business_networking": "Building personal relationships is key to successful business networking in Lebanon."
+    },
+    "city_specific_info": [
+      {
+        "city": "Beirut",
+        "description": "The capital city, known for its vibrant nightlife and cultural diversity.",
+        "popular_areas": [
+          "Hamra",
+          "Mar Mikhael",
+          "Gemmayze"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Exercise caution in certain areas and stay informed about local news.",
+        "transportation_tips": "Taxis and ride-sharing apps are popular for getting around the city."
+      },
+      {
+        "city": "Tripoli",
+        "description": "A historic city with a rich cultural heritage and a growing expat community.",
+        "popular_areas": [
+          "Al-Mina",
+          "Azmi Street"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Be aware of local dynamics and avoid certain neighborhoods at night."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer months can be very hot, making outdoor events less comfortable.",
+      "Winter can bring rain and cooler temperatures, affecting travel plans."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular for practicing new languages and meeting people.",
+      "options": [
+        "Language cafes",
+        "Exchange meetups"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Lebanon Retirees Network",
+          "focus": [
+            "Social Activities",
+            "Community Support"
+          ],
+          "size": "Small",
+          "established": "2015",
+          "description": "A network for retirees in Lebanon to connect and participate in social activities.",
+          "membership_requirements": "Retired individuals",
+          "typical_activities": [
+            "Coffee mornings",
+            "Cultural outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.retireeslebanon.com",
+              "description": "Lebanon Retirees Network"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "Arabic"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Expat Families in Beirut",
+          "focus": [
+            "Family Activities",
+            "Childcare Support"
+          ],
+          "size": "Medium",
+          "established": "2018",
+          "description": "A community for expat families to connect and support each other.",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.expatfamiliesbeirut.com",
+              "description": "Expat Families in Beirut"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Family outings",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Safety in public spaces"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Lebanon",
+    "summary": "Lebanon's real estate market offers a variety of options for expatriates, from modern apartments in bustling Beirut to traditional homes in quieter areas. While the market has faced challenges due to economic instability, it remains attractive for those seeking a Mediterranean lifestyle.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "renewable"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to market conditions"
+      ],
+      "notes": [
+        "Leasehold properties are common in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can purchase built property but face restrictions on land ownership."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-200 sqm",
+        "average_price_range": "100,000-500,000 USD",
+        "notes": [
+          "Apartments are popular in urban areas like Beirut."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "300,000-1,500,000 USD",
+        "notes": [
+          "Villas offer more privacy and space, often found in suburban areas."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Beirut",
+        "description": "The capital city, known for its vibrant culture and nightlife.",
+        "average_price_per_sqm": 3000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Restaurants",
+          "Shopping centers",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Jounieh",
+        "description": "A coastal city known for its beautiful views and marina.",
+        "average_price_per_sqm": 2000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Restaurants",
+          "Nightlife"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property through a real estate agent.",
+        "Negotiate the purchase price.",
+        "Sign a preliminary contract.",
+        "Obtain a bank loan if necessary.",
+        "Complete the final contract at a notary."
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "5-7%",
+      "term_lengths": [
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Interest rates may vary based on the bank and borrower's profile."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "1 month",
+        "requirements": [
+          "Valid passport",
+          "Return ticket",
+          "Proof of accommodation"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Tourist visas can be extended for an additional month."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.25,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 7.5,
+      "stamp_duty": 5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Tax rates are subject to change based on government policies."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Lebanon Real Estate",
+        "website": "https://www.lebanonrealestate.com",
+        "contact": "info@lebanonrealestate.com",
+        "email": "info@lebanonrealestate.com",
+        "phone": "+961 1 234 567",
+        "legal_notes": [
+          {
+            "note": "All transactions are subject to Lebanese property laws."
+          }
+        ],
+        "image_url": "https://www.lebanonrealestate.com/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial"
+        ],
+        "languages_spoken": [
+          "English",
+          "Arabic",
+          "French"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are often in Arabic."
+      ],
+      "tips": [
+        "Hire a translator for important meetings and document reviews."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.propertyfinder.com.lb",
+        "description": "Property Finder Lebanon - A comprehensive real estate portal."
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Lebanon",
+    "summary": "Lebanon's transportation system offers a mix of public and private options, with a focus on road travel. While public transport infrastructure is limited, ride-hailing services and taxis are popular among expats. Driving is common, but traffic congestion in major cities can be challenging.",
+    "majorCities": [
+      {
+        "name": "Beirut",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Heavy traffic",
+          "Limited public transport options"
+        ]
+      },
+      {
+        "name": "Tripoli",
+        "transportationQuality": "Limited",
+        "uniqueFeatures": [
+          "Reliance on shared taxis",
+          "Minimal public transport"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "OCFTC Buses",
+        "type": "bus",
+        "coverage": [
+          "Beirut",
+          "Tripoli",
+          "Sidon"
+        ],
+        "operatingHours": "6:00 AM - 8:00 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "1,500 LBP",
+          "monthly": "60,000 LBP"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Schedules are not always reliable."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Beirut",
+          "Jounieh",
+          "Byblos"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "Cash"
+        ],
+        "averageCost": "5,000 - 20,000 LBP per ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "description": "Uber website"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone app",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check the fare estimate before booking.",
+          "Use the app to track your ride in real-time."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)"
+        ],
+        "residents": [
+          "Lebanese driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies from good in urban areas to poor in rural regions",
+      "trafficLevels": "High in major cities, moderate elsewhere",
+      "parkingAvailability": "Limited in city centers, more available in suburbs",
+      "fuelCost": "1,500 LBP per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Budget",
+          "Hertz"
+        ],
+        "averageCosts": "50-100 USD per day",
+        "insuranceRequirements": "Mandatory third-party insurance"
+      },
+      "tips": [
+        "Be prepared for aggressive driving styles.",
+        "Avoid driving during peak hours to reduce time in traffic."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Shared Taxi",
+          "routes": [
+            "Beirut to Tripoli",
+            "Beirut to Sidon"
+          ],
+          "bookingOptions": [],
+          "averageCost": "10,000 - 20,000 LBP",
+          "comfort": "Basic",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Shared taxis are a cost-effective way to travel between cities.",
+        "Negotiate the fare before starting your journey."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Moderate, with ride-sharing being more economical than car rentals",
+      "safetyTips": [
+        "Use reputable ride-hailing services for safety.",
+        "Avoid traveling alone late at night."
+      ],
+      "accessibilityNotes": "Public transport is not fully accessible for people with disabilities."
+    },
+    "seasonalConsiderations": [
+      "Roads can be slippery during the rainy season.",
+      "Traffic can increase during holiday periods."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving under the influence of alcohol is strictly prohibited and heavily penalized."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Lebanon experiences a Mediterranean climate characterized by hot, dry summers and mild, wet winters. The country's diverse topography results in significant regional variations in weather patterns.",
+    "climate_classification": "Mediterranean",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 22,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 72
+        },
+        "precipitation": {
+          "average_mm": 1,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Hot and dry, with temperatures often exceeding 30°C (86°F) in coastal areas.",
+        "expat_considerations": [
+          "Ensure air conditioning is available in your accommodation.",
+          "Stay hydrated and use sunscreen."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 27,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 81,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Mild and pleasant, with increasing rainfall towards November.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities and exploring the country.",
+          "Pack a light jacket for cooler evenings."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 8,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 46
+        },
+        "precipitation": {
+          "average_mm": 180,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Cool and wet, with snow in mountainous regions.",
+        "expat_considerations": [
+          "Prepare for heavy rainfall and potential flooding in some areas.",
+          "Ensure heating is available in your accommodation."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Mild and gradually warming, with blooming landscapes.",
+        "expat_considerations": [
+          "Perfect time for hiking and outdoor activities.",
+          "Be prepared for occasional rain showers."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 85,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 90,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 80,
+          "primary_pollutants": [
+            "PM2.5",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups may experience health effects.",
+        "Consider using air purifiers indoors."
+      ],
+      "best_regions": [
+        "Mount Lebanon",
+        "Bekaa Valley"
+      ],
+      "worst_regions": [
+        "Beirut",
+        "Tripoli"
+      ]
+    },
+    "humidity_overview": "Humidity levels in Lebanon are generally moderate, with higher levels in coastal areas and during the summer months.",
+    "natural_disasters": [
+      {
+        "type": "Earthquake",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Beirut",
+          "Mount Lebanon"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Secure heavy furniture.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.drmlebanon.gov.lb",
+            "description": "Disaster Risk Management Unit"
+          }
+        ]
+      },
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Beirut",
+          "Coastal areas"
+        ],
+        "typical_season": [
+          "Winter"
+        ],
+        "preparation_tips": [
+          "Avoid driving in flooded areas.",
+          "Stay informed about weather alerts."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.meteo.gov.lb",
+            "description": "Lebanese Meteorological Department"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Beirut",
+        "cities": [
+          "Beirut"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Mild, wet winters and hot, dry summers.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher humidity levels",
+          "Urban heat island effect"
+        ]
+      },
+      {
+        "region": "Mount Lebanon",
+        "cities": [
+          "Jounieh",
+          "Broummana"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Cooler temperatures and more precipitation than coastal areas.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Snowfall in winter",
+          "Pleasant summer temperatures"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Spring",
+      "Autumn"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Mount Lebanon"
+        ],
+        "why": "Cooler temperatures and scenic landscapes."
+      },
+      {
+        "preference": "Urban Lifestyle",
+        "regions": [
+          "Beirut"
+        ],
+        "why": "Vibrant city life with diverse amenities."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunglasses",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm clothing",
+          "Raincoat",
+          "Boots"
+        ],
+        "optional": [
+          "Umbrella"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially in summer.",
+      "Be cautious of air quality in urban areas."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies should be reported to local authorities."
+      }
+    ]
+  }
+}

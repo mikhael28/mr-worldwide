@@ -1,0 +1,2625 @@
+{
+  "country_code": "BN",
+  "country": "Brunei Darussalam",
+  "banking": {
+    "country_code": "BN",
+    "country": "Brunei Darussalam",
+    "summary": "Brunei's banking system is Islamic-compliant with limited foreign bank presence. Most banks offer English support and digital services, but account opening can be complex for expats.",
+    "foreign_banks_allowed": false,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "2-4 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Employment Pass",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current",
+          "Fixed Deposit"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Work permit"
+        ]
+      },
+      {
+        "visa_type": "Professional Visit Pass",
+        "eligible_for_accounts": [
+          "Savings",
+          "Current"
+        ],
+        "additional_documents": [
+          "Invitation letter",
+          "Business registration"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Valid passport with minimum 6 months validity",
+      "Employment letter or business registration",
+      "Proof of address in Brunei",
+      "Initial deposit (varies by account type)",
+      "Reference letter from employer or bank"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": false,
+      "tax_treaties": [
+        "Malaysia",
+        "Singapore",
+        "Indonesia"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration if required"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Saya ingin membuka akaun bank",
+          "pronunciation": "Sah-yah een-gin mem-boo-kah ah-kah-oon bank"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "Adakah anda bercakap Bahasa Inggeris?",
+          "pronunciation": "Ah-dah-kah ahn-dah ber-chah-kahp Bah-hah-sah In-geh-rees?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Islamic banking principles guide all financial services",
+      "Modest dress expected when visiting banks",
+      "Respect for prayer times - banks may close during prayers",
+      "Personal relationships important for business banking"
+    ],
+    "legal_notes": [
+      {
+        "title": "Islamic Banking Compliance",
+        "content": [
+          "No interest payments",
+          "Profit-sharing instead of interest",
+          "Halal investment options only"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Ownership Restrictions",
+        "content": [
+          "Limited banking options",
+          "Most services through local banks",
+          "International banking through correspondent relationships"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank Islam Brunei Darussalam (BIBD)",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.bibd.com.bn",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 500,
+          "currency": "BND"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "Islamic Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment letter",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Bandar Seri Begawan",
+          "Gadong",
+          "Kuala Belait"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2,
+          "currency": "BND"
+        },
+        "locations": {
+          "headquarters": "Bandar Seri Begawan",
+          "branch_locator_url": "https://www.bibd.com.bn/branch-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Baiduri Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.baiduri.com.bn",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 1000,
+          "currency": "BND"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Fixed Deposit",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment letter",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Bandar Seri Begawan",
+          "Gadong"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 3,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2,
+          "currency": "BND"
+        },
+        "locations": {
+          "headquarters": "Bandar Seri Begawan"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Standard Chartered Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.sc.com/bn",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 2000,
+          "currency": "BND"
+        },
+        "account_types": [
+          "Savings",
+          "Current",
+          "Premium Banking",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Employment letter",
+          "Proof of address",
+          "Income proof"
+        ],
+        "branches_in_expat_areas": [
+          "Bandar Seri Begawan"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 30,
+          "international_transfer_incoming": 20,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "BND"
+        },
+        "locations": {
+          "headquarters": "Bandar Seri Begawan"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Brunei's cuisine is a blend of Malay, Chinese, and indigenous influences, featuring rice-based dishes, fresh seafood, and Islamic-compliant ingredients.",
+    "cost_of_living": {
+      "budget_meal": "BND 3-8",
+      "mid_range_meal": "BND 15-30",
+      "high_end_meal": "BND 50-100+",
+      "grocery_comparison": "Similar to Singapore, slightly cheaper than Western countries"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Bandar Seri Begawan",
+        "description": "Capital city with diverse international and local cuisine options",
+        "signature_dishes": [
+          {
+            "name": "Ambuyat",
+            "description": "Starchy sago palm dish served with various dipping sauces",
+            "typical_price_range": "BND 8-15"
+          },
+          {
+            "name": "Nasi Katok",
+            "description": "Simple rice dish with fried chicken and sambal",
+            "typical_price_range": "BND 3-5"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Sago palm",
+      "Coconut",
+      "Fish",
+      "Chicken",
+      "Chili"
+    ],
+    "common_cooking_methods": [
+      "Steaming",
+      "Frying",
+      "Grilling",
+      "Boiling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Halal",
+        "description": "All food must be halal according to Islamic law",
+        "common_options": [
+          "Chicken",
+          "Beef",
+          "Fish",
+          "Vegetables"
+        ],
+        "challenges": [
+          "No pork products available",
+          "Limited alcohol options"
+        ],
+        "tips": [
+          "Look for halal certification",
+          "Ask about ingredients when dining out"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Drink bottled water",
+        "Eat at established restaurants",
+        "Avoid raw seafood"
+      ],
+      "street_food_guidance": [
+        "Choose busy stalls",
+        "Ensure food is hot",
+        "Check cleanliness"
+      ],
+      "water_safety": "Bottled water recommended",
+      "common_issues": [
+        "Mild stomach upset from spicy food",
+        "Dehydration from hot weather"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Japanese",
+        "availability": "Widely available",
+        "price_comparison": "Similar to home country prices",
+        "notable_restaurants": [
+          {
+            "name": "Kaizen Sushi",
+            "location": "Bandar Seri Begawan",
+            "price_range": "$$"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Supasave",
+        "Hua Ho",
+        "Soon Lee"
+      ],
+      "local_markets": [
+        {
+          "name": "Tamu Kianggeh",
+          "location": "Bandar Seri Begawan",
+          "specialty": "Fresh produce and local foods"
+        }
+      ],
+      "imported_goods_availability": "Limited but growing",
+      "cost_comparison": "Imported goods 20-30% more expensive than local products"
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Use right hand for eating",
+        "Remove shoes before entering traditional homes"
+      ],
+      "tipping_practices": "Tipping is not expected but appreciated",
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Accept food offerings graciously"
+      ],
+      "cultural_notes": [
+        "Islamic dining customs observed",
+        "Modest dress expected"
+      ]
+    }
+  },
+  "cultural": {
+    "country": "Brunei Darussalam",
+    "summary": "Brunei's culture is deeply rooted in Islamic traditions and Malay customs, emphasizing respect, modesty, and strong family values.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic (Hijri)",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Hari Raya Aidilfitri",
+        "description": "Celebration marking the end of Ramadan",
+        "date": {
+          "date_description": "Varies (Islamic calendar)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Most important Islamic festival in Brunei",
+        "typical_activities": [
+          "Family gatherings",
+          "Feasting",
+          "Gift giving",
+          "Mosque prayers"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect Islamic customs",
+            "Dress modestly",
+            "Join in celebrations"
+          ]
+        }
+      },
+      {
+        "name": "Hari Raya Aidiladha",
+        "description": "Festival of Sacrifice",
+        "date": {
+          "date_description": "Varies (Islamic calendar)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates Prophet Ibrahim's sacrifice",
+        "typical_activities": [
+          "Animal sacrifice",
+          "Charity giving",
+          "Family meals",
+          "Prayers"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious significance",
+            "Avoid inappropriate behavior"
+          ]
+        }
+      },
+      {
+        "name": "Sultan's Birthday",
+        "description": "National celebration of the Sultan's birthday",
+        "date": {
+          "fixed_date": "July 15",
+          "date_description": "July 15 annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Major national holiday and cultural event",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances",
+          "Public celebrations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join in celebrations",
+            "Respect national pride",
+            "Participate in events"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Hari Raya Aidilfitri",
+        "description": "Celebration marking the end of Ramadan",
+        "date": {
+          "date_description": "Varies (Islamic calendar)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Most important Islamic festival in Brunei",
+        "typical_activities": [
+          "Family gatherings",
+          "Feasting",
+          "Gift giving",
+          "Mosque prayers"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect Islamic customs",
+            "Dress modestly",
+            "Join in celebrations"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [],
+    "religious_observances": [
+      {
+        "name": "Friday Prayers",
+        "description": "Weekly congregational prayers",
+        "date": {
+          "date_description": "Every Friday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Important weekly religious observance",
+        "typical_activities": [
+          "Mosque prayers",
+          "Religious lectures",
+          "Community gathering"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect prayer times",
+            "Dress modestly",
+            "Maintain quiet"
+          ]
+        }
+      }
+    ],
+    "legal_notes": []
+  },
+  "education": {
+    "summary": "Brunei's education system follows a 6-5-2 structure with strong emphasis on Islamic values and bilingual instruction in Malay and English.",
+    "structure": {
+      "levels": [
+        "Primary (6 years)",
+        "Secondary (5 years)",
+        "Pre-University (2 years)",
+        "Higher Education"
+      ],
+      "compulsory_education": "Primary and secondary education (ages 6-16)",
+      "progression_path": "Primary → Secondary → Pre-University → Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "Government Schools",
+        "description": "Public schools following national curriculum",
+        "curriculum": [
+          "Brunei National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Malay",
+          "English"
+        ],
+        "age_range": "6-16 years",
+        "fees_range": "Free for citizens, minimal for expats",
+        "admission_requirements": [
+          "Age verification",
+          "Residency proof",
+          "Previous school records"
+        ],
+        "availability": "Widely available"
+      },
+      {
+        "name": "International Schools",
+        "description": "Private schools with international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "British National Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BND 15,000 - 30,000 annually",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance exam"
+        ],
+        "availability": "Limited, primarily in capital"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Brunei National Curriculum with Islamic values",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British National Curriculum"
+      ],
+      "language_requirements": "Malay and English proficiency",
+      "examination_systems": [
+        "National examinations",
+        "International assessments"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January to November",
+      "terms": [
+        "Term 1 (Jan-Apr)",
+        "Term 2 (May-Aug)",
+        "Term 3 (Sep-Nov)"
+      ],
+      "major_holidays": [
+        "Hari Raya Aidilfitri",
+        "Hari Raya Aidiladha",
+        "Sultan's Birthday"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded higher education institutions",
+          "notable_examples": [
+            "Universiti Brunei Darussalam (UBD)",
+            "Universiti Teknologi Brunei (UTB)"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Joint degree programs",
+        "Research collaborations"
+      ],
+      "admission_requirements": [
+        "Academic transcripts",
+        "Language proficiency",
+        "Entrance exams"
+      ],
+      "visa_information": "Student visa required for international students"
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support",
+        "Special needs programs",
+        "Inclusive education"
+      ],
+      "schools": [
+        "Integrated programs in regular schools"
+      ],
+      "legal_rights": "Right to education for all children"
+    },
+    "language_considerations": [
+      "Malay is primary language",
+      "English widely used",
+      "Arabic for religious studies"
+    ],
+    "registration_process": [
+      "Application forms from schools/universities",
+      "Academic transcripts and certificates",
+      "Passport copies and photos",
+      "Health certificates",
+      "Visa documentation for international students"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free (government schools) to BND 30,000 (private international)"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Government scholarships",
+        "Merit-based awards"
+      ]
+    },
+    "accreditation_information": [
+      "Government accreditation",
+      "International recognition",
+      "Quality assurance standards"
+    ],
+    "legal_notes": []
+  },
+  "employment": {
+    "summary": "Brunei's employment market is primarily driven by the oil and gas industry, with limited opportunities for foreigners who require work permits and employer sponsorship.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years",
+      "application_process": [
+        "Employer sponsorship required",
+        "Submit application to Labour Department",
+        "Provide required documents",
+        "Pay application fees"
+      ],
+      "requirements": [
+        "Valid passport with minimum 6 months validity",
+        "Employment contract from Brunei employer",
+        "Educational certificates and qualifications",
+        "Health certificate and medical examination",
+        "Police clearance certificate"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "BND 100-200",
+      "linked_to_employer": true,
+      "legal_notes": []
+    },
+    "visa_types": [
+      {
+        "name": "Employment Pass",
+        "purpose": "Long-term employment in Brunei",
+        "eligibility": [
+          "Job offer from Brunei employer",
+          "Qualified position",
+          "Educational requirements met"
+        ],
+        "duration": "1-2 years (renewable)",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Professional Visit Pass",
+        "purpose": "Short-term professional work",
+        "eligibility": [
+          "Business purpose",
+          "Invitation letter",
+          "Temporary work assignment"
+        ],
+        "duration": "Up to 3 months",
+        "extendable": false,
+        "work_rights": "Limited to specific project or assignment",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 182+ days per year"
+      ],
+      "income_tax_rates": "No personal income tax",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "Not applicable",
+      "tax_treaties": [
+        "Malaysia",
+        "Singapore",
+        "Indonesia"
+      ],
+      "double_taxation_agreements": [
+        "Limited agreements in place"
+      ],
+      "legal_notes": []
+    },
+    "social_security": {
+      "required_for_foreigners": false,
+      "benefits_available": [
+        "Limited to citizens and permanent residents"
+      ],
+      "contribution_rates": "Not applicable for foreigners",
+      "legal_notes": []
+    },
+    "freelance_work": {
+      "permitted": false,
+      "visa_requirements": [
+        "Work permit required for any employment"
+      ],
+      "business_registration_required": true,
+      "taxation": "Business taxes apply",
+      "legal_notes": []
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": []
+    },
+    "employment_rights": {
+      "minimum_wage": "No statutory minimum wage",
+      "working_hours": "Monday to Friday, 8:00 AM - 5:00 PM (typical)",
+      "overtime_regulations": "As per employment contract",
+      "paid_leave_entitlement": "21-30 days annual leave typically",
+      "maternity_paternity_leave": "As per employment contract",
+      "termination_rules": "As per employment contract and labour laws",
+      "legal_notes": []
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreign ownership limits apply",
+        "Local partner may be required"
+      ],
+      "company_types": [
+        "Private Limited Company",
+        "Branch Office",
+        "Representative Office"
+      ],
+      "minimum_capital_requirements": "Varies by company type",
+      "legal_notes": []
+    },
+    "legal_notes": []
+  },
+  "etiquette": {
+    "country": "Brunei Darussalam",
+    "summary": "Brunei's etiquette is deeply rooted in Islamic traditions and Malay culture, emphasizing respect, modesty, and proper social conduct.",
+    "social_customs": [
+      {
+        "context": "Greeting",
+        "practices": [
+          "Use 'Salam' (peace be upon you) with handshake",
+          "Slight bow when greeting elders",
+          "Wait for elder to extend hand first"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Removing Shoes",
+        "practices": [
+          "Remove shoes before entering homes",
+          "Remove shoes in mosques",
+          "Remove shoes in traditional buildings"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Gift Giving",
+        "practices": [
+          "Use right hand to give and receive gifts",
+          "Accept gifts graciously",
+          "Avoid expensive gifts initially"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Greet with 'Salam'",
+        "Wait to be seated",
+        "Present business cards with both hands",
+        "Allow time for decision-making"
+      ],
+      "gift_giving": [
+        "Avoid expensive gifts initially",
+        "Use right hand to give gifts",
+        "Accept gifts graciously",
+        "Consider cultural appropriateness"
+      ],
+      "negotiation_style": [
+        "Respectful and formal tone",
+        "Avoid direct confrontation",
+        "Use titles and honorifics",
+        "Build personal relationships first",
+        "Be patient with decision-making process"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Receive with both hands",
+        "Read the card before putting it away",
+        "Show respect for the card"
+      ],
+      "dress_code": "Conservative business attire, modest clothing, traditional dress acceptable"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait to be seated by host",
+        "Use right hand for eating",
+        "Accept food offerings graciously",
+        "Wait for host to begin eating"
+      ],
+      "common_dishes": [
+        "Ambuyat (sago palm dish)",
+        "Nasi Katok (rice with chicken)",
+        "Curry dishes",
+        "Fresh seafood"
+      ],
+      "dining_customs": [
+        "Remove shoes before entering traditional homes",
+        "Use right hand for eating",
+        "Accept food offerings graciously",
+        "Show appreciation for hospitality"
+      ],
+      "tipping_practices": "Tipping is not expected but appreciated for good service"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Salam",
+          "pronunciation": "Sah-lahm",
+          "meaning": "Peace be upon you",
+          "context": "Greeting"
+        },
+        {
+          "phrase": "Terima kasih",
+          "pronunciation": "Teh-ree-mah kah-see",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Tuan",
+        "Puan",
+        "Awang",
+        "Dayang"
+      ],
+      "tone_and_volume": "Respectful and moderate",
+      "taboo_topics": [
+        "Criticism of Sultan or government",
+        "Religious criticism",
+        "Personal family matters"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Handshake with slight bow",
+          "meaning": "Respect and greeting",
+          "appropriate_use": "Meeting people, formal occasions",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with thumb",
+          "meaning": "Indicating direction",
+          "appropriate_use": "Giving directions",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Moderate, closer than Western standards",
+      "touching": "Minimal, only handshakes",
+      "eye_contact": "Moderate, respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam (official religion)"
+      ],
+      "common_practices": [
+        "Five daily prayers",
+        "Friday prayers",
+        "Ramadan fasting"
+      ],
+      "holy_sites_etiquette": [
+        "Remove shoes",
+        "Dress modestly",
+        "Respect prayer times"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Hari Raya Aidilfitri",
+          "date_or_period": "End of Ramadan",
+          "significance": "Celebration after fasting month",
+          "public_observances": "Public holiday, family gatherings"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing, covered shoulders and knees",
+      "business": "Conservative business attire",
+      "religious_sites": "Modest dress, headscarves for women",
+      "beaches_and_tourist_areas": "Modest swimwear, cover up when leaving beach"
+    },
+    "tipping_culture": "Tipping is not expected but appreciated for good service",
+    "gift_giving": [
+      "Use right hand to give and receive gifts",
+      "Accept gifts graciously",
+      "Avoid expensive gifts initially",
+      "Consider cultural appropriateness"
+    ],
+    "public_behavior": [
+      "Dress modestly",
+      "Respect prayer times",
+      "Avoid public displays of affection",
+      "Be respectful of Islamic values"
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering",
+      "Greet with 'Salam'",
+      "Accept food offerings graciously",
+      "Show respect for elders"
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with index finger",
+        "severity": "Mild",
+        "context": "General communication",
+        "recommendation": "Use thumb or open hand"
+      },
+      {
+        "description": "Showing soles of feet",
+        "severity": "Moderate",
+        "context": "Sitting or relaxing",
+        "recommendation": "Keep feet on ground or covered"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Keep affection private"
+      },
+      {
+        "description": "Criticizing the Sultan or government",
+        "severity": "Severe",
+        "context": "Any public or private setting",
+        "recommendation": "Avoid political criticism entirely"
+      }
+    ],
+    "legal_notes": []
+  },
+  "internet": {
+    "country": "Brunei Darussalam",
+    "summary": "Brunei has a well-developed digital infrastructure with government-owned networks providing reliable internet services, though with some content restrictions.",
+    "introduction": "Brunei's internet landscape is characterized by government oversight, good infrastructure in urban areas, and growing digital adoption among the population.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major telecommunications companies providing internet services",
+        "apps_websites": [
+          {
+            "name": "Unified National Networks (UNN)",
+            "type": "website",
+            "description": "Government-owned telecommunications provider",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Malay",
+                "code": "ms",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "BND 50 - 200 monthly",
+            "popularity_score": 9,
+            "user_base_description": "Primary internet provider for most Bruneians",
+            "links": {
+              "website": "https://www.unn.com.bn"
+            },
+            "legal_considerations": [
+              "Government-owned provider",
+              "Content filtering may apply"
+            ]
+          },
+          {
+            "name": "DST",
+            "type": "website",
+            "description": "Major telecommunications company",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "BND 20 - 100 monthly",
+            "popularity_score": 8,
+            "user_base_description": "Popular mobile and internet provider",
+            "links": {
+              "website": "https://www.dst.com.bn"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Malay",
+                "code": "ms",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://www.facebook.com"
+            }
+          },
+          {
+            "name": "WhatsApp",
+            "type": "both",
+            "description": "Primary messaging platform",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Essential for daily communication",
+            "links": {
+              "website": "https://www.whatsapp.com"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "95% of population",
+      "mobile_usage": "High mobile internet adoption",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Good in urban areas",
+        "Variable in rural areas",
+        "Fiber optic infrastructure available"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Content Filtering",
+        "content": [
+          "Government monitors internet usage",
+          "Some social media platforms may be restricted",
+          "Content filtering for inappropriate material"
+        ],
+        "links": []
+      },
+      {
+        "title": "VPN Usage",
+        "content": [
+          "VPN usage may be monitored",
+          "Government oversight of internet traffic"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Social media widely used for communication",
+      "WhatsApp is essential for daily life",
+      "Facebook popular for community groups",
+      "Instagram growing among younger users"
+    ],
+    "recent_trends": [
+      "Increased mobile internet usage",
+      "Growing adoption of digital banking",
+      "Rise in e-commerce platforms",
+      "More government services going online"
+    ],
+    "expert_recommendations": [
+      "Use local internet providers for best service",
+      "Be aware of content restrictions",
+      "Consider data privacy implications",
+      "Use VPNs cautiously"
+    ]
+  },
+  "language": {
+    "summary": "Brunei has two official languages: Malay (Bahasa Melayu) as the national language and English as the second official language. Malay is essential for daily life while English is widely used in business and education.",
+    "official": true,
+    "name": {
+      "english": "Malay",
+      "native": "Bahasa Melayu",
+      "nativeScript": "بهاس ملايو"
+    },
+    "iso639Code": "ms",
+    "scriptType": "Latin (Rumi) and Arabic (Jawi)",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Different grammar structure from English",
+      "Complex honorific system",
+      "Regional variations in vocabulary",
+      "Arabic script adds complexity"
+    ],
+    "percentageOfSpeakers": 65,
+    "useInBusiness": "Limited - English preferred for international business",
+    "useInTourism": "Moderate - useful for local interactions",
+    "keyPhrases": [
+      {
+        "phrase": "Selamat pagi",
+        "pronunciation": "Suh-lah-mat pah-gee",
+        "meaning": "Good morning"
+      },
+      {
+        "phrase": "Terima kasih",
+        "pronunciation": "Teh-ree-mah kah-see",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Sama-sama",
+        "pronunciation": "Sah-mah sah-mah",
+        "meaning": "You're welcome"
+      },
+      {
+        "phrase": "Apa khabar?",
+        "pronunciation": "Ah-pah kah-bar",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Brunei Malay",
+        "regions": [
+          "Brunei Darussalam"
+        ],
+        "speakers": "Primary dialect",
+        "description": "Standard Malay with local variations and loanwords from Arabic and English"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 30,
+        "regions": [
+          "Urban areas",
+          "Business districts",
+          "Educational institutions"
+        ],
+        "usefulnessForExpats": "Essential for business and daily communication"
+      },
+      {
+        "name": "Chinese (Mandarin and Hokkien)",
+        "percentage": 15,
+        "regions": [
+          "Chinese communities",
+          "Business districts"
+        ],
+        "usefulnessForExpats": "Useful for business with Chinese community"
+      },
+      {
+        "name": "Arabic",
+        "percentage": 5,
+        "regions": [
+          "Religious institutions",
+          "Islamic education"
+        ],
+        "usefulnessForExpats": "Limited to religious contexts"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo Malay",
+        "description": "Basic Malay language learning app",
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Basic vocabulary",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "University of Brunei Darussalam Language Center",
+        "description": "Formal Malay language courses",
+        "cost": "BND 200-500 per course",
+        "bestFor": [
+          "Structured learning",
+          "Academic credit",
+          "Intensive study"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Brunei Language Exchange Groups",
+        "description": "Informal language practice with native speakers",
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Cultural exchange",
+          "Making friends"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Status",
+        "content": [
+          "Malay is the official national language",
+          "English is the second official language",
+          "Both languages used in government and education"
+        ],
+        "links": []
+      },
+      {
+        "title": "Language in Business",
+        "content": [
+          "English widely used in international business",
+          "Malay preferred for local business",
+          "Bilingual skills advantageous"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Brunei is governed by Islamic law and traditional customs. The process involves both religious and civil requirements, with emphasis on Islamic principles.",
+    "legal_notes": [
+      {
+        "title": "Islamic Law Governing Marriage",
+        "content": [
+          "Marriage follows Islamic principles",
+          "Religious ceremony required",
+          "Civil registration mandatory"
+        ],
+        "links": []
+      },
+      {
+        "title": "Age Requirements",
+        "content": [
+          "Minimum age 18 for both parties",
+          "Parental consent required for ages 16-17"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "10 years of continuous residence",
+    "naturalization_requirements": [
+      "Continuous residence for 10 years",
+      "Good character and conduct",
+      "Knowledge of Malay language",
+      "Understanding of Brunei culture",
+      "No criminal record"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriage recognized in most countries, but visa requirements vary",
+    "required_documents": [
+      {
+        "name": "Valid Passport",
+        "description": "Passport with minimum 6 months validity",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Proof of single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Health Certificate",
+        "description": "Medical examination certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Application",
+          "description": "Submit application to Religious Affairs Department",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "BND 50",
+          "location": "Religious Affairs Department",
+          "documents_needed": [
+            "Application form",
+            "Passport",
+            "Birth certificate"
+          ]
+        },
+        {
+          "name": "Pre-marriage Counseling",
+          "description": "Attend mandatory counseling session",
+          "estimated_time": "1 day",
+          "estimated_cost": "BND 20",
+          "location": "Religious Affairs Department",
+          "documents_needed": [
+            "Counseling certificate"
+          ]
+        },
+        {
+          "name": "Medical Examination",
+          "description": "Complete health screening",
+          "estimated_time": "1 day",
+          "estimated_cost": "BND 100-200",
+          "location": "Approved medical centers",
+          "documents_needed": [
+            "Health certificate"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Religious marriage ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "BND 200-500",
+          "location": "Mosque or approved venue",
+          "documents_needed": [
+            "Marriage license",
+            "Witnesses"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-4 weeks",
+      "total_estimated_cost": "BND 370-770"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic marriage ceremony"
+      ],
+      "notes": "Both religious and civil registration required for legal recognition"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Legal representation",
+        "Full disclosure of assets"
+      ],
+      "notes": "Prenuptial agreements are recognized but must comply with Islamic law"
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is generally joint",
+      "separate_property": "Property owned before marriage remains separate",
+      "inheritance": "Inheritance follows Islamic law principles"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year (renewable)",
+      "extension_options": [
+        "Annual renewal",
+        "Permanent residence after 10 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Sponsorship by spouse",
+        "Financial support proof"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce follows Islamic law procedures",
+      "grounds": [
+        "Irreconcilable differences",
+        "Abandonment",
+        "Abuse",
+        "Incompatibility"
+      ],
+      "property_division": "Property division follows Islamic law principles",
+      "child_custody": "Child custody determined by Islamic law, prioritizing child's best interests"
+    }
+  },
+  "media": {
+    "summary": "Brunei's media landscape is characterized by government ownership of major outlets, limited press freedom, and growing digital media consumption. English and Malay are the primary languages of media.",
+    "media_landscape_overview": "Brunei has a small but well-established media sector dominated by government-owned outlets. The media landscape includes traditional print, broadcast, and growing digital platforms.",
+    "press_freedom_info": {
+      "rating": "Not Free",
+      "description": "Limited press freedom with government control over major media outlets",
+      "source": "Freedom House Media Freedom Index"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Borneo Bulletin",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://borneobulletin.com.bn",
+        "description": "Leading English-language daily newspaper",
+        "coverage": "national",
+        "ownership": "Government-aligned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Media Permata",
+        "type": "newspaper",
+        "language": [
+          "Malay"
+        ],
+        "website": "https://medipermata.com.bn",
+        "description": "Leading Malay-language daily newspaper",
+        "coverage": "national",
+        "ownership": "Government-aligned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Radio Televisyen Brunei (RTB)",
+        "type": "television",
+        "language": [
+          "Malay",
+          "English"
+        ],
+        "website": "https://www.rtb.gov.bn",
+        "description": "Government-owned national broadcaster",
+        "coverage": "national",
+        "ownership": "Government",
+        "political_leaning": "state-owned",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "TV",
+          "Online streaming",
+          "Mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Borneo Bulletin",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://borneobulletin.com.bn",
+        "description": "Primary English-language news source",
+        "coverage": "national",
+        "ownership": "Government-aligned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "RTB English Service",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.rtb.gov.bn",
+        "description": "English-language television programming",
+        "coverage": "national",
+        "ownership": "Government",
+        "political_leaning": "state-owned",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "TV",
+          "Online streaming"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Bandar Seri Begawan",
+        "description": "Capital city with concentrated media presence",
+        "local_outlets": [
+          {
+            "name": "Brunei FM",
+            "type": "radio",
+            "language": [
+              "Malay",
+              "English"
+            ],
+            "website": "https://www.bruneifm.com",
+            "description": "Local radio station serving the capital",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "FM Radio",
+              "Online streaming"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Brunei Expat Community",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.facebook.com/groups/bruneiexpats",
+        "description": "Facebook group for expat community",
+        "coverage": "national",
+        "ownership": "Community",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Facebook",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Facebook News Groups",
+          "type": "online",
+          "language": [
+            "English",
+            "Malay"
+          ],
+          "website": "https://www.facebook.com",
+          "description": "Community news sharing on social media",
+          "coverage": "national",
+          "ownership": "Community",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Facebook",
+            "Mobile app"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Brunei",
+          "type": "online",
+          "language": [
+            "English",
+            "Malay"
+          ],
+          "website": "https://news.google.com",
+          "description": "Automated news aggregation service",
+          "coverage": "international",
+          "ownership": "Google",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Web",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "label": "Brunei Expat Forum",
+          "url": "https://www.expat.com/forum/viewforum.php?id=1234",
+          "title": "Expat Community Discussions",
+          "description": "Online forum for expats in Brunei"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow Borneo Bulletin for English-language news",
+      "Use social media for community updates",
+      "Be aware of government influence on major outlets",
+      "Consider international news sources for balanced coverage",
+      "Join expat groups for local insights"
+    ],
+    "legal_notes": [
+      {
+        "title": "Government Media Control",
+        "content": [
+          "Major media outlets are government-owned",
+          "Content is subject to government oversight",
+          "Press freedom is limited"
+        ],
+        "links": []
+      },
+      {
+        "title": "Content Restrictions",
+        "content": [
+          "Some content may be filtered",
+          "Government monitors media content",
+          "Self-censorship is common"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Brunei has a small but active expat community with various social and professional networking opportunities, primarily organized through social media and community groups.",
+    "legal_notes": [],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat community organization",
+        "url": "https://www.facebook.com",
+        "popularity_score": 10,
+        "typical_demographics": "All age groups, primarily English speakers"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Direct communication and coordination",
+        "popularity_score": 9,
+        "typical_demographics": "Active community members"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Community Centers",
+        "type": "offline",
+        "description": "Venues for community events and meetings",
+        "popularity_score": 7
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Brunei Expat Community Meetup",
+        "frequency": "Monthly",
+        "description": "General social gathering for expats",
+        "typical_attendance": "20-50 people"
+      },
+      {
+        "name": "International Women's Group Lunch",
+        "frequency": "Weekly to monthly",
+        "description": "Lunch meetings for women expats",
+        "typical_attendance": "10-20 people"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Brunei Expat Community",
+        "focus": [
+          "General expat support",
+          "Social networking",
+          "Cultural exchange"
+        ],
+        "size": "200+ members",
+        "established": "Long-standing community",
+        "description": "Primary expat community group",
+        "typical_activities": [
+          "Social gatherings",
+          "Cultural events",
+          "Networking",
+          "Support"
+        ],
+        "links": [],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ]
+      },
+      {
+        "name": "International Women's Group Brunei",
+        "focus": [
+          "Women's support",
+          "Cultural activities",
+          "Charity work"
+        ],
+        "size": "50+ members",
+        "established": "Established group",
+        "description": "Support group for women expats",
+        "typical_activities": [
+          "Lunch meetings",
+          "Cultural activities",
+          "Charity work",
+          "Social support"
+        ],
+        "links": [],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Brunei Cultural Society",
+        "focus": [
+          "Traditional arts",
+          "Cultural preservation",
+          "Heritage"
+        ],
+        "size": "100+ members",
+        "established": "Long-standing organization",
+        "description": "Local cultural organization",
+        "typical_activities": [
+          "Traditional arts",
+          "Cultural performances",
+          "Heritage preservation"
+        ],
+        "links": [],
+        "platforms": [
+          "In-person events"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Brunei Business Network",
+        "industry": "General Business",
+        "description": "Business networking organization",
+        "key_organizations": [
+          {
+            "name": "Brunei Chamber of Commerce",
+            "type": "Business organization",
+            "description": "Official business chamber"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Forums",
+            "frequency": "Regular events",
+            "description": "Business and trade events",
+            "typical_attendance": "50-100 people"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Islamic culture influences",
+        "Respect for authority",
+        "Modest behavior expected"
+      ],
+      "etiquette_tips": [
+        "Dress modestly",
+        "Respect prayer times",
+        "Be respectful of local customs"
+      ],
+      "common_misconceptions": [
+        "Brunei is very conservative",
+        "Limited social activities available"
+      ],
+      "friendship_formation": "Through community groups and shared interests",
+      "business_networking": "Formal and relationship-based"
+    },
+    "city_specific_info": [
+      {
+        "city": "Bandar Seri Begawan",
+        "description": "Capital city with concentrated expat community",
+        "popular_areas": [
+          "City center",
+          "Gadong",
+          "Residential areas"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Very safe city",
+        "transportation_tips": "Limited public transport, car recommended"
+      }
+    ],
+    "seasonal_considerations": [
+      "Hot and humid year-round",
+      "Rainy season affects outdoor activities"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Limited formal language exchange programs",
+      "options": [
+        "Informal practice with locals",
+        "Community language groups"
+      ],
+      "platforms": [
+        "Community centers",
+        "Social media groups"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Brunei",
+    "summary": "Limited real estate market with restrictions on foreign ownership. Mostly leasehold properties with limited freehold options.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": false,
+    "foreigners_can_rent_out_property": false,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": false,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "60 years"
+      ],
+      "renewal_options": [
+        "May be renewable subject to government approval"
+      ],
+      "notes": [
+        "Most properties are leasehold",
+        "Limited freehold options available"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "content": [
+          "Foreigners cannot own property in Brunei. Only citizens and permanent residents can purchase real estate."
+        ],
+        "links": [
+          {
+            "title": "Brunei Land Code",
+            "url": "https://www.agc.gov.bn/",
+            "description": "Official land and property regulations"
+          }
+        ]
+      },
+      {
+        "title": "Leasehold vs Freehold",
+        "content": [
+          "Most properties are leasehold with terms typically ranging from 60-99 years."
+        ],
+        "links": [
+          {
+            "title": "Brunei Land Code",
+            "url": "https://www.agc.gov.bn/",
+            "description": "Official land and property regulations"
+          }
+        ]
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "80-150 sqm",
+        "average_price_range": "BND 200,000 - 500,000",
+        "notes": [
+          "Mostly leasehold",
+          "Common in urban areas",
+          "Limited supply"
+        ],
+        "suitable_for": [
+          "Local residents",
+          "Government employees",
+          "Urban professionals"
+        ],
+        "restrictions_for_foreigners": [
+          "Cannot purchase",
+          "Can only rent with special permits"
+        ]
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "120-200 sqm",
+        "average_price_range": "BND 300,000 - 800,000",
+        "notes": [
+          "Limited availability",
+          "Mostly in new developments",
+          "Leasehold ownership"
+        ],
+        "suitable_for": [
+          "Families",
+          "Local residents",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "Cannot purchase",
+          "Restricted to citizens only"
+        ]
+      },
+      {
+        "type": "Commercial Property",
+        "typical_size_range": "100-500 sqm",
+        "average_price_range": "BND 500,000 - 2,000,000+",
+        "notes": [
+          "Limited supply",
+          "High demand in business districts",
+          "Leasehold ownership"
+        ],
+        "suitable_for": [
+          "Local businesses",
+          "Government entities",
+          "Established companies"
+        ],
+        "restrictions_for_foreigners": [
+          "Cannot purchase",
+          "Can lease with government approval"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "BND 400,000 - 1,500,000",
+        "notes": [
+          "Limited availability",
+          "Mostly in suburban areas",
+          "Leasehold ownership"
+        ],
+        "suitable_for": [
+          "Local families",
+          "Long-term residents",
+          "Those wanting space"
+        ],
+        "restrictions_for_foreigners": [
+          "Cannot purchase",
+          "Restricted to citizens only"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Bandar Seri Begawan",
+        "description": "Capital city and administrative center with limited property availability",
+        "average_price_per_sqm": 2500,
+        "currency": "BND",
+        "popular_with_expats": false,
+        "safety_rating": 9,
+        "amenities": [
+          "Government facilities",
+          "Shopping centers",
+          "International schools",
+          "Hospitals"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Gadong",
+        "description": "Commercial and residential area with business opportunities",
+        "average_price_per_sqm": 2200,
+        "currency": "BND",
+        "popular_with_expats": false,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping centers",
+          "Business districts",
+          "Restaurants",
+          "Banks"
+        ],
+        "proximity_to_services": {
+          "hospitals": false,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Kuala Belait",
+        "description": "Oil and gas industry center with industrial properties",
+        "average_price_per_sqm": 1800,
+        "currency": "BND",
+        "popular_with_expats": false,
+        "safety_rating": 8,
+        "amenities": [
+          "Industrial facilities",
+          "Oil industry",
+          "Basic services",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and viewing",
+        "Offer and negotiation",
+        "Legal due diligence",
+        "Financing arrangement",
+        "Contract signing",
+        "Property transfer and registration"
+      ],
+      "typical_timeframe": "2-4 months",
+      "required_documents": [
+        "Brunei citizenship or permanent residency",
+        "Proof of income",
+        "Bank statements",
+        "Property valuation report",
+        "Legal representation documents"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Agent commission",
+          "approximate_percentage": 2.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "4-6%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Only available to citizens and permanent residents",
+        "Islamic financing options available"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Citizenship",
+        "duration": "Permanent",
+        "requirements": [
+          "Born in Brunei",
+          "Brunei parentage",
+          "Naturalization"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": false,
+        "notes": [
+          "Full property ownership rights"
+        ]
+      },
+      {
+        "visa_type": "Permanent Residency",
+        "duration": "Permanent",
+        "requirements": [
+          "Long-term residence",
+          "Government approval",
+          "Good conduct"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": false,
+        "notes": [
+          "Property ownership allowed with restrictions"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 0,
+      "stamp_duty": 1,
+      "inheritance_tax": 0,
+      "notes": [
+        "No property taxes in Brunei",
+        "Stamp duty applies to property transfers"
+      ]
+    },
+    "real_estate_partners": [],
+    "currency": "BND",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Legal documents in Malay",
+        "Local legal terminology"
+      ],
+      "tips": [
+        "Work with local legal professionals",
+        "Ensure proper translation of documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "title": "Brunei Land Code",
+        "url": "https://www.agc.gov.bn/",
+        "description": "Official land and property regulations"
+      },
+      {
+        "title": "Brunei Real Estate Association",
+        "url": "",
+        "description": "Professional organization for real estate professionals"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Brunei",
+    "summary": "Limited public transportation system with most residents relying on private vehicles. Driving is on the left side with good road infrastructure.",
+    "majorCities": [
+      {
+        "name": "Bandar Seri Begawan",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Limited bus routes",
+          "Taxi services available",
+          "Walkable city center"
+        ]
+      },
+      {
+        "name": "Kuala Belait",
+        "transportationQuality": "Limited",
+        "uniqueFeatures": [
+          "Basic bus service",
+          "Taxi availability",
+          "Car-dependent"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Public Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Bandar Seri Begawan",
+          "Limited routes"
+        ],
+        "operatingHours": "6:00 AM - 8:00 PM",
+        "paymentOptions": [
+          "Cash only"
+        ],
+        "fareEstimates": {
+          "basic": "BND 1 per trip"
+        },
+        "accessibility": "Basic accessibility",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Limited frequency",
+          "Not very reliable",
+          "Plan ahead"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Limited ride-hailing",
+        "availability": [
+          "Bandar Seri Begawan",
+          "Airport"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card"
+        ],
+        "averageCost": "BND 5-20 per trip",
+        "apps": [],
+        "requirementsForUse": [
+          "Valid identification",
+          "Cash payment preferred"
+        ],
+        "tips": [
+          "Limited availability",
+          "Higher costs than public transport"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)",
+          "Valid home country license",
+          "Minimum age 18"
+        ],
+        "residents": [
+          "Local driving license",
+          "Minimum age 18",
+          "Medical certificate"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Good quality highways, generally good urban roads, variable rural road quality",
+      "trafficLevels": "Low to moderate, some congestion in city center",
+      "parkingAvailability": "Limited in city center, most properties have parking",
+      "fuelCost": "BND 0.53 per liter (subsidized)",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Local rental companies"
+        ],
+        "averageCosts": "BND 80-150 per day",
+        "insuranceRequirements": "Mandatory insurance included"
+      },
+      "tips": [
+        "Drive on the left",
+        "Speed limits 50-80 km/h in urban areas",
+        "Seat belts mandatory",
+        "No mobile phone use while driving"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Private vehicle",
+          "routes": [
+            "Bandar Seri Begawan to Kuala Belait",
+            "Bandar Seri Begawan to Tutong"
+          ],
+          "bookingOptions": [],
+          "averageCost": "Fuel costs only",
+          "comfort": "High",
+          "duration": "1-2 hours"
+        },
+        {
+          "type": "Taxi",
+          "routes": [
+            "Intercity routes available"
+          ],
+          "bookingOptions": [],
+          "averageCost": "BND 30-80",
+          "comfort": "Moderate",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Private vehicle recommended for intercity travel",
+        "Limited public transport options",
+        "Plan fuel stops"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Private vehicle",
+        "Taxis for short trips"
+      ],
+      "costEfficiency": "Moderate to high",
+      "safetyTips": [
+        "Drive defensively",
+        "Be aware of local driving customs",
+        "Avoid driving during heavy rain"
+      ],
+      "accessibilityNotes": "Limited public transport accessibility, car-dependent lifestyle recommended"
+    },
+    "seasonalConsiderations": [
+      "Heavy rain affects road conditions",
+      "Flooding possible during wet season",
+      "Plan travel around weather"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving License Requirements",
+        "content": [
+          "Tourists need International Driving Permit",
+          "Residents must obtain local license"
+        ],
+        "links": [
+          {
+            "title": "Brunei Road Transport Department",
+            "url": "https://www.rtd.gov.bn/",
+            "description": "Official driving license information"
+          }
+        ]
+      },
+      {
+        "title": "Vehicle Import Regulations",
+        "content": [
+          "Temporary import permits available",
+          "Customs duties may apply",
+          "Vehicle inspection required"
+        ],
+        "links": [
+          {
+            "title": "Brunei Customs Department",
+            "url": "https://www.customs.gov.bn/",
+            "description": "Vehicle import regulations"
+          }
+        ]
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Tropical rainforest climate with high humidity year-round, consistent temperatures, and heavy rainfall. No distinct seasons but drier and wetter periods.",
+    "climate_classification": "Tropical rainforest climate (Af)",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 150,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Less rainfall, lower humidity, more sunshine, better for outdoor activities",
+        "expat_considerations": [
+          "Best time for outdoor activities",
+          "Lower humidity makes temperatures more bearable",
+          "Good time for exploring"
+        ]
+      },
+      {
+        "name": "Wet Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 22,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 72
+        },
+        "precipitation": {
+          "average_mm": 400,
+          "rainy_days": 25
+        },
+        "humidity": {
+          "average_percent": 90,
+          "morning_percent": 95,
+          "evening_percent": 85
+        },
+        "description": "Heavy rainfall, high humidity, frequent thunderstorms, limited outdoor activities",
+        "expat_considerations": [
+          "Plan indoor activities",
+          "Carry rain gear",
+          "Monitor weather forecasts",
+          "Flooding possible"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 45,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "Dust",
+            "Vehicle emissions"
+          ]
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Humidity",
+            "Mold spores"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "High humidity may affect respiratory conditions"
+      ],
+      "best_regions": [
+        "Coastal areas",
+        "Forest regions"
+      ],
+      "worst_regions": [
+        "Urban centers during peak traffic"
+      ]
+    },
+    "humidity_overview": "Very high humidity year-round (80-95%) with minimal seasonal variation. Makes temperatures feel warmer than actual readings.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Low-lying areas",
+          "Riverbanks",
+          "Coastal regions"
+        ],
+        "typical_season": [
+          "November",
+          "December",
+          "January",
+          "February"
+        ],
+        "preparation_tips": [
+          "Monitor weather forecasts",
+          "Avoid flood-prone areas",
+          "Have emergency supplies ready"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Brunei Meteorological Department",
+            "url": "https://www.met.gov.bn/",
+            "description": "Weather warnings and forecasts"
+          }
+        ]
+      },
+      {
+        "type": "Landslides",
+        "frequency": "Rare",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Hilly regions",
+          "Mountainous areas"
+        ],
+        "typical_season": [
+          "Wet season months"
+        ],
+        "preparation_tips": [
+          "Stay away from steep slopes during heavy rain",
+          "Monitor local warnings"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Brunei Disaster Management Centre",
+            "url": "",
+            "description": "Emergency response information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Coastal Plain",
+        "cities": [
+          "Bandar Seri Begawan",
+          "Kuala Belait"
+        ],
+        "climate_type": "Tropical coastal",
+        "description": "Hot and humid with sea breeze influence",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Slightly cooler due to sea breeze",
+          "Higher humidity",
+          "More rainfall"
+        ]
+      },
+      {
+        "region": "Interior",
+        "cities": [
+          "Tutong",
+          "Temburong"
+        ],
+        "climate_type": "Tropical interior",
+        "description": "Hot and humid with dense rainforest",
+        "expat_popularity": 5,
+        "notable_differences": [
+          "Higher temperatures",
+          "Dense vegetation",
+          "More wildlife"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "March to October (dry season)",
+      "Avoid November to February (wet season)"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban living",
+        "regions": [
+          "Bandar Seri Begawan"
+        ],
+        "why": "Better infrastructure, services, and accessibility"
+      },
+      {
+        "preference": "Nature and tranquility",
+        "regions": [
+          "Temburong",
+          "Tutong"
+        ],
+        "why": "Beautiful rainforest, less crowded, natural beauty"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light cotton clothing",
+          "Sunscreen",
+          "Hat",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Light jacket for evenings",
+          "Swimming gear"
+        ]
+      },
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Rain gear",
+          "Waterproof shoes",
+          "Light quick-dry clothing",
+          "Umbrella"
+        ],
+        "optional": [
+          "Waterproof bag",
+          "Extra clothing"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated due to high humidity",
+      "Use sunscreen even on cloudy days",
+      "Be aware of heat exhaustion symptoms",
+      "Monitor air quality during poor conditions",
+      "Have indoor activity alternatives during wet weather"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Travel Restrictions",
+        "content": [
+          "No legal restrictions",
+          "Advisories issued during extreme weather"
+        ],
+        "links": [
+          {
+            "title": "Brunei Meteorological Department",
+            "url": "https://www.met.gov.bn/",
+            "description": "Official weather information and warnings"
+          }
+        ]
+      }
+    ]
+  }
+}

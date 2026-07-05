@@ -1,0 +1,2861 @@
+{
+  "country_code": "ID",
+  "country": "Indonesia",
+  "banking": {
+    "country_code": "ID",
+    "country": "Indonesia",
+    "summary": "Indonesia's banking system is well-developed with a mix of local and international banks offering a range of services suitable for expatriates. While English is not universally spoken, many banks in major cities provide English support.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "KITAS",
+        "eligible_for_accounts": [
+          "savings",
+          "checking"
+        ],
+        "additional_documents": [
+          "Proof of residence",
+          "Tax identification number"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [],
+        "additional_documents": []
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "KITAS or KITAP",
+      "Proof of address",
+      "Tax identification number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Australia",
+        "United States",
+        "United Kingdom"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign asset reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "Saya ingin membuka rekening bank.",
+          "translation": "I would like to open a bank account.",
+          "pronunciation": "sah-yah ee-neen meh-BOO-kah reh-KEN-ing bahnk"
+        },
+        {
+          "phrase": "Berapa biaya transfer internasional?",
+          "translation": "What is the fee for international transfers?",
+          "pronunciation": "beh-RAH-pah BEE-yah trans-FER in-ter-NAH-see-oh-nal"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Cash is still widely used in Indonesia, though card payments are becoming more common.",
+      "Bank branches in major cities often have English-speaking staff, but this may not be the case in rural areas."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners must comply with Indonesian tax laws and may be required to report foreign income."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank Central Asia (BCA)",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.bca.co.id",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000000,
+          "checking": 5000000,
+          "currency": "IDR"
+        },
+        "account_types": [
+          "savings",
+          "checking",
+          "fixed deposit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "KITAS",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Jakarta",
+          "Bali",
+          "Surabaya"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 50000,
+          "international_transfer_outgoing": 250000,
+          "international_transfer_incoming": 100000,
+          "atm_withdrawal_domestic": 7500,
+          "atm_withdrawal_international": 50000,
+          "currency": "IDR"
+        },
+        "locations": {
+          "headquarters": "Jakarta",
+          "branch_locator_url": "https://www.bca.co.id/en/Branch-Locator"
+        },
+        "legal_notes": [
+          {
+            "note": "BCA requires a minimum balance to avoid monthly fees."
+          }
+        ]
+      },
+      {
+        "name": "HSBC Indonesia",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.co.id",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 5000000,
+          "checking": 10000000,
+          "currency": "IDR"
+        },
+        "account_types": [
+          "savings",
+          "checking",
+          "multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "KITAS",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Jakarta",
+          "Bali"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 100000,
+          "international_transfer_outgoing": 300000,
+          "international_transfer_incoming": 150000,
+          "atm_withdrawal_domestic": 10000,
+          "atm_withdrawal_international": 60000,
+          "currency": "IDR"
+        },
+        "locations": {
+          "headquarters": "Jakarta",
+          "branch_locator_url": "https://www.hsbc.co.id/en-id/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "HSBC offers multi-currency accounts suitable for expats."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Indonesian cuisine is a vibrant mix of flavors and influences, reflecting its diverse culture and history. Known for its rich spices and bold flavors, Indonesian food offers a wide range of dishes that cater to various tastes and dietary needs. From street food to high-end dining, Indonesia provides a culinary experience that is both unique and accessible to expatriates.",
+    "cost_of_living": {
+      "budget_meal": "IDR 20,000 - 50,000",
+      "mid_range_meal": "IDR 100,000 - 250,000",
+      "high_end_meal": "IDR 500,000 and above",
+      "grocery_comparison": "Grocery prices are generally lower than in Western countries, with local products being very affordable."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Java",
+        "description": "Java is known for its sweet and mild flavors, often using palm sugar and coconut milk.",
+        "signature_dishes": [
+          {
+            "name": "Gudeg",
+            "description": "A sweet jackfruit stew cooked with coconut milk and palm sugar.",
+            "typical_price_range": "IDR 30,000 - 60,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian"
+            ],
+            "image_url": "https://example.com/gudeg.jpg"
+          },
+          {
+            "name": "Soto",
+            "description": "A traditional soup made with turmeric, chicken, and vegetables.",
+            "typical_price_range": "IDR 20,000 - 40,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Gluten-free"
+            ],
+            "image_url": "https://example.com/soto.jpg"
+          }
+        ]
+      },
+      {
+        "region": "Bali",
+        "description": "Balinese cuisine is known for its use of fresh herbs and spices, often featuring pork and seafood.",
+        "signature_dishes": [
+          {
+            "name": "Babi Guling",
+            "description": "Roast suckling pig seasoned with a blend of Balinese spices.",
+            "typical_price_range": "IDR 50,000 - 100,000",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains pork"
+            ],
+            "image_url": "https://example.com/babiguling.jpg"
+          },
+          {
+            "name": "Lawar",
+            "description": "A traditional mix containing fine chopped meat, vegetables, grated coconut, and spices.",
+            "typical_price_range": "IDR 30,000 - 60,000",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat"
+            ],
+            "image_url": "https://example.com/lawar.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Coconut milk",
+      "Chili",
+      "Turmeric",
+      "Galangal",
+      "Palm sugar"
+    ],
+    "common_cooking_methods": [
+      "Stir-frying",
+      "Grilling",
+      "Steaming",
+      "Boiling"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are available, though not as common in traditional dishes.",
+        "common_options": [
+          "Tempeh",
+          "Tofu",
+          "Sayur Lodeh"
+        ],
+        "challenges": [
+          "Fish sauce and shrimp paste are common ingredients"
+        ],
+        "tips": [
+          "Ask for 'tanpa daging' (without meat) when ordering."
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Halal food is widely available due to the large Muslim population.",
+        "common_options": [
+          "Nasi Goreng",
+          "Sate Ayam"
+        ],
+        "challenges": [
+          "Some regions, like Bali, may have more pork-based dishes"
+        ],
+        "tips": [
+          "Look for 'Halal' certification in restaurants."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables before consumption",
+        "Ensure meat is thoroughly cooked"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Avoid raw foods"
+      ],
+      "water_safety": "Tap water is not safe to drink; use bottled or filtered water.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "RSUP Dr. Cipto Mangunkusumo",
+          "Siloam Hospitals"
+        ],
+        "poison_control": "112"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Western",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Generally more expensive than local food",
+        "notable_restaurants": [
+          {
+            "name": "Union",
+            "location": "Jakarta",
+            "price_range": "IDR 150,000 - 300,000",
+            "description": "A popular spot for Western-style brunch and pastries."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Japanese",
+        "availability": "Common in urban areas",
+        "price_comparison": "Comparable to Western cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Sushi Tei",
+            "location": "Jakarta",
+            "price_range": "IDR 100,000 - 250,000",
+            "description": "A well-known chain offering a wide variety of sushi."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Hypermart",
+        "Carrefour",
+        "Super Indo"
+      ],
+      "local_markets": [
+        {
+          "name": "Pasar Mayestik",
+          "location": "Jakarta",
+          "specialty": "Textiles and fresh produce",
+          "operating_hours": "6 AM - 6 PM"
+        },
+        {
+          "name": "Ubud Market",
+          "location": "Bali",
+          "specialty": "Local crafts and food",
+          "operating_hours": "8 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are cheaper, imported goods are more expensive.",
+      "online_options": [
+        "HappyFresh",
+        "GoMart"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Use your right hand to eat or pass food",
+        "Sharing dishes is common"
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; 5-10% is customary.",
+      "table_manners": [
+        "Wait to be seated",
+        "Do not start eating until the host invites you"
+      ],
+      "cultural_notes": [
+        "Indonesians often eat with their hands, especially in traditional settings."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season",
+        "foods": [
+          "Bakso",
+          "Soto Ayam"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "foods": [
+          "Es Campur",
+          "Rujak"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Paon Bali Cooking Class",
+        "location": "Ubud, Bali",
+        "focus": "Traditional Balinese cuisine",
+        "price_range": "IDR 350,000 - 500,000",
+        "languages_offered": [
+          "English",
+          "Indonesian"
+        ]
+      },
+      {
+        "name": "Jakarta Cooking Class",
+        "location": "Jakarta",
+        "focus": "Indonesian street food",
+        "price_range": "IDR 300,000 - 450,000",
+        "languages_offered": [
+          "English",
+          "Indonesian"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "GoFood",
+      "GrabFood"
+    ]
+  },
+  "cultural": {
+    "country": "Indonesia",
+    "summary": "Indonesia is a culturally rich and diverse country with a wide array of cultural events and traditions. The country's cultural calendar is filled with religious festivals, national holidays, and regional celebrations that offer expatriates numerous opportunities to engage and integrate into the local culture.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Javanese",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Hari Kemerdekaan",
+        "description": "Celebrates Indonesia's independence from Dutch colonial rule in 1945.",
+        "date": {
+          "fixed_date": "August 17",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National pride and unity",
+        "typical_activities": [
+          "Flag hoisting ceremonies",
+          "Parades",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local events and parades",
+            "Wear red and white, the national colors"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Bali Arts Festival",
+        "local_name": "Pesta Kesenian Bali",
+        "description": "An annual celebration of Balinese art and culture, featuring performances, exhibitions, and parades.",
+        "date": {
+          "date_description": "June - July (dates vary annually)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Preservation and promotion of Balinese culture",
+        "typical_activities": [
+          "Traditional dance performances",
+          "Art exhibitions",
+          "Cultural parades"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Bali"
+          ],
+          "main_celebration_locations": [
+            "Denpasar"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect local customs and traditions",
+            "Participate in workshops and events"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Toraja Funeral Ceremony",
+        "local_name": "Rambu Solo",
+        "description": "A traditional Torajan funeral ceremony that is both a cultural and social event.",
+        "date": {
+          "date_description": "Dates vary based on family arrangements"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Honoring the deceased and celebrating their life",
+        "typical_activities": [
+          "Buffalo sacrifices",
+          "Traditional dances",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Tana Toraja"
+          ],
+          "main_celebration_locations": [
+            "Rantepao"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Be respectful of the solemnity of the event",
+            "Photography may be restricted"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Nyepi",
+        "local_name": "Hari Raya Nyepi",
+        "description": "The Balinese Day of Silence, marking the New Year in the Balinese Saka calendar.",
+        "date": {
+          "lunar_date": "Determined by the Balinese calendar",
+          "date_description": "Varies annually (March)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Day of silence, fasting, and meditation",
+        "typical_activities": [
+          "Complete silence and inactivity",
+          "Meditation",
+          "No travel or work"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Bali"
+          ],
+          "main_celebration_locations": [
+            "All of Bali"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect local customs by staying indoors",
+            "Plan travel around this day"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Expatriates should respect local customs and traditions, especially during religious and cultural events."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Indonesia's education system is diverse, with a mix of public, private, and international schools. The country offers a range of educational opportunities for expatriate families, particularly in major cities like Jakarta and Bali.",
+    "structure": {
+      "levels": [
+        "Early Childhood Education",
+        "Primary Education",
+        "Secondary Education",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 7 to 15",
+      "progression_path": "Students progress from primary to secondary education, followed by optional higher education."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering primarily to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Cambridge",
+          "American"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "USD 5,000 to 30,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "Widely available in major cities",
+        "notable_examples": [
+          "Jakarta Intercultural School",
+          "Bali International School"
+        ]
+      },
+      {
+        "name": "National Plus Schools",
+        "description": "Indonesian schools that incorporate international elements into their curriculum.",
+        "curriculum": [
+          "Indonesian National Curriculum",
+          "International Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "Indonesian",
+          "English"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "USD 3,000 to 15,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Available in urban areas",
+        "notable_examples": [
+          "Sekolah Pelita Harapan",
+          "Global Jaya School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Kurikulum 2013",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge",
+        "American"
+      ],
+      "language_requirements": "Indonesian is the primary language of instruction in public schools, while international schools primarily use English.",
+      "examination_systems": [
+        "Ujian Nasional",
+        "IB Diploma",
+        "Cambridge IGCSE"
+      ]
+    },
+    "calendar": {
+      "academic_year": "July to June",
+      "terms": [
+        "Term 1: July - September",
+        "Term 2: October - December",
+        "Term 3: January - March",
+        "Term 4: April - June"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Eid al-Fitr",
+        "Independence Day"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a wide range of programs.",
+          "notable_examples": [
+            "University of Indonesia",
+            "Gadjah Mada University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions, often with higher tuition fees.",
+          "notable_examples": [
+            "Binus University",
+            "Pelita Harapan University"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination",
+        "English proficiency test"
+      ],
+      "visa_information": "Student visas are required for international students, typically sponsored by the educational institution.",
+      "scholarship_opportunities": [
+        "Darmasiswa Scholarship",
+        "Indonesian Government Scholarship"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Special needs education"
+      ],
+      "schools": [
+        "Jakarta International School's Learning Support",
+        "Bali International School's Special Needs Program"
+      ],
+      "legal_rights": "The Indonesian government mandates inclusive education policies, though implementation varies."
+    },
+    "language_considerations": [
+      "Indonesian is the official language, but English is widely used in international schools."
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide previous school records",
+      "Attend interview or assessment"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "USD 3,000 to 30,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "School-specific scholarships",
+        "Government scholarships for locals"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by organizations like the Council of International Schools (CIS)."
+    ],
+    "legal_notes": [
+      {
+        "note": "Expatriates should ensure that their chosen school is accredited and meets international standards."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Indonesia offers a range of employment opportunities for expatriates, particularly in sectors such as education, tourism, and natural resources. However, the job market can be competitive, and work permits are generally required for foreign nationals.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Secure a job offer from an Indonesian employer",
+        "Employer applies for a work permit (IMTA)",
+        "Obtain a Limited Stay Visa (VITAS)",
+        "Convert VITAS to a Temporary Stay Permit (KITAS)"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from an Indonesian company",
+        "Educational qualifications",
+        "Health insurance"
+      ],
+      "processing_time": "2-3 months",
+      "cost": "USD 1,200 - 1,500",
+      "renewal_process": [
+        "Employer submits renewal application",
+        "Renewal of KITAS and IMTA"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed annually."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "KITAS",
+        "purpose": "Temporary stay for work",
+        "eligibility": [
+          "Foreign nationals with a job offer in Indonesia"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Allowed to work for the sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "KITAS holders can apply for a KITAP after 5 consecutive years."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Short-term business activities",
+        "eligibility": [
+          "Foreign nationals conducting business meetings or conferences"
+        ],
+        "duration": "60 days",
+        "extendable": true,
+        "extension_duration": "30 days",
+        "work_rights": "Not permitted to engage in employment",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not allow for employment in Indonesia."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals residing in Indonesia for more than 183 days in a 12-month period are considered tax residents."
+      ],
+      "income_tax_rates": "5% to 35%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "March 31st",
+      "tax_treaties": [
+        "Australia",
+        "United States",
+        "United Kingdom"
+      ],
+      "special_expat_provisions": [
+        "Expatriates may be eligible for tax exemptions on foreign income."
+      ],
+      "double_taxation_agreements": [
+        "Australia",
+        "United States",
+        "United Kingdom"
+      ],
+      "legal_notes": [
+        {
+          "note": "Tax residents must report worldwide income."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Pension plan"
+      ],
+      "contribution_rates": "3% to 5% of salary",
+      "exemptions": [
+        "Short-term assignments less than 6 months"
+      ],
+      "legal_notes": [
+        {
+          "note": "Foreign workers are required to contribute to the BPJS social security system."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": false,
+      "visa_requirements": [],
+      "business_registration_required": false,
+      "taxation": "Freelance work is not officially recognized for foreigners.",
+      "legal_notes": [
+        {
+          "note": "Freelancing is not a legal form of employment for foreigners in Indonesia."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Indonesia does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "Varies by region, approximately IDR 4,000,000 in Jakarta",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime pay is 1.5 times the hourly rate for the first hour, and 2 times thereafter",
+      "paid_leave_entitlement": "12 days per year",
+      "maternity_paternity_leave": "3 months for maternity leave, no statutory paternity leave",
+      "termination_rules": "Severance pay required unless termination is for cause",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with Indonesian labor laws."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors are restricted for foreign investment"
+      ],
+      "company_types": [
+        "PT PMA (Foreign Investment Company)",
+        "Representative Office"
+      ],
+      "minimum_capital_requirements": "USD 700,000 for PT PMA",
+      "foreign_ownership_limits": "Varies by industry, up to 100% in some sectors",
+      "legal_notes": [
+        {
+          "note": "Foreigners must comply with the Negative Investment List when starting a business."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners must adhere to Indonesian labor and immigration laws to work legally."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Indonesia",
+    "summary": "Indonesia is a diverse country with rich cultural traditions and social norms. Understanding local etiquette is essential for expats to integrate smoothly into Indonesian society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Use 'Selamat' followed by the time of day (e.g., 'Selamat pagi' for good morning).",
+          "A slight bow and a smile are common when greeting.",
+          "A handshake is common, but it may be softer than Western handshakes."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family and Community",
+        "practices": [
+          "Family is highly valued and often prioritized over work.",
+          "Community gatherings and events are important social activities."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with the index finger",
+        "severity": "Mild",
+        "context": "General",
+        "recommendation": "Use the thumb or the whole hand to point."
+      },
+      {
+        "description": "Touching someone's head",
+        "severity": "Moderate",
+        "context": "General",
+        "recommendation": "Avoid touching the head, as it is considered sacred."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated but meetings may not start on time.",
+        "Business cards are exchanged during introductions."
+      ],
+      "gift_giving": [
+        "Gifts are not expected but appreciated.",
+        "Avoid giving alcohol or items wrapped in black."
+      ],
+      "negotiation_style": [
+        "Indirect communication is common.",
+        "Building relationships is important before business discussions."
+      ],
+      "business_card_etiquette": [
+        "Present and receive business cards with both hands.",
+        "Take a moment to look at the card before putting it away."
+      ],
+      "dress_code": "Conservative business attire is recommended."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Use your right hand to eat or pass food.",
+        "Wait for the host to invite you to start eating."
+      ],
+      "common_dishes": [
+        "Nasi Goreng",
+        "Satay",
+        "Gado-Gado"
+      ],
+      "dining_customs": [
+        "Sharing dishes is common.",
+        "It is polite to leave a small amount of food on your plate."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; 5-10% is customary."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Terima kasih",
+          "pronunciation": "teh-REE-mah KAH-see",
+          "meaning": "Thank you",
+          "context": "General"
+        },
+        {
+          "phrase": "Maaf",
+          "pronunciation": "mah-AHF",
+          "meaning": "Sorry/Excuse me",
+          "context": "General"
+        }
+      ],
+      "honorifics": [
+        "Bapak (Mr.)",
+        "Ibu (Mrs./Ms.)"
+      ],
+      "tone_and_volume": "Speak softly and avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Ethnic issues"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Use when agreeing or acknowledging."
+        },
+        {
+          "description": "Beckoning with a finger",
+          "meaning": "Rude or inappropriate",
+          "appropriate_use": "Avoid using this gesture.",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Indonesians may stand closer than Western norms.",
+      "touching": "Avoid excessive physical contact, especially with the opposite gender.",
+      "eye_contact": "Direct eye contact is acceptable but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Christianity",
+        "Hinduism",
+        "Buddhism"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly and remove shoes before entering.",
+        "Be respectful and quiet."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "Varies (end of Ramadan)",
+          "significance": "Celebrates the end of fasting during Ramadan.",
+          "public_observances": "Public prayers, feasting, and visiting family."
+        },
+        {
+          "name": "Nyepi",
+          "date_or_period": "Varies (March)",
+          "significance": "Balinese Day of Silence.",
+          "public_observances": "Complete silence and inactivity in Bali."
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but modest; avoid revealing clothing.",
+      "business": "Formal business attire is recommended.",
+      "religious_sites": "Modest clothing; women should cover their heads.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable on beaches but cover up when leaving.",
+      "regional_variations": [
+        {
+          "region": "Bali",
+          "specific_guidance": "Sarongs are often worn at temples."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is appreciated but not mandatory; 5-10% is customary in restaurants.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected.",
+      "Avoid giving sharp objects or alcohol."
+    ],
+    "public_behavior": [
+      "Avoid public displays of affection.",
+      "Be respectful and polite in public spaces."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering.",
+      "Bring a small gift for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Java",
+        "notable_differences": [
+          "More conservative dress and behavior."
+        ]
+      },
+      {
+        "region": "Bali",
+        "notable_differences": [
+          "More relaxed attitudes towards dress and social interactions."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Respect local laws and customs, especially regarding religion and public behavior."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Indonesia",
+    "summary": "Indonesia offers a growing digital landscape with improving internet infrastructure, making it a viable destination for digital nomads and expatriates. While urban areas have good connectivity, rural regions may still face challenges.",
+    "introduction": "Indonesia's internet infrastructure has seen significant improvements over the past decade, with increasing internet penetration and mobile coverage. The country is becoming an attractive destination for digital nomads, although challenges remain in terms of speed and reliability in certain areas.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Indonesia provide a range of services from fiber optics to mobile broadband, catering to both urban and rural areas.",
+        "apps_websites": [
+          {
+            "name": "IndiHome",
+            "type": "both",
+            "description": "A leading internet service provider offering fiber optic connections across Indonesia.",
+            "languages": [
+              {
+                "name": "Indonesian",
+                "code": "id",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Packages start from IDR 300,000 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by households and businesses in urban areas.",
+            "local_alternatives": [
+              {
+                "name": "Biznet",
+                "type": "both",
+                "description": "Provides high-speed internet services with a focus on business solutions.",
+                "languages": [
+                  {
+                    "name": "Indonesian",
+                    "code": "id",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Packages start from IDR 250,000 per month.",
+                "popularity_score": 7,
+                "user_base_description": "Popular among businesses and tech-savvy users.",
+                "links": {
+                  "website": "https://www.biznetnetworks.com",
+                  "app_store": "https://apps.apple.com/id/app/biznet-networks/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.biznetnetworks"
+                }
+              }
+            ],
+            "international_alternatives": [
+              {
+                "name": "MyRepublic",
+                "type": "both",
+                "description": "International ISP offering competitive broadband services in Indonesia.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Packages start from IDR 350,000 per month.",
+                "popularity_score": 6,
+                "user_base_description": "Preferred by expatriates and international businesses.",
+                "links": {
+                  "website": "https://www.myrepublic.com",
+                  "app_store": "https://apps.apple.com/id/app/myrepublic/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.myrepublic"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.indihome.co.id"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Providers",
+        "description": "Indonesia has a competitive mobile network market with several providers offering extensive coverage and competitive data plans.",
+        "apps_websites": [
+          {
+            "name": "Telkomsel",
+            "type": "both",
+            "description": "The largest mobile network provider in Indonesia, offering extensive coverage and a variety of data plans.",
+            "languages": [
+              {
+                "name": "Indonesian",
+                "code": "id",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Prepaid and postpaid plans available, starting from IDR 50,000.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across Indonesia, especially in urban areas.",
+            "local_alternatives": [
+              {
+                "name": "XL Axiata",
+                "type": "both",
+                "description": "Offers competitive data plans and good coverage in urban and suburban areas.",
+                "languages": [
+                  {
+                    "name": "Indonesian",
+                    "code": "id",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "freemium",
+                "pricing_details": "Plans start from IDR 30,000.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among younger demographics and tech-savvy users.",
+                "links": {
+                  "website": "https://www.xl.co.id",
+                  "app_store": "https://apps.apple.com/id/app/xl-axiaata/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.xl.axiaata"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.telkomsel.com"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 73% of the population has internet access.",
+      "mobile_usage": "Mobile phone penetration is over 120%, with many users owning more than one device.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Urban areas have better internet speeds and reliability.",
+        "Rural areas may experience slower speeds and less reliable connections.",
+        "Public Wi-Fi is available in cafes and shopping malls, but security can be a concern."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet censorship exists, with some websites and services being blocked. VPNs are commonly used to bypass restrictions."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used, with platforms like WhatsApp, Instagram, and Facebook being very popular."
+    ],
+    "recent_trends": [
+      "Increasing adoption of fiber optic connections in urban areas.",
+      "Growing interest in remote work and digital nomadism."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure and unrestricted internet access.",
+      "Choose a reliable ISP with good customer service for home internet."
+    ]
+  },
+  "language": {
+    "summary": "Bahasa Indonesia is the official language of Indonesia, widely used in government, education, and media. While many Indonesians speak local languages or dialects at home, Bahasa Indonesia serves as a unifying language across the archipelago. English is commonly spoken in business and tourism sectors, especially in major cities and tourist destinations.",
+    "official": true,
+    "name": {
+      "english": "Indonesian",
+      "native": "Bahasa Indonesia",
+      "nativeScript": "Bahasa Indonesia"
+    },
+    "iso639Code": "id",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "The grammar is relatively simple compared to other languages.",
+      "Pronunciation is straightforward, but mastering the nuances of formal and informal speech can be challenging."
+    ],
+    "percentageOfSpeakers": 94,
+    "useInBusiness": "Indonesian is the primary language used in business settings, although English is also widely used, especially in multinational companies.",
+    "useInTourism": "English is commonly used in tourist areas, and many Indonesians working in tourism speak basic to intermediate English.",
+    "keyPhrases": [
+      {
+        "phrase": "Selamat pagi",
+        "pronunciation": "seh-lah-maht pah-gee",
+        "meaning": "Good morning"
+      },
+      {
+        "phrase": "Terima kasih",
+        "pronunciation": "teh-ree-mah kah-see",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Apa kabar?",
+        "pronunciation": "ah-pah kah-bar",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Javanese",
+        "regions": [
+          "Java"
+        ],
+        "speakers": "82 million",
+        "description": "Javanese is the most spoken local language in Indonesia, with its own script and rich literary tradition."
+      },
+      {
+        "name": "Sundanese",
+        "regions": [
+          "West Java"
+        ],
+        "speakers": "42 million",
+        "description": "Sundanese is widely spoken in the western part of Java, with a distinct cultural and linguistic identity."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 10,
+        "regions": [
+          "Urban areas, tourist destinations"
+        ],
+        "usefulnessForExpats": "Very useful for communication in business and tourism."
+      },
+      {
+        "name": "Chinese",
+        "percentage": 1.2,
+        "regions": [
+          "Urban areas with Chinese communities"
+        ],
+        "usefulnessForExpats": "Useful in areas with significant Chinese populations."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Indonesian courses for beginners.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Indonesian Language Course at LSI",
+        "description": "An intensive language course offered by the Language Studies Indonesia in Jakarta.",
+        "link": {
+          "url": "https://www.languagestudiesindonesia.com",
+          "title": "Language Studies Indonesia"
+        },
+        "cost": "Varies by course level",
+        "bestFor": [
+          "Serious learners",
+          "Expats living in Jakarta"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Teach Yourself Indonesian",
+        "description": "A comprehensive book for self-study, covering grammar, vocabulary, and pronunciation.",
+        "cost": "USD 20",
+        "bestFor": [
+          "Self-learners",
+          "Intermediate learners"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "While Bahasa Indonesia is the official language, there is no legal requirement for expatriates to learn it. However, knowledge of the language can significantly enhance daily interactions and integration."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Indonesia is governed by both civil and religious laws, with specific requirements for foreigners wishing to marry in the country. Recognized religious ceremonies are essential, and civil registration is mandatory to ensure legal recognition.",
+    "legal_notes": [
+      {
+        "note": "Foreigners must comply with both civil and religious requirements to have their marriage legally recognized in Indonesia."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "2 years",
+    "naturalization_requirements": [
+      "Continuous residence in Indonesia",
+      "Proficiency in Bahasa Indonesia",
+      "Understanding of Indonesian culture"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Indonesia are generally recognized abroad, but it is advisable to check with the relevant foreign embassy.",
+    "required_documents": [
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document from the foreigner's home country stating there are no legal impediments to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport of the foreigner.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate of the foreigner.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Indonesian ID Card (KTP)",
+        "description": "Indonesian ID card of the Indonesian partner.",
+        "for_foreigner": false,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Certificate of No Impediment",
+          "description": "Acquire a Certificate of No Impediment from the foreigner's embassy in Indonesia.",
+          "estimated_time": "1-2 weeks",
+          "location": "Foreigner's Embassy in Indonesia",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate"
+          ]
+        },
+        {
+          "name": "Religious Ceremony",
+          "description": "Conduct a religious marriage ceremony according to the couple's faith.",
+          "estimated_time": "1 day",
+          "location": "Religious venue",
+          "documents_needed": [
+            "Certificate of No Impediment",
+            "Indonesian ID Card (KTP)"
+          ]
+        },
+        {
+          "name": "Civil Registration",
+          "description": "Register the marriage with the Indonesian Civil Registry Office (KUA for Muslims, Catatan Sipil for non-Muslims).",
+          "estimated_time": "1-2 weeks",
+          "location": "Local Civil Registry Office",
+          "documents_needed": [
+            "Marriage Certificate from religious ceremony",
+            "Passport",
+            "Indonesian ID Card (KTP)"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-4 weeks",
+      "total_estimated_cost": "IDR 1,000,000 - 2,000,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic",
+        "Christian",
+        "Hindu",
+        "Buddhist"
+      ],
+      "notes": "A religious ceremony must precede civil registration for the marriage to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be signed before the marriage",
+        "Must be registered with the local court"
+      ],
+      "notes": "Prenuptial agreements are crucial for property separation and must comply with Indonesian law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless a prenuptial agreement states otherwise.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Inheritance laws favor the spouse and children, but can be influenced by religious laws."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "KITAS",
+      "duration": "1 year",
+      "extension_options": [
+        "1-year extensions available"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of financial support",
+        "Indonesian spouse's ID"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce must be filed in the religious court for Muslims or district court for non-Muslims.",
+      "grounds": [
+        "Adultery",
+        "Abandonment",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Property is divided according to the prenuptial agreement or equally if no agreement exists.",
+      "child_custody": "Custody decisions are based on the child's best interests, often favoring the mother for young children."
+    }
+  },
+  "media": {
+    "summary": "Indonesia's media landscape is diverse, with a mix of state-owned and private outlets providing news and entertainment across various platforms. The country has a vibrant press scene, though challenges to press freedom exist.",
+    "media_landscape_overview": "Indonesia's media landscape is characterized by a wide range of outlets, from traditional newspapers and television to digital platforms. While the government controls some media, private outlets are numerous and influential, often providing diverse perspectives.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Press freedom in Indonesia is limited by government regulations and occasional harassment of journalists. However, the media remains relatively vibrant and diverse.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Kompas",
+        "type": "newspaper",
+        "language": [
+          "Indonesian"
+        ],
+        "website": "https://www.kompas.com",
+        "description": "A leading national newspaper known for its comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "IDR 50,000 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 5,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Metro TV",
+        "type": "television",
+        "language": [
+          "Indonesian"
+        ],
+        "website": "https://www.metrotvnews.com",
+        "description": "A prominent news television channel offering a wide range of news and talk shows.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-left",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "television",
+          "online",
+          "mobile app"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Jakarta Post",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.thejakartapost.com",
+        "description": "Indonesia's leading English-language newspaper, providing news and analysis on Indonesian and international affairs.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "IDR 100,000 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Indonesia Expat",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://indonesiaexpat.id",
+        "description": "A lifestyle magazine catering to expatriates in Indonesia, covering topics from culture to business.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Bali",
+        "description": "Bali has a mix of local and international media outlets catering to both locals and tourists.",
+        "local_outlets": [
+          {
+            "name": "Bali TV",
+            "type": "television",
+            "language": [
+              "Indonesian"
+            ],
+            "website": "http://www.balitv.tv",
+            "description": "A regional television station offering local news and entertainment.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "television",
+              "online"
+            ],
+            "english_section": false
+          }
+        ]
+      },
+      {
+        "region_name": "Java",
+        "description": "Java hosts a variety of media outlets, with a strong presence of both national and local media.",
+        "local_outlets": [
+          {
+            "name": "Jawa Pos",
+            "type": "newspaper",
+            "language": [
+              "Indonesian"
+            ],
+            "website": "https://www.jawapos.com",
+            "description": "A major regional newspaper with a focus on news from Java and surrounding areas.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "center-right",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "print",
+              "online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Indonesia Expat",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://indonesiaexpat.id",
+        "description": "A lifestyle magazine catering to expatriates in Indonesia, covering topics from culture to business.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Detikcom",
+          "type": "online",
+          "language": [
+            "Indonesian"
+          ],
+          "website": "https://www.detik.com",
+          "description": "A popular online news portal known for its fast updates and wide coverage.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "web",
+            "mobile app"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Line Today",
+          "type": "online",
+          "language": [
+            "Indonesian"
+          ],
+          "website": "https://today.line.me/id",
+          "description": "An aggregator offering news from various sources, popular among mobile users.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "web",
+            "mobile app"
+          ],
+          "english_section": false
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.or.id",
+          "title": "Living in Indonesia Expat Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to English-language news outlets for comprehensive coverage.",
+      "Use a VPN to access blocked websites and ensure privacy.",
+      "Be aware of potential biases in media coverage and cross-reference news from multiple sources."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media outlets in Indonesia are subject to government regulations, and some content may be censored."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Indonesia offers a vibrant social scene for expatriates, with numerous opportunities for networking, language exchange, and community building. Major cities like Jakarta and Bali host a variety of events and groups that cater to both newcomers and long-term residents.",
+    "legal_notes": [
+      {
+        "note": "Expatriates should respect local customs and laws during meetups and social gatherings."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for organizing and joining local groups and events across various interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in social activities",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Numerous groups focused on expat life, language exchange, and social events in Indonesia.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Indonesian"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Coworking Spaces",
+        "type": "offline",
+        "description": "Popular venues for networking events and social gatherings, often hosting workshops and meetups.",
+        "popularity_score": 7,
+        "typical_demographics": "Professionals, entrepreneurs, digital nomads",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Cafes and Restaurants",
+        "type": "offline",
+        "description": "Common places for informal meetups and language exchange sessions.",
+        "popularity_score": 8,
+        "typical_demographics": "Expats, students, language enthusiasts",
+        "cost": "Varies by venue"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Jakarta Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular gathering for expatriates in Jakarta to network and socialize.",
+        "typical_attendance": "50-100 people",
+        "platforms": [
+          "Meetup",
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Central Jakarta"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to IDR 100,000"
+      },
+      {
+        "name": "Bali Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual meetup for language learners to practice and improve their skills.",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Ubud",
+          "Seminyak"
+        ],
+        "entry_requirements": "Open to all language learners",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Jakarta InterNations",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "Large",
+        "established": "2007",
+        "description": "A community for expatriates in Jakarta to connect and share experiences.",
+        "membership_requirements": "Registration on InterNations platform",
+        "typical_activities": [
+          "Networking events",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org/jakarta-expats",
+            "title": "Jakarta InterNations"
+          }
+        ],
+        "platforms": [
+          "InterNations"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Bali Expats",
+        "focus": [
+          "Social Integration",
+          "Community Support"
+        ],
+        "size": "Medium",
+        "established": "2010",
+        "description": "A supportive community for expatriates living in Bali.",
+        "membership_requirements": "Open to all expats in Bali",
+        "typical_activities": [
+          "Meetups",
+          "Workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/baliexpats",
+            "title": "Bali Expats Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Jakarta Language Exchange",
+        "focus": [
+          "Language Learning",
+          "Cultural Exchange"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A community for language enthusiasts to practice and learn new languages.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Language meetups",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Jakarta-Language-Exchange",
+            "title": "Jakarta Language Exchange Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English",
+          "Indonesian"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Indonesia Digital Nomads",
+        "industry": "Technology",
+        "description": "A network for digital nomads and remote workers in Indonesia.",
+        "key_organizations": [
+          {
+            "name": "Remote Year",
+            "type": "Travel and Work Program",
+            "description": "Organizes travel and work programs for digital nomads.",
+            "links": [
+              {
+                "url": "https://www.remoteyear.com",
+                "title": "Remote Year"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Digital Nomad Meetup",
+            "frequency": "Monthly",
+            "description": "A meetup for digital nomads to network and share experiences.",
+            "typical_attendance": "30-60 people",
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Canggu",
+              "Ubud"
+            ],
+            "entry_requirements": "Open to all digital nomads",
+            "cost_range": "Free to IDR 50,000"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Low"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Indonesian culture places a strong emphasis on community and social harmony.",
+        "Networking is often informal and relationship-based."
+      ],
+      "etiquette_tips": [
+        "Use both hands when giving or receiving items.",
+        "Dress modestly for social gatherings."
+      ],
+      "common_misconceptions": [
+        "All Indonesians speak English fluently.",
+        "Indonesia is a homogenous culture."
+      ],
+      "friendship_formation": "Friendships are often formed through shared activities and mutual introductions.",
+      "business_networking": "Building personal relationships is crucial for successful business networking."
+    },
+    "city_specific_info": [
+      {
+        "city": "Jakarta",
+        "description": "The bustling capital city with a diverse expat community.",
+        "popular_areas": [
+          "Kuningan",
+          "Kemang",
+          "Menteng"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Traffic congestion and air pollution are common concerns.",
+        "transportation_tips": "Use ride-hailing apps for convenience."
+      },
+      {
+        "city": "Bali",
+        "description": "A popular tourist destination known for its beaches and cultural heritage.",
+        "popular_areas": [
+          "Ubud",
+          "Seminyak",
+          "Canggu"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Petty theft can occur in tourist areas.",
+        "transportation_tips": "Rent a scooter for easy travel around the island."
+      }
+    ],
+    "seasonal_considerations": [
+      "Rainy season (November to March) may affect outdoor events.",
+      "Dry season (April to October) is ideal for outdoor gatherings."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "Language meetups",
+        "Tandem partnerships"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Bali Retirement Community",
+          "focus": [
+            "Retirement Lifestyle",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2012",
+          "description": "A community for retirees living in Bali, offering social activities and support.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Social gatherings",
+            "Cultural tours"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/baliretirement",
+              "title": "Bali Retirement Community Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural tours",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Jakarta Family Network",
+          "focus": [
+            "Family Activities",
+            "Parent Support"
+          ],
+          "size": "Medium",
+          "established": "2015",
+          "description": "A network for families in Jakarta to connect and share resources.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/jakartafamilynetwork",
+              "title": "Jakarta Family Network Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "Indonesian"
+          ]
+        }
+      ],
+      "activities": [
+        "Playdates",
+        "Family outings",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "School options",
+        "Child-friendly facilities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Indonesia",
+    "summary": "Indonesia offers a diverse real estate market with a range of options for expatriates. While foreign ownership of land is restricted, there are opportunities for foreigners to invest in property through leasehold agreements and certain legal structures. Popular areas for expats include Jakarta, Bali, and Surabaya, each offering unique living experiences.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "25 years",
+        "50 years"
+      ],
+      "renewal_options": [
+        "25-year extensions"
+      ],
+      "notes": [
+        "Leasehold agreements are the most common way for foreigners to hold property in Indonesia."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can own apartments or condominiums under a strata title, but not land."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-200 sqm",
+        "average_price_range": "IDR 1,000,000,000 - 5,000,000,000",
+        "notes": [
+          "Condominiums are popular among expatriates due to their amenities and security."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None, as long as the property is part of a strata title."
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-500 sqm",
+        "average_price_range": "IDR 3,000,000,000 - 15,000,000,000",
+        "notes": [
+          "Villas are common in Bali and often come with private pools and gardens."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "Can only be owned through a leasehold agreement."
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "IDR 2,000,000,000 - 10,000,000,000",
+        "notes": [
+          "Houses are available in suburban areas and are suitable for families."
+        ],
+        "suitable_for": [
+          "Families"
+        ],
+        "restrictions_for_foreigners": [
+          "Can only be owned through a leasehold agreement."
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Jakarta",
+        "description": "The capital city, known for its bustling business district and diverse cultural scene.",
+        "average_price_per_sqm": 25000000,
+        "currency": "IDR",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "International schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Bali",
+        "description": "A popular tourist destination known for its beaches, culture, and relaxed lifestyle.",
+        "average_price_per_sqm": 20000000,
+        "currency": "IDR",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Beaches",
+          "Restaurants",
+          "Yoga studios"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      },
+      {
+        "name": "Surabaya",
+        "description": "A major port city with a growing economy and a mix of modern and traditional influences.",
+        "average_price_per_sqm": 15000000,
+        "currency": "IDR",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Cultural sites",
+          "Business centers"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Engage a local notary to draft the sale agreement.",
+        "Conduct due diligence on the property.",
+        "Sign the sale agreement and pay the deposit.",
+        "Complete the transaction and register the property."
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "KITAS or KITAP",
+        "Proof of funds"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Transfer tax",
+          "approximate_percentage": 5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30%",
+      "interest_rates": "7-9%",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Foreigners may face stricter lending criteria."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "KITAS",
+        "duration": "1 year",
+        "requirements": [
+          "Job offer or business investment",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "KITAS holders can purchase property under certain conditions."
+        ]
+      },
+      {
+        "visa_type": "Investor KITAS",
+        "duration": "2 years",
+        "requirements": [
+          "Minimum investment in an Indonesian company"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Designed for foreign investors."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 2.5,
+      "rental_income_tax": 20,
+      "stamp_duty": 5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Tax rates may vary based on property type and location."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Ray White Indonesia",
+        "website": "https://www.raywhite.co.id",
+        "contact": "info@raywhite.co.id",
+        "email": "info@raywhite.co.id",
+        "phone": "+62 21 1234 5678",
+        "legal_notes": [
+          {
+            "note": "Ray White Indonesia specializes in leasehold properties for foreigners."
+          }
+        ],
+        "image_url": "https://example.com/raywhite.jpg",
+        "specializes_in": [
+          "Residential properties",
+          "Leasehold agreements"
+        ],
+        "languages_spoken": [
+          "English",
+          "Indonesian"
+        ],
+        "years_in_business": 25,
+        "client_reviews": {
+          "rating": 8,
+          "count": 150
+        }
+      }
+    ],
+    "currency": "IDR",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are often in Indonesian.",
+        "Limited English proficiency in rural areas."
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent.",
+        "Use translation apps for basic communication."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.expat.or.id",
+        "title": "Living in Indonesia Expat Forum"
+      },
+      {
+        "url": "https://www.propertyguru.com.sg",
+        "title": "Property Guru Indonesia"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Indonesia",
+    "summary": "Indonesia offers a diverse range of transportation options suitable for expatriates, including public transport systems in major cities, ride-hailing services, and intercity travel options. While driving is common, traffic congestion can be a challenge, particularly in urban areas.",
+    "majorCities": [
+      {
+        "name": "Jakarta",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "TransJakarta Busway",
+          "MRT"
+        ]
+      },
+      {
+        "name": "Bali",
+        "transportationQuality": "Limited",
+        "uniqueFeatures": [
+          "Tourist shuttle services",
+          "Motorbike rentals"
+        ]
+      },
+      {
+        "name": "Surabaya",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Commuter trains",
+          "BRT system"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "TransJakarta",
+        "type": "bus",
+        "coverage": [
+          "Jakarta"
+        ],
+        "operatingHours": "5 AM - 10 PM",
+        "paymentOptions": [
+          "Cash",
+          "E-money cards"
+        ],
+        "fareEstimates": {
+          "basic": "IDR 3,500",
+          "monthly": "IDR 150,000"
+        },
+        "accessibility": "Moderate",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.transjakarta",
+            "title": "TransJakarta App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "http://transjakarta.co.id",
+            "title": "TransJakarta Official Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride.",
+          "Use e-money cards for faster boarding."
+        ]
+      },
+      {
+        "name": "MRT Jakarta",
+        "type": "metro",
+        "coverage": [
+          "Jakarta"
+        ],
+        "operatingHours": "5 AM - 12 AM",
+        "paymentOptions": [
+          "E-money cards"
+        ],
+        "fareEstimates": {
+          "basic": "IDR 14,000"
+        },
+        "accessibility": "High",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.mrtjakarta",
+            "title": "MRT Jakarta App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.jakartamrt.co.id",
+            "title": "MRT Jakarta Official Website"
+          }
+        ],
+        "tips": [
+          "Download the MRT app for real-time updates.",
+          "Plan your trip during off-peak hours for a more relaxed journey."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Gojek",
+        "availability": [
+          "Nationwide"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit/Debit Card",
+          "E-wallet"
+        ],
+        "averageCost": "IDR 10,000 - 50,000",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.gojek.app",
+            "title": "Gojek App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check driver ratings before booking.",
+          "Use promo codes for discounts."
+        ]
+      },
+      {
+        "name": "Grab",
+        "availability": [
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit/Debit Card",
+          "E-wallet"
+        ],
+        "averageCost": "IDR 15,000 - 60,000",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger",
+            "title": "Grab App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Compare prices between Grab and Gojek for the best rate.",
+          "Use GrabRewards for additional benefits."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit (IDP)",
+          "National driving license"
+        ],
+        "residents": [
+          "Indonesian driving license (SIM)"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies; generally good in urban areas, poor in rural regions",
+      "trafficLevels": "High in major cities, moderate in smaller towns",
+      "parkingAvailability": "Limited in city centers, better in suburban areas",
+      "fuelCost": "IDR 10,000 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Bluebird"
+        ],
+        "averageCosts": "IDR 500,000 per day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Avoid driving during peak hours to minimize time in traffic.",
+        "Be cautious of motorbikes weaving through traffic."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train",
+          "routes": [
+            "Jakarta to Bandung",
+            "Jakarta to Surabaya"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.kai.id",
+              "title": "KAI Official Website"
+            }
+          ],
+          "averageCost": "IDR 150,000",
+          "comfort": "High",
+          "duration": "3-10 hours"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Jakarta to Yogyakarta",
+            "Bali to Surabaya"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.redbus.id",
+              "title": "RedBus Indonesia"
+            }
+          ],
+          "averageCost": "IDR 100,000",
+          "comfort": "Moderate",
+          "duration": "8-12 hours"
+        },
+        {
+          "type": "Flight",
+          "routes": [
+            "Jakarta to Bali",
+            "Jakarta to Medan"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.traveloka.com",
+              "title": "Traveloka"
+            }
+          ],
+          "averageCost": "IDR 500,000",
+          "comfort": "High",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Book train tickets in advance, especially during holidays.",
+        "Consider flights for long distances to save time."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "MRT in Jakarta",
+        "Intercity flights"
+      ],
+      "costEfficiency": "Public transport and ride-hailing are generally affordable.",
+      "safetyTips": [
+        "Keep valuables secure when using public transport.",
+        "Use reputable ride-hailing services."
+      ],
+      "accessibilityNotes": "Public transport accessibility varies; major cities have better facilities."
+    },
+    "seasonalConsiderations": [
+      "Rainy season (November to March) can cause delays and affect road conditions.",
+      "Dry season (April to October) is ideal for travel."
+    ],
+    "legal_notes": [
+      {
+        "note": "Foreigners must have an International Driving Permit to drive legally in Indonesia."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Indonesia has a tropical climate characterized by high humidity and temperatures, with distinct wet and dry seasons. The country's vast archipelago results in regional variations in climate, making it important for expats to consider these differences when planning relocation.",
+    "climate_classification": "Tropical rainforest climate (Af) and tropical monsoon climate (Am)",
+    "seasons": [
+      {
+        "name": "Wet Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 88,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 300,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "The wet season is characterized by heavy rainfall and high humidity, with frequent thunderstorms, especially in the afternoons.",
+        "expat_considerations": [
+          "Flooding can occur in low-lying areas, affecting transportation.",
+          "Outdoor activities may be limited due to frequent rain."
+        ]
+      },
+      {
+        "name": "Dry Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "The dry season is marked by less rainfall and lower humidity, making it the most popular time for outdoor activities and travel.",
+        "expat_considerations": [
+          "Ideal time for relocation and settling in.",
+          "Better conditions for exploring the country and engaging in outdoor activities."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 85,
+      "seasonal_variations": [
+        {
+          "season": "Wet Season",
+          "average_aqi": 80,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Dry Season",
+          "average_aqi": 90,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups may experience respiratory issues.",
+        "Prolonged exposure can lead to health problems."
+      ],
+      "best_regions": [
+        "Bali",
+        "Lombok"
+      ],
+      "worst_regions": [
+        "Jakarta",
+        "Surabaya"
+      ]
+    },
+    "humidity_overview": "Humidity is generally high throughout the year, with the wet season experiencing higher levels than the dry season. This can affect comfort levels and require adjustments in daily activities.",
+    "natural_disasters": [
+      {
+        "type": "Earthquake",
+        "frequency": "Frequent",
+        "risk_level": "High",
+        "affected_regions": [
+          "Sumatra",
+          "Java",
+          "Bali"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Have an emergency kit ready.",
+          "Know the evacuation routes."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.bnpb.go.id",
+            "title": "Indonesian National Board for Disaster Management"
+          }
+        ]
+      },
+      {
+        "type": "Volcanic Eruption",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Java",
+          "Bali",
+          "Sumatra"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Stay informed about volcanic activity.",
+          "Follow local authorities' instructions."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://magma.esdm.go.id",
+            "title": "Volcanology and Geological Disaster Mitigation Center"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Java",
+        "cities": [
+          "Jakarta",
+          "Bandung",
+          "Surabaya"
+        ],
+        "climate_type": "Tropical monsoon",
+        "description": "Java experiences a more pronounced wet and dry season, with significant rainfall during the wet season.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher humidity and rainfall in the wet season.",
+          "Urban areas may experience more air pollution."
+        ]
+      },
+      {
+        "region": "Bali",
+        "cities": [
+          "Denpasar",
+          "Ubud"
+        ],
+        "climate_type": "Tropical monsoon",
+        "description": "Bali has a more consistent climate with less variation between wet and dry seasons, making it a popular destination year-round.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Milder weather and less pollution compared to urban Java.",
+          "Tourism impacts local climate perception."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May",
+      "June",
+      "July",
+      "August",
+      "September"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Climate",
+        "regions": [
+          "Bali",
+          "Lombok"
+        ],
+        "why": "These regions offer a more stable climate with less pollution and better air quality."
+      },
+      {
+        "preference": "Lifestyle",
+        "regions": [
+          "Jakarta",
+          "Bali"
+        ],
+        "why": "Jakarta offers urban conveniences, while Bali provides a relaxed lifestyle with good weather."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Light raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Moisture-wicking clothing",
+          "Hat"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light cotton clothing",
+          "Sunglasses",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Wide-brimmed hat",
+          "Sandals"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated to cope with high humidity.",
+      "Use mosquito repellent to prevent dengue fever and malaria.",
+      "Consider air purifiers for better indoor air quality."
+    ],
+    "legal_notes": [
+      {
+        "note": "Expats should be aware of natural disaster risks and follow local guidelines for safety."
+      }
+    ]
+  }
+}

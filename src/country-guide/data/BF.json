@@ -1,0 +1,3148 @@
+{
+  "country_code": "BF",
+  "country": "Burkina Faso",
+  "banking": {
+    "country_code": "BF",
+    "country": "Burkina Faso",
+    "summary": "A developing banking system with limited international presence but improving digital services. French is the primary language in banking, and expats should expect some language barriers.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": false,
+    "typical_opening_timeframe": "2-4 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Residence permit",
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings"
+        ],
+        "additional_documents": [
+          "Hotel booking",
+          "Return ticket"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of residence",
+      "Burkinabé identification number (if applicable)",
+      "Employment letter",
+      "Utility bill",
+      "Two passport photos"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "Belgium",
+        "Canada"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration required for residents"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Je voudrais ouvrir un compte bancaire",
+          "pronunciation": "zhuh voo-dray oo-vreer un komp ban-kair"
+        },
+        {
+          "phrase": "Do you speak English?",
+          "translation": "Parlez-vous anglais?",
+          "pronunciation": "par-lay voo on-glay"
+        },
+        {
+          "phrase": "I need help with my account",
+          "translation": "J'ai besoin d'aide pour mon compte",
+          "pronunciation": "zhay buh-zwan ded poor mon komp"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 4:00 PM, Monday-Friday",
+      "French is commonly used in banks",
+      "Personal relationships are important in banking",
+      "Cash is still widely used",
+      "Mobile money services are popular"
+    ],
+    "legal_notes": [
+      {
+        "title": "Currency Restrictions",
+        "content": [
+          "Foreign currency accounts are not available for individuals"
+        ],
+        "links": [],
+        "importance": "important"
+      },
+      {
+        "title": "Reporting Requirements",
+        "content": [
+          "Large transactions must be reported to authorities"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Banque Atlantique Burkina",
+        "international": true,
+        "english_support": false,
+        "website": "https://www.banqueatlantique.net/bf/",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 100000,
+          "currency": "BIF"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Ouagadougou Centre",
+          "Zone 4"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 5000,
+          "international_transfer_outgoing": 15000,
+          "international_transfer_incoming": 5000,
+          "atm_withdrawal_domestic": 500,
+          "atm_withdrawal_international": 2000,
+          "currency": "BIF"
+        },
+        "locations": {
+          "headquarters": "Ouagadougou",
+          "branch_locator_url": "https://www.banqueatlantique.net/bf/agences"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Ecobank Burkina Faso",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.ecobank.com/bf/",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 25000,
+          "checking": 50000,
+          "currency": "BIF"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Business",
+          "Student"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Ouagadougou",
+          "Bobo-Dioulasso"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 3000,
+          "international_transfer_outgoing": 12000,
+          "international_transfer_incoming": 3000,
+          "atm_withdrawal_domestic": 300,
+          "atm_withdrawal_international": 1500,
+          "currency": "BIF"
+        },
+        "locations": {
+          "headquarters": "Ouagadougou",
+          "branch_locator_url": "https://www.ecobank.com/bf/contact-us"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Banque de l'Habitat du Burkina Faso",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.bhb.bf/",
+        "expat_friendly_score": 4,
+        "mobile_app_available": false,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 10000,
+          "checking": 25000,
+          "currency": "BIF"
+        },
+        "account_types": [
+          "Savings",
+          "Mortgage"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Employment letter"
+        ],
+        "branches_in_expat_areas": [
+          "Ouagadougou"
+        ],
+        "services": {
+          "online_banking": false,
+          "international_transfers": false,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Small",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 2000,
+          "international_transfer_outgoing": 0,
+          "international_transfer_incoming": 0,
+          "atm_withdrawal_domestic": 200,
+          "atm_withdrawal_international": 0,
+          "currency": "BIF"
+        },
+        "locations": {
+          "headquarters": "Ouagadougou"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A rich culinary tradition influenced by local ingredients with French colonial influences. The cuisine features hearty grains, fresh vegetables, and flavorful spices.",
+    "cost_of_living": {
+      "budget_meal": "BIF 1,500-3,000",
+      "mid_range_meal": "BIF 5,000-10,000",
+      "high_end_meal": "BIF 20,000+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Ouagadougou",
+        "description": "Urban cuisine with French influences and international options",
+        "signature_dishes": [
+          {
+            "name": "Riz au gras",
+            "description": "Rice cooked with meat, vegetables, and palm oil",
+            "typical_price_range": "BIF 2,000-4,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Palm oil"
+            ]
+          },
+          {
+            "name": "Poulet bicyclette",
+            "description": "Local free-range chicken grilled with spices",
+            "typical_price_range": "BIF 3,000-6,000",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Bobo-Dioulasso",
+        "description": "Traditional Burkinabé cuisine with emphasis on local ingredients",
+        "signature_dishes": [
+          {
+            "name": "Tô",
+            "description": "Thick porridge made from millet or corn, served with sauce",
+            "typical_price_range": "BIF 1,000-2,500",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Vegetarian option available"
+            ]
+          },
+          {
+            "name": "Sauce gombo",
+            "description": "Okra sauce served with rice or tô",
+            "typical_price_range": "BIF 1,500-3,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Millet",
+      "Rice",
+      "Beans",
+      "Vegetables",
+      "Peanuts",
+      "Palm oil",
+      "Tomatoes",
+      "Onions",
+      "Chili peppers"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Frying",
+      "Grilling",
+      "Stewing",
+      "Smoking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are available but limited",
+        "common_options": [
+          "Rice dishes",
+          "Bean stews",
+          "Vegetable sauces"
+        ],
+        "challenges": [
+          "Limited variety",
+          "May contain meat stock"
+        ],
+        "tips": [
+          "Ask for 'sans viande' (without meat)",
+          "Stick to rice and vegetable dishes"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Halal food is widely available",
+        "common_options": [
+          "Halal meat",
+          "Rice dishes",
+          "Vegetable dishes"
+        ],
+        "challenges": [
+          "Limited halal certification"
+        ],
+        "tips": [
+          "Look for Muslim-owned restaurants",
+          "Ask about halal options"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is not safe to drink",
+        "High food safety standards in urban restaurants",
+        "Avoid raw vegetables unless peeled",
+        "Choose busy restaurants with high turnover"
+      ],
+      "street_food_guidance": [
+        "Caution advised in rural areas",
+        "Stick to cooked foods",
+        "Avoid raw salads"
+      ],
+      "water_safety": "Bottled water recommended",
+      "common_issues": [
+        "Food poisoning from street food",
+        "Water-borne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Centre Hospitalier Universitaire Yalgado Ouédraogo",
+          "Centre Hospitalier Régional de Bobo-Dioulasso"
+        ],
+        "poison_control": "Emergency: 17"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "French",
+        "availability": "Widely available",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Le Parisien",
+            "location": "Ouagadougou",
+            "price_range": "BIF 15,000-25,000",
+            "description": "French bistro with authentic cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Available in major cities",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Restaurant Chinois",
+            "location": "Ouagadougou",
+            "price_range": "BIF 8,000-15,000"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Lebanese",
+        "availability": "Limited availability",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Al Shami",
+            "location": "Ouagadougou",
+            "price_range": "BIF 10,000-20,000"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Super U",
+        "Champion",
+        "City Market"
+      ],
+      "local_markets": [
+        {
+          "name": "Marché Central",
+          "location": "Ouagadougou",
+          "specialty": "Fresh produce and local ingredients",
+          "operating_hours": "6:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Marché de Bobo",
+          "location": "Bobo-Dioulasso",
+          "specialty": "Traditional foods and crafts",
+          "operating_hours": "7:00 AM - 5:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Limited",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Limited online grocery delivery"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is appreciated but not mandatory",
+        "Sharing food is common",
+        "Use right hand for eating"
+      ],
+      "tipping_practices": "Not expected but appreciated",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Wait for host to begin eating",
+        "Finish your plate"
+      ],
+      "cultural_notes": [
+        "Meals are social occasions",
+        "Guests are always offered food"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season (May-October)",
+        "foods": [
+          "Fresh vegetables",
+          "Mangoes",
+          "Pineapples"
+        ]
+      },
+      {
+        "season": "Dry Season (November-April)",
+        "foods": [
+          "Dried foods",
+          "Preserved meats",
+          "Root vegetables"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Centre Culturel Français",
+        "location": "Ouagadougou",
+        "focus": "French and local cuisine",
+        "price_range": "BIF 20,000-30,000",
+        "languages_offered": [
+          "French",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Limited delivery options available"
+    ]
+  },
+  "cultural": {
+    "country": "Burkina Faso",
+    "summary": "A vibrant culture with strong traditions and community values, featuring colorful festivals, traditional music, and rich cultural heritage.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Jour de l'An",
+        "description": "Celebration of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated by all communities"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "local_name": "Fête de l'Indépendance",
+        "description": "Celebration of independence from France",
+        "date": {
+          "fixed_date": "August 5",
+          "date_description": "August 5th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National independence celebration",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Flag ceremonies"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Ouagadougou",
+            "Bobo-Dioulasso"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation recommended",
+            "Avoid political discussions"
+          ]
+        }
+      },
+      {
+        "name": "Revolution Day",
+        "local_name": "Anniversaire de la Révolution",
+        "description": "Commemoration of the 1983 revolution",
+        "date": {
+          "fixed_date": "August 4",
+          "date_description": "August 4th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Revolutionary history",
+        "typical_activities": [
+          "Political speeches",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Political sensitivity",
+            "Respectful observation"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "FESPACO",
+        "local_name": "Festival Panafricain du Cinéma et de la Télévision de Ouagadougou",
+        "description": "Africa's largest film festival",
+        "date": {
+          "date_description": "Biennial, usually February"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Cultural and artistic celebration",
+        "typical_activities": [
+          "Film screenings",
+          "Cultural events",
+          "Networking"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Ouagadougou"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International event",
+            "Great networking opportunity",
+            "Book accommodation early"
+          ]
+        }
+      },
+      {
+        "name": "Festival des Masques",
+        "local_name": "Festival des Masques de Dédougou",
+        "description": "Traditional mask festival celebrating cultural heritage",
+        "date": {
+          "date_description": "Annual, usually March"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Cultural heritage preservation",
+        "typical_activities": [
+          "Mask performances",
+          "Traditional dances",
+          "Cultural exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Dédougou"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect local customs",
+            "Ask permission before taking photos"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Festival des Arts et de la Culture",
+        "local_name": "Festival des Arts et de la Culture de Bobo-Dioulasso",
+        "description": "Regional arts and culture festival",
+        "date": {
+          "date_description": "Annual, usually November"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Regional cultural expression",
+        "typical_activities": [
+          "Art exhibitions",
+          "Music performances",
+          "Cultural workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Bobo-Dioulasso region"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Great cultural immersion opportunity"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "Aïd el-Fitr",
+        "description": "End of Ramadan celebration",
+        "date": {
+          "lunar_date": "1st Shawwal",
+          "date_description": "Varies annually based on Islamic calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Islamic religious celebration",
+        "typical_activities": [
+          "Prayers",
+          "Family gatherings",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious practices",
+            "Avoid eating in public during fasting hours"
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Adha",
+        "local_name": "Aïd el-Adha",
+        "description": "Feast of Sacrifice",
+        "date": {
+          "lunar_date": "10th Dhu al-Hijjah",
+          "date_description": "Varies annually based on Islamic calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Islamic religious celebration",
+        "typical_activities": [
+          "Prayers",
+          "Sacrifice rituals",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious practices",
+            "Avoid discussing religious differences"
+          ]
+        }
+      }
+    ],
+    "legal_notes": []
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 16, with French as the primary language of instruction. The system follows the French model with some local adaptations.",
+    "structure": {
+      "levels": [
+        "Primary (6 years)",
+        "Secondary (7 years)",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6-16",
+      "progression_path": "National curriculum with French system influence"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following national curriculum",
+        "curriculum": [
+          "French national curriculum adapted for Burkina Faso"
+        ],
+        "language_of_instruction": [
+          "French"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free tuition, minimal fees for materials",
+        "admission_requirements": [
+          "Birth certificate",
+          "Vaccination records",
+          "Residence proof"
+        ],
+        "availability": "Widely available in urban areas"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Fee-paying schools with enhanced facilities",
+        "curriculum": [
+          "French curriculum",
+          "International programs"
+        ],
+        "language_of_instruction": [
+          "French",
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BIF 200,000-500,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "Lycée Saint-Exupéry",
+          "École Internationale de Ouagadougou"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "French Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "French",
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BIF 500,000-1,000,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Previous school records",
+          "Language assessment"
+        ],
+        "availability": "Very limited",
+        "notable_examples": [
+          "École Internationale de Ouagadougou"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Burkinabé national curriculum based on French system",
+      "international_curricula": [
+        "International Baccalaureate",
+        "French Baccalaureate"
+      ],
+      "language_requirements": "French required for public schools",
+      "examination_systems": [
+        "Brevet des Collèges",
+        "Baccalauréat",
+        "International Baccalaureate"
+      ]
+    },
+    "calendar": {
+      "academic_year": "October-July",
+      "terms": [
+        "First Term (October-December)",
+        "Second Term (January-March)",
+        "Third Term (April-July)"
+      ],
+      "major_holidays": [
+        "Christmas break (2 weeks)",
+        "Easter break (1 week)",
+        "Summer break (3 months)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded higher education institutions",
+          "notable_examples": [
+            "Université Ouaga I Pr Joseph Ki-Zerbo",
+            "Université Ouaga II"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private higher education institutions",
+          "notable_examples": [
+            "Université Saint Thomas d'Aquin"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+ partnerships",
+        "French university partnerships"
+      ],
+      "admission_requirements": [
+        "Baccalauréat or equivalent",
+        "Language proficiency",
+        "Application documents"
+      ],
+      "visa_information": "Student visa required for non-Burkinabé residents",
+      "scholarship_opportunities": [
+        "French government scholarships",
+        "Regional scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Limited special needs support",
+        "Basic learning support"
+      ],
+      "schools": [
+        "Very limited specialized schools"
+      ],
+      "legal_rights": "Limited access to special education services"
+    },
+    "language_considerations": [
+      "French required for public schools",
+      "English available in some private schools",
+      "Local languages not used in formal education"
+    ],
+    "registration_process": [
+      "Submit application with required documents",
+      "Attend interview (for private schools)",
+      "Complete enrollment forms",
+      "Pay fees (if applicable)",
+      "Obtain school supplies and uniforms"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "BIF 200,000-1,000,000 for private schools"
+      ],
+      "additional_costs": [
+        "Books (BIF 50,000-100,000)",
+        "Uniforms (BIF 25,000-50,000)",
+        "Transportation",
+        "School supplies"
+      ],
+      "financial_aid_options": [
+        "Government scholarships for high achievers",
+        "Private school scholarships"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education accreditation required",
+      "International schools may have additional accreditation"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education",
+        "content": [
+          "Education is compulsory for children aged 6-16"
+        ],
+        "links": [],
+        "importance": "important"
+      },
+      {
+        "title": "Language Requirements",
+        "content": [
+          "French is the primary language of instruction in all public schools"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "A challenging job market with opportunities in agriculture, mining, and services. Work permits are required for foreigners, and the process can be bureaucratic.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Employer submits application to Ministry of Labor",
+        "Submit required documents",
+        "Pay application fees",
+        "Wait for approval",
+        "Collect permit from immigration office"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Medical certificate",
+        "Criminal background check",
+        "Employer sponsorship letter",
+        "Proof of qualifications"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "BIF 50,000-100,000",
+      "linked_to_employer": true,
+      "renewal_process": [
+        "Submit renewal application 2 months before expiry",
+        "Provide updated employment contract",
+        "Pay renewal fees"
+      ],
+      "legal_notes": [
+        {
+          "title": "Work Permit Requirements",
+          "content": [
+            "Work permits are employer-specific and cannot be transferred"
+          ],
+          "links": [],
+          "importance": "critical"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Burkina Faso",
+        "eligibility": [
+          "Job offer from Burkinabé employer",
+          "Valid work permit"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities and meetings",
+        "eligibility": [
+          "Business invitation",
+          "Proof of business activities"
+        ],
+        "duration": "3 months",
+        "extendable": false,
+        "work_rights": "No work rights",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Resident if primary residence is in Burkina Faso"
+      ],
+      "income_tax_rates": "Progressive 0-30%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "March 31 for annual returns"
+      ],
+      "tax_treaties": [
+        "France",
+        "Belgium",
+        "Canada"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt for first 2 years"
+      ],
+      "double_taxation_agreements": [
+        "France",
+        "Belgium",
+        "Canada"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Residency",
+          "content": [
+            "Tax residents must declare worldwide income"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Retirement pension",
+        "Disability benefits",
+        "Unemployment benefits"
+      ],
+      "contribution_rates": "5% employee, 10% employer",
+      "exemptions": [
+        "Diplomatic personnel",
+        "Short-term workers (under 3 months)"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Coverage",
+          "content": [
+            "Mandatory for all employees including foreigners"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Work permit or business visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with Chamber of Commerce",
+        "Obtain tax identification number",
+        "Register for social security"
+      ],
+      "taxation": "Self-employed tax rates apply (15-30%)",
+      "legal_notes": [
+        {
+          "title": "Freelance Registration",
+          "content": [
+            "Freelancers must register as businesses"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "Digital nomads must obtain work permits and pay local taxes",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available"
+          ],
+          "links": [],
+          "importance": "informational"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "BIF 100,000/month (2024)",
+      "working_hours": "40 hours/week",
+      "overtime_regulations": "Paid overtime at 150% rate",
+      "paid_leave_entitlement": "21 days/year",
+      "maternity_paternity_leave": "90 days maternity, 10 days paternity",
+      "termination_rules": "Notice period required (1-3 months based on seniority)",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "All workers have equal rights regardless of nationality"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors require local partnership",
+        "Mining sector has special requirements"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Sole Proprietorship",
+        "Joint Stock Company"
+      ],
+      "minimum_capital_requirements": "BIF 500,000 for Limited Liability Company",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Business registration required for all commercial activities"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Work Authorization",
+        "content": [
+          "All foreign workers must have proper work authorization"
+        ],
+        "links": [],
+        "importance": "critical"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Burkina Faso",
+    "summary": "A culture that values respect, hospitality, and community. Greetings are important, and showing respect for elders and authority figures is essential.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Always greet people when entering a room",
+          "Handshakes are common between men",
+          "Women may greet with a nod or handshake",
+          "Ask about family and health"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Respect for Elders",
+        "practices": [
+          "Stand when elders enter the room",
+          "Use formal titles when addressing elders",
+          "Allow elders to speak first",
+          "Show deference in all interactions"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Always offer food and drink to guests",
+          "Accept hospitality graciously",
+          "Bring a small gift when visiting",
+          "Stay for tea or coffee when offered"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with index finger",
+        "severity": "Moderate",
+        "context": "General interaction",
+        "recommendation": "Use open hand or thumb to point"
+      },
+      {
+        "description": "Showing soles of feet",
+        "severity": "Moderate",
+        "context": "Sitting or relaxing",
+        "recommendation": "Keep feet on the ground or crossed"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Keep physical affection private"
+      },
+      {
+        "description": "Discussing politics or religion",
+        "severity": "Severe",
+        "context": "Social gatherings",
+        "recommendation": "Avoid these topics unless specifically invited"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Dress formally for business meetings",
+        "Bring business cards",
+        "Allow senior person to speak first",
+        "Be patient with decision-making process"
+      ],
+      "gift_giving": [
+        "Small gifts from your home country are appreciated",
+        "Avoid alcohol unless you know the person well",
+        "Present gifts with both hands",
+        "Modest gifts are preferred"
+      ],
+      "negotiation_style": [
+        "Relationship-building is important",
+        "Decisions may take time",
+        "Avoid high-pressure tactics",
+        "Respect hierarchy in negotiations"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Receive with both hands",
+        "Take time to read the card",
+        "Keep cards in a proper holder"
+      ],
+      "dress_code": "Business formal - suits for men, conservative dresses for women"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for host to begin eating",
+        "Use utensils properly",
+        "Finish your plate",
+        "Keep hands visible on table"
+      ],
+      "common_dishes": [
+        "Tô (millet porridge)",
+        "Riz au gras (rice with meat)",
+        "Poulet bicyclette (local chicken)"
+      ],
+      "dining_customs": [
+        "Wash hands before eating",
+        "Eat with right hand only",
+        "Share food from communal dishes",
+        "Thank the host after the meal"
+      ],
+      "tipping_practices": "Not expected but appreciated (10-15% in restaurants)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Bonjour",
+          "pronunciation": "bon-ZHOOR",
+          "meaning": "Good morning/Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Comment allez-vous?",
+          "pronunciation": "ko-MON ta-lay VOO",
+          "meaning": "How are you?",
+          "context": "Polite inquiry"
+        },
+        {
+          "phrase": "Merci beaucoup",
+          "pronunciation": "mer-SEE bo-KOO",
+          "meaning": "Thank you very much",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "S'il vous plaît",
+          "pronunciation": "seel voo PLAY",
+          "meaning": "Please",
+          "context": "Making requests"
+        }
+      ],
+      "honorifics": [
+        "Monsieur",
+        "Madame",
+        "Mademoiselle"
+      ],
+      "tone_and_volume": "Moderate volume, respectful tone",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal finances",
+        "Family problems"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/OK",
+          "appropriate_use": "General approval",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude gesture",
+          "appropriate_use": "Never",
+          "avoid": true
+        },
+        {
+          "description": "Open palm gesture",
+          "meaning": "Respectful pointing",
+          "appropriate_use": "When indicating direction",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Moderate - closer than Western standards",
+      "touching": "Common among friends and family",
+      "eye_contact": "Direct eye contact shows respect and attention"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Christianity",
+        "Traditional African religions"
+      ],
+      "common_practices": [
+        "Daily prayers for Muslims",
+        "Sunday church services for Christians",
+        "Respect for religious leaders"
+      ],
+      "holy_sites_etiquette": [
+        "Remove shoes before entering mosques",
+        "Dress modestly at religious sites",
+        "Ask permission before taking photos",
+        "Maintain silence in prayer areas"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "End of Ramadan",
+          "significance": "Breaking of fast",
+          "public_observances": "Family gatherings, prayers, feasting"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "Feast of Sacrifice",
+          "significance": "Sacrifice and charity",
+          "public_observances": "Prayers, sacrifice rituals, charity"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing covering shoulders and knees",
+      "business": "Formal attire - suits for men, conservative dresses for women",
+      "religious_sites": "Modest clothing, head coverings for women at mosques",
+      "beaches_and_tourist_areas": "Modest swimwear, cover up when leaving beach"
+    },
+    "tipping_culture": "Not expected but appreciated (10-15% in restaurants, small amounts for services)",
+    "gift_giving": [
+      "Bring small gifts when visiting homes",
+      "Avoid alcohol unless you know the person well",
+      "Present gifts with both hands",
+      "Modest, practical gifts are preferred"
+    ],
+    "public_behavior": [
+      "Dress modestly in public",
+      "Avoid public displays of affection",
+      "Be respectful of religious practices",
+      "Keep voice at moderate level"
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering",
+      "Greet everyone present",
+      "Accept offered refreshments",
+      "Bring a small gift for the host",
+      "Stay for appropriate amount of time"
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Behavior",
+        "content": [
+          "Respect local customs and religious practices"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Burkina Faso",
+    "summary": "A developing digital infrastructure with improving internet access, particularly in urban areas. Mobile internet is more reliable than fixed broadband.",
+    "introduction": "Burkina Faso's digital landscape is rapidly evolving with increasing mobile penetration and improving infrastructure, though connectivity remains limited in rural areas.",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social media platforms used by Burkinabé",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            }
+          },
+          {
+            "name": "WhatsApp",
+            "type": "app",
+            "description": "Primary messaging app for personal and business communication",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Essential for daily communication",
+            "links": {
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger/id310633997",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Money",
+        "description": "Digital payment and money transfer services",
+        "apps_websites": [
+          {
+            "name": "Moov Money",
+            "type": "app",
+            "description": "Mobile money service by Moov Telecom",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Transaction fees apply",
+            "popularity_score": 8,
+            "user_base_description": "Popular among Moov customers",
+            "links": {
+              "play_store": "https://play.google.com/store/apps/details?id=com.moov.money"
+            }
+          },
+          {
+            "name": "Orange Money",
+            "type": "app",
+            "description": "Mobile money service by Orange Telecom",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Transaction fees apply",
+            "popularity_score": 7,
+            "user_base_description": "Popular among Orange customers",
+            "links": {
+              "play_store": "https://play.google.com/store/apps/details?id=com.orange.money"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E-commerce",
+        "description": "Online shopping and marketplace platforms",
+        "apps_websites": [
+          {
+            "name": "Jumia",
+            "type": "both",
+            "description": "Leading e-commerce platform in Africa",
+            "languages": [
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "freemium",
+            "popularity_score": 6,
+            "user_base_description": "Growing user base in urban areas",
+            "links": {
+              "website": "https://www.jumia.bf",
+              "app_store": "https://apps.apple.com/app/jumia-online-shopping/id625981904",
+              "play_store": "https://play.google.com/store/apps/details?id=com.jumia.android"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Moderate (approximately 30% of population)",
+      "mobile_usage": "High (mobile-first internet access)",
+      "popular_devices": [
+        "Smartphones",
+        "Feature phones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "4G coverage in major cities",
+        "3G coverage in most urban areas",
+        "Limited broadband in rural areas",
+        "Mobile data is primary internet access method"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Internet access is generally unrestricted",
+          "Some social media platforms may be temporarily blocked during political events"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "cultural_notes": [
+      "Social media is used for both personal and business communication",
+      "Mobile money is widely accepted and trusted",
+      "Internet cafes are common in urban areas",
+      "Digital literacy is improving but varies by region"
+    ],
+    "recent_trends": [
+      "Increasing mobile internet adoption",
+      "Growth in mobile money usage",
+      "Rising e-commerce activity",
+      "Expansion of 4G networks"
+    ],
+    "expert_recommendations": [
+      "Use mobile data plans for reliable internet access",
+      "Download offline maps and content before traveling",
+      "Use mobile money for convenient payments",
+      "Consider local SIM cards for better connectivity"
+    ]
+  },
+  "language": {
+    "summary": "French is the official language, with several local languages spoken including Mooré, Dioula, and Fulfulde. French is essential for business and government interactions.",
+    "official": true,
+    "name": {
+      "english": "French",
+      "native": "Français"
+    },
+    "iso639Code": "fr",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Easy",
+    "difficultyReasoning": [
+      "Widely spoken and taught",
+      "Similar to other Romance languages",
+      "Many learning resources available",
+      "French is the language of education and government"
+    ],
+    "percentageOfSpeakers": 15,
+    "useInBusiness": "French required for most jobs and government interactions",
+    "useInTourism": "French and local languages spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Bonjour",
+        "pronunciation": "bon-ZHOOR",
+        "meaning": "Good morning/Hello"
+      },
+      {
+        "phrase": "Comment allez-vous?",
+        "pronunciation": "ko-MON ta-lay VOO",
+        "meaning": "How are you?"
+      },
+      {
+        "phrase": "Merci",
+        "pronunciation": "mer-SEE",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "S'il vous plaît",
+        "pronunciation": "seel voo PLAY",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Au revoir",
+        "pronunciation": "o ruh-VWAR",
+        "meaning": "Goodbye"
+      },
+      {
+        "phrase": "Je ne comprends pas",
+        "pronunciation": "zhuh nuh kom-PRON pa",
+        "meaning": "I don't understand"
+      },
+      {
+        "phrase": "Parlez-vous anglais?",
+        "pronunciation": "par-lay voo on-GLAY",
+        "meaning": "Do you speak English?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "West African French",
+        "regions": [
+          "Burkina Faso",
+          "Other West African countries"
+        ],
+        "speakers": "French-speaking population",
+        "description": "French with local influences and vocabulary"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Mooré",
+        "percentage": 50,
+        "regions": [
+          "Central Burkina Faso"
+        ],
+        "usefulnessForExpats": "Useful for local interactions and cultural understanding"
+      },
+      {
+        "name": "Dioula",
+        "percentage": 15,
+        "regions": [
+          "Western Burkina Faso"
+        ],
+        "usefulnessForExpats": "Helpful for trade and commerce"
+      },
+      {
+        "name": "Fulfulde",
+        "percentage": 10,
+        "regions": [
+          "Northern Burkina Faso"
+        ],
+        "usefulnessForExpats": "Useful for rural interactions"
+      },
+      {
+        "name": "English",
+        "percentage": 5,
+        "regions": [
+          "Urban areas",
+          "Tourist areas"
+        ],
+        "usefulnessForExpats": "Limited but growing in business and tourism"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free French learning app",
+        "link": {
+          "url": "https://www.duolingo.com/course/fr/en/Learn-French",
+          "label": "Duolingo French Course"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "App",
+        "name": "Babbel",
+        "description": "Comprehensive French learning app",
+        "link": {
+          "url": "https://www.babbel.com/french",
+          "label": "Babbel French"
+        },
+        "cost": "Subscription",
+        "bestFor": [
+          "Structured learning",
+          "Conversation practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française",
+        "description": "French language courses in Ouagadougou",
+        "cost": "Varies",
+        "bestFor": [
+          "In-person learning",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "French for Dummies",
+        "description": "Comprehensive French learning book",
+        "cost": "Purchase",
+        "bestFor": [
+          "Self-study",
+          "Reference"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language",
+        "content": [
+          "French is the official language of Burkina Faso"
+        ],
+        "links": [],
+        "importance": "important"
+      },
+      {
+        "title": "Language Requirements",
+        "content": [
+          "French is required for government jobs and official documents"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized. Civil ceremony is required before religious ceremony. Marriage to a Burkinabé citizen can lead to naturalization after 5 years.",
+    "legal_notes": [
+      {
+        "title": "Marriage Requirements",
+        "content": [
+          "Civil ceremony is mandatory before any religious ceremony"
+        ],
+        "links": [],
+        "importance": "critical"
+      },
+      {
+        "title": "Naturalization",
+        "content": [
+          "Marriage to a Burkinabé citizen can lead to naturalization after 5 years of marriage"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "5 years of marriage to Burkinabé citizen",
+      "Residence in Burkina Faso",
+      "Good character and conduct",
+      "Basic knowledge of French",
+      "Integration into Burkinabé society"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Widely recognized internationally",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Proof of single status",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false,
+        "expiration_period": "3 months"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "BIF 50,000-100,000",
+          "location": "Home country and Burkina Faso",
+          "documents_needed": [
+            "Birth certificate",
+            "Certificate of no impediment",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Register marriage at local civil registry",
+          "estimated_time": "1 day",
+          "estimated_cost": "BIF 25,000-50,000",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "All authenticated documents",
+            "Witnesses"
+          ]
+        },
+        {
+          "name": "Marriage Certificate",
+          "description": "Obtain official marriage certificate",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "BIF 10,000-25,000",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "Civil ceremony certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "BIF 100,000-200,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islam",
+        "Christian",
+        "Traditional"
+      ],
+      "notes": "Civil ceremony must be performed before any religious ceremony"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Must be notarized",
+        "Both parties must have independent legal counsel",
+        "Full financial disclosure required"
+      ],
+      "notes": "Must be notarized and registered with civil authorities"
+    },
+    "property_rights": {
+      "joint_property": "Default regime - property acquired during marriage is joint",
+      "separate_property": "Optional - can be specified in prenuptial agreement",
+      "inheritance": "Burkinabé inheritance laws apply - spouse inherits portion of estate"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of financial support",
+        "Medical examination",
+        "Criminal background check"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court proceedings",
+      "grounds": [
+        "Fault-based",
+        "No-fault",
+        "Mutual consent"
+      ],
+      "property_division": "Equal division of joint property",
+      "child_custody": "Best interests of child standard"
+    }
+  },
+  "media": {
+    "summary": "A developing media landscape with a mix of local and international outlets. French is the primary language of media, with limited English-language content available.",
+    "media_landscape_overview": "Emerging media landscape with state-owned and private outlets, primarily in French",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Some restrictions on press freedom, particularly during political events",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "RTB (Radiodiffusion Télévision du Burkina)",
+        "type": "television",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.rtb.bf",
+        "description": "State-owned national broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Terrestrial TV",
+          "Online streaming"
+        ]
+      },
+      {
+        "name": "Sidwaya",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.sidwaya.bf",
+        "description": "State-owned daily newspaper",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      },
+      {
+        "name": "L'Observateur Paalga",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.observateur.bf",
+        "description": "Private daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "BBC Africa",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bbc.com/africa",
+        "description": "BBC's Africa coverage",
+        "coverage": "international",
+        "ownership": "BBC",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online",
+          "Radio"
+        ]
+      },
+      {
+        "name": "France 24",
+        "type": "television",
+        "language": [
+          "French",
+          "English"
+        ],
+        "website": "https://www.france24.com",
+        "description": "French international news channel",
+        "coverage": "international",
+        "ownership": "French government",
+        "political_leaning": "center",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Cable TV",
+          "Online streaming"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Ouagadougou",
+        "description": "Capital city with diverse media outlets",
+        "local_outlets": [
+          {
+            "name": "Radio Ouaga FM",
+            "type": "radio",
+            "language": [
+              "French"
+            ],
+            "website": "https://www.ouagafm.net",
+            "description": "Popular radio station in Ouagadougou",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "FM Radio",
+              "Online streaming"
+            ]
+          }
+        ]
+      },
+      {
+        "region_name": "Bobo-Dioulasso",
+        "description": "Second largest city with regional media",
+        "local_outlets": [
+          {
+            "name": "Radio Bobo",
+            "type": "radio",
+            "language": [
+              "French"
+            ],
+            "website": "",
+            "description": "Local radio station in Bobo-Dioulasso",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "FM Radio"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.com Burkina Faso",
+        "type": "online",
+        "language": [
+          "English",
+          "French"
+        ],
+        "website": "https://www.expat.com/forum/viewforum.php?id=12",
+        "description": "Expat forum and information",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online forum"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Facebook News Groups",
+          "type": "online",
+          "language": [
+            "French",
+            "English"
+          ],
+          "website": "https://facebook.com",
+          "description": "Local news shared on Facebook groups",
+          "coverage": "local",
+          "ownership": "Meta",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook app",
+            "Web"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Burkina Faso",
+          "type": "online",
+          "language": [
+            "French",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "Aggregated news from various sources",
+          "coverage": "national",
+          "ownership": "Google",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Web",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=12",
+          "label": "Expat.com Burkina Faso Forum",
+          "title": "Burkina Faso Expat Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Learn basic French to access local news",
+      "Use international news sources for English coverage",
+      "Follow social media for real-time updates",
+      "Consider VPN for unrestricted access",
+      "Join expat groups for local information"
+    ],
+    "legal_notes": [
+      {
+        "title": "Press Freedom",
+        "content": [
+          "Press freedom is limited, especially during political events"
+        ],
+        "links": [],
+        "importance": "important"
+      },
+      {
+        "title": "Media Access",
+        "content": [
+          "International news sources may be temporarily blocked"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities, particularly Ouagadougou. Networking opportunities are available through international organizations and cultural centers.",
+    "legal_notes": [
+      {
+        "title": "Assembly Rights",
+        "content": [
+          "Public gatherings may require permits in some cases"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat networking",
+        "url": "https://facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "French",
+          "English"
+        ],
+        "typical_demographics": "Expatriates and locals",
+        "cost": "Free"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Direct messaging for expat communities",
+        "popularity_score": 8,
+        "language_requirements": [
+          "French",
+          "English"
+        ],
+        "typical_demographics": "Expatriates",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Alliance Française",
+        "type": "offline",
+        "description": "French cultural center with events and classes",
+        "url": "https://www.alliancefr.org",
+        "popularity_score": 8,
+        "language_requirements": [
+          "French"
+        ],
+        "typical_demographics": "French speakers and learners",
+        "cost": "Membership fees apply"
+      },
+      {
+        "name": "International Hotels",
+        "type": "offline",
+        "description": "Hotels hosting expat events and networking",
+        "popularity_score": 6,
+        "language_requirements": [
+          "French",
+          "English"
+        ],
+        "typical_demographics": "Business travelers and expats",
+        "cost": "Varies"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Expat Coffee Meetups",
+        "frequency": "Weekly",
+        "description": "Informal coffee gatherings for expats",
+        "typical_attendance": "10-20 people",
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "neighborhoods": [
+          "Ouagadougou Centre",
+          "Zone 4"
+        ],
+        "cost_range": "Free (pay for own coffee)"
+      },
+      {
+        "name": "French Language Exchange",
+        "frequency": "Bi-weekly",
+        "description": "Language exchange between French and English speakers",
+        "typical_attendance": "15-25 people",
+        "platforms": [
+          "Alliance Française"
+        ],
+        "neighborhoods": [
+          "Ouagadougou Centre"
+        ],
+        "cost_range": "Free"
+      },
+      {
+        "name": "International Business Networking",
+        "frequency": "Monthly",
+        "description": "Business networking for international professionals",
+        "typical_attendance": "20-40 people",
+        "platforms": [
+          "Hotels",
+          "Business centers"
+        ],
+        "neighborhoods": [
+          "Ouagadougou"
+        ],
+        "cost_range": "BIF 5,000-10,000"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Ouagadougou Expat Group",
+        "focus": [
+          "Social networking",
+          "Cultural exchange",
+          "Support"
+        ],
+        "size": "200+ members",
+        "established": "2015",
+        "description": "Main expat community in Ouagadougou",
+        "membership_requirements": "Expat status",
+        "typical_activities": [
+          "Coffee meetups",
+          "Cultural events",
+          "Support network"
+        ],
+        "links": [
+          {
+            "url": "https://facebook.com/groups/ouagadougouexpats",
+            "label": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ]
+      },
+      {
+        "name": "Burkina Faso International Women's Group",
+        "focus": [
+          "Women's networking",
+          "Cultural activities",
+          "Charity"
+        ],
+        "size": "50+ members",
+        "established": "2018",
+        "description": "Women's expat community",
+        "membership_requirements": "Women expats",
+        "typical_activities": [
+          "Lunch meetups",
+          "Charity events",
+          "Cultural activities"
+        ],
+        "links": [
+          {
+            "url": "https://facebook.com/groups/bfwomen",
+            "label": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Association des Jeunes Burkinabé",
+        "focus": [
+          "Youth development",
+          "Cultural activities"
+        ],
+        "size": "100+ members",
+        "established": "2010",
+        "description": "Local youth organization",
+        "membership_requirements": "Young Burkinabé",
+        "typical_activities": [
+          "Cultural events",
+          "Community service"
+        ],
+        "links": [],
+        "platforms": [
+          "Facebook"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Chamber of Commerce",
+        "industry": "Business",
+        "description": "Business networking and support",
+        "key_organizations": [
+          {
+            "name": "Chambre de Commerce et d'Industrie du Burkina Faso",
+            "type": "Business association",
+            "description": "Main business organization"
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Events",
+            "frequency": "Monthly",
+            "description": "Business networking for local and international professionals",
+            "typical_attendance": "30-50 people"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal initial interactions",
+        "Relationship-building is essential",
+        "Family connections are important",
+        "Respect for hierarchy and age"
+      ],
+      "etiquette_tips": [
+        "Always greet people properly",
+        "Bring small gifts when visiting",
+        "Be patient with relationship-building",
+        "Respect local customs and traditions"
+      ],
+      "common_misconceptions": [
+        "Assuming everyone speaks English",
+        "Expecting immediate friendships",
+        "Underestimating the importance of formalities"
+      ],
+      "friendship_formation": "Through social activities and mutual connections",
+      "business_networking": "Formal and informal, relationship-focused"
+    },
+    "city_specific_info": [
+      {
+        "city": "Ouagadougou",
+        "description": "Capital city with largest expat community",
+        "popular_areas": [
+          "Zone 4",
+          "Ouagadougou Centre",
+          "Koulouba"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, avoid certain areas at night",
+        "transportation_tips": "Use taxis or private vehicles for safety"
+      },
+      {
+        "city": "Bobo-Dioulasso",
+        "description": "Second largest city with smaller expat community",
+        "popular_areas": [
+          "City Centre",
+          "University area"
+        ],
+        "expat_density": "Low to moderate",
+        "safety_considerations": "Generally safe",
+        "transportation_tips": "Limited public transport, use taxis"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Limited but growing availability",
+      "options": [
+        "Alliance Française language exchange",
+        "University student exchanges",
+        "Informal meetups"
+      ],
+      "platforms": [
+        "Alliance Française",
+        "Facebook groups",
+        "University programs"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Burkina Faso",
+    "summary": "Foreigners can buy property with some restrictions. The market is developing with opportunities in urban areas, particularly Ouagadougou.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "Renewable"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiable terms"
+      ],
+      "notes": [
+        "Leasehold is common for land ownership"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property Rights",
+        "content": [
+          "Foreigners have the same property rights as locals"
+        ],
+        "links": [],
+        "importance": "important"
+      },
+      {
+        "title": "Land Ownership",
+        "content": [
+          "Land ownership may be leasehold rather than freehold"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "60-120 sqm",
+        "average_price_range": "BIF 15,000,000-50,000,000",
+        "notes": [
+          "Most common in urban areas",
+          "Limited supply of modern apartments"
+        ],
+        "suitable_for": [
+          "Single professionals",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "BIF 50,000,000-150,000,000",
+        "notes": [
+          "Popular with expats",
+          "Usually in gated communities"
+        ],
+        "suitable_for": [
+          "Families",
+          "Senior professionals"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-200 sqm",
+        "average_price_range": "BIF 30,000,000-80,000,000",
+        "notes": [
+          "Traditional construction",
+          "May need renovation"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Zone 4",
+        "description": "Popular expat area with modern amenities",
+        "average_price_per_sqm": 250000,
+        "currency": "BIF",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Shopping centers",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Ouagadougou Centre",
+        "description": "City center with business and residential areas",
+        "average_price_per_sqm": 300000,
+        "currency": "BIF",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Business centers",
+          "Government offices",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Bobo-Dioulasso",
+        "description": "Second largest city with lower prices",
+        "average_price_per_sqm": 150000,
+        "currency": "BIF",
+        "popular_with_expats": false,
+        "safety_rating": 8,
+        "amenities": [
+          "Local markets",
+          "Cultural sites",
+          "Universities"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find property and negotiate price",
+        "Conduct due diligence and property inspection",
+        "Sign preliminary agreement",
+        "Obtain necessary permits and approvals",
+        "Complete legal documentation",
+        "Transfer ownership and register property"
+      ],
+      "typical_timeframe": "30-60 days",
+      "required_documents": [
+        "Valid passport",
+        "Proof of funds",
+        "Property inspection report",
+        "Legal title documents",
+        "Tax clearance certificate"
+      ],
+      "closing_costs": [
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "10-20 years"
+      ],
+      "notes": [
+        "Limited mortgage options for foreigners",
+        "Cash purchases are common"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1 year renewable",
+        "requirements": [
+          "Valid passport",
+          "Proof of funds",
+          "Property ownership"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Residence permit facilitates property ownership"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 1,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 20,
+      "stamp_duty": 1,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property taxes are relatively low",
+        "Rental income is taxable"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Agence Immobilière du Burkina",
+        "website": "https://www.aib.bf",
+        "contact": "Main real estate agency",
+        "email": "contact@aib.bf",
+        "phone": "+226 25 30 00 00",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "French",
+          "English"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 7,
+          "count": 50
+        }
+      }
+    ],
+    "currency": "BIF",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents in French",
+        "Limited English-speaking agents",
+        "Complex property laws"
+      ],
+      "tips": [
+        "Hire a local lawyer",
+        "Use a reputable real estate agent",
+        "Learn basic French for property terms"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.legiburkina.bf",
+        "label": "Burkina Faso Legal Portal",
+        "title": "Legal Information Portal"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Burkina Faso",
+    "summary": "A developing transportation infrastructure with various options. Public transport is limited but improving, with taxis and private vehicles being the most reliable options.",
+    "majorCities": [
+      {
+        "name": "Ouagadougou",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "International airport",
+          "Bus network",
+          "Taxi services"
+        ]
+      },
+      {
+        "name": "Bobo-Dioulasso",
+        "transportationQuality": "Limited",
+        "uniqueFeatures": [
+          "Regional airport",
+          "Local taxi services"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Bus Network",
+        "type": "bus",
+        "coverage": [
+          "Ouagadougou",
+          "Bobo-Dioulasso"
+        ],
+        "operatingHours": "6:00 AM - 8:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Mobile money"
+        ],
+        "fareEstimates": {
+          "basic": "BIF 200-500",
+          "daily": "BIF 1,000-2,000",
+          "monthly": "BIF 20,000-40,000"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses can be crowded during peak hours",
+          "Have exact change ready",
+          "Routes may not be clearly marked"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Local Taxi Services",
+        "availability": [
+          "Ouagadougou",
+          "Bobo-Dioulasso"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Mobile money"
+        ],
+        "averageCost": "BIF 1,000-3,000 per trip",
+        "apps": [],
+        "requirementsForUse": [
+          "Cash payment",
+          "Negotiate fare in advance"
+        ],
+        "tips": [
+          "Always negotiate fare before getting in",
+          "Use licensed taxis when possible",
+          "Keep small bills for payment"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Local license required",
+          "Residence permit"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good in urban areas, poor in rural areas",
+      "trafficLevels": "Moderate in cities, light in rural areas",
+      "parkingAvailability": "Available in urban areas, often free",
+      "fuelCost": "BIF 1,000-1,500/liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Local rental companies"
+        ],
+        "averageCosts": "BIF 50,000-80,000/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Drive defensively",
+        "Be aware of pedestrians and animals",
+        "Avoid driving at night in rural areas",
+        "Keep emergency contact numbers handy"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Ouagadougou-Bobo-Dioulasso",
+            "Ouagadougou-Koudougou"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.sotraco.bf",
+              "label": "SOTRACO Bus Company"
+            }
+          ],
+          "averageCost": "BIF 5,000-15,000",
+          "comfort": "Basic",
+          "duration": "2-4 hours"
+        },
+        {
+          "type": "Air",
+          "routes": [
+            "Ouagadougou-Bobo-Dioulasso"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.air-burkina.com",
+              "label": "Air Burkina"
+            }
+          ],
+          "averageCost": "BIF 50,000-100,000",
+          "comfort": "Good",
+          "duration": "1 hour"
+        }
+      ],
+      "tips": [
+        "Book bus tickets in advance",
+        "Bring water and snacks for long journeys",
+        "Be prepared for delays",
+        "Keep important documents with you"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Private car",
+        "Taxis",
+        "Rental car"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Use reputable taxi services",
+        "Avoid traveling alone at night",
+        "Keep valuables secure",
+        "Have emergency contacts ready"
+      ],
+      "accessibilityNotes": "Limited accessibility options, private transport recommended for mobility issues"
+    },
+    "seasonalConsiderations": [
+      "Roads may be impassable during rainy season",
+      "Dust storms can affect visibility in dry season",
+      "Flooding can disrupt transport in some areas"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Requirements",
+        "content": [
+          "International driving permit required for tourists",
+          "Local license required for residents"
+        ],
+        "links": [],
+        "importance": "important"
+      },
+      {
+        "title": "Vehicle Registration",
+        "content": [
+          "All vehicles must be properly registered and insured"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "A tropical climate with distinct wet and dry seasons. The weather is generally hot year-round with high humidity during the rainy season.",
+    "climate_classification": "Tropical",
+    "seasons": [
+      {
+        "name": "Wet Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 22,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 72
+        },
+        "precipitation": {
+          "average_mm": 300,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Hot and humid with frequent rain and thunderstorms.",
+        "expat_considerations": [
+          "Prepare for heavy rainfall and potential flooding",
+          "Good time for lush landscapes and agriculture",
+          "Mosquito-borne diseases more prevalent",
+          "Roads may become impassable"
+        ]
+      },
+      {
+        "name": "Dry Season",
+        "months": [
+          "October",
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 35,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 95,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Warm temperatures with low humidity and dusty conditions.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and exploring",
+          "Dust storms can affect visibility",
+          "Water conservation important",
+          "Best time for cultural festivals"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 60,
+          "primary_pollutants": [
+            "Dust",
+            "PM10",
+            "PM2.5"
+          ]
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "PM10"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Can be poor during dust storms",
+        "Respiratory issues may worsen during dry season"
+      ],
+      "best_regions": [
+        "Ouagadougou",
+        "Bobo-Dioulasso"
+      ],
+      "worst_regions": [
+        "Northern regions during dust storms"
+      ]
+    },
+    "humidity_overview": "High humidity during rainy season, moderate during dry season.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Low-lying areas",
+          "Urban areas with poor drainage"
+        ],
+        "typical_season": [
+          "June to October"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather conditions",
+          "Have an emergency plan",
+          "Avoid low-lying areas during heavy rain"
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.croix-rouge.bf",
+            "label": "Red Cross Burkina Faso"
+          }
+        ]
+      },
+      {
+        "type": "Dust Storms",
+        "frequency": "Occasional",
+        "risk_level": "Low to Moderate",
+        "affected_regions": [
+          "Northern regions",
+          "Central areas"
+        ],
+        "typical_season": [
+          "December to March"
+        ],
+        "preparation_tips": [
+          "Stay indoors during dust storms",
+          "Use air purifiers if available",
+          "Wear protective masks when necessary"
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.sante.gov.bf",
+            "label": "Ministry of Health Burkina Faso"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Ouagadougou",
+        "cities": [
+          "Ouagadougou"
+        ],
+        "climate_type": "Tropical",
+        "description": "Warm temperatures with urban amenities and heat island effect",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher temperatures due to urban heat island",
+          "Better infrastructure for weather extremes",
+          "More air conditioning available"
+        ]
+      },
+      {
+        "region": "Bobo-Dioulasso",
+        "cities": [
+          "Bobo-Dioulasso"
+        ],
+        "climate_type": "Tropical",
+        "description": "Similar climate with slightly more rainfall",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Slightly cooler temperatures",
+          "More vegetation",
+          "Less urban heat effect"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November to March for pleasant weather",
+      "April for fewer tourists and cultural events",
+      "Avoid July-September for heavy rains"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Ouagadougou"
+        ],
+        "why": "Major city with international communities and better infrastructure"
+      },
+      {
+        "preference": "Cultural Experience",
+        "regions": [
+          "Bobo-Dioulasso"
+        ],
+        "why": "Rich cultural heritage with more moderate climate"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Light, breathable clothing",
+          "Rain gear",
+          "Mosquito repellent"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat",
+          "Waterproof shoes"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat",
+          "Dust mask"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses",
+          "Light jacket for evenings"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against sun exposure",
+      "Take malaria prophylaxis during rainy season",
+      "Use air conditioning when available",
+      "Monitor air quality during dust storms"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather Warnings",
+        "content": [
+          "Heed official weather warnings and evacuation notices"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  }
+}

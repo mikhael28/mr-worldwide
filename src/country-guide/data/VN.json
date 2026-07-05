@@ -1,0 +1,5318 @@
+{
+  "country_code": "VN",
+  "country": "Vietnam",
+  "banking": {
+    "country_code": "VN",
+    "country": "Vietnam",
+    "summary": "A rapidly developing banking system with a mix of local and international banks.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Tourist visa",
+          "Hotel booking confirmation"
+        ]
+      },
+      {
+        "visa_type": "Business Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Business visa",
+          "Company invitation letter"
+        ]
+      },
+      {
+        "visa_type": "Work Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Fixed Deposit"
+        ],
+        "additional_documents": [
+          "Work permit",
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Temporary Residence Card",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Fixed Deposit",
+          "Current Account"
+        ],
+        "additional_documents": [
+          "Temporary residence card",
+          "Proof of income"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of residence",
+      "Vietnamese national identification number (if applicable)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Singapore",
+        "South Korea",
+        "Japan",
+        "Australia",
+        "United Kingdom",
+        "France",
+        "Germany",
+        "Canada",
+        "Thailand",
+        "Malaysia",
+        "Indonesia"
+      ],
+      "reporting_requirements": [
+        "Foreign account reporting for deposits over USD 50,000",
+        "Interest income subject to 5% withholding tax",
+        "CRS reporting for tax residents of participating countries"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Tôi muốn mở tài khoản ngân hàng",
+          "pronunciation": "Toy moo-ahn muh tie-koh-ahn ngan-hang"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "Tôi cần những giấy tờ gì?",
+          "pronunciation": "Toy kun nhoong zai tuh zee?"
+        },
+        {
+          "phrase": "Can I have English banking services?",
+          "translation": "Tôi có thể sử dụng dịch vụ ngân hàng bằng tiếng Anh không?",
+          "pronunciation": "Toy koh tay soo doong zee-voo ngan-hang bang tee-eng Ahn khohm?"
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Phí dịch vụ là bao nhiêu?",
+          "pronunciation": "Fee zee-voo lah bow nee-ay-oo?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 5:00 PM, Monday-Friday",
+      "Vietnamese is the primary language used in banks.",
+      "Personal relationship building is important for banking services",
+      "Cash is still widely used for daily transactions",
+      "Most banks close for lunch break from 12:00-1:00 PM",
+      "Banking staff are generally helpful but processes can be bureaucratic"
+    ],
+    "legal_notes": [
+      {
+        "title": "Foreign Account Ownership Limits",
+        "content": [
+          "Foreign individuals can own bank accounts without restrictions, but some investment products may have limitations."
+        ],
+        "links": []
+      },
+      {
+        "title": "Currency Exchange Regulations",
+        "content": [
+          "USD accounts are permitted but transactions over USD 5,000 may require documentation of source of funds."
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Vietcombank (Bank for Foreign Trade of Vietnam)",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.vietcombank.com.vn",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100000,
+          "checking": 500000,
+          "currency": "VND"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Fixed Deposit",
+          "USD Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of residence",
+          "Employment contract (for work visa holders)"
+        ],
+        "branches_in_expat_areas": [
+          "District 1 HCMC",
+          "Ba Dinh Hanoi",
+          "Dong Da Hanoi",
+          "District 3 HCMC"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15000,
+          "international_transfer_outgoing": 200000,
+          "international_transfer_incoming": 50000,
+          "atm_withdrawal_domestic": 3300,
+          "atm_withdrawal_international": 55000,
+          "currency": "VND"
+        },
+        "locations": {
+          "headquarters": "Hanoi",
+          "branch_locator_url": "https://www.vietcombank.com.vn/en/about/branch-network"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "BIDV (Bank for Investment and Development of Vietnam)",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bidv.com.vn",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 500000,
+          "currency": "VND"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Fixed Deposit",
+          "USD Account",
+          "EUR Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Income verification"
+        ],
+        "branches_in_expat_areas": [
+          "District 1 HCMC",
+          "Hoan Kiem Hanoi",
+          "Cau Giay Hanoi",
+          "Binh Thanh HCMC"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10000,
+          "international_transfer_outgoing": 150000,
+          "international_transfer_incoming": 30000,
+          "atm_withdrawal_domestic": 3300,
+          "atm_withdrawal_international": 50000,
+          "currency": "VND"
+        },
+        "locations": {
+          "headquarters": "Hanoi",
+          "branch_locator_url": "https://www.bidv.com.vn/branch-atm-locator"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "HSBC Vietnam",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.com.vn",
+        "expat_friendly_score": 10,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 3000000,
+          "checking": 10000000,
+          "currency": "VND"
+        },
+        "account_types": [
+          "Premier Savings",
+          "Premier Checking",
+          "USD Account",
+          "Multi-currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of income",
+          "Proof of residence"
+        ],
+        "branches_in_expat_areas": [
+          "District 1 HCMC",
+          "Ba Dinh Hanoi",
+          "District 7 HCMC"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 60000,
+          "international_transfer_outgoing": 300000,
+          "international_transfer_incoming": 100000,
+          "atm_withdrawal_domestic": 11000,
+          "atm_withdrawal_international": 77000,
+          "currency": "VND"
+        },
+        "locations": {
+          "headquarters": "Ho Chi Minh City",
+          "branch_locator_url": "https://www.hsbc.com.vn/branch-finder"
+        },
+        "legal_notes": [
+          {
+            "title": "Premier Banking Requirements",
+            "content": [
+              "HSBC Premier requires minimum monthly income of USD 4,000 or equivalent deposit balance."
+            ],
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "Standard Chartered Vietnam",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.sc.com/vn",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 2000000,
+          "checking": 5000000,
+          "currency": "VND"
+        },
+        "account_types": [
+          "Priority Savings",
+          "Priority Checking",
+          "USD Account",
+          "Investment Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Salary certificate",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "District 1 HCMC",
+          "Ba Dinh Hanoi"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Small",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 50000,
+          "international_transfer_outgoing": 250000,
+          "international_transfer_incoming": 80000,
+          "atm_withdrawal_domestic": 11000,
+          "atm_withdrawal_international": 66000,
+          "currency": "VND"
+        },
+        "locations": {
+          "headquarters": "Ho Chi Minh City",
+          "branch_locator_url": "https://www.sc.com/vn/find-us"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse culinary tradition known for its fresh ingredients and bold flavors.",
+    "cost_of_living": {
+      "budget_meal": "VND 30,000-60,000",
+      "mid_range_meal": "VND 60,000-150,000",
+      "high_end_meal": "VND 150,000+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Northern Vietnam (Hanoi)",
+        "description": "Known for subtle flavors, light broths, and emphasis on herbs and vegetables",
+        "signature_dishes": [
+          {
+            "name": "Pho Bo",
+            "description": "Traditional beef noodle soup with aromatic broth",
+            "typical_price_range": "VND 40,000-80,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains beef",
+              "Can be made without meat"
+            ]
+          },
+          {
+            "name": "Bun Cha",
+            "description": "Grilled pork with vermicelli noodles and herbs",
+            "typical_price_range": "VND 50,000-90,000",
+            "spice_level": "Mild to Medium",
+            "dietary_notes": [
+              "Contains pork",
+              "Not vegetarian-friendly"
+            ]
+          },
+          {
+            "name": "Banh Cuon",
+            "description": "Steamed rice rolls filled with minced pork and mushrooms",
+            "typical_price_range": "VND 35,000-60,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains pork",
+              "Gluten-free rice paper"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Central Vietnam (Hue)",
+        "description": "Royal cuisine with complex spices, bold flavors, and intricate presentation",
+        "signature_dishes": [
+          {
+            "name": "Bun Bo Hue",
+            "description": "Spicy beef noodle soup with lemongrass and shrimp paste",
+            "typical_price_range": "VND 45,000-85,000",
+            "spice_level": "Spicy",
+            "dietary_notes": [
+              "Contains beef and seafood",
+              "Very spicy"
+            ]
+          },
+          {
+            "name": "Banh Khoai",
+            "description": "Crispy pancake with shrimp and pork",
+            "typical_price_range": "VND 40,000-70,000",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains seafood and pork"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Southern Vietnam (Ho Chi Minh City)",
+        "description": "Sweet and bold flavors with tropical influences and abundant use of coconut",
+        "signature_dishes": [
+          {
+            "name": "Banh Mi",
+            "description": "Vietnamese sandwich with various fillings in French baguette",
+            "typical_price_range": "VND 15,000-40,000",
+            "spice_level": "Mild to Medium",
+            "dietary_notes": [
+              "Various options including vegetarian"
+            ]
+          },
+          {
+            "name": "Com Tam",
+            "description": "Broken rice with grilled meats and pickled vegetables",
+            "typical_price_range": "VND 40,000-80,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Usually contains pork or chicken"
+            ]
+          },
+          {
+            "name": "Hu Tieu",
+            "description": "Clear noodle soup with seafood and pork",
+            "typical_price_range": "VND 45,000-90,000",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains seafood and pork"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Noodles",
+      "Vegetables",
+      "Seafood"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Grilling",
+      "Stir-frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian options available, especially in cities",
+        "common_options": [
+          "Buddhist vegetarian restaurants",
+          "Tofu-based dishes",
+          "Vegetable pho"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Fish sauce commonly used",
+          "Meat-based broths prevalent"
+        ],
+        "tips": [
+          "Learn to say 'toi an chay' (I'm vegetarian)",
+          "Look for Buddhist temples with vegetarian food",
+          "Check ingredients in broths"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Limited but growing vegan scene in major cities",
+        "common_options": [
+          "Coconut milk-based dishes",
+          "Fresh spring rolls",
+          "Fruit smoothies"
+        ],
+        "challenges": [
+          "Fish sauce in most dishes",
+          "Limited restaurant options",
+          "Language barriers"
+        ],
+        "tips": [
+          "Specify 'khong thit, khong ca' (no meat, no fish)",
+          "Carry translation cards",
+          "Stick to fresh fruits and vegetables"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Rice-based cuisine makes it naturally gluten-friendly",
+        "common_options": [
+          "Rice noodles",
+          "Rice paper rolls",
+          "Most traditional dishes"
+        ],
+        "challenges": [
+          "Soy sauce contains gluten",
+          "Some noodle types",
+          "Imported processed foods"
+        ],
+        "tips": [
+          "Focus on rice-based dishes",
+          "Avoid wheat noodles",
+          "Check sauces and condiments"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Limited halal options available mainly in HCMC and Hanoi",
+        "common_options": [
+          "Cham cuisine",
+          "Halal-certified restaurants",
+          "Seafood dishes"
+        ],
+        "challenges": [
+          "Pork widely used",
+          "Limited certified options",
+          "Cross-contamination concerns"
+        ],
+        "tips": [
+          "Look for Cham Muslim restaurants",
+          "Stick to seafood dishes",
+          "Verify halal certification"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is not safe to drink; bottled water is recommended.",
+        "High food safety standards in restaurants.",
+        "Choose busy restaurants with high turnover",
+        "Ensure meat is thoroughly cooked",
+        "Be cautious with raw vegetables if you have a sensitive stomach"
+      ],
+      "street_food_guidance": [
+        "Generally safe in urban areas",
+        "Look for vendors with steady customer flow",
+        "Observe food preparation hygiene",
+        "Start with cooked items if you're new to the cuisine",
+        "Avoid raw vegetables from street vendors initially"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Stomach adjustment period for newcomers",
+        "Spicy food sensitivity",
+        "Different bacterial environment"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "108 - Emergency services",
+          "115 - Ambulance"
+        ],
+        "poison_control": "Contact nearest hospital emergency department"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Western",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Expensive (2-3x local food prices)",
+        "notable_restaurants": [
+          {
+            "name": "Pizza 4P's",
+            "location": "Multiple locations in HCMC and Hanoi",
+            "price_range": "VND 200,000-400,000 per person",
+            "description": "Popular pizza chain with local ingredients"
+          },
+          {
+            "name": "Highlands Coffee",
+            "location": "Nationwide chain",
+            "price_range": "VND 50,000-150,000",
+            "description": "Local coffee chain with Western-style food"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Japanese",
+        "availability": "Very popular, especially in HCMC and Hanoi",
+        "price_comparison": "Moderate to expensive",
+        "notable_restaurants": [
+          {
+            "name": "Sushi Hokkaido Sachi",
+            "location": "Multiple locations",
+            "price_range": "VND 300,000-800,000 per person",
+            "description": "High-end Japanese cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Korean",
+        "availability": "Growing popularity in major cities",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Gogi House",
+            "location": "Multiple locations in HCMC",
+            "price_range": "VND 200,000-500,000 per person",
+            "description": "Korean BBQ and traditional dishes"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Limited but available in major cities",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Ganesh Indian Restaurant",
+            "location": "District 1, HCMC",
+            "price_range": "VND 150,000-300,000 per person",
+            "description": "Authentic North and South Indian cuisine"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Big C",
+        "VinMart",
+        "Co.opmart",
+        "Lotte Mart",
+        "Aeon Mall"
+      ],
+      "local_markets": [
+        {
+          "name": "Ben Thanh Market",
+          "location": "District 1, Ho Chi Minh City",
+          "specialty": "Tourist-friendly market with food court",
+          "operating_hours": "6:00 AM - 7:00 PM"
+        },
+        {
+          "name": "Dong Xuan Market",
+          "location": "Hoan Kiem, Hanoi",
+          "specialty": "Traditional market with local products",
+          "operating_hours": "5:00 AM - 7:00 PM"
+        },
+        {
+          "name": "Binh Tay Market",
+          "location": "District 6, Ho Chi Minh City",
+          "specialty": "Wholesale market, very local experience",
+          "operating_hours": "4:00 AM - 6:00 PM"
+        },
+        {
+          "name": "Weekend Night Markets",
+          "location": "Various locations in major cities",
+          "specialty": "Street food and local crafts",
+          "operating_hours": "Friday-Sunday evenings"
+        }
+      ],
+      "imported_goods_availability": "Available in larger cities",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Grab",
+        "Now",
+        "Baemin",
+        "VinMart Online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Tipping is not customary but appreciated.",
+        "Wait to be seated in formal restaurants",
+        "It's polite to try everything offered",
+        "Sharing dishes is common in group dining",
+        "The eldest person usually orders and pays"
+      ],
+      "tipping_practices": "Not expected in restaurants",
+      "table_manners": [
+        "Use of chopsticks is standard",
+        "Place chopsticks parallel on the bowl when finished",
+        "Don't point chopsticks at people",
+        "Use both hands when receiving or giving items",
+        "Try a bit of everything if dining in a group"
+      ],
+      "cultural_notes": [
+        "Slurping noodles is acceptable and shows enjoyment",
+        "Finishing all food shows appreciation",
+        "Business dinners are important for relationship building",
+        "Inviting someone to eat is a sign of friendship"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring (February-April)",
+        "foods": [
+          "Young rice flakes (com xanh)",
+          "Spring vegetables",
+          "Fresh herbs"
+        ]
+      },
+      {
+        "season": "Summer (May-August)",
+        "foods": [
+          "Tropical fruits (mango, dragon fruit)",
+          "Cold noodle soups",
+          "Iced desserts (che)"
+        ]
+      },
+      {
+        "season": "Autumn (September-November)",
+        "foods": [
+          "Persimmons",
+          "Mooncakes (mid-autumn festival)",
+          "Pomelo"
+        ]
+      },
+      {
+        "season": "Winter (December-January)",
+        "foods": [
+          "Hot pot",
+          "Warming soups",
+          "Tet holiday specialties"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Saigon Cooking Class",
+        "location": "Ho Chi Minh City",
+        "focus": "Traditional Southern Vietnamese cuisine",
+        "price_range": "VND 800,000-1,500,000",
+        "languages_offered": [
+          "English",
+          "Vietnamese"
+        ]
+      },
+      {
+        "name": "Hanoi Cooking Centre",
+        "location": "Hanoi",
+        "focus": "Northern Vietnamese specialties",
+        "price_range": "VND 700,000-1,200,000",
+        "languages_offered": [
+          "English",
+          "Vietnamese",
+          "French"
+        ]
+      },
+      {
+        "name": "Thuan Tinh Island Cooking Class",
+        "location": "Hoi An",
+        "focus": "Central Vietnamese cuisine with market tour",
+        "price_range": "VND 600,000-1,000,000",
+        "languages_offered": [
+          "English",
+          "Vietnamese"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Grab Food",
+      "Now",
+      "Baemin",
+      "GoFood",
+      "ShopeeFood"
+    ]
+  },
+  "cultural": {
+    "country": "Vietnam",
+    "summary": "A rich culture known for its history, art, and traditions.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar Calendar",
+      "offset": 7
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Tết Dương lịch",
+        "description": "Celebration of the Western New Year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International holiday marking the start of the calendar year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Many events in major cities"
+          ]
+        }
+      },
+      {
+        "name": "Vietnamese New Year",
+        "local_name": "Tết Nguyên Đán",
+        "description": "Most important holiday in Vietnam, marking the lunar new year",
+        "date": {
+          "lunar_date": "1st day of 1st lunar month",
+          "date_description": "Late January to mid-February (varies yearly)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 7,
+        "significance": "Most significant cultural and family celebration",
+        "typical_activities": [
+          "Family reunions",
+          "Ancestor worship",
+          "Gift giving",
+          "Special foods",
+          "Temple visits"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Family-oriented holiday",
+            "Many businesses close",
+            "Great time to experience culture"
+          ]
+        }
+      },
+      {
+        "name": "Hung Kings Festival",
+        "local_name": "Giỗ Tổ Hùng Vương",
+        "description": "Commemoration of the legendary Hung Kings, considered founders of Vietnam",
+        "date": {
+          "lunar_date": "10th day of 3rd lunar month",
+          "date_description": "Usually April (varies yearly)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National day honoring Vietnamese ancestry and origins",
+        "typical_activities": [
+          "Temple visits",
+          "Offerings to ancestors",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Hung Temple, Phu Tho Province"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Cultural learning opportunity",
+            "Respectful participation welcome"
+          ]
+        }
+      },
+      {
+        "name": "Liberation Day",
+        "local_name": "Ngày Giải phóng miền Nam",
+        "description": "Celebration of the fall of Saigon and reunification of Vietnam",
+        "date": {
+          "fixed_date": "April 30",
+          "date_description": "April 30th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks end of Vietnam War and national reunification",
+        "typical_activities": [
+          "Parades",
+          "Ceremonies",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Historical significance",
+            "Official ceremonies"
+          ]
+        }
+      },
+      {
+        "name": "Labor Day",
+        "local_name": "Ngày Quốc tế Lao động",
+        "description": "International Workers' Day celebration",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Recognition of workers' contributions",
+        "typical_activities": [
+          "Parades",
+          "Labor union events",
+          "Rest day"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International holiday",
+            "Many participate in activities"
+          ]
+        }
+      },
+      {
+        "name": "National Day",
+        "local_name": "Ngày Quốc khánh",
+        "description": "Independence Day of Vietnam",
+        "date": {
+          "fixed_date": "September 2",
+          "date_description": "September 2nd annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Commemoration of Vietnam's independence declaration in 1945",
+        "typical_activities": [
+          "Military parades",
+          "Flag ceremonies",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Hanoi",
+            "Ho Chi Minh City"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "National pride day",
+            "Formal ceremonies"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Mid-Autumn Festival",
+        "local_name": "Tết Trung Thu",
+        "description": "Festival celebrating harvest and children, featuring lanterns and mooncakes",
+        "date": {
+          "lunar_date": "15th day of 8th lunar month",
+          "date_description": "Usually September-October (varies yearly)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Family reunion and children's celebration",
+        "typical_activities": [
+          "Lantern parades",
+          "Mooncake sharing",
+          "Dragon dances",
+          "Children's activities"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Family-friendly",
+            "Beautiful cultural experience",
+            "Great for children"
+          ]
+        }
+      },
+      {
+        "name": "Ghost Festival",
+        "local_name": "Tết Trung Nguyên",
+        "description": "Festival honoring deceased ancestors and wandering souls",
+        "date": {
+          "lunar_date": "15th day of 7th lunar month",
+          "date_description": "Usually August-September (varies yearly)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Buddhist and ancestral worship tradition",
+        "typical_activities": [
+          "Offerings to deceased",
+          "Temple visits",
+          "Burning incense and paper money"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation",
+            "Cultural sensitivity important"
+          ]
+        }
+      },
+      {
+        "name": "Wandering Souls Day",
+        "local_name": "Lễ Vu Lan",
+        "description": "Buddhist festival honoring parents and ancestors",
+        "date": {
+          "lunar_date": "15th day of 7th lunar month",
+          "date_description": "Usually August-September (varies yearly)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Filial piety and gratitude to parents",
+        "typical_activities": [
+          "Temple ceremonies",
+          "Wearing roses",
+          "Charitable acts"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Learn about filial piety",
+            "Participate in charity"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Hue Festival",
+        "description": "Biennial international cultural festival showcasing imperial heritage",
+        "date": {
+          "date_description": "Even-numbered years, typically April-May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Celebration of Hue's imperial culture and arts",
+        "typical_activities": [
+          "Cultural performances",
+          "Art exhibitions",
+          "Royal court music",
+          "International shows"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Hue, Central Vietnam"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International festival",
+            "Tourist-friendly",
+            "Ticket required for some events"
+          ]
+        }
+      },
+      {
+        "name": "Hoi An Lantern Festival",
+        "description": "Monthly lantern festival in the ancient town of Hoi An",
+        "date": {
+          "lunar_date": "14th day of each lunar month",
+          "date_description": "Monthly on the 14th day of lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Preservation of ancient town culture and tradition",
+        "typical_activities": [
+          "Lantern lighting",
+          "Traditional games",
+          "Folk performances",
+          "Boat rides"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Hoi An Ancient Town"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Very tourist-friendly",
+            "Magical atmosphere",
+            "Photography opportunities"
+          ]
+        }
+      },
+      {
+        "name": "Dalat Flower Festival",
+        "description": "Biennial festival celebrating the flower capital of Vietnam",
+        "date": {
+          "date_description": "Even-numbered years, typically December-January"
+        },
+        "is_public_holiday": false,
+        "duration_days": 5,
+        "significance": "Celebration of Dalat's flower industry and cool climate",
+        "typical_activities": [
+          "Flower exhibitions",
+          "Garden tours",
+          "Cultural shows",
+          "Local specialties"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Dalat, Lam Dong Province"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tourist-oriented",
+            "Beautiful photography",
+            "Cool weather break"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Buddha's Birthday",
+        "local_name": "Lễ Phật Đản",
+        "description": "Celebration of Buddha's birth, enlightenment, and death",
+        "date": {
+          "lunar_date": "15th day of 4th lunar month",
+          "date_description": "Usually May (varies yearly)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Most important Buddhist celebration",
+        "typical_activities": [
+          "Temple visits",
+          "Prayers",
+          "Vegetarian meals",
+          "Lotus lantern processions"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Buddhist temples nationwide"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Welcome at temples",
+            "Dress modestly",
+            "Remove shoes"
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "local_name": "Giáng Sinh",
+        "description": "Christian celebration, also celebrated as a cultural holiday",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Religious celebration for Christians, cultural celebration for others",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving",
+          "Decorations"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Ho Chi Minh City",
+            "Hanoi",
+            "Catholic regions"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Western-style celebrations common"
+          ]
+        }
+      },
+      {
+        "name": "Cao Dai Holy Day",
+        "description": "Religious observance of Cao Daism, Vietnam's indigenous religion",
+        "date": {
+          "date_description": "Various dates throughout the year"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Worship and community gathering for Cao Dai followers",
+        "typical_activities": [
+          "Temple services",
+          "Prayers",
+          "Community meals"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Tay Ninh Province",
+            "Mekong Delta"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation welcome",
+            "Unique Vietnamese religion",
+            "Colorful ceremonies"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Work Regulations",
+        "content": [
+          "Employees are entitled to paid time off on official public holidays",
+          "Employers must pay overtime rates for holiday work"
+        ],
+        "links": []
+      },
+      {
+        "title": "Religious Freedom",
+        "content": [
+          "Vietnam guarantees freedom of religious belief",
+          "Religious activities must be registered with authorities"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 14.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-14",
+      "progression_path": "National curriculum"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following national curriculum",
+        "curriculum": [
+          "Vietnamese National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Vietnamese"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free tuition, fees for materials: VND 500,000-2,000,000/year",
+        "admission_requirements": [
+          "Birth certificate",
+          "Health certificate",
+          "Residency proof"
+        ],
+        "availability": "Widely available nationwide",
+        "notable_examples": [
+          "Chu Van An High School (Hanoi)",
+          "Le Hong Phong High School (HCMC)"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Private schools offering international curricula for expat and local families",
+        "curriculum": [
+          "IB (International Baccalaureate)",
+          "British Curriculum",
+          "American Curriculum",
+          "Australian Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French",
+          "German",
+          "Korean",
+          "Japanese"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "USD 8,000-30,000/year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "English proficiency test",
+          "Interview"
+        ],
+        "availability": "Major cities (Hanoi, HCMC, Da Nang)",
+        "notable_examples": [
+          "British International School",
+          "American School of Vietnam",
+          "United Nations International School",
+          "Australian International School"
+        ]
+      },
+      {
+        "name": "Private Vietnamese Schools",
+        "description": "Private schools following Vietnamese curriculum with enhanced facilities",
+        "curriculum": [
+          "Enhanced Vietnamese National Curriculum",
+          "Bilingual programs"
+        ],
+        "language_of_instruction": [
+          "Vietnamese",
+          "English"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "VND 20,000,000-100,000,000/year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Application form",
+          "Health certificate"
+        ],
+        "availability": "Urban areas",
+        "notable_examples": [
+          "Vinschool",
+          "THCS & THPT Nguyen Hue",
+          "Olympia Schools"
+        ]
+      },
+      {
+        "name": "Bilingual Schools",
+        "description": "Schools offering Vietnamese curriculum with second language instruction",
+        "curriculum": [
+          "Vietnamese National Curriculum",
+          "Second language programs"
+        ],
+        "language_of_instruction": [
+          "Vietnamese",
+          "English",
+          "French",
+          "Chinese"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "VND 15,000,000-50,000,000/year",
+        "admission_requirements": [
+          "Language assessment",
+          "Academic records",
+          "Interview"
+        ],
+        "availability": "Major cities",
+        "notable_examples": [
+          "Hanoi Academy",
+          "Marie Curie School",
+          "HCMC Bilingual School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Vietnamese national curriculum",
+      "international_curricula": [
+        "International Baccalaureate (IB)",
+        "Cambridge International (IGCSE, A-Levels)",
+        "American High School Diploma",
+        "Australian Curriculum (ACARA)",
+        "French Curriculum (CNED)",
+        "German Curriculum",
+        "Singaporean Curriculum"
+      ],
+      "language_requirements": "Vietnamese required for public schools",
+      "examination_systems": [
+        "National High School Graduation Exam (Thi THPT Quoc Gia)",
+        "University Entrance Exam",
+        "IELTS/TOEFL for international programs",
+        "SAT/ACT for American programs",
+        "IB Diploma examinations"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First semester (September-January)",
+        "Second semester (February-June)"
+      ],
+      "major_holidays": [
+        "National Day break (September 2-4)",
+        "Tet holiday (1-2 weeks in January/February)",
+        "Liberation Day (April 30)",
+        "Labor Day (May 1)",
+        "Summer vacation (June-August)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded universities offering undergraduate and graduate programs",
+          "notable_examples": [
+            "Vietnam National University",
+            "Ho Chi Minh City University of Technology",
+            "Hanoi University of Science and Technology"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions with modern facilities and international partnerships",
+          "notable_examples": [
+            "RMIT University Vietnam",
+            "FPT University",
+            "Ton Duc Thang University"
+          ]
+        },
+        {
+          "name": "International Branch Campuses",
+          "description": "Foreign universities with campuses in Vietnam",
+          "notable_examples": [
+            "RMIT University",
+            "University of Economics Ho Chi Minh City",
+            "British University Vietnam"
+          ]
+        }
+      ],
+      "international_programs": [
+        "English-taught degree programs",
+        "Joint degree programs with foreign universities",
+        "Exchange programs with international partners",
+        "MBA programs in English",
+        "Engineering programs with international accreditation"
+      ],
+      "admission_requirements": [
+        "High school graduation certificate",
+        "University entrance exam scores",
+        "English proficiency test (IELTS/TOEFL for international programs)",
+        "Personal statement",
+        "Letters of recommendation",
+        "Portfolio (for art/design programs)"
+      ],
+      "visa_information": "Student visa required for non-Vietnamese residents",
+      "scholarship_opportunities": [
+        "Vietnamese government scholarships",
+        "University merit scholarships",
+        "International development scholarships",
+        "ASEAN scholarships",
+        "Corporate sponsorship programs"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Learning disability support",
+        "Physical disability accommodations",
+        "Speech therapy",
+        "Occupational therapy",
+        "Special education teachers"
+      ],
+      "schools": [
+        "Schools for the Deaf and Hearing Impaired",
+        "Schools for the Blind and Visually Impaired",
+        "Schools for Children with Mental Disabilities",
+        "Inclusive education programs in mainstream schools"
+      ],
+      "legal_rights": "Limited access"
+    },
+    "language_considerations": [
+      "Vietnamese required for public schools",
+      "English proficiency needed for international schools",
+      "Transitional language support available in some international schools",
+      "Vietnamese as Second Language (VSL) programs available",
+      "Mother tongue language maintenance programs in some schools"
+    ],
+    "registration_process": [
+      "Submit application to chosen school",
+      "Provide required documentation (transcripts, health records, visa)",
+      "Complete entrance examination or assessment",
+      "Attend interview (for international schools)",
+      "Pay registration and tuition fees",
+      "Complete health check and vaccinations",
+      "Obtain school uniforms and materials"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free tuition",
+        "Private Vietnamese schools: VND 20-100 million/year",
+        "International schools: USD 8,000-30,000/year",
+        "Universities: VND 10-50 million/year (public), VND 30-150 million/year (private)"
+      ],
+      "additional_costs": [
+        "Books and materials: VND 2-5 million/year",
+        "Uniforms: VND 500,000-2 million/year",
+        "Transportation: VND 3-10 million/year",
+        "Meals: VND 5-15 million/year",
+        "Extracurricular activities: VND 2-10 million/year"
+      ],
+      "financial_aid_options": [
+        "Government scholarships for outstanding students",
+        "Need-based financial assistance",
+        "Merit scholarships from private schools",
+        "Corporate sponsorship programs",
+        "International donor scholarships"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education and Training (MOET) accreditation for all schools",
+      "International accreditation bodies (CIS, WASC, IBO) for international schools",
+      "Regional accreditation organizations",
+      "Professional accreditation for specific programs",
+      "Quality assurance frameworks for higher education"
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education Law",
+        "content": [
+          "Education is compulsory and free for children aged 6-14",
+          "Parents are legally required to ensure children attend school",
+          "Fines may be imposed for non-compliance"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Student Regulations",
+        "content": [
+          "Student visa required for long-term study",
+          "Health insurance mandatory for all students",
+          "Regular visa renewals required"
+        ],
+        "links": []
+      },
+      {
+        "title": "Private School Licensing",
+        "content": [
+          "All private schools must be licensed by MOET",
+          "International schools require additional approvals",
+          "Curriculum must meet minimum national standards"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "A growing job market with opportunities in manufacturing, services, and technology.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-3 years",
+      "application_process": [
+        "Obtain criminal background check from home country (apostilled)",
+        "Get health certificate from approved medical facility in Vietnam",
+        "Submit application with employer to Department of Labor",
+        "Provide educational credentials (apostilled and translated)",
+        "Wait for approval and permit issuance"
+      ],
+      "requirements": [
+        "Bachelor's degree or equivalent professional certification",
+        "Minimum 3 years relevant work experience",
+        "Clean criminal background check from home country",
+        "Health certificate from Vietnam",
+        "Employer sponsorship",
+        "Valid passport with appropriate visa"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "VND 1,000,000-3,000,000",
+      "renewal_process": [
+        "Submit renewal application 30 days before expiry",
+        "Provide updated health certificate",
+        "Show continued employment",
+        "Pay renewal fees"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Restrictions",
+          "content": [
+            "Work permit is tied to specific employer and position",
+            "Changing employers requires new work permit application",
+            "Working without valid permit can result in fines and deportation"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Business Visa (DT)",
+        "purpose": "Short-term business activities and meetings",
+        "eligibility": [
+          "Business travelers",
+          "Conference attendees",
+          "Investors"
+        ],
+        "duration": "1-3 months",
+        "extendable": true,
+        "extension_duration": "Up to 3 months",
+        "work_rights": "Limited business activities only",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      },
+      {
+        "name": "Work Visa (LD)",
+        "purpose": "Employment with Vietnamese companies",
+        "eligibility": [
+          "Employees with work permits",
+          "Skilled workers",
+          "Managers"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Full work rights with valid work permit",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Investment Visa (DN)",
+        "purpose": "Foreign investors and business owners",
+        "eligibility": [
+          "Investors",
+          "Business owners",
+          "Company directors"
+        ],
+        "duration": "1-5 years",
+        "extendable": true,
+        "extension_duration": "1-5 years",
+        "work_rights": "Full work rights in own business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Temporary Residence Card (TRC)",
+        "purpose": "Long-term stay for work, investment, or family",
+        "eligibility": [
+          "Long-term workers",
+          "Investors",
+          "Spouses of Vietnamese citizens"
+        ],
+        "duration": "1-5 years",
+        "extendable": true,
+        "extension_duration": "1-5 years",
+        "work_rights": "No work permit required",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if staying 183+ days per year in Vietnam",
+        "Resident if having permanent residence in Vietnam",
+        "Resident if having domicile and family in Vietnam",
+        "Non-resident status available for shorter stays"
+      ],
+      "income_tax_rates": "Progressive 5-35%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "March 31 for individual returns",
+      "tax_treaties": [
+        "Singapore",
+        "South Korea",
+        "Japan",
+        "Australia",
+        "United Kingdom",
+        "France",
+        "Germany",
+        "Canada",
+        "Thailand",
+        "Malaysia",
+        "Indonesia",
+        "Philippines",
+        "India",
+        "China",
+        "Hong Kong",
+        "Taiwan"
+      ],
+      "special_expat_provisions": [
+        "Flat 20% tax rate option for first 2 years (for some cases)",
+        "Exemption on foreign-sourced income for non-residents",
+        "Housing and education allowances may be tax-exempt"
+      ],
+      "double_taxation_agreements": [
+        "Most tax treaty countries have DTA provisions",
+        "Foreign tax credits available for taxes paid abroad",
+        "Treaty benefits for reduced withholding tax rates"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Compliance Requirements",
+          "content": [
+            "Monthly tax declarations required for employees",
+            "Annual tax finalization by March 31",
+            "Foreign bank account reporting required"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance coverage",
+        "Unemployment benefits (limited)",
+        "Occupational injury insurance",
+        "Death and disability benefits"
+      ],
+      "contribution_rates": "8% employee, 17.5% employer",
+      "exemptions": [
+        "Workers on contracts less than 3 months",
+        "Some diplomatic personnel"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Insurance Coverage",
+          "content": [
+            "Mandatory for all foreign workers with work permits",
+            "Benefits may be limited compared to Vietnamese nationals",
+            "Reciprocal agreements with some countries"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business license registration required",
+        "Tax registration necessary",
+        "May need business visa or investment visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Obtain business license from Department of Planning and Investment",
+        "Register for tax with Tax Department",
+        "Open Vietnamese bank account",
+        "Submit regular tax declarations"
+      ],
+      "taxation": "Self-employed tax rates apply",
+      "legal_notes": [
+        {
+          "title": "Freelance Work Regulations",
+          "content": [
+            "Must be properly registered as business entity",
+            "Regular tax filing required",
+            "Some restrictions on types of services"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available",
+            "Business or tourist visas may be used for short-term stays",
+            "Long-term digital work requires proper work authorization"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "VND 4,420,000/month (2024)",
+      "working_hours": "48 hours/week",
+      "overtime_regulations": "Paid overtime",
+      "paid_leave_entitlement": "12 days/year",
+      "maternity_paternity_leave": "6 months maternity, 5 days paternity",
+      "termination_rules": "Notice period required",
+      "legal_notes": [
+        {
+          "title": "Employment Protections",
+          "content": [
+            "30-day notice period for termination",
+            "Severance pay required for certain terminations",
+            "Annual leave increases with years of service"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "100% foreign ownership restricted in some sectors",
+        "Conditional sectors require special licenses",
+        "Prohibited sectors include some media and defense-related businesses"
+      ],
+      "company_types": [
+        "Limited Liability Company (LLC)",
+        "Joint Stock Company (JSC)",
+        "Partnership Company",
+        "Representative Office",
+        "Branch Office"
+      ],
+      "minimum_capital_requirements": "VND 10,000,000 for Limited Liability",
+      "foreign_ownership_limits": "Varies by sector: 49-100% depending on industry",
+      "legal_notes": [
+        {
+          "title": "Business Registration Requirements",
+          "content": [
+            "Investment certificate required for certain sectors",
+            "Business license from Department of Planning and Investment",
+            "Tax registration and seal registration required"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Labor Law Compliance",
+        "content": [
+          "Vietnamese Labor Code applies to all employees",
+          "Written employment contracts mandatory",
+          "Regular labor inspections may occur"
+        ],
+        "links": []
+      },
+      {
+        "title": "Work Permit Violations",
+        "content": [
+          "Working without permit: fines VND 75-100 million",
+          "Employer violations: fines VND 50-75 million",
+          "Possible deportation for serious violations"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Vietnam",
+    "summary": "A culture that values respect, hospitality, and social harmony.",
+    "social_customs": [
+      {
+        "context": "Greetings and Meeting People",
+        "practices": [
+          "Bow slightly or nod when greeting",
+          "Use both hands when giving/receiving business cards",
+          "Remove shoes when entering homes",
+          "Address people by proper titles and honorifics"
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Northern Vietnam",
+            "variation": "More formal and traditional greetings"
+          },
+          {
+            "region": "Southern Vietnam",
+            "variation": "More relaxed and casual interactions"
+          }
+        ]
+      },
+      {
+        "context": "Family and Relationships",
+        "practices": [
+          "Respect for elders is paramount",
+          "Family comes first in decision-making",
+          "Saving face is important in social interactions",
+          "Indirect communication to avoid confrontation"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public Behavior",
+        "practices": [
+          "Keep voices down in public spaces",
+          "Avoid public displays of affection",
+          "Queue properly and wait your turn",
+          "Dress modestly, especially in rural areas"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with a single finger at people",
+        "severity": "Moderate",
+        "context": "Social interactions",
+        "recommendation": "Use open palm or point with your chin"
+      },
+      {
+        "description": "Touching someone's head",
+        "severity": "Severe",
+        "context": "Personal interactions",
+        "recommendation": "The head is considered sacred, never touch it"
+      },
+      {
+        "description": "Showing soles of feet to people",
+        "severity": "Moderate",
+        "context": "Sitting or resting",
+        "recommendation": "Keep feet on ground or point away from people"
+      },
+      {
+        "description": "Public criticism or causing someone to lose face",
+        "severity": "Severe",
+        "context": "Social and business interactions",
+        "recommendation": "Address issues privately and diplomatically"
+      },
+      {
+        "description": "Discussing politics or war negatively",
+        "severity": "Moderate",
+        "context": "General conversation",
+        "recommendation": "Avoid sensitive political topics, especially Vietnam War"
+      },
+      {
+        "description": "Refusing offered food or drink multiple times",
+        "severity": "Mild",
+        "context": "Social gatherings",
+        "recommendation": "Accept graciously even if just a small amount"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Greet the most senior person first",
+        "Business cards exchanged with both hands",
+        "Formal dress expected",
+        "Meetings may start with small talk about family or health"
+      ],
+      "gift_giving": [
+        "Bring small gifts from your home country",
+        "Avoid expensive gifts which may cause embarrassment",
+        "Present gifts with both hands",
+        "Don't give knives, mirrors, or white flowers",
+        "Odd numbers of flowers (except 13) are preferred"
+      ],
+      "negotiation_style": [
+        "Relationship building comes before business",
+        "Decisions are made collectively and slowly",
+        "Avoid high-pressure tactics",
+        "Maintain patience and show respect",
+        "Face-saving is crucial in negotiations"
+      ],
+      "business_card_etiquette": [
+        "Present and receive with both hands",
+        "Study the card briefly before putting it away",
+        "Never write on someone's business card",
+        "Have cards translated into Vietnamese",
+        "Include academic titles and credentials"
+      ],
+      "dress_code": "Business casual"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to begin eating",
+        "Use chopsticks properly",
+        "Don't leave chopsticks standing upright in rice",
+        "Try a little of everything offered",
+        "Finish everything on your plate to show appreciation"
+      ],
+      "common_dishes": [
+        "Pho (noodle soup)",
+        "Spring rolls (fresh and fried)",
+        "Banh mi (Vietnamese sandwich)",
+        "Com tam (broken rice)",
+        "Bun cha (grilled pork with noodles)"
+      ],
+      "dining_customs": [
+        "Meals are communal and shared",
+        "Tea is offered as a sign of hospitality",
+        "The eldest person orders and pays",
+        "Toasting is common before drinking",
+        "Slurping noodles shows enjoyment"
+      ],
+      "tipping_practices": "Not expected but appreciated."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Xin chào",
+          "pronunciation": "seen chow",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Cảm ơn",
+          "pronunciation": "gahm uhn",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "Xin lỗi",
+          "pronunciation": "seen loy",
+          "meaning": "Sorry/Excuse me",
+          "context": "Apologizing or getting attention"
+        },
+        {
+          "phrase": "Không có gì",
+          "pronunciation": "khome koh zee",
+          "meaning": "You're welcome",
+          "context": "Response to thanks"
+        },
+        {
+          "phrase": "Tôi không hiểu",
+          "pronunciation": "toy khome hee-oh",
+          "meaning": "I don't understand",
+          "context": "Communication difficulties"
+        }
+      ],
+      "honorifics": [
+        "Anh/Chị (older brother/sister) for peers",
+        "Bác (uncle/aunt) for older people",
+        "Cô/Chú (aunt/uncle) for middle-aged people",
+        "Ông/Bà (grandfather/grandmother) for elderly",
+        "Em (younger sibling) for younger people"
+      ],
+      "tone_and_volume": "Moderate",
+      "taboo_topics": [
+        "Vietnam War details",
+        "Government criticism",
+        "Personal income",
+        "Relationship status of unmarried adults",
+        "Political protests"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Bowing slightly",
+          "meaning": "Respect and greeting",
+          "appropriate_use": "Meeting elders or important people",
+          "avoid": false
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Positive approval",
+          "appropriate_use": "Casual situations",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Direction or emphasis",
+          "appropriate_use": "Never point at people",
+          "avoid": true
+        },
+        {
+          "description": "Beckoning with palm down",
+          "meaning": "Come here",
+          "appropriate_use": "Calling someone over",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Moderate",
+      "touching": "Common among friends",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Buddhism",
+        "Christianity"
+      ],
+      "common_practices": [
+        "Ancestor worship in homes",
+        "Incense burning at temples",
+        "Prayer and meditation",
+        "Vegetarian days on full and new moon",
+        "Temple visits during festivals"
+      ],
+      "holy_sites_etiquette": [
+        "Remove shoes before entering",
+        "Dress modestly (covered shoulders and knees)",
+        "Don't point feet toward altars",
+        "Keep voices low",
+        "Don't take photos without permission",
+        "Small donation expected"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Buddha's Birthday",
+          "date_or_period": "15th day of 4th lunar month",
+          "significance": "Celebrates birth, enlightenment, and death of Buddha",
+          "public_observances": "Temple visits, lantern processions, vegetarian meals"
+        },
+        {
+          "name": "Ghost Festival",
+          "date_or_period": "15th day of 7th lunar month",
+          "significance": "Honoring deceased ancestors",
+          "public_observances": "Offerings, incense burning, paper money burning"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Christian celebration, cultural holiday",
+          "public_observances": "Church services, decorations, gift giving"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual",
+      "business": "Smart casual",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual",
+      "regional_variations": [
+        {
+          "region": "Rural areas",
+          "specific_guidance": "More conservative dress expected"
+        },
+        {
+          "region": "Major cities",
+          "specific_guidance": "More relaxed, Western-style clothing acceptable"
+        }
+      ]
+    },
+    "tipping_culture": "Not expected but appreciated.",
+    "gift_giving": [
+      "Bring gifts when visiting homes",
+      "Flowers, fruits, or sweets are appropriate",
+      "Gifts from your home country are appreciated",
+      "Present with both hands",
+      "Avoid white flowers (associated with funerals)",
+      "Even numbers are generally unlucky except for pairs"
+    ],
+    "public_behavior": [
+      "Keep voices down in public",
+      "Remove hats when entering buildings",
+      "Don't blow nose in public",
+      "Avoid eating while walking",
+      "Smile and be friendly",
+      "Be patient with language barriers"
+    ],
+    "home_visit_customs": [
+      "Remove shoes at the entrance",
+      "Bring a small gift for the host",
+      "Greet the eldest person first",
+      "Accept offered tea or refreshments",
+      "Compliment the home and food",
+      "Don't refuse hospitality multiple times"
+    ],
+    "regional_differences": [
+      {
+        "region": "Northern Vietnam (Hanoi)",
+        "notable_differences": [
+          "More formal and traditional approach",
+          "Stronger emphasis on hierarchy",
+          "More reserved in public interactions"
+        ]
+      },
+      {
+        "region": "Central Vietnam (Hue)",
+        "notable_differences": [
+          "Influenced by royal court traditions",
+          "More elaborate cuisine etiquette",
+          "Distinctive accent and dialect"
+        ]
+      },
+      {
+        "region": "Southern Vietnam (Ho Chi Minh City)",
+        "notable_differences": [
+          "More relaxed and open atmosphere",
+          "Business-oriented mindset",
+          "More accepting of Western customs"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity Laws",
+        "content": [
+          "Disrespecting national symbols is illegal",
+          "Inappropriate behavior at religious sites may result in fines",
+          "Public order laws apply to behavior and dress"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Vietnam",
+    "summary": "A rapidly growing digital infrastructure with increasing internet access.",
+    "introduction": "Expanding digital landscape",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms used in Vietnam",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform in Vietnam",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 95,
+            "user_base_description": "Over 65 million Vietnamese users",
+            "links": {
+              "website": "https://www.facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            },
+            "legal_considerations": [
+              "Government monitoring",
+              "Content restrictions on political topics"
+            ]
+          },
+          {
+            "name": "Zalo",
+            "type": "both",
+            "description": "Vietnamese messaging and social platform, most popular local app",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 90,
+            "user_base_description": "Over 75 million Vietnamese users",
+            "links": {
+              "website": "https://zalo.me",
+              "app_store": "https://apps.apple.com/app/zalo/id579523206",
+              "play_store": "https://play.google.com/store/apps/details?id=com.zing.zalo"
+            }
+          },
+          {
+            "name": "TikTok",
+            "type": "both",
+            "description": "Popular short-video platform, especially among young Vietnamese",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 85,
+            "user_base_description": "Over 20 million Vietnamese users",
+            "links": {
+              "website": "https://www.tiktok.com",
+              "app_store": "https://apps.apple.com/app/tiktok/id835599320",
+              "play_store": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E-commerce",
+        "description": "Online shopping platforms popular in Vietnam",
+        "apps_websites": [
+          {
+            "name": "Shopee",
+            "type": "both",
+            "description": "Leading e-commerce platform in Vietnam",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 92,
+            "user_base_description": "Most popular shopping app in Vietnam",
+            "links": {
+              "website": "https://shopee.vn",
+              "app_store": "https://apps.apple.com/app/shopee/id959841449",
+              "play_store": "https://play.google.com/store/apps/details?id=com.shopee.vn"
+            }
+          },
+          {
+            "name": "Lazada",
+            "type": "both",
+            "description": "Major international e-commerce platform",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 75,
+            "user_base_description": "Popular among urban consumers",
+            "links": {
+              "website": "https://www.lazada.vn",
+              "app_store": "https://apps.apple.com/app/lazada/id785385147",
+              "play_store": "https://play.google.com/store/apps/details?id=com.lazada.android"
+            }
+          },
+          {
+            "name": "Tiki",
+            "type": "both",
+            "description": "Vietnamese e-commerce platform focusing on books and electronics",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 70,
+            "user_base_description": "Popular for books, electronics, and fast delivery",
+            "links": {
+              "website": "https://tiki.vn",
+              "app_store": "https://apps.apple.com/app/tiki/id958100553",
+              "play_store": "https://play.google.com/store/apps/details?id=vn.tiki.app.tikiandroid"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Ride-hailing and transportation apps",
+        "apps_websites": [
+          {
+            "name": "Grab",
+            "type": "app",
+            "description": "Leading ride-hailing and delivery service",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 95,
+            "user_base_description": "Dominant transportation app across major cities",
+            "links": {
+              "app_store": "https://apps.apple.com/app/grab-app/id647268330",
+              "play_store": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger"
+            }
+          },
+          {
+            "name": "Be",
+            "type": "app",
+            "description": "Vietnamese ride-hailing competitor to Grab",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 65,
+            "user_base_description": "Growing alternative to Grab with competitive pricing",
+            "links": {
+              "app_store": "https://apps.apple.com/app/be-vietnam/id1455645988",
+              "play_store": "https://play.google.com/store/apps/details?id=com.be.beapp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Food Delivery",
+        "description": "Food delivery and restaurant apps",
+        "apps_websites": [
+          {
+            "name": "GrabFood",
+            "type": "app",
+            "description": "Part of Grab ecosystem, leading food delivery service",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 90,
+            "user_base_description": "Most popular food delivery app",
+            "links": {
+              "app_store": "https://apps.apple.com/app/grab-app/id647268330",
+              "play_store": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger"
+            }
+          },
+          {
+            "name": "Now",
+            "type": "app",
+            "description": "Food delivery service from Foody",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 70,
+            "user_base_description": "Popular alternative with good restaurant coverage",
+            "links": {
+              "app_store": "https://apps.apple.com/app/now-vn/id1210489175",
+              "play_store": "https://play.google.com/store/apps/details?id=vn.foody.now"
+            }
+          },
+          {
+            "name": "Baemin",
+            "type": "app",
+            "description": "Korean food delivery service expanding in Vietnam",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 60,
+            "user_base_description": "Growing presence in major cities",
+            "links": {
+              "app_store": "https://apps.apple.com/app/baemin-vietnam/id1493195596",
+              "play_store": "https://play.google.com/store/apps/details?id=com.vietnammm.woowahan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Banking & Finance",
+        "description": "Digital banking and payment solutions",
+        "apps_websites": [
+          {
+            "name": "ViettelPay",
+            "type": "app",
+            "description": "Popular e-wallet and payment solution",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 80,
+            "user_base_description": "Widely accepted e-wallet solution",
+            "links": {
+              "app_store": "https://apps.apple.com/app/viettel-pay/id1186126708",
+              "play_store": "https://play.google.com/store/apps/details?id=com.vtp.wallet"
+            }
+          },
+          {
+            "name": "MoMo",
+            "type": "app",
+            "description": "Leading mobile payment and e-wallet platform",
+            "languages": [
+              {
+                "name": "Vietnamese",
+                "code": "vi",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 85,
+            "user_base_description": "Most popular e-wallet with extensive merchant network",
+            "links": {
+              "app_store": "https://apps.apple.com/app/momo/id918751511",
+              "play_store": "https://play.google.com/store/apps/details?id=com.mservice.momotransfer"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "High",
+      "mobile_usage": "High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "4G coverage excellent in urban areas",
+        "5G networks being deployed in major cities",
+        "Fiber internet widely available in cities",
+        "Internet cafes still common for gaming",
+        "Free WiFi available in most cafes and restaurants"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Censorship",
+        "content": [
+          "Some social media content may be restricted",
+          "VPN usage is technically restricted but commonly used",
+          "Government monitors social media for political content"
+        ],
+        "links": []
+      },
+      {
+        "title": "Data Protection",
+        "content": [
+          "Personal data protection law in effect",
+          "Local data storage requirements for certain services",
+          "Users should be aware of data collection practices"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Mobile payments are increasingly popular and widely accepted",
+      "Social media is heavily used for business and marketing",
+      "Online shopping has grown rapidly, especially post-COVID",
+      "Gaming culture is very strong, especially among young people",
+      "Video content consumption is high, particularly short-form videos"
+    ],
+    "recent_trends": [
+      "Rapid adoption of e-wallets and cashless payments",
+      "Growth in live streaming and e-commerce integration",
+      "Increased use of food delivery and convenience apps",
+      "Rising popularity of TikTok for business marketing",
+      "Expansion of 5G networks in urban areas",
+      "Growth in fintech and digital banking services"
+    ],
+    "expert_recommendations": [
+      "Download Zalo for local communication and social networking",
+      "Use Grab for transportation and food delivery",
+      "Set up MoMo or ViettelPay for convenient mobile payments",
+      "Install Shopee or Lazada for online shopping",
+      "Use VPN services for accessing restricted content (use discretion)",
+      "Learn basic Vietnamese internet slang for better social media engagement"
+    ]
+  },
+  "language": {
+    "summary": "Vietnamese is the official language, with English increasingly spoken.",
+    "official": true,
+    "name": {
+      "english": "Vietnamese",
+      "native": "Tiếng Việt"
+    },
+    "iso639Code": "vi",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Unique grammar and vocabulary"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Vietnamese required for most jobs",
+    "useInTourism": "English spoken in tourist areas",
+    "keyPhrases": [
+      {
+        "phrase": "Xin chào",
+        "pronunciation": "seen chow",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Cảm ơn",
+        "pronunciation": "gahm uhn",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Xin lỗi",
+        "pronunciation": "seen loy",
+        "meaning": "Sorry/Excuse me"
+      },
+      {
+        "phrase": "Không có gì",
+        "pronunciation": "khome koh zee",
+        "meaning": "You're welcome"
+      },
+      {
+        "phrase": "Tôi không hiểu",
+        "pronunciation": "toy khome hee-oh",
+        "meaning": "I don't understand"
+      },
+      {
+        "phrase": "Bạn có nói tiếng Anh không?",
+        "pronunciation": "ban koh noy tee-eng Ahn khome?",
+        "meaning": "Do you speak English?"
+      },
+      {
+        "phrase": "Tôi là người nước ngoài",
+        "pronunciation": "toy lah ng-oy n-oak ng-oy",
+        "meaning": "I am a foreigner"
+      },
+      {
+        "phrase": "Bao nhiêu tiền?",
+        "pronunciation": "bow nee-ay-oo tee-en?",
+        "meaning": "How much money?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Northern Vietnamese (Hanoi)",
+        "regions": [
+          "Hanoi",
+          "Northern provinces"
+        ],
+        "speakers": "~25 million",
+        "description": "Standard Vietnamese, used in education and media"
+      },
+      {
+        "name": "Central Vietnamese (Hue)",
+        "regions": [
+          "Central Vietnam",
+          "Hue",
+          "Da Nang"
+        ],
+        "speakers": "~15 million",
+        "description": "Distinctive pronunciation and vocabulary"
+      },
+      {
+        "name": "Southern Vietnamese (Ho Chi Minh City)",
+        "regions": [
+          "Ho Chi Minh City",
+          "Mekong Delta",
+          "Southern provinces"
+        ],
+        "speakers": "~35 million",
+        "description": "Most widely spoken dialect, business center language"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 10,
+        "regions": [
+          "Major cities",
+          "Tourist areas",
+          "Business districts"
+        ],
+        "usefulnessForExpats": "Useful for communication in urban areas"
+      },
+      {
+        "name": "French",
+        "percentage": 2,
+        "regions": [
+          "Some educational institutions",
+          "Older generation"
+        ],
+        "usefulnessForExpats": "Limited usefulness, mainly for historical interest"
+      },
+      {
+        "name": "Chinese (Mandarin)",
+        "percentage": 1,
+        "regions": [
+          "Chinese communities",
+          "Border areas"
+        ],
+        "usefulnessForExpats": "Useful for business with Chinese companies"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo Vietnamese",
+        "description": "Free language learning app with Vietnamese course",
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Basic vocabulary",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "App",
+        "name": "Drops Vietnamese",
+        "description": "Visual vocabulary learning app",
+        "cost": "Freemium",
+        "bestFor": [
+          "Visual learners",
+          "Vocabulary building"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "VietnamesePod101",
+        "description": "Comprehensive Vietnamese learning platform",
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Structured learning",
+          "All levels",
+          "Audio content"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Local Vietnamese classes",
+        "description": "In-person Vietnamese language classes",
+        "cost": "VND 2,000,000-5,000,000/month",
+        "bestFor": [
+          "Structured learning",
+          "Speaking practice",
+          "Cultural immersion"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language exchange meetups",
+        "description": "Vietnamese-English language exchange groups",
+        "cost": "Free",
+        "bestFor": [
+          "Speaking practice",
+          "Cultural exchange",
+          "Making friends"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Requirements",
+        "content": [
+          "Vietnamese is required for most government services",
+          "Legal documents must be in Vietnamese or officially translated",
+          "Work permits require Vietnamese language documentation"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized.",
+    "legal_notes": [
+      {
+        "title": "Marriage Age Requirements",
+        "content": [
+          "Minimum age for men: 20 years",
+          "Minimum age for women: 18 years",
+          "Court permission required for those under legal age"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Marriage Registration",
+        "content": [
+          "Marriages performed abroad must be registered in Vietnam if couple resides there",
+          "Apostilled documents required for foreign marriages",
+          "Vietnamese translation of foreign marriage certificates mandatory"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Married to Vietnamese citizen for minimum 5 years",
+      "Continuous residence in Vietnam for 3 years",
+      "Basic Vietnamese language proficiency",
+      "Stable income and residence",
+      "No criminal record",
+      "Renounce previous citizenship (Vietnam doesn't allow dual citizenship for naturalization)"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate from country of origin",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months from issuance"
+      },
+      {
+        "name": "Certificate of No Impediment to Marriage",
+        "description": "Document proving single status and eligibility to marry",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months from issuance"
+      },
+      {
+        "name": "Passport and Visa",
+        "description": "Valid passport with appropriate Vietnamese visa",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate from approved Vietnamese medical facility",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": false,
+        "translation_needed": false,
+        "expiration_period": "30 days from issuance"
+      },
+      {
+        "name": "Divorce Decree (if applicable)",
+        "description": "Official divorce certificate if previously married",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "No expiration"
+      },
+      {
+        "name": "Death Certificate (if applicable)",
+        "description": "Spouse's death certificate if widowed",
+        "for_foreigner": true,
+        "for_thai": true,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "No expiration"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents",
+          "estimated_time": "4-8 weeks",
+          "estimated_cost": "USD 200-500",
+          "location": "Home country and Vietnamese consulate",
+          "documents_needed": [
+            "Birth certificate",
+            "Certificate of no impediment",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Medical Examination",
+          "description": "Complete medical check at approved Vietnamese facility",
+          "estimated_time": "1-2 days",
+          "estimated_cost": "VND 500,000-1,000,000",
+          "location": "Approved medical centers in Vietnam",
+          "documents_needed": [
+            "Passport",
+            "Visa",
+            "Medical forms"
+          ]
+        },
+        {
+          "name": "Marriage Registration Application",
+          "description": "Submit application to District People's Committee",
+          "estimated_time": "1 day",
+          "estimated_cost": "VND 50,000-100,000",
+          "location": "District People's Committee office",
+          "documents_needed": [
+            "All authenticated documents",
+            "Application form",
+            "Photos"
+          ]
+        },
+        {
+          "name": "Waiting Period",
+          "description": "Mandatory 15-day public notice period",
+          "estimated_time": "15 days",
+          "estimated_cost": "Free",
+          "location": "N/A",
+          "documents_needed": []
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Official marriage ceremony and certificate issuance",
+          "estimated_time": "1 day",
+          "estimated_cost": "VND 100,000-200,000",
+          "location": "District People's Committee or approved venue",
+          "documents_needed": [
+            "ID documents",
+            "Witnesses"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "VND 5,000,000-10,000,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Buddhist",
+        "Christian"
+      ],
+      "notes": "Civil ceremony required first"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement in Vietnamese",
+        "Notarized by Vietnamese notary",
+        "Both parties must sign voluntarily",
+        "Cannot violate Vietnamese marriage laws",
+        "Property arrangements must be clearly specified"
+      ],
+      "notes": "Must be notarized"
+    },
+    "property_rights": {
+      "joint_property": "Default regime",
+      "separate_property": "Optional",
+      "inheritance": "Vietnamese inheritance laws apply"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification",
+      "duration": "2 years",
+      "extension_options": [
+        "2-year extensions available",
+        "Can apply for temporary residence card after 3 years",
+        "Eligible for permanent residence after 5 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Spouse's Vietnamese citizenship proof",
+        "Health certificate",
+        "Criminal background check",
+        "Proof of relationship (photos, correspondence)",
+        "Financial support documentation"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court",
+      "grounds": [
+        "Fault",
+        "No-fault"
+      ],
+      "property_division": "Equal division",
+      "child_custody": "Best interests of child"
+    }
+  },
+  "media": {
+    "summary": "A diverse media landscape with a mix of local and international outlets.",
+    "media_landscape_overview": "Diverse media landscape",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Some restrictions on press freedom",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Vietnam Television (VTV)",
+        "type": "television",
+        "language": [
+          "Vietnamese"
+        ],
+        "website": "https://vtv.vn",
+        "description": "State-owned national television broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Television",
+          "Online streaming",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Nhan Dan",
+        "type": "newspaper",
+        "language": [
+          "Vietnamese"
+        ],
+        "website": "https://nhandan.vn",
+        "description": "Official newspaper of the Communist Party of Vietnam",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Tuoi Tre",
+        "type": "newspaper",
+        "language": [
+          "Vietnamese"
+        ],
+        "website": "https://tuoitre.vn",
+        "description": "Popular daily newspaper focused on youth and current affairs",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "center",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "VnExpress",
+        "type": "online",
+        "language": [
+          "Vietnamese",
+          "English"
+        ],
+        "website": "https://vnexpress.net",
+        "description": "Leading Vietnamese online news portal",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Website",
+          "Mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Thanh Nien",
+        "type": "newspaper",
+        "language": [
+          "Vietnamese"
+        ],
+        "website": "https://thanhnien.vn",
+        "description": "Popular newspaper targeting young adults",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "center",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "Mobile app"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Vietnam News",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://vietnamnews.vn",
+        "description": "State-run English-language daily newspaper",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      },
+      {
+        "name": "VnExpress International",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://e.vnexpress.net",
+        "description": "English version of VnExpress news portal",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Website",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "The Saigon Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://thesaigontimes.vn",
+        "description": "English-language business and economic news",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "center",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      },
+      {
+        "name": "Tuoi Tre News",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://tuoitrenews.vn",
+        "description": "English section of Tuoi Tre newspaper",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "center",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Website"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Ho Chi Minh City",
+        "description": "Major media hub with diverse local outlets",
+        "local_outlets": [
+          {
+            "name": "Saigon Giai Phong",
+            "type": "newspaper",
+            "language": [
+              "Vietnamese"
+            ],
+            "website": "https://sggp.org.vn",
+            "description": "Ho Chi Minh City's official newspaper",
+            "coverage": "regional",
+            "ownership": "State-owned",
+            "political_leaning": "state-owned",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Print",
+              "Online"
+            ]
+          },
+          {
+            "name": "HTV",
+            "type": "television",
+            "language": [
+              "Vietnamese"
+            ],
+            "website": "https://htv.com.vn",
+            "description": "Ho Chi Minh City Television",
+            "coverage": "regional",
+            "ownership": "State-owned",
+            "political_leaning": "center",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "Television",
+              "Online streaming"
+            ]
+          }
+        ]
+      },
+      {
+        "region_name": "Hanoi",
+        "description": "Capital city media with focus on politics and culture",
+        "local_outlets": [
+          {
+            "name": "Hanoi Moi",
+            "type": "newspaper",
+            "language": [
+              "Vietnamese"
+            ],
+            "website": "https://hanoimoi.vn",
+            "description": "Hanoi's official daily newspaper",
+            "coverage": "regional",
+            "ownership": "State-owned",
+            "political_leaning": "state-owned",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Print",
+              "Online"
+            ]
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "The Word Ho Chi Minh City",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://thewordvietnam.com",
+        "description": "English-language lifestyle magazine for expats",
+        "coverage": "local",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Print",
+          "Online",
+          "PDF download"
+        ]
+      },
+      {
+        "name": "AsiaLIFE Vietnam",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://asialifemagazine.com/vietnam",
+        "description": "Lifestyle magazine targeting expats and travelers",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ]
+      },
+      {
+        "name": "Vietnam Insider",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://vietnaminsider.vn",
+        "description": "News and insights for foreign businesses and expats",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Website",
+          "Newsletter"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "VnExpress Facebook",
+          "type": "online",
+          "language": [
+            "Vietnamese",
+            "English"
+          ],
+          "website": "https://facebook.com/VnExpress",
+          "description": "VnExpress official Facebook page with breaking news",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Facebook"
+          ]
+        },
+        {
+          "name": "BBC Vietnamese Facebook",
+          "type": "online",
+          "language": [
+            "Vietnamese"
+          ],
+          "website": "https://facebook.com/bbcvietnamese",
+          "description": "BBC Vietnamese service Facebook page",
+          "coverage": "international",
+          "ownership": "International",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Báo Mới",
+          "type": "online",
+          "language": [
+            "Vietnamese"
+          ],
+          "website": "https://baomoi.com",
+          "description": "Popular Vietnamese news aggregator",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Website",
+            "Mobile app"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.reddit.com/r/VietNam",
+          "title": "Vietnam Reddit Community",
+          "description": "Active English-language community discussing Vietnam news and life"
+        },
+        {
+          "url": "https://www.expat.com/en/destination/asia/vietnam",
+          "title": "Expat.com Vietnam",
+          "description": "Expat forum with news and discussion for foreigners in Vietnam"
+        },
+        {
+          "url": "https://www.facebook.com/groups/expatslivinginhcmc",
+          "title": "Expats Living in HCMC Facebook Group",
+          "description": "Large Facebook group for expats in Ho Chi Minh City"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Learn basic Vietnamese to access more diverse news sources",
+      "Follow both state-owned and private outlets for balanced perspective",
+      "Use VPN services to access restricted international content",
+      "Join expat Facebook groups for local news and community updates",
+      "Subscribe to English-language newsletters for business and expat news",
+      "Be aware that some political content may be censored or restricted",
+      "Cross-reference news from multiple sources for accuracy"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Censorship",
+        "content": [
+          "Government maintains control over media content",
+          "Some international news websites may be blocked",
+          "Social media content is monitored for political content"
+        ],
+        "links": []
+      },
+      {
+        "title": "Online News Consumption",
+        "content": [
+          "VPN usage for accessing blocked content is common but technically restricted",
+          "Share news responsibly on social media to avoid legal issues",
+          "Avoid sharing sensitive political content publicly"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities.",
+    "legal_notes": [
+      {
+        "title": "Event Registration Requirements",
+        "content": [
+          "Large public gatherings may require permits",
+          "Commercial events need business registration",
+          "Religious or political gatherings may have restrictions"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Most popular platform for expat community organizing",
+        "url": "https://facebook.com",
+        "popularity_score": 10,
+        "language_requirements": [
+          "English",
+          "Vietnamese"
+        ],
+        "typical_demographics": "All ages, international community",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "hybrid",
+        "description": "International platform with growing Vietnam presence",
+        "url": "https://meetup.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "25-45 years, professionals",
+        "cost": "Free to join, some events may charge"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Popular for smaller community coordination",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Vietnamese"
+        ],
+        "typical_demographics": "All ages",
+        "cost": "Free"
+      },
+      {
+        "name": "Telegram Groups",
+        "type": "online",
+        "description": "Growing platform for expat networking",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English",
+          "Vietnamese"
+        ],
+        "typical_demographics": "Tech-savvy, younger expats",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Expat Bars and Restaurants",
+        "type": "offline",
+        "description": "Western-style venues that serve as natural meeting spots",
+        "popularity_score": 9,
+        "typical_demographics": "International crowd, all ages",
+        "cost": "Moderate to expensive"
+      },
+      {
+        "name": "International Hotels",
+        "type": "offline",
+        "description": "Conference rooms and lobbies for business networking",
+        "popularity_score": 8,
+        "typical_demographics": "Business professionals",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Coworking Spaces",
+        "type": "hybrid",
+        "description": "Modern workspaces that host networking events",
+        "popularity_score": 7,
+        "typical_demographics": "Digital nomads, entrepreneurs",
+        "cost": "Membership required"
+      },
+      {
+        "name": "International Schools",
+        "type": "offline",
+        "description": "Community centers for expat families",
+        "popularity_score": 8,
+        "typical_demographics": "Expat families with children",
+        "cost": "Free for school community"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Hash House Harriers",
+        "frequency": "Weekly",
+        "description": "International running and social club",
+        "typical_attendance": "30-50 people",
+        "platforms": [
+          "Facebook"
+        ],
+        "cost_range": "VND 100,000-200,000 per event",
+        "entry_requirements": "Open to all fitness levels"
+      },
+      {
+        "name": "International Women's Club Coffee Mornings",
+        "frequency": "Weekly",
+        "description": "Social gatherings for expat women",
+        "typical_attendance": "15-30 people",
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "cost_range": "VND 50,000-150,000",
+        "entry_requirements": "Women only"
+      },
+      {
+        "name": "Business Networking Events",
+        "frequency": "Monthly",
+        "description": "Professional networking for expat business community",
+        "typical_attendance": "50-100 people",
+        "platforms": [
+          "Meetup.com",
+          "LinkedIn"
+        ],
+        "neighborhoods": [
+          "District 1",
+          "District 7"
+        ],
+        "cost_range": "VND 200,000-500,000",
+        "entry_requirements": "Business attire recommended"
+      },
+      {
+        "name": "Language Exchange Meetups",
+        "frequency": "Weekly",
+        "description": "Vietnamese-English language practice sessions",
+        "typical_attendance": "20-40 people",
+        "platforms": [
+          "Facebook",
+          "Meetup.com"
+        ],
+        "neighborhoods": [
+          "District 1",
+          "District 3"
+        ],
+        "cost_range": "Free-VND 100,000",
+        "entry_requirements": "Basic English or Vietnamese"
+      },
+      {
+        "name": "Expat Family Gatherings",
+        "frequency": "Monthly",
+        "description": "Family-friendly events for expat parents and children",
+        "typical_attendance": "40-80 people",
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "cost_range": "VND 100,000-300,000 per family",
+        "entry_requirements": "Families with children"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Expats Living in HCMC",
+        "focus": [
+          "General expat life",
+          "Social networking",
+          "Information sharing"
+        ],
+        "size": "25,000+ members",
+        "established": "2010",
+        "description": "Largest English-speaking expat community in Ho Chi Minh City",
+        "membership_requirements": "Living in or planning to move to HCMC",
+        "typical_activities": [
+          "Q&A sessions",
+          "Social events",
+          "Job postings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/expatslivinginhcmc",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Hanoi Expat Community",
+        "focus": [
+          "Networking",
+          "Cultural exchange",
+          "Business connections"
+        ],
+        "size": "15,000+ members",
+        "established": "2012",
+        "description": "Active expat community in Vietnam's capital",
+        "membership_requirements": "Living in Hanoi area",
+        "typical_activities": [
+          "Cultural events",
+          "Business networking",
+          "Social gatherings"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/hanoiexpat",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Digital Nomads Vietnam",
+        "focus": [
+          "Remote work",
+          "Co-working",
+          "Tech networking"
+        ],
+        "size": "8,000+ members",
+        "established": "2018",
+        "description": "Community for digital nomads and remote workers in Vietnam",
+        "membership_requirements": "Digital nomad or remote worker",
+        "typical_activities": [
+          "Co-working sessions",
+          "Tech talks",
+          "Nomad meetups"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/digitalnomadsvietnam",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Telegram"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "International Women's Club of Vietnam",
+        "focus": [
+          "Women's networking",
+          "Charity work",
+          "Cultural activities"
+        ],
+        "size": "500+ members",
+        "established": "1995",
+        "description": "Long-established women's organization for expat women",
+        "membership_requirements": "Women living in Vietnam",
+        "typical_activities": [
+          "Charity events",
+          "Cultural excursions",
+          "Skills workshops"
+        ],
+        "links": [
+          {
+            "url": "https://iwcvietnam.org",
+            "title": "Official Website"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Vietnam Startup Community",
+        "focus": [
+          "Entrepreneurship",
+          "Innovation",
+          "Business development"
+        ],
+        "size": "10,000+ members",
+        "established": "2014",
+        "description": "Local startup ecosystem connecting Vietnamese and international entrepreneurs",
+        "membership_requirements": "Interest in startups and innovation",
+        "typical_activities": [
+          "Startup events",
+          "Pitch competitions",
+          "Networking"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/VietnamStartupCommunity",
+            "title": "Facebook Page"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "LinkedIn"
+        ],
+        "language_requirements": [
+          "Vietnamese",
+          "English"
+        ]
+      },
+      {
+        "name": "Saigon Sports Clubs",
+        "focus": [
+          "Sports",
+          "Fitness",
+          "Recreation"
+        ],
+        "size": "Varies by sport",
+        "established": "Various",
+        "description": "Various sports clubs welcoming international members",
+        "membership_requirements": "Interest in sports participation",
+        "typical_activities": [
+          "Regular training",
+          "Competitions",
+          "Social events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/saigonsports",
+            "title": "Saigon Sports Facebook"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English",
+          "Vietnamese"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "American Chamber of Commerce Vietnam",
+        "industry": "Business",
+        "description": "Leading American business organization in Vietnam",
+        "key_organizations": [
+          {
+            "name": "AmCham Vietnam",
+            "type": "Chamber of Commerce",
+            "description": "Promotes US-Vietnam trade and investment",
+            "links": [
+              {
+                "url": "https://www.amchamvietnam.com",
+                "title": "Official Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Business Luncheons",
+            "frequency": "Monthly",
+            "description": "Networking events for American business community",
+            "typical_attendance": "100-150 people",
+            "cost_range": "USD 30-50"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      },
+      {
+        "name": "British Business Group Vietnam",
+        "industry": "Business",
+        "description": "UK business network in Vietnam",
+        "key_organizations": [
+          {
+            "name": "BBGV",
+            "type": "Business Network",
+            "description": "Facilitates UK-Vietnam business relationships",
+            "links": [
+              {
+                "url": "https://bbgv.org",
+                "title": "Official Website"
+              }
+            ]
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy"
+      },
+      {
+        "name": "Vietnam Tech Community",
+        "industry": "Technology",
+        "description": "Local and international tech professionals network",
+        "key_organizations": [
+          {
+            "name": "Vietnam Software Association",
+            "type": "Industry Association",
+            "description": "Represents Vietnam's software industry"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Relationship building is crucial before business discussions",
+        "Face-saving is important in group settings",
+        "Hierarchy and age are respected in social interactions",
+        "Group harmony is valued over individual expression"
+      ],
+      "etiquette_tips": [
+        "Arrive on time or slightly early to events",
+        "Exchange business cards with both hands",
+        "Show respect to elder or senior participants",
+        "Avoid controversial political topics",
+        "Be patient with language barriers"
+      ],
+      "common_misconceptions": [
+        "All Vietnamese speak English (not true, especially older generations)",
+        "Business can be conducted quickly (relationship building takes time)",
+        "Direct communication is preferred (indirect communication is common)",
+        "Individual achievement is most important (group success is valued)"
+      ],
+      "friendship_formation": "Through social activities",
+      "business_networking": "Formal and informal"
+    },
+    "city_specific_info": [
+      {
+        "city": "Ho Chi Minh City",
+        "description": "Largest expat community with diverse international presence",
+        "popular_areas": [
+          "District 1",
+          "District 2",
+          "District 7",
+          "Binh Thanh"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, watch for pickpockets in tourist areas",
+        "transportation_tips": "Grab is most reliable, learn basic motorbike taxi etiquette"
+      },
+      {
+        "city": "Hanoi",
+        "description": "Capital city with political and cultural focus",
+        "popular_areas": [
+          "Hoan Kiem",
+          "Ba Dinh",
+          "Dong Da",
+          "Cau Giay"
+        ],
+        "expat_density": "Moderate to High",
+        "safety_considerations": "Very safe, more formal atmosphere",
+        "transportation_tips": "Good public transport, Grab widely available"
+      },
+      {
+        "city": "Da Nang",
+        "description": "Growing expat destination with beach lifestyle",
+        "popular_areas": [
+          "My Khe Beach",
+          "Han River area",
+          "Thanh Khe"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Very safe, relaxed coastal city",
+        "transportation_tips": "Smaller city, easy to navigate by motorbike or car"
+      }
+    ],
+    "seasonal_considerations": [
+      "Tet holiday (January/February) - Many events pause during this period",
+      "Rainy season (May-October) - Indoor venues become more popular",
+      "Hot season (March-May) - Evening events preferred",
+      "School calendar affects family-oriented events"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available",
+      "options": [
+        "Weekly meetups in cafes",
+        "University language exchange programs",
+        "Online language partner matching",
+        "Cultural center programs",
+        "International school community events"
+      ],
+      "platforms": [
+        "Facebook groups",
+        "Meetup.com",
+        "HelloTalk app",
+        "Tandem app"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Vietnam Retirement Community",
+          "focus": [
+            "Retirement planning",
+            "Healthcare",
+            "Legal advice"
+          ],
+          "size": "2,000+ members",
+          "established": "2015",
+          "description": "Community for retirees and those planning retirement in Vietnam",
+          "membership_requirements": "50+ years old or planning retirement",
+          "typical_activities": [
+            "Information sessions",
+            "Social gatherings",
+            "Healthcare seminars"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/vietnamretirement",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Golf clubs",
+        "Slow travel groups",
+        "Healthcare information sessions"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Visa requirements",
+        "Cost of living seminars"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Expat Families Vietnam",
+          "focus": [
+            "Parenting",
+            "Education",
+            "Family activities"
+          ],
+          "size": "5,000+ members",
+          "established": "2013",
+          "description": "Support network for expat families with children",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdate",
+            "School information",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/expatfamiliesvietnam",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook",
+            "WhatsApp"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Swimming lessons",
+        "International school events",
+        "Children's festivals"
+      ],
+      "considerations": [
+        "School proximity",
+        "Child-friendly venues",
+        "Safety measures"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Vietnam",
+    "summary": "Foreigners can buy property with some restrictions.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "50-year leases for land use rights",
+        "Renewable 50-year land leases",
+        "70-year apartment ownership rights"
+      ],
+      "renewal_options": [
+        "50-year land leases renewable once",
+        "Apartment ownership rights renewable"
+      ],
+      "notes": [
+        "Land ownership not permitted for foreigners",
+        "Only land use rights available through leases",
+        "Apartments can be owned outright with restrictions"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "content": [
+          "Foreigners cannot own land directly, only land use rights",
+          "Maximum 30% foreign ownership in condominium projects",
+          "Foreign ownership limited to apartments, not houses with land",
+          "Ownership rights valid for 50 years, renewable once"
+        ],
+        "links": []
+      },
+      {
+        "title": "Documentation Requirements",
+        "content": [
+          "Valid passport and visa required",
+          "Proof of lawful residence in Vietnam",
+          "Certificate of no criminal conviction",
+          "All documents must be notarized and apostilled"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condominium/Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "USD 80,000-500,000",
+        "notes": [
+          "Most popular choice for foreign buyers",
+          "Located in modern developments",
+          "Full ownership rights available"
+        ],
+        "suitable_for": [
+          "Investment",
+          "Primary residence",
+          "Rental income"
+        ],
+        "restrictions_for_foreigners": [
+          "Maximum 30% foreign ownership per project",
+          "Must be in buildings with 7+ floors",
+          "Cannot be in areas near military or security facilities"
+        ]
+      },
+      {
+        "type": "Villa with Land Use Rights",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "USD 200,000-1,500,000",
+        "notes": [
+          "Available through 50-year land use rights lease",
+          "Popular in expat-heavy areas",
+          "Higher maintenance costs"
+        ],
+        "suitable_for": [
+          "Primary residence",
+          "Long-term investment"
+        ],
+        "restrictions_for_foreigners": [
+          "Only land use rights, not ownership",
+          "50-year lease renewable once",
+          "Restricted locations"
+        ]
+      },
+      {
+        "type": "Serviced Apartments",
+        "typical_size_range": "30-100 sqm",
+        "average_price_range": "USD 50,000-200,000",
+        "notes": [
+          "Fully furnished investment properties",
+          "Professional management included",
+          "Higher rental yields"
+        ],
+        "suitable_for": [
+          "Investment",
+          "Short-term residence"
+        ],
+        "restrictions_for_foreigners": [
+          "Same 30% foreign ownership limit",
+          "Often located in central business districts"
+        ]
+      },
+      {
+        "type": "Shophouse",
+        "typical_size_range": "20-60 sqm ground floor",
+        "average_price_range": "USD 100,000-400,000",
+        "notes": [
+          "Commercial/residential combination",
+          "Good rental potential",
+          "Popular in urban areas"
+        ],
+        "suitable_for": [
+          "Investment",
+          "Business operation"
+        ],
+        "restrictions_for_foreigners": [
+          "Limited availability for foreigners",
+          "Business license may be required"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "District 1, Ho Chi Minh City",
+        "description": "Central business district with luxury apartments and offices",
+        "average_price_per_sqm": 4500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Nightlife",
+          "Banks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "District 2, Ho Chi Minh City",
+        "description": "Upscale residential area popular with expat families",
+        "average_price_per_sqm": 3500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "International schools",
+          "Shopping malls",
+          "Parks",
+          "Golf courses"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "District 7, Ho Chi Minh City",
+        "description": "Modern planned district with high-rise developments",
+        "average_price_per_sqm": 3000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Modern apartments",
+          "Shopping centers",
+          "International schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Ba Dinh District, Hanoi",
+        "description": "Political center with diplomatic quarters and upscale housing",
+        "average_price_per_sqm": 3200,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Government buildings",
+          "Embassies",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Hoan Kiem District, Hanoi",
+        "description": "Historic center with traditional and modern properties",
+        "average_price_per_sqm": 4000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Historic sites",
+          "Restaurants",
+          "Cultural venues"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "My Khe Beach, Da Nang",
+        "description": "Beachfront properties with resort-style living",
+        "average_price_per_sqm": 2500,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beach access",
+          "Resorts",
+          "Golf courses",
+          "International airport"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Obtain proper visa status (tourist visa insufficient)",
+        "Choose property and negotiate price",
+        "Sign reservation agreement and pay deposit (10-20%)",
+        "Conduct due diligence and property inspection",
+        "Obtain financing approval if needed",
+        "Sign sale and purchase agreement",
+        "Complete legal documentation and government approvals",
+        "Transfer funds and register ownership",
+        "Receive ownership certificate (Pink Book)"
+      ],
+      "typical_timeframe": "30-60 days",
+      "required_documents": [
+        "Valid passport with appropriate visa",
+        "Certificate of temporary/permanent residence",
+        "Criminal background check (apostilled)",
+        "Financial capability proof",
+        "Property inspection report",
+        "Legal due diligence report"
+      ],
+      "closing_costs": [
+        {
+          "description": "Registration tax",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Agent commission",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Bank fees and transfers",
+          "approximate_percentage": 0.3
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "8-12%",
+      "term_lengths": [
+        "15 years",
+        "20 years"
+      ],
+      "notes": [
+        "Limited mortgage options for foreigners",
+        "Higher interest rates than locals",
+        "Income verification required from home country",
+        "Loan-to-value ratios typically 70-80%"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Temporary Residence Card",
+        "duration": "1-3 years",
+        "requirements": [
+          "Valid passport",
+          "Sponsorship or investment",
+          "Health certificate",
+          "Criminal background check"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Best option for property investment"
+        ]
+      },
+      {
+        "visa_type": "Investment Visa",
+        "duration": "1-5 years",
+        "requirements": [
+          "Minimum investment amount",
+          "Business plan",
+          "Financial capability proof"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Suitable for business investors"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "duration": "1-2 years",
+        "requirements": [
+          "Employment contract",
+          "Work permit",
+          "Employer sponsorship"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Most common for working expats"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.03,
+      "capital_gains_tax": 20,
+      "rental_income_tax": 10,
+      "stamp_duty": 0.5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax very low compared to Western countries",
+        "Capital gains tax applies to profits from sale",
+        "Rental income taxed at flat rate",
+        "No inheritance tax for direct family members"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Savills Vietnam",
+        "website": "https://www.savills.com.vn",
+        "contact": "info.vietnam@savills.com.vn",
+        "email": "info.vietnam@savills.com.vn",
+        "phone": "+84 28 3823 9205",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Luxury properties",
+          "Investment advice",
+          "Commercial real estate"
+        ],
+        "languages_spoken": [
+          "English",
+          "Vietnamese"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.2,
+          "count": 150
+        }
+      },
+      {
+        "name": "CBRE Vietnam",
+        "website": "https://www.cbre.com.vn",
+        "contact": "vietnam@cbre.com",
+        "email": "vietnam@cbre.com",
+        "phone": "+84 28 3827 1616",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Commercial properties",
+          "Investment consulting",
+          "Market research"
+        ],
+        "languages_spoken": [
+          "English",
+          "Vietnamese"
+        ],
+        "years_in_business": 12,
+        "client_reviews": {
+          "rating": 4,
+          "count": 120
+        }
+      },
+      {
+        "name": "PropertyGuru Vietnam",
+        "website": "https://www.propertyguru.com.vn",
+        "contact": "vietnam@propertyguru.com",
+        "email": "vietnam@propertyguru.com",
+        "phone": "+84 28 7109 8888",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Online property platform",
+          "Residential properties",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Vietnamese"
+        ],
+        "years_in_business": 8,
+        "client_reviews": {
+          "rating": 4.1,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "VND",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents primarily in Vietnamese",
+        "Complex property law terminology",
+        "Government bureaucracy processes"
+      ],
+      "tips": [
+        "Hire English-speaking legal counsel",
+        "Use reputable international real estate agencies",
+        "Ensure all documents are properly translated",
+        "Work with agents experienced in foreign transactions"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://vietnam.gov.vn",
+        "title": "Official Government Portal",
+        "description": "Official information on property laws and regulations"
+      },
+      {
+        "url": "https://www.vietcombank.com.vn",
+        "title": "Vietcombank",
+        "description": "Major bank offering foreign buyer mortgages"
+      },
+      {
+        "url": "https://lawnet.vn",
+        "title": "LawNet Vietnam",
+        "description": "Legal database with property law information"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Vietnam",
+    "summary": "A developing transportation infrastructure with various options.",
+    "majorCities": [
+      {
+        "name": "Ho Chi Minh City",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Metro line under construction",
+          "Dense motorbike traffic",
+          "Extensive ride-hailing coverage",
+          "Traditional cyclos still available"
+        ]
+      },
+      {
+        "name": "Hanoi",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Planned metro system (Cat Linh-Ha Dong line operational)",
+          "Traditional train street",
+          "Old Quarter narrow streets",
+          "Large public bus network"
+        ]
+      },
+      {
+        "name": "Da Nang",
+        "transportationQuality": "Fair",
+        "uniqueFeatures": [
+          "Smaller city, easy to navigate",
+          "Beach-friendly transportation",
+          "Good airport connections",
+          "Growing ride-hailing presence"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Hanoi Metro",
+        "type": "metro",
+        "coverage": [
+          "Cat Linh to Ha Dong line"
+        ],
+        "operatingHours": "5:30 AM - 11:00 PM",
+        "paymentOptions": [
+          "Contactless cards",
+          "Tokens"
+        ],
+        "fareEstimates": {
+          "basic": "VND 8,000-15,000",
+          "daily": "VND 30,000",
+          "monthly": "VND 300,000"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "url": "https://www.hanoimetro.net.vn",
+            "title": "Hanoi Metro Official",
+            "description": "Official metro system information"
+          }
+        ],
+        "tips": [
+          "Limited coverage currently, expansion planned",
+          "Clean and modern trains",
+          "Avoid rush hours for comfort"
+        ]
+      },
+      {
+        "name": "City Buses",
+        "type": "bus",
+        "coverage": [
+          "Major cities nationwide"
+        ],
+        "operatingHours": "5:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Bus cards"
+        ],
+        "fareEstimates": {
+          "basic": "VND 7,000-9,000",
+          "monthly": "VND 100,000-150,000"
+        },
+        "accessibility": "Limited accessibility features",
+        "apps": [
+          {
+            "url": "https://timbuyttphcm.com.vn",
+            "title": "HCM Bus Tracker",
+            "description": "Ho Chi Minh City bus tracking app"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.transerco.com.vn",
+            "title": "HCMC Transportation",
+            "description": "Ho Chi Minh City bus system"
+          }
+        ],
+        "tips": [
+          "Can be crowded during rush hours",
+          "Limited English signage",
+          "Air-conditioned buses available on some routes"
+        ]
+      },
+      {
+        "name": "Saigon Water Bus",
+        "type": "boat",
+        "coverage": [
+          "Saigon River routes in HCMC"
+        ],
+        "operatingHours": "6:00 AM - 7:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Prepaid cards"
+        ],
+        "fareEstimates": {
+          "basic": "VND 15,000-30,000"
+        },
+        "accessibility": "Good wheelchair access",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Scenic route along the river",
+          "Less crowded than road transport",
+          "Limited routes and frequency"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Grab",
+        "availability": [
+          "Ho Chi Minh City",
+          "Hanoi",
+          "Da Nang",
+          "Can Tho"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card",
+          "GrabPay",
+          "MoMo"
+        ],
+        "averageCost": "VND 3,000-8,000 per km",
+        "apps": [
+          {
+            "url": "https://apps.apple.com/app/grab-app/id647268330",
+            "title": "Grab iOS",
+            "description": "Download Grab for iPhone"
+          },
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger",
+            "title": "Grab Android",
+            "description": "Download Grab for Android"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Valid phone number",
+          "Payment method"
+        ],
+        "tips": [
+          "Most reliable option for foreigners",
+          "English language support",
+          "Various vehicle types available (car, motorbike)",
+          "Track rides and share with contacts"
+        ]
+      },
+      {
+        "name": "Be",
+        "availability": [
+          "Ho Chi Minh City",
+          "Hanoi"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card",
+          "Be Wallet"
+        ],
+        "averageCost": "VND 2,500-7,000 per km",
+        "apps": [
+          {
+            "url": "https://apps.apple.com/app/be-vietnam/id1455645988",
+            "title": "Be iOS",
+            "description": "Download Be for iPhone"
+          },
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.be.beapp",
+            "title": "Be Android",
+            "description": "Download Be for Android"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Valid phone number",
+          "Payment method"
+        ],
+        "tips": [
+          "Local alternative to Grab",
+          "Often cheaper rates",
+          "Growing network coverage",
+          "Vietnamese language primarily"
+        ]
+      },
+      {
+        "name": "Traditional Taxi",
+        "availability": [
+          "Nationwide"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card (limited)"
+        ],
+        "averageCost": "VND 11,000-17,000 per km",
+        "apps": [],
+        "requirementsForUse": [
+          "None"
+        ],
+        "tips": [
+          "Look for reputable companies (Mai Linh, Vinasun)",
+          "Ensure meter is running",
+          "Have destination written in Vietnamese",
+          "May not speak English"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "Vietnamese driving license required",
+          "Written and practical tests"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good in cities, variable in rural areas",
+      "trafficLevels": "Heavy in major cities, especially during rush hours",
+      "parkingAvailability": "Limited in city centers, street parking common",
+      "fuelCost": "VND 20,000-25,000/liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Budget",
+          "Local rental agencies"
+        ],
+        "averageCosts": "VND 800,000-1,500,000/day",
+        "insuranceRequirements": "Mandatory comprehensive insurance"
+      },
+      "tips": [
+        "Motorbike traffic requires careful attention",
+        "Horn use is common and expected",
+        "GPS navigation recommended",
+        "Avoid driving during heavy rain"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Domestic flights",
+          "routes": [
+            "HCMC-Hanoi",
+            "HCMC-Da Nang",
+            "Hanoi-Da Nang",
+            "Major cities"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.vietnamairlines.com",
+              "title": "Vietnam Airlines",
+              "description": "National carrier with comprehensive domestic network"
+            },
+            {
+              "url": "https://www.jetstar.com/vn/",
+              "title": "Jetstar Pacific",
+              "description": "Low-cost carrier with domestic routes"
+            }
+          ],
+          "averageCost": "VND 1,000,000-3,000,000",
+          "comfort": "High",
+          "duration": "1-2 hours between major cities"
+        },
+        {
+          "type": "Train",
+          "routes": [
+            "North-South railway",
+            "HCMC-Hanoi main route"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://dsvn.vn",
+              "title": "Vietnam Railways",
+              "description": "Official railway booking system"
+            },
+            {
+              "url": "https://www.baolau.vn",
+              "title": "Baolau",
+              "description": "Online booking platform for trains and buses"
+            }
+          ],
+          "averageCost": "VND 400,000-1,500,000",
+          "comfort": "Moderate to high (depending on class)",
+          "duration": "30+ hours HCMC to Hanoi"
+        },
+        {
+          "type": "Long-distance buses",
+          "routes": [
+            "All major intercity routes"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.futabus.vn",
+              "title": "Futa Bus Lines",
+              "description": "Popular bus company with modern fleet"
+            },
+            {
+              "url": "https://thanhbuoi.vn",
+              "title": "Thanh Buoi",
+              "description": "Long-distance bus services"
+            }
+          ],
+          "averageCost": "VND 200,000-800,000",
+          "comfort": "Moderate",
+          "duration": "6-12 hours depending on route"
+        },
+        {
+          "type": "Private car/van hire",
+          "routes": [
+            "Flexible routes"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.klook.com",
+              "title": "Klook",
+              "description": "Private transfer bookings"
+            }
+          ],
+          "averageCost": "VND 2,000,000-5,000,000/day",
+          "comfort": "High",
+          "duration": "Flexible"
+        }
+      ],
+      "tips": [
+        "Book flights in advance for better prices",
+        "Train sleeper cabins recommended for long journeys",
+        "Bus quality varies significantly between companies",
+        "Private transfers good for groups or custom itineraries"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Grab ride-hailing",
+        "Motorbike taxi for short trips",
+        "Domestic flights for long distance"
+      ],
+      "costEfficiency": "Generally affordable, especially local options",
+      "safetyTips": [
+        "Always wear helmet on motorbikes",
+        "Use reputable ride-hailing services",
+        "Avoid traveling during heavy rains",
+        "Keep valuables secure on public transport",
+        "Have emergency contacts readily available"
+      ],
+      "accessibilityNotes": "Limited accessibility features, especially for wheelchair users"
+    },
+    "seasonalConsiderations": [
+      "Rainy season (May-October): flooding may affect road transport",
+      "Tet holiday (January-February): significant transport disruptions",
+      "Summer (June-August): very hot weather affects comfort",
+      "Typhoon season: potential flight and ferry cancellations"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving License Requirements",
+        "content": [
+          "International Driving Permit required for tourists",
+          "Vietnamese license mandatory for residents after 3 months",
+          "Motorbike license separate from car license",
+          "Penalties for driving without proper license are severe"
+        ],
+        "links": []
+      },
+      {
+        "title": "Traffic Regulations",
+        "content": [
+          "Right-hand traffic",
+          "Helmet mandatory for motorbikes",
+          "Blood alcohol limit: 0.05%",
+          "Mobile phone use while driving prohibited"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "weather": {
+    "summary": "A tropical climate with distinct wet and dry seasons.",
+    "climate_classification": "Tropical monsoon",
+    "seasons": [
+      {
+        "name": "Dry Season (North)",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 23,
+          "average_low_celsius": 16,
+          "average_high_fahrenheit": 73,
+          "average_low_fahrenheit": 61
+        },
+        "precipitation": {
+          "average_mm": 25,
+          "rainy_days": 4
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Cool and dry weather in Northern Vietnam, ideal for sightseeing",
+        "expat_considerations": [
+          "Best time for outdoor activities in Hanoi",
+          "Cool evenings may require light jackets",
+          "Less humid and more comfortable"
+        ]
+      },
+      {
+        "name": "Hot Season (North)",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 26,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 79
+        },
+        "precipitation": {
+          "average_mm": 180,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 88,
+          "evening_percent": 82
+        },
+        "description": "Hot and humid with increasing rainfall towards summer end",
+        "expat_considerations": [
+          "Very hot and humid conditions",
+          "Afternoon thunderstorms common",
+          "Air conditioning essential"
+        ]
+      },
+      {
+        "name": "Wet Season (North)",
+        "months": [
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 22,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 72
+        },
+        "precipitation": {
+          "average_mm": 140,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 82,
+          "morning_percent": 85,
+          "evening_percent": 79
+        },
+        "description": "Transitional period with decreasing rainfall and temperatures",
+        "expat_considerations": [
+          "Pleasant temperatures returning",
+          "Still some rain but decreasing",
+          "Good time for travel as crowds thin"
+        ]
+      },
+      {
+        "name": "Dry Season (South)",
+        "months": [
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 15,
+          "rainy_days": 2
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Hot and dry conditions in Southern Vietnam, peak tourist season",
+        "expat_considerations": [
+          "Perfect weather for outdoor activities",
+          "Peak tourism season in HCMC area",
+          "Lowest humidity of the year"
+        ]
+      },
+      {
+        "name": "Wet Season (South)",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 88,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 220,
+          "rainy_days": 18
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 88,
+          "evening_percent": 82
+        },
+        "description": "Heavy rainfall and high humidity, with daily afternoon downpours",
+        "expat_considerations": [
+          "Daily heavy rains, usually in afternoon",
+          "Flooding possible in low-lying areas",
+          "Indoor activities preferred during downpours"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 85,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 95,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10",
+            "Vehicle emissions"
+          ]
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 75,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Air quality can be poor in major cities during dry season",
+        "Sensitive individuals should monitor AQI levels",
+        "Mask usage recommended on high pollution days"
+      ],
+      "best_regions": [
+        "Da Nang",
+        "Coastal areas",
+        "Mountainous regions"
+      ],
+      "worst_regions": [
+        "Ho Chi Minh City center",
+        "Hanoi Old Quarter",
+        "Industrial areas"
+      ]
+    },
+    "humidity_overview": "High humidity year-round, ranging from 70-90% depending on season and region",
+    "natural_disasters": [
+      {
+        "type": "Typhoons",
+        "frequency": "Annual",
+        "risk_level": "High",
+        "affected_regions": [
+          "Central Vietnam",
+          "Northern coastal areas"
+        ],
+        "typical_season": [
+          "August",
+          "September",
+          "October",
+          "November"
+        ],
+        "preparation_tips": [
+          "Monitor weather forecasts during typhoon season",
+          "Have emergency supplies ready",
+          "Know evacuation routes",
+          "Secure loose outdoor items"
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://nchmf.gov.vn",
+            "title": "Vietnam National Center for Hydro-Meteorological Forecasting",
+            "description": "Official weather and disaster warnings"
+          }
+        ]
+      },
+      {
+        "type": "Flooding",
+        "frequency": "Annual",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Mekong Delta",
+          "Urban areas",
+          "River valleys"
+        ],
+        "typical_season": [
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "preparation_tips": [
+          "Avoid low-lying areas during heavy rains",
+          "Have alternative transportation routes",
+          "Keep important documents in waterproof containers",
+          "Know higher ground locations"
+        ],
+        "emergency_resources": []
+      },
+      {
+        "type": "Droughts",
+        "frequency": "Periodic",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Central Vietnam",
+          "Southern regions"
+        ],
+        "typical_season": [
+          "February",
+          "March",
+          "April",
+          "May"
+        ],
+        "preparation_tips": [
+          "Conserve water during dry periods",
+          "Monitor water supply announcements",
+          "Have backup water storage"
+        ],
+        "emergency_resources": []
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Northern Vietnam (Hanoi region)",
+        "cities": [
+          "Hanoi",
+          "Haiphong",
+          "Ninh Binh"
+        ],
+        "climate_type": "Subtropical",
+        "description": "Four distinct seasons with cool, dry winters and hot, humid summers",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Coolest region with winter temperatures dropping to 10°C",
+          "Distinct seasons unlike tropical south",
+          "More comfortable humidity levels in winter"
+        ]
+      },
+      {
+        "region": "Central Vietnam (Da Nang/Hue region)",
+        "cities": [
+          "Da Nang",
+          "Hue",
+          "Hoi An"
+        ],
+        "climate_type": "Tropical monsoon",
+        "description": "Hot and dry from February to August, wet season from September to January",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Wet season opposite to north and south",
+          "Most affected by typhoons",
+          "Pleasant temperatures most of the year"
+        ]
+      },
+      {
+        "region": "Southern Vietnam (Ho Chi Minh City region)",
+        "cities": [
+          "Ho Chi Minh City",
+          "Can Tho",
+          "Vung Tau"
+        ],
+        "climate_type": "Tropical savanna",
+        "description": "Consistently warm with distinct wet and dry seasons",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Least seasonal variation in temperature",
+          "Highest humidity levels",
+          "Most predictable weather patterns"
+        ]
+      },
+      {
+        "region": "Coastal Areas",
+        "cities": [
+          "Nha Trang",
+          "Phan Thiet",
+          "Quy Nhon"
+        ],
+        "climate_type": "Tropical coastal",
+        "description": "Moderated by sea breezes, generally pleasant year-round",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Sea breezes reduce felt temperature",
+          "Lower humidity compared to inland areas",
+          "More stable weather patterns"
+        ]
+      },
+      {
+        "region": "Mountainous Areas",
+        "cities": [
+          "Dalat",
+          "Sapa",
+          "Ba Na Hills"
+        ],
+        "climate_type": "Highland tropical",
+        "description": "Significantly cooler temperatures, mild climate year-round",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Much cooler temperatures (15-25°C)",
+          "Less humidity",
+          "May require heating in winter (northern mountains)"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "October to March for Northern Vietnam (cool and dry)",
+      "February to May for Central Vietnam (before typhoon season)",
+      "December to April for Southern Vietnam (dry season)",
+      "Year-round for mountainous areas (mild climate)"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Year-round comfortable climate",
+        "regions": [
+          "Dalat",
+          "Da Nang coastal area"
+        ],
+        "why": "Mild temperatures and lower humidity make these areas comfortable throughout the year"
+      },
+      {
+        "preference": "Distinct seasons",
+        "regions": [
+          "Northern Vietnam",
+          "Hanoi area"
+        ],
+        "why": "Four seasons provide variety and cooler winter months for those preferring seasonal change"
+      },
+      {
+        "preference": "Consistent warm weather",
+        "regions": [
+          "Southern Vietnam",
+          "Ho Chi Minh City area"
+        ],
+        "why": "Warm temperatures year-round appeal to those seeking tropical climate"
+      },
+      {
+        "preference": "Beach lifestyle",
+        "regions": [
+          "Central coast",
+          "Nha Trang",
+          "Da Nang"
+        ],
+        "why": "Coastal breezes and beach access with generally pleasant weather"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Northern Winter (Dec-Feb)",
+        "essentials": [
+          "Light jacket",
+          "Long pants",
+          "Closed shoes",
+          "Layers"
+        ],
+        "optional": [
+          "Light sweater",
+          "Scarf for evening"
+        ]
+      },
+      {
+        "season": "Hot Season (Mar-Aug)",
+        "essentials": [
+          "Light cotton clothing",
+          "Sun hat",
+          "Sunscreen",
+          "Breathable fabrics"
+        ],
+        "optional": [
+          "UV-protective clothing",
+          "Cooling towels"
+        ]
+      },
+      {
+        "season": "Wet Season (May-Oct)",
+        "essentials": [
+          "Rain jacket",
+          "Waterproof shoes",
+          "Quick-dry clothing",
+          "Umbrella"
+        ],
+        "optional": [
+          "Waterproof bag",
+          "Extra clothes for bag"
+        ]
+      },
+      {
+        "season": "Year-round essentials",
+        "essentials": [
+          "Sunscreen",
+          "Insect repellent",
+          "Light layers",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Portable fan",
+          "Moisture-wicking fabrics"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated in high heat and humidity",
+      "Use air conditioning or fans to prevent overheating",
+      "Monitor air quality on high pollution days",
+      "Protect against mosquito-borne diseases during wet season",
+      "Be aware of heat exhaustion symptoms",
+      "Use appropriate sun protection year-round"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-related Safety Regulations",
+        "content": [
+          "Typhoon warnings are issued by government authorities",
+          "Evacuation orders must be followed during severe weather",
+          "Some areas may be restricted during natural disasters"
+        ],
+        "links": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,2812 @@
+{
+  "country_code": "MU",
+  "country": "Mauritius",
+  "banking": {
+    "country_code": "MU",
+    "country": "Mauritius",
+    "summary": "Mauritius has a well-developed banking system with a range of services catering to both locals and expatriates. The banking sector is modern, offering online and mobile banking facilities, with several international banks operating in the country.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of address in Mauritius",
+          "Reference letter from a local resident"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Employment contract",
+          "Proof of income"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-currency Account"
+        ],
+        "additional_documents": [
+          "Proof of residence",
+          "Tax identification number"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Proof of income",
+      "Visa or residence permit"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "France",
+        "India",
+        "United Kingdom",
+        "South Africa"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Declaration of foreign income"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Je voudrais ouvrir un compte bancaire.",
+          "pronunciation": "zhuh vuh-dray oov-reer uh kont ban-kair"
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "Quels sont les frais pour les transferts internationaux?",
+          "pronunciation": "kel sohn lay fray poor lay trahn-sfer an-ter-nah-see-oh-naux"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banks in Mauritius typically operate from 9 AM to 3 PM on weekdays.",
+      "It is common for banks to require an in-person visit to finalize account opening.",
+      "ATMs are widely available, but it's advisable to check for fees on international cards."
+    ],
+    "legal_notes": [
+      {
+        "note": "Mauritius has strict anti-money laundering regulations that require banks to verify the source of funds."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Mauritius Commercial Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.mcb.mu",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 5000,
+          "currency": "MUR"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Proof of income"
+        ],
+        "branches_in_expat_areas": [
+          "Port Louis",
+          "Grand Baie",
+          "Curepipe"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 2,
+          "atm_withdrawal_international": 5,
+          "currency": "MUR"
+        },
+        "locations": {
+          "headquarters": "Port Louis",
+          "branch_locator_url": "https://www.mcb.mu/en/locator"
+        },
+        "legal_notes": [
+          {
+            "note": "MCB requires a minimum deposit for opening accounts."
+          }
+        ]
+      },
+      {
+        "name": "HSBC Mauritius",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.co.mu",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 2000,
+          "checking": 10000,
+          "currency": "MUR"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Foreign Currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Proof of income"
+        ],
+        "branches_in_expat_areas": [
+          "Ebene",
+          "Quatre Bornes"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 15,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 20,
+          "atm_withdrawal_domestic": 3,
+          "atm_withdrawal_international": 6,
+          "currency": "MUR"
+        },
+        "locations": {
+          "headquarters": "Ebene",
+          "branch_locator_url": "https://www.hsbc.co.mu/en-gb/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "note": "HSBC offers preferential rates for international transfers to select countries."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Mauritian cuisine is a vibrant fusion of Creole, Indian, Chinese, and European influences, reflecting the island's diverse cultural heritage. The food is characterized by its use of fresh seafood, tropical fruits, and a variety of spices, offering a unique culinary experience for locals and expatriates alike.",
+    "cost_of_living": {
+      "budget_meal": "MUR 150-300",
+      "mid_range_meal": "MUR 600-1200",
+      "high_end_meal": "MUR 2000-5000",
+      "grocery_comparison": "Grocery prices in Mauritius are generally lower than in Western countries, but imported goods can be more expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Creole",
+        "description": "Creole cuisine in Mauritius is known for its rich and spicy flavors, often featuring seafood and tropical ingredients.",
+        "signature_dishes": [
+          {
+            "name": "Rougaille",
+            "description": "A tomato-based dish often cooked with fish, chicken, or sausage, seasoned with garlic, ginger, and thyme.",
+            "typical_price_range": "MUR 200-400",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Cari Poulet",
+            "description": "A traditional chicken curry made with a blend of spices, including turmeric and cumin, served with rice.",
+            "typical_price_range": "MUR 250-450",
+            "spice_level": "Medium to High",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Indian",
+        "description": "Indian cuisine in Mauritius is a staple, featuring a variety of curries, breads, and vegetarian options.",
+        "signature_dishes": [
+          {
+            "name": "Dholl Puri",
+            "description": "A popular street food consisting of flatbread stuffed with ground yellow split peas, served with curry and pickles.",
+            "typical_price_range": "MUR 50-100",
+            "spice_level": "Low to Medium",
+            "dietary_notes": [
+              "Vegetarian"
+            ]
+          },
+          {
+            "name": "Biryani",
+            "description": "A flavorful rice dish cooked with chicken, beef, or vegetables, and a blend of spices.",
+            "typical_price_range": "MUR 300-600",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Seafood",
+      "Coconut",
+      "Chillies",
+      "Turmeric",
+      "Ginger",
+      "Garlic"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Frying",
+      "Baking"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are widely available, with many dishes featuring lentils, beans, and vegetables.",
+        "common_options": [
+          "Dholl Puri",
+          "Vegetable Curry"
+        ],
+        "challenges": [
+          "Limited vegan options in traditional restaurants"
+        ],
+        "tips": [
+          "Look for Indian restaurants which often have a variety of vegetarian dishes."
+        ]
+      },
+      {
+        "type": "Gluten-free",
+        "description": "Many traditional dishes are naturally gluten-free, but caution is advised with sauces and street food.",
+        "common_options": [
+          "Rougaille",
+          "Cari Poulet"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Ask about ingredients and preparation methods when dining out."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly before consumption.",
+        "Ensure meat and seafood are cooked thoroughly."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid raw or undercooked seafood."
+      ],
+      "water_safety": "Tap water is generally safe to drink, but bottled water is recommended for those with sensitive stomachs.",
+      "common_issues": [
+        "Occasional foodborne illnesses",
+        "Allergic reactions to seafood"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Apollo Bramwell Hospital",
+          "City Clinic"
+        ],
+        "poison_control": "114"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Dragon House",
+            "location": "Port Louis",
+            "price_range": "MUR 500-1000",
+            "description": "Offers a wide range of authentic Chinese dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Moderately available",
+        "price_comparison": "Slightly more expensive than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "La Dolce Vita",
+            "location": "Grand Baie",
+            "price_range": "MUR 800-1500",
+            "description": "Known for its wood-fired pizzas and homemade pasta."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Super U",
+        "Jumbo",
+        "Winners"
+      ],
+      "local_markets": [
+        {
+          "name": "Port Louis Central Market",
+          "location": "Port Louis",
+          "specialty": "Fresh produce and spices",
+          "operating_hours": "6 AM - 6 PM"
+        },
+        {
+          "name": "Flacq Market",
+          "location": "Flacq",
+          "specialty": "Local fruits and vegetables",
+          "operating_hours": "6 AM - 5 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are generally cheaper than imported goods.",
+      "online_options": [
+        "MyCart.mu",
+        "PriceGuru.mu"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "It is common to share food in a communal setting.",
+        "Eating with hands is acceptable, especially in Indian restaurants."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; around 5-10% is customary.",
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Use your right hand when eating with hands."
+      ],
+      "cultural_notes": [
+        "Mauritians are hospitable and often invite guests to share meals."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Summer",
+        "foods": [
+          "Mangoes",
+          "Lychees",
+          "Fresh seafood"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Heart of palm salad",
+          "Chayote curry"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Taste Buddies",
+        "location": "Port Louis",
+        "focus": "Traditional Mauritian cooking",
+        "price_range": "MUR 1500-3000",
+        "languages_offered": [
+          "English",
+          "French"
+        ]
+      },
+      {
+        "name": "Mauritian Kitchen",
+        "location": "Grand Baie",
+        "focus": "Creole and Indian cuisine",
+        "price_range": "MUR 2000-3500",
+        "languages_offered": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Eats.mu",
+      "OrderManzer.mu"
+    ]
+  },
+  "cultural": {
+    "country": "Mauritius",
+    "summary": "Mauritius is a melting pot of cultures, with a rich tapestry of festivals and traditions reflecting its diverse population. The island celebrates a variety of cultural events and public holidays, offering expatriates numerous opportunities to engage and integrate into the local community.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Lunar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Jour de l'Indépendance",
+        "description": "Celebrates the independence of Mauritius from British rule in 1968.",
+        "date": {
+          "fixed_date": "March 12",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National pride and unity",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations and parades",
+            "Participate in community events"
+          ]
+        }
+      },
+      {
+        "name": "Labour Day",
+        "local_name": "Fête du Travail",
+        "description": "A day to honor the contributions of workers in Mauritius.",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "Fixed date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Recognition of workers' rights",
+        "typical_activities": [
+          "Rallies",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Attend public events",
+            "Be aware of potential traffic disruptions"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Cavadee",
+        "local_name": "Thaipoosam Cavadee",
+        "description": "A Hindu festival dedicated to Lord Murugan, marked by rituals and a procession.",
+        "date": {
+          "lunar_date": "Full moon in the Tamil month of Thai",
+          "date_description": "Lunar date"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Religious devotion and penance",
+        "typical_activities": [
+          "Processions",
+          "Piercing rituals",
+          "Offerings at temples"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Port Louis",
+            "Quatre Bornes"
+          ],
+          "main_celebration_locations": [
+            "Kaylasson Temple"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect religious practices",
+            "Photography may be restricted"
+          ]
+        }
+      },
+      {
+        "name": "Chinese Spring Festival",
+        "local_name": "Nouvel An Chinois",
+        "description": "Celebration of the Chinese New Year with traditional customs and festivities.",
+        "date": {
+          "lunar_date": "First day of the Chinese lunar calendar",
+          "date_description": "Lunar date"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Cultural heritage and family reunion",
+        "typical_activities": [
+          "Dragon dances",
+          "Fireworks",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join community events",
+            "Experience traditional Chinese cuisine"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Divali",
+        "local_name": "Festival of Lights",
+        "description": "A Hindu festival symbolizing the victory of light over darkness.",
+        "date": {
+          "lunar_date": "New moon in the Hindu month of Kartika",
+          "date_description": "Lunar date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Spiritual renewal and celebration",
+        "typical_activities": [
+          "Lighting of lamps",
+          "Fireworks",
+          "Sharing sweets"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Visit local homes for celebrations",
+            "Participate in community events"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "Eid-Ul-Fitr",
+        "description": "Marks the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1st day of Shawwal",
+          "date_description": "Lunar date"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of breaking the fast",
+        "typical_activities": [
+          "Prayers at mosques",
+          "Feasting",
+          "Charitable giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious customs",
+            "Be mindful of fasting practices prior to Eid"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in Mauritius may vary slightly each year based on lunar calendars and religious observances."
+      }
+    ]
+  },
+  "education": {
+    "summary": "The education system in Mauritius is well-structured and offers a variety of options for both local and expatriate families. The system is divided into primary, secondary, and tertiary levels, with a strong emphasis on bilingual education in English and French. Mauritius is home to several international schools that cater to the expatriate community, providing curricula such as the International Baccalaureate (IB) and the British curriculum.",
+    "structure": {
+      "levels": [
+        "Pre-primary",
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "Ages 5 to 16",
+      "progression_path": "Primary to Lower Secondary to Upper Secondary to Tertiary"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering primarily to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "French Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "MUR 100,000 to MUR 500,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment",
+          "Interview"
+        ],
+        "availability": "High in urban areas",
+        "notable_examples": [
+          "Northfields International High School",
+          "Le Bocage International School"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Mauritian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "5 to 18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence in catchment area"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools that may offer a variety of curricula.",
+        "curriculum": [
+          "Mauritian National Curriculum",
+          "British Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French"
+        ],
+        "age_range": "3 to 18",
+        "fees_range": "MUR 50,000 to MUR 300,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "High in urban areas"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Mauritian National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "French Curriculum"
+      ],
+      "language_requirements": "Proficiency in English or French",
+      "examination_systems": [
+        "Primary School Achievement Certificate (PSAC)",
+        "Cambridge O-Level",
+        "Cambridge A-Level"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January to December",
+      "terms": [
+        "Term 1: January to March",
+        "Term 2: April to July",
+        "Term 3: August to December"
+      ],
+      "major_holidays": [
+        "Summer Break: December to January",
+        "Winter Break: July to August"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "University of Mauritius",
+            "University of Technology, Mauritius"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions offering specialized programs.",
+          "notable_examples": [
+            "Middlesex University Mauritius",
+            "Amity Global Business School"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with European and Asian universities",
+        "Joint degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma or equivalent",
+        "English proficiency test"
+      ],
+      "visa_information": "Student visa required for non-residents, obtainable through the university",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized learning support"
+      ],
+      "schools": [
+        "Centre for Special Education Needs",
+        "Mauritius Institute of Education"
+      ],
+      "legal_rights": "The Education Act mandates inclusive education and support for children with special needs."
+    },
+    "language_considerations": [
+      "Bilingual education in English and French is common.",
+      "Some schools offer additional language support for non-native speakers."
+    ],
+    "registration_process": [
+      "Submit application forms to the school.",
+      "Provide necessary documentation such as birth certificate and previous school records.",
+      "Attend interviews or assessments if required."
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free in public schools",
+        "MUR 50,000 to MUR 500,000 in private and international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for outstanding students",
+        "Government subsidies for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as the Council of International Schools (CIS) or the International Baccalaureate Organization (IBO).",
+      "Public and private schools follow the accreditation standards set by the Mauritian Ministry of Education."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is compulsory for children aged 5 to 16, as per the Education Act of Mauritius."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Mauritius offers a dynamic job market with opportunities in sectors like tourism, finance, and IT. The country encourages foreign investment and provides various work visa options for expatriates. However, understanding the local regulations and tax implications is crucial for a smooth relocation.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-3 years",
+      "application_process": [
+        "Submit application to the Economic Development Board",
+        "Provide proof of employment offer",
+        "Submit educational and professional qualifications",
+        "Provide passport and recent photographs"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Proof of qualifications",
+        "Medical certificate"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "MUR 10,000 - 15,000",
+      "renewal_process": [
+        "Submit renewal application 3 months before expiry",
+        "Provide updated employment contract",
+        "Medical examination"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are typically tied to a specific employer and job position."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Occupation Permit",
+        "purpose": "Work and residence",
+        "eligibility": [
+          "Professional with a job offer",
+          "Investor",
+          "Self-employed"
+        ],
+        "duration": "3 years",
+        "extendable": true,
+        "extension_duration": "3 years",
+        "work_rights": "Full work rights in specified occupation",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Occupation Permit holders can apply for permanent residency after 3 years."
+          }
+        ]
+      },
+      {
+        "name": "Work Permit",
+        "purpose": "Employment in Mauritius",
+        "eligibility": [
+          "Non-citizens with a job offer"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Restricted to the employer and job specified",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work permits are specific to the employer and job role."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "183 days rule",
+        "Permanent home in Mauritius"
+      ],
+      "income_tax_rates": "15% flat rate",
+      "tax_year": "July 1 to June 30",
+      "filing_deadlines": "September 30",
+      "tax_treaties": [
+        "France",
+        "India",
+        "United Kingdom"
+      ],
+      "special_expat_provisions": [
+        "Tax exemption on foreign income remitted to Mauritius"
+      ],
+      "double_taxation_agreements": [
+        "South Africa",
+        "China",
+        "Germany"
+      ],
+      "legal_notes": [
+        {
+          "note": "Mauritius has a network of double taxation treaties to avoid tax duplication."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Pension scheme"
+      ],
+      "contribution_rates": "6% employee, 6% employer",
+      "exemptions": [
+        "Short-term contracts under 6 months"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Self-Employed Occupation Permit"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with the Registrar of Companies",
+        "Obtain a Business Registration Card"
+      ],
+      "taxation": "Subject to 15% income tax",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business registration laws."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Premium Visa",
+      "requirements": [
+        "Proof of income",
+        "Health insurance",
+        "Accommodation details"
+      ],
+      "duration": "1 year",
+      "tax_implications": "No local tax on foreign income",
+      "legal_notes": [
+        {
+          "note": "The Premium Visa allows remote work without local tax obligations."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "MUR 10,200 per month",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "1.5x pay for overtime",
+      "paid_leave_entitlement": "20 days per year",
+      "maternity_paternity_leave": "12 weeks maternity, 5 days paternity",
+      "termination_rules": "Notice period of 1 month or payment in lieu",
+      "legal_notes": [
+        {
+          "note": "Employment rights are governed by the Employment Rights Act 2008."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "None for most sectors"
+      ],
+      "company_types": [
+        "Limited Liability Company",
+        "Sole Proprietorship",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "No minimum capital for most businesses",
+      "foreign_ownership_limits": "100% foreign ownership allowed",
+      "legal_notes": [
+        {
+          "note": "Mauritius encourages foreign investment with minimal restrictions."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Mauritius has a business-friendly environment with incentives for foreign investors."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Mauritius",
+    "summary": "Mauritius is a multicultural society with a blend of Indian, African, Chinese, and European influences, which is reflected in its social customs and etiquette. Understanding and respecting these diverse cultural norms is essential for expatriates to integrate smoothly into the local community.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greeting with a handshake is common, and a kiss on both cheeks is customary among close friends.",
+          "It is polite to address people using their titles and surnames until invited to use first names."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Festivals and Celebrations",
+        "practices": [
+          "Participating in local festivals such as Divali, Eid, and Chinese New Year is encouraged.",
+          "Offering sweets or small gifts during these celebrations is appreciated."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Pointing with the index finger",
+        "severity": "Mild",
+        "context": "General interactions",
+        "recommendation": "Use the whole hand to gesture instead."
+      },
+      {
+        "description": "Discussing politics or religion in public",
+        "severity": "Moderate",
+        "context": "Social gatherings",
+        "recommendation": "Avoid these topics unless you know the views of those present."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is important; arrive on time for meetings.",
+        "Begin meetings with small talk before discussing business."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but are appreciated.",
+        "If giving a gift, avoid overly expensive items."
+      ],
+      "negotiation_style": [
+        "Mauritians prefer a collaborative approach to negotiations.",
+        "Be patient and avoid aggressive tactics."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Present and receive cards with both hands."
+      ],
+      "dress_code": "Business attire is typically formal, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Use your right hand when eating with hands."
+      ],
+      "common_dishes": [
+        "Rougaille",
+        "Dholl Puri",
+        "Cari Poulet"
+      ],
+      "dining_customs": [
+        "It is common to share food in a communal setting.",
+        "Eating with hands is acceptable, especially in Indian restaurants."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; around 5-10% is customary."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Bonjour",
+          "pronunciation": "bohn-zhoor",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Merci",
+          "pronunciation": "mehr-see",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Dr."
+      ],
+      "tone_and_volume": "Mauritians generally speak in a moderate tone and volume.",
+      "taboo_topics": [
+        "Politics",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Use to show agreement or satisfaction."
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude",
+          "appropriate_use": "Avoid using; gesture with the whole hand instead.",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Mauritians maintain a moderate amount of personal space, similar to European norms.",
+      "touching": "Casual touching, such as a pat on the back, is generally acceptable among friends.",
+      "eye_contact": "Direct eye contact is important and shows confidence and sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Hinduism",
+        "Christianity",
+        "Islam"
+      ],
+      "common_practices": [
+        "Attending religious services",
+        "Celebrating religious festivals"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting temples or mosques.",
+        "Remove shoes before entering religious sites."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Divali",
+          "date_or_period": "New moon in the Hindu month of Kartika",
+          "significance": "Festival of Lights",
+          "public_observances": "Lighting of lamps, fireworks, sharing sweets"
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1st day of Shawwal",
+          "significance": "End of Ramadan",
+          "public_observances": "Prayers, feasting, charitable giving"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual and comfortable, with modesty in mind.",
+      "business": "Formal, with suits and ties for men and conservative dresses or suits for women.",
+      "religious_sites": "Modest clothing, covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches, but cover up when leaving the beach."
+    },
+    "tipping_culture": "Tipping is appreciated but not obligatory; service charges are often included in bills.",
+    "gift_giving": [
+      "Gifts are appreciated during festivals and when visiting homes.",
+      "Avoid giving alcohol unless you are sure the recipient drinks."
+    ],
+    "public_behavior": [
+      "Public displays of affection are generally frowned upon.",
+      "Smoking is prohibited in many public areas."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering a home.",
+      "Bring a small gift, such as sweets or flowers, when visiting."
+    ],
+    "regional_differences": [
+      {
+        "region": "Rural Areas",
+        "notable_differences": [
+          "More traditional and conservative in social customs.",
+          "Greater emphasis on community and family gatherings."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Mauritius has strict laws against drug use and trafficking, with severe penalties."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Mauritius",
+    "summary": "Mauritius offers a robust internet infrastructure with widespread mobile coverage and competitive internet speeds, making it an attractive destination for digital nomads and expatriates. The island's connectivity supports both personal and professional digital needs.",
+    "introduction": "Mauritius has made significant strides in developing its internet infrastructure, providing reliable and fast connectivity across the island. This is complemented by a variety of digital services that cater to both residents and expatriates.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Mauritius has several internet service providers offering a range of plans suitable for different needs.",
+        "apps_websites": [
+          {
+            "name": "MyT",
+            "type": "both",
+            "description": "MyT is a leading internet service provider in Mauritius, offering fiber optic and ADSL connections.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start from MUR 999 per month for basic packages.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by both locals and expatriates for home and business internet needs.",
+            "local_alternatives": [
+              {
+                "name": "Emtel",
+                "type": "both",
+                "description": "Emtel provides mobile and fixed internet services with competitive pricing.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Packages start from MUR 899 per month.",
+                "popularity_score": 7,
+                "user_base_description": "Popular among users seeking flexible mobile and home internet solutions.",
+                "links": {
+                  "website": "https://www.emtel.mu"
+                }
+              }
+            ],
+            "international_alternatives": [
+              {
+                "name": "Orange",
+                "type": "both",
+                "description": "Orange offers comprehensive internet services with a focus on reliability and speed.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Starting at MUR 1,099 per month for basic plans.",
+                "popularity_score": 9,
+                "user_base_description": "Preferred by users looking for high-speed internet and extensive customer support.",
+                "links": {
+                  "website": "https://www.orange.mu"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.myt.mu",
+              "app_store": "https://apps.apple.com/myt",
+              "play_store": "https://play.google.com/store/apps/details?id=myt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "Mauritius has a well-established mobile network with extensive coverage across the island.",
+        "apps_websites": [
+          {
+            "name": "MTML",
+            "type": "both",
+            "description": "MTML offers mobile services with a variety of prepaid and postpaid plans.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "freemium",
+            "pricing_details": "Prepaid plans start from MUR 100.",
+            "popularity_score": 7,
+            "user_base_description": "Popular among budget-conscious users and those seeking flexible mobile options.",
+            "local_alternatives": [
+              {
+                "name": "Chili",
+                "type": "both",
+                "description": "Chili provides competitive mobile data and voice packages.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "freemium",
+                "pricing_details": "Packages start from MUR 150.",
+                "popularity_score": 6,
+                "user_base_description": "Preferred by users looking for affordable and straightforward mobile services.",
+                "links": {
+                  "website": "https://www.chili.mu"
+                }
+              }
+            ],
+            "international_alternatives": [
+              {
+                "name": "Vodafone",
+                "type": "both",
+                "description": "Vodafone offers international roaming and mobile services with extensive global coverage.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "French",
+                    "code": "fr",
+                    "support_level": "full"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "International plans start from MUR 500.",
+                "popularity_score": 8,
+                "user_base_description": "Ideal for frequent travelers and those requiring international connectivity.",
+                "links": {
+                  "website": "https://www.vodafone.mu"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.mtml.mu",
+              "app_store": "https://apps.apple.com/mtml",
+              "play_store": "https://play.google.com/store/apps/details?id=mtml"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 75% of the population has access to the internet.",
+      "mobile_usage": "Mobile penetration rate exceeds 100%, with many users owning multiple SIM cards.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Fiber optic internet is widely available in urban areas.",
+        "4G coverage is extensive, with 5G being gradually introduced.",
+        "Public Wi-Fi is available in many cafes and shopping centers."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Mauritius enforces strict regulations on internet content and data privacy."
+      }
+    ],
+    "cultural_notes": [
+      "Internet cafes are popular among locals and tourists for quick access.",
+      "Social media usage is high, with platforms like Facebook and Instagram being widely used."
+    ],
+    "recent_trends": [
+      "Increasing adoption of remote work tools and platforms.",
+      "Growing interest in e-commerce and online services."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for affordable mobile data.",
+      "Explore fiber optic plans for reliable home internet connectivity.",
+      "Utilize public Wi-Fi hotspots for additional connectivity options."
+    ]
+  },
+  "language": {
+    "summary": "Mauritius is a multilingual country with a rich linguistic heritage, reflecting its diverse cultural background. The official language is English, but French and Mauritian Creole are widely spoken and used in daily communication.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English",
+      "nativeScript": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Very Easy",
+    "difficultyReasoning": [
+      "English is widely used in official and business contexts.",
+      "Most expatriates are already familiar with English."
+    ],
+    "percentageOfSpeakers": 3,
+    "useInBusiness": "English is the primary language of business and government in Mauritius.",
+    "useInTourism": "English is commonly used in the tourism industry, making it easy for tourists to communicate.",
+    "keyPhrases": [
+      {
+        "phrase": "Hello",
+        "pronunciation": "heh-loh",
+        "meaning": "A common greeting"
+      },
+      {
+        "phrase": "Thank you",
+        "pronunciation": "thangk yoo",
+        "meaning": "Expression of gratitude"
+      }
+    ],
+    "majorDialects": [],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 72,
+        "usefulnessForExpats": "French is widely used in media and education, making it useful for expatriates."
+      },
+      {
+        "name": "Mauritian Creole",
+        "percentage": 86.5,
+        "usefulnessForExpats": "Mauritian Creole is the most widely spoken language in informal settings, useful for social integration."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular app for learning languages, including French.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Alliance Française",
+        "description": "Offers French language courses in Mauritius.",
+        "link": {
+          "url": "https://www.alliancefr.mu",
+          "title": "Alliance Française Mauritius"
+        },
+        "cost": "Varies by course",
+        "bestFor": [
+          "Structured learning",
+          "All levels"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Meetup Language Exchange",
+        "description": "Join local language exchange meetups to practice French and Creole.",
+        "link": {
+          "url": "https://www.meetup.com",
+          "title": "Meetup"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Social learners",
+          "Cultural immersion"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "While English is the official language, French and Creole are commonly used in everyday life and media."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Mauritius is a straightforward process for both locals and expatriates, with civil marriages being the most common. The country recognizes foreign marriages and offers various legal protections for spouses, including property rights and visa options.",
+    "legal_notes": [
+      {
+        "note": "Marriage laws in Mauritius are governed by the Civil Code, which applies to both local and foreign nationals."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "4 years",
+    "naturalization_requirements": [
+      "Continuous residence in Mauritius",
+      "Good character",
+      "Proficiency in English or French"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Mauritian marriages are generally recognized abroad, but it is advisable to check with the specific country's embassy.",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "An official copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport for identification.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "A document proving that there is no legal obstacle to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "3 months"
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Notice of Intended Marriage",
+          "description": "Submit a notice of intended marriage to the Civil Status Office.",
+          "estimated_time": "1 day",
+          "location": "Civil Status Office",
+          "documents_needed": [
+            "Birth Certificate",
+            "Passport",
+            "Certificate of No Impediment"
+          ]
+        },
+        {
+          "name": "Civil Marriage Ceremony",
+          "description": "Attend the civil marriage ceremony at the Civil Status Office.",
+          "estimated_time": "1 hour",
+          "location": "Civil Status Office",
+          "documents_needed": [
+            "Passport"
+          ]
+        }
+      ],
+      "total_estimated_time": "2 weeks",
+      "total_estimated_cost": "MUR 1,500"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Hindu",
+        "Christian",
+        "Muslim"
+      ],
+      "notes": "Religious ceremonies are recognized but must be registered with the Civil Status Office to be legally binding."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Written agreement",
+        "Signed by both parties",
+        "Witnessed by a notary"
+      ],
+      "notes": "Prenuptial agreements are recognized and enforceable under Mauritian law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Spouses have inheritance rights under Mauritian law, but a will is recommended for clarity."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "3 years",
+      "extension_options": [
+        "Renewable for additional 3 years",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of cohabitation",
+        "Financial stability"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce in Mauritius is a legal process that requires filing a petition in court.",
+      "grounds": [
+        "Adultery",
+        "Desertion",
+        "Irretrievable breakdown of marriage"
+      ],
+      "property_division": "Equitable distribution based on contributions and needs.",
+      "child_custody": "Decided based on the best interests of the child, with joint custody being common."
+    }
+  },
+  "media": {
+    "summary": "Mauritius has a diverse media landscape with a mix of state-owned and private outlets. The media environment is relatively free, with various newspapers, television channels, and online platforms available. English-language media is accessible, catering to both locals and expatriates.",
+    "media_landscape_overview": "The media in Mauritius is vibrant, with a range of outlets providing news and entertainment. While the government owns some media, private entities also play a significant role. The press enjoys a reasonable degree of freedom, although there are occasional concerns about self-censorship.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Mauritius generally respects press freedom, but there are occasional reports of political pressure and self-censorship.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "L'Express",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.lexpress.mu",
+        "description": "One of the leading newspapers in Mauritius, offering comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "MUR 300 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Le Mauricien",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.lemauricien.com",
+        "description": "A well-established newspaper known for its in-depth analysis and editorial content.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "News on Sunday",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.newsonSunday.mu",
+        "description": "An English-language weekly newspaper offering news and features relevant to the expatriate community.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Mauritius Times",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.mauritiustimes.com",
+        "description": "An online platform providing news, opinion pieces, and analysis in English.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Port Louis",
+        "description": "The capital city, Port Louis, hosts several media outlets that cover both local and national news.",
+        "local_outlets": [
+          {
+            "name": "Radio Plus",
+            "type": "radio",
+            "language": [
+              "French",
+              "Creole"
+            ],
+            "website": "https://www.radioplus.mu",
+            "description": "A popular radio station offering music, news, and talk shows.",
+            "coverage": "regional",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "FM",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Mauritius",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatmauritius.com",
+        "description": "A dedicated platform providing news, guides, and community forums for expatriates in Mauritius.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Defi Media Group",
+          "type": "online",
+          "language": [
+            "French"
+          ],
+          "website": "https://www.defimedia.info",
+          "description": "A major media group in Mauritius providing news across various digital platforms.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center-right",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Online",
+            "Social Media"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Mauritius News",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.mauritiusnews.mu",
+          "description": "An aggregator providing a comprehensive overview of news from various Mauritian sources.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=mauritius",
+          "title": "Expat.com Mauritius Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to both local and international news sources for a balanced perspective.",
+      "Use online platforms and social media to stay updated on current events.",
+      "Engage with expat-focused media to better understand local issues and community events."
+    ],
+    "legal_notes": [
+      {
+        "note": "Mauritius has laws regulating media content, including defamation and hate speech."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Mauritius offers a vibrant expat community with numerous opportunities for social integration and networking. From language exchange groups to industry-specific networks, expatriates can easily find platforms to connect with locals and other foreigners.",
+    "legal_notes": [
+      {
+        "note": "While social gatherings are generally informal, it is advisable to respect local customs and traditions during meetups."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, including language exchanges and expat groups.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange",
+        "cost": "Free to join, some events may have a fee"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various expat and interest-based groups where members can share information and organize meetups.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Expats, locals, and international students",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Le Caudan Waterfront",
+        "type": "offline",
+        "description": "A popular meeting spot with cafes and restaurants, ideal for informal gatherings.",
+        "url": "https://www.caudan.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Tourists, expats, and locals",
+        "cost": "Varies by venue"
+      },
+      {
+        "name": "Grand Baie La Croisette",
+        "type": "offline",
+        "description": "A shopping and entertainment complex that hosts various community events and meetups.",
+        "url": "https://www.lacroisette.mu",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "French"
+        ],
+        "typical_demographics": "Families, expats, and locals",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Mauritius Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A regular gathering for expatriates to network and share experiences.",
+        "typical_attendance": "30-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/mauritius-expat-meetup",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Port Louis",
+          "Grand Baie"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Bi-weekly",
+        "description": "An event for practicing languages, including French, English, and Creole.",
+        "typical_attendance": "20-40 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/language-exchange-mauritius",
+            "title": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Curepipe",
+          "Flic en Flac"
+        ],
+        "entry_requirements": "Open to all language enthusiasts",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Mauritius Expat Forum",
+        "focus": [
+          "Networking",
+          "Social Integration"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "An online community for expatriates living in Mauritius to exchange information and support.",
+        "membership_requirements": "Open to all expatriates",
+        "typical_activities": [
+          "Online discussions",
+          "Event planning"
+        ],
+        "links": [
+          {
+            "url": "https://www.expat.com/forum/viewforum.php?id=mauritius",
+            "title": "Expat Forum"
+          }
+        ],
+        "platforms": [
+          "Expat.com"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Mauritian Cultural Society",
+        "focus": [
+          "Cultural Exchange",
+          "Community Building"
+        ],
+        "size": "300+ members",
+        "established": "2010",
+        "description": "A society dedicated to promoting cultural understanding and integration among locals and expatriates.",
+        "membership_requirements": "Open to all interested in cultural exchange",
+        "typical_activities": [
+          "Cultural events",
+          "Workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.mauritianculturalsociety.org",
+            "title": "Official Website"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English",
+          "French"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Mauritius IT Professionals Network",
+        "industry": "Information Technology",
+        "description": "A network for IT professionals to share knowledge and opportunities in Mauritius.",
+        "key_organizations": [
+          {
+            "name": "ICT Association of Mauritius",
+            "type": "Professional Association",
+            "description": "An organization representing IT professionals in Mauritius.",
+            "links": [
+              {
+                "url": "https://www.ictam.org",
+                "title": "ICTAM Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks Mauritius",
+            "frequency": "Quarterly",
+            "description": "A series of talks and workshops on the latest trends in technology.",
+            "typical_attendance": "50-100 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/tech-talks-mauritius",
+                "title": "Meetup Page"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Ebene"
+            ],
+            "entry_requirements": "Open to IT professionals",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Mauritius has a multicultural society with influences from Indian, African, Chinese, and European cultures.",
+        "Social interactions are generally informal, but respect for elders and authority is important."
+      ],
+      "etiquette_tips": [
+        "Greet with a handshake or a kiss on both cheeks among friends.",
+        "Use titles and surnames until invited to use first names."
+      ],
+      "common_misconceptions": [
+        "Mauritians only speak French; in reality, English is widely used in business and government."
+      ],
+      "friendship_formation": "Friendships are often formed through social gatherings and community events.",
+      "business_networking": "Networking is crucial in Mauritius, with a preference for face-to-face meetings and building trust over time."
+    },
+    "city_specific_info": [
+      {
+        "city": "Port Louis",
+        "description": "The capital city and economic hub of Mauritius, offering a mix of modern and colonial architecture.",
+        "popular_areas": [
+          "Le Caudan Waterfront",
+          "Chinatown"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Public transport is available, but taxis and car rentals are more convenient."
+      },
+      {
+        "city": "Grand Baie",
+        "description": "A popular tourist destination known for its beaches and nightlife.",
+        "popular_areas": [
+          "La Croisette",
+          "Pereybere Beach"
+        ],
+        "expat_density": "Moderate",
+        "safety_considerations": "Safe, but keep an eye on personal belongings.",
+        "transportation_tips": "Car rentals are recommended for exploring the area."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer (November to April) is hot and humid, with occasional cyclones.",
+      "Winter (May to October) is cooler and drier, ideal for outdoor activities."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events provide a platform for practicing languages and meeting new people.",
+      "options": [
+        "Language Exchange Night",
+        "French Conversation Club"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Mauritius Retiree Club",
+          "focus": [
+            "Retirement Planning",
+            "Social Activities"
+          ],
+          "size": "200+ members",
+          "established": "2018",
+          "description": "A community for retirees to connect and enjoy their retirement in Mauritius.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Monthly luncheons",
+            "Travel excursions"
+          ],
+          "links": [
+            {
+              "url": "https://www.retireeclub.mu",
+              "title": "Official Website"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Golf",
+        "Yoga",
+        "Cultural Tours"
+      ],
+      "considerations": [
+        "Healthcare facilities",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Mauritius Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "150+ families",
+          "established": "2016",
+          "description": "A network for families to share experiences and organize family-friendly events.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.familynetwork.mu",
+              "title": "Official Website"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "activities": [
+        "Beach picnics",
+        "Zoo visits",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Childcare services"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Mauritius",
+    "summary": "Mauritius offers a diverse real estate market with options ranging from luxury villas to affordable apartments. The property market is attractive to expatriates due to favorable foreign ownership laws and a stable economy.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "30 years",
+        "60 years",
+        "99 years"
+      ],
+      "renewal_options": [
+        "Renewable upon agreement",
+        "Subject to government approval"
+      ],
+      "notes": [
+        "Leasehold properties are common in coastal and tourist areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners can purchase property under the Integrated Resort Scheme (IRS), Real Estate Scheme (RES), and Property Development Scheme (PDS)."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "MUR 5,000,000 - MUR 15,000,000",
+        "notes": [
+          "Popular among young professionals and small families."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "MUR 15,000,000 - MUR 50,000,000",
+        "notes": [
+          "Often located in gated communities with amenities."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "MUR 8,000,000 - MUR 25,000,000",
+        "notes": [
+          "Variety of styles available, from modern to traditional."
+        ],
+        "suitable_for": [
+          "Families",
+          "Expats"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Grand Baie",
+        "description": "A vibrant coastal village known for its beaches and nightlife.",
+        "average_price_per_sqm": 120000,
+        "currency": "MUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Shopping centers",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Tamarin",
+        "description": "A laid-back coastal town with a strong sense of community.",
+        "average_price_per_sqm": 100000,
+        "currency": "MUR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Golf courses",
+          "Beaches",
+          "Nature reserves"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Port Louis",
+        "description": "The capital city, offering a mix of modern and colonial architecture.",
+        "average_price_per_sqm": 90000,
+        "currency": "MUR",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Cultural sites",
+          "Shopping",
+          "Business centers"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Select a property and make an offer.",
+        "Sign a preliminary agreement and pay a deposit.",
+        "Conduct due diligence and obtain necessary permits.",
+        "Sign the deed of sale before a notary.",
+        "Register the property with the Registrar General."
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary agreement",
+        "Notary documents"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "4-6%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners with competitive rates."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Occupation Permit",
+        "duration": "3 years",
+        "requirements": [
+          "Employment contract",
+          "Proof of income",
+          "Medical certificate"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Allows for property purchase under IRS, RES, and PDS."
+        ]
+      },
+      {
+        "visa_type": "Permanent Residence Permit",
+        "duration": "10 years",
+        "requirements": [
+          "Investment in property",
+          "Proof of income",
+          "Medical certificate"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Requires a minimum property investment of USD 375,000."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.25,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 15,
+      "stamp_duty": 5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Mauritius offers a favorable tax regime with no capital gains or inheritance tax."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Broll Indian Ocean",
+        "website": "https://www.broll-io.com",
+        "contact": "John Doe",
+        "email": "info@broll-io.com",
+        "phone": "+230 123 4567",
+        "legal_notes": [
+          {
+            "note": "Broll Indian Ocean is a leading real estate agency specializing in residential and commercial properties."
+          }
+        ],
+        "image_url": "https://www.broll-io.com/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Investment properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "French"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "MUR",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Understanding legal terminology",
+        "Negotiating contracts"
+      ],
+      "tips": [
+        "Hire a bilingual real estate agent",
+        "Use translation services for documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.edbmauritius.org",
+        "title": "Economic Development Board Mauritius"
+      },
+      {
+        "url": "https://www.govmu.org",
+        "title": "Government of Mauritius Official Portal"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Mauritius",
+    "summary": "Mauritius offers a variety of transportation options suitable for expatriates, including a developing public transport system, reliable ride-hailing services, and manageable driving conditions. The island's infrastructure supports both local mobility and international travel, making it convenient for expats to navigate.",
+    "majorCities": [
+      {
+        "name": "Port Louis",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Central bus station",
+          "Frequent public transport"
+        ]
+      },
+      {
+        "name": "Curepipe",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Proximity to major highways"
+        ]
+      },
+      {
+        "name": "Grand Baie",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Tourist-friendly transport options"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "National Transport Corporation",
+        "type": "bus",
+        "coverage": [
+          "Port Louis",
+          "Curepipe",
+          "Quatre Bornes",
+          "Grand Baie"
+        ],
+        "operatingHours": "5:00 AM - 8:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Contactless card"
+        ],
+        "fareEstimates": {
+          "basic": "MUR 15-30",
+          "monthly": "MUR 800"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [
+          {
+            "url": "https://www.ntcmauritius.com/app",
+            "title": "NTC App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.ntcmauritius.com",
+            "title": "NTC Website"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Check the schedule online to avoid long waits."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Yugo",
+        "availability": [
+          "Port Louis",
+          "Curepipe",
+          "Grand Baie"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "Cash"
+        ],
+        "averageCost": "MUR 200-500 for short trips",
+        "apps": [
+          {
+            "url": "https://www.yugo.mu/app",
+            "title": "Yugo App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use the app to estimate fares before booking.",
+          "Consider sharing rides to reduce costs."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign license"
+        ],
+        "residents": [
+          "Local license after 6 months"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good with some rural areas needing improvement",
+      "trafficLevels": "Moderate to heavy in urban areas",
+      "parkingAvailability": "Limited in city centers, ample in suburban areas",
+      "fuelCost": "MUR 50 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Europcar",
+          "Budget"
+        ],
+        "averageCosts": "MUR 1,500 per day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Avoid driving during peak hours to reduce time in traffic.",
+        "Use GPS for navigation as road signs can be sparse."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "bus",
+          "routes": [
+            "Port Louis to Curepipe",
+            "Port Louis to Grand Baie"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.mauritiusbus.com",
+              "title": "Bus Booking"
+            }
+          ],
+          "averageCost": "MUR 50-100",
+          "comfort": "Basic",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for popular routes.",
+        "Carry water and snacks for longer journeys."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option.",
+      "safetyTips": [
+        "Keep valuables secure on public transport.",
+        "Use reputable taxi services."
+      ],
+      "accessibilityNotes": "Public transport has limited accessibility features."
+    },
+    "seasonalConsiderations": [
+      "Cyclone season (November to April) can disrupt travel plans.",
+      "Traffic increases during tourist peak seasons."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving under the influence of alcohol is strictly prohibited and heavily penalized."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Mauritius enjoys a tropical climate with warm temperatures year-round, characterized by two main seasons: a hot, humid summer and a cooler, dry winter. The island's weather is influenced by the southeast trade winds, providing a pleasant climate for most of the year.",
+    "climate_classification": "Tropical",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The summer season in Mauritius is hot and humid, with frequent rain showers and occasional cyclones. This period is characterized by lush greenery and vibrant tropical flora.",
+        "expat_considerations": [
+          "Prepare for high humidity and potential cyclones.",
+          "Ensure accommodations have air conditioning.",
+          "Be aware of mosquito activity and take preventive measures."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 75,
+          "rainy_days": 7
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Winter in Mauritius is cooler and drier, with pleasant temperatures and less humidity. This is the ideal time for outdoor activities and exploring the island.",
+        "expat_considerations": [
+          "Enjoy outdoor activities with comfortable temperatures.",
+          "Less rainfall makes it a great time for hiking and beach visits.",
+          "Consider light layers for cooler evenings."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "PM2.5"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with occasional spikes during summer.",
+        "Sensitive groups should monitor air quality during high pollution days."
+      ],
+      "best_regions": [
+        "South Coast",
+        "East Coast"
+      ],
+      "worst_regions": [
+        "Port Louis",
+        "Industrial areas"
+      ]
+    },
+    "humidity_overview": "Mauritius experiences high humidity levels, especially during the summer months, which can be uncomfortable for some expatriates. The winter months offer a more comfortable humidity level, making it the preferred season for many.",
+    "natural_disasters": [
+      {
+        "type": "Cyclones",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Entire island"
+        ],
+        "typical_season": [
+          "November",
+          "April"
+        ],
+        "preparation_tips": [
+          "Stay informed about cyclone warnings.",
+          "Secure outdoor furniture and belongings.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.meteo.mu",
+            "title": "Mauritius Meteorological Services"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "North",
+        "cities": [
+          "Grand Baie",
+          "Pereybere"
+        ],
+        "climate_type": "Tropical",
+        "description": "The northern region is generally warmer and drier, making it a popular area for tourists and expatriates.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Less rainfall compared to other regions.",
+          "Higher temperatures during summer."
+        ]
+      },
+      {
+        "region": "Central Plateau",
+        "cities": [
+          "Curepipe",
+          "Vacoas"
+        ],
+        "climate_type": "Subtropical",
+        "description": "The central plateau is cooler and receives more rainfall, offering a different climate experience compared to coastal areas.",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Cooler temperatures year-round.",
+          "Higher rainfall, especially in winter."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "May",
+      "June",
+      "September",
+      "October"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Warm climate and beach access",
+        "regions": [
+          "North",
+          "West Coast"
+        ],
+        "why": "These regions offer a warm climate with easy access to beaches and a vibrant expat community."
+      },
+      {
+        "preference": "Cooler climate and lush landscapes",
+        "regions": [
+          "Central Plateau"
+        ],
+        "why": "Ideal for those who prefer a cooler climate and enjoy lush, green landscapes."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Raincoat",
+          "Umbrella"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Light jacket",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Sweater for cooler evenings"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially during the hot summer months.",
+      "Use mosquito repellent to prevent bites.",
+      "Be aware of sun exposure and use sunscreen regularly."
+    ],
+    "legal_notes": [
+      {
+        "note": "Cyclone warnings are issued by the Mauritius Meteorological Services and should be followed closely."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2596 @@
+{
+  "country_code": "SR",
+  "country": "Suriname",
+  "banking": {
+    "country_code": "SR",
+    "country": "Suriname",
+    "summary": "Suriname's banking system is relatively small but offers essential services for expatriates. The presence of international banks is limited, but local banks provide necessary facilities, including foreign currency accounts and online banking. English is not widely spoken in banks, so some language barriers may exist.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Proof of address in Suriname",
+          "Employment letter"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Multi-currency"
+        ],
+        "additional_documents": [
+          "Work permit",
+          "Employment contract"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Visa or residence permit",
+      "Tax identification number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Netherlands",
+        "United States"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration",
+        "Foreign account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Ik wil graag een bankrekening openen.",
+          "pronunciation": "Ik wil graakh een bank-rekening openen."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "Wat zijn de kosten voor internationale overschrijvingen?",
+          "pronunciation": "Wat zijn de kosten voor internationale overschrijvingen?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours are typically from 8:00 AM to 3:00 PM, Monday to Friday.",
+      "It is common to experience longer wait times in branches.",
+      "Cash is still widely used, though card payments are becoming more common."
+    ],
+    "legal_notes": [
+      {
+        "note": "All financial transactions are subject to local anti-money laundering regulations.",
+        "title": "2023-01-01"
+      }
+    ],
+    "banks": [
+      {
+        "name": "De Surinaamsche Bank",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.dsb.sr",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 50,
+          "currency": "SRD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Paramaribo",
+          "Nieuw Nickerie"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 2,
+          "atm_withdrawal_international": 5,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Paramaribo",
+          "branch_locator_url": "https://www.dsb.sr/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Account holders must comply with Suriname's banking regulations.",
+            "title": "2023-01-01"
+          }
+        ]
+      },
+      {
+        "name": "Hakrinbank",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.hakrinbank.com",
+        "expat_friendly_score": 6,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "account_types": [
+          "Savings",
+          "Checking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Paramaribo"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 3,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 1.5,
+          "atm_withdrawal_international": 4,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Paramaribo",
+          "branch_locator_url": "https://www.hakrinbank.com/branches"
+        },
+        "legal_notes": [
+          {
+            "note": "Foreign currency accounts are subject to exchange control regulations.",
+            "title": "2023-01-01"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Suriname's cuisine is a vibrant mix of flavors influenced by its diverse cultural heritage, including Indian, African, Javanese, Chinese, and Dutch cuisines. This diversity is reflected in the variety of dishes available, making it an exciting culinary destination for expats.",
+    "cost_of_living": {
+      "budget_meal": "SRD 30-50",
+      "mid_range_meal": "SRD 70-120",
+      "high_end_meal": "SRD 150-300",
+      "grocery_comparison": "Grocery prices are generally lower than in Western countries, but imported goods can be expensive."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Paramaribo",
+        "description": "The capital city offers a wide range of culinary experiences, from street food to fine dining, reflecting the country's multicultural influences.",
+        "signature_dishes": [
+          {
+            "name": "Roti",
+            "description": "A flatbread served with curried chicken, potatoes, and vegetables.",
+            "typical_price_range": "SRD 40-60",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains gluten"
+            ],
+            "image_url": "https://example.com/roti.jpg"
+          },
+          {
+            "name": "Pom",
+            "description": "A baked dish made with chicken and pomtayer, a local root vegetable.",
+            "typical_price_range": "SRD 50-80",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains chicken"
+            ],
+            "image_url": "https://example.com/pom.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Cassava",
+      "Plantains",
+      "Chicken",
+      "Fish",
+      "Peppers"
+    ],
+    "common_cooking_methods": [
+      "Stewing",
+      "Baking",
+      "Grilling",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are available but may be limited outside major cities.",
+        "common_options": [
+          "Vegetable curry",
+          "Fried plantains"
+        ],
+        "challenges": [
+          "Limited availability of vegetarian-specific restaurants"
+        ],
+        "tips": [
+          "Ask for dishes without meat or fish, and confirm with the server."
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Halal food is widely available due to the significant Muslim population.",
+        "common_options": [
+          "Halal chicken dishes",
+          "Halal snacks"
+        ],
+        "challenges": [
+          "Cross-contamination in non-halal restaurants"
+        ],
+        "tips": [
+          "Look for halal-certified restaurants or ask about preparation methods."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly before consumption.",
+        "Ensure meat is cooked thoroughly."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover to ensure freshness.",
+        "Avoid raw or undercooked foods."
+      ],
+      "water_safety": "Tap water is generally not safe to drink; bottled water is recommended.",
+      "common_issues": [
+        "Foodborne illnesses due to improper food handling."
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Academic Hospital Paramaribo",
+          "Sint Vincentius Hospital"
+        ],
+        "poison_control": "Dial 115 for emergency services."
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Widely available in major cities.",
+        "price_comparison": "Similar to local cuisine prices.",
+        "notable_restaurants": [
+          {
+            "name": "Chi Min",
+            "location": "Paramaribo",
+            "price_range": "SRD 60-100",
+            "description": "Popular for authentic Chinese dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Available in select restaurants in urban areas.",
+        "price_comparison": "Slightly higher than local cuisine prices.",
+        "notable_restaurants": [
+          {
+            "name": "Pizza Hut",
+            "location": "Paramaribo",
+            "price_range": "SRD 80-150",
+            "description": "Offers a variety of pizzas and Italian dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Choi's Supermarket",
+        "Tulip Supermarket"
+      ],
+      "local_markets": [
+        {
+          "name": "Central Market",
+          "location": "Paramaribo",
+          "specialty": "Fresh produce and local goods",
+          "operating_hours": "Mon-Sat: 6 AM - 4 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are cheaper than imported goods.",
+      "online_options": [
+        "Grocery delivery services are limited but expanding."
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common in social settings.",
+        "It is polite to try a little of everything offered."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; 10% is customary in restaurants.",
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Use utensils unless eating finger foods."
+      ],
+      "cultural_notes": [
+        "Meals are often a social event, and it's common to linger after eating."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Rainy Season (May to August)",
+        "foods": [
+          "Cassava bread",
+          "Fresh tropical fruits"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Surinamese Cooking Experience",
+        "location": "Paramaribo",
+        "focus": "Traditional Surinamese dishes",
+        "price_range": "SRD 100-200",
+        "languages_offered": [
+          "English",
+          "Dutch"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "FoodDrop",
+      "EtenBezorgen"
+    ]
+  },
+  "cultural": {
+    "country": "Suriname",
+    "summary": "Suriname's cultural landscape is a vibrant tapestry woven from its diverse ethnic groups, including Indigenous peoples, Africans, Indians, Javanese, Chinese, and Europeans. This diversity is reflected in its festivals, holidays, and social customs, offering expatriates numerous opportunities to engage and integrate into the local community.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Hindu Lunar Calendar",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Onafhankelijkheidsdag",
+        "description": "Celebrates Suriname's independence from the Netherlands in 1975.",
+        "date": {
+          "fixed_date": "11-25",
+          "date_description": "November 25th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the day Suriname became a sovereign nation.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local celebrations and enjoy cultural performances."
+          ]
+        }
+      },
+      {
+        "name": "New Year's Day",
+        "local_name": "Nieuwjaarsdag",
+        "description": "Celebration of the beginning of the new year.",
+        "date": {
+          "fixed_date": "01-01",
+          "date_description": "January 1st"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the start of the new calendar year.",
+        "typical_activities": [
+          "Fireworks",
+          "Family gatherings",
+          "Parties"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local parties and fireworks displays."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Holi Phagwa",
+        "local_name": "Phagwa",
+        "description": "A Hindu festival celebrating the arrival of spring and the victory of good over evil.",
+        "date": {
+          "lunar_date": "Full moon of Phalguna",
+          "date_description": "Varies based on the Hindu lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Symbolizes the triumph of good over evil and the arrival of spring.",
+        "typical_activities": [
+          "Throwing colored powders",
+          "Singing and dancing",
+          "Community feasts"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Paramaribo"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Wear old clothes as participants throw colored powders.",
+            "Join in the singing and dancing."
+          ]
+        }
+      },
+      {
+        "name": "Keti Koti",
+        "local_name": "Dag der Vrijheden",
+        "description": "Commemorates the abolition of slavery in Suriname in 1863.",
+        "date": {
+          "fixed_date": "07-01",
+          "date_description": "July 1st"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the end of slavery and promotes freedom and equality.",
+        "typical_activities": [
+          "Parades",
+          "Cultural exhibitions",
+          "Lectures and discussions"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Paramaribo"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Attend parades and exhibitions to learn about Suriname's history."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Javanese Arrival Day",
+        "local_name": "Javaanse Immigratiedag",
+        "description": "Commemorates the arrival of Javanese immigrants to Suriname.",
+        "date": {
+          "fixed_date": "08-09",
+          "date_description": "August 9th"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Celebrates the cultural contributions of the Javanese community.",
+        "typical_activities": [
+          "Traditional Javanese music and dance",
+          "Culinary festivals"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Commewijne",
+            "Paramaribo"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Experience Javanese culture through music and food."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "Suikerfeest",
+        "description": "A Muslim festival marking the end of Ramadan, the holy month of fasting.",
+        "date": {
+          "lunar_date": "1st of Shawwal",
+          "date_description": "Varies based on the Islamic lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the end of fasting and the beginning of a new month.",
+        "typical_activities": [
+          "Prayers at mosques",
+          "Family gatherings",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation of prayers and festivities."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays may affect business hours and public services.",
+        "title": "2023-01-01"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Suriname's education system is influenced by its Dutch colonial past, with Dutch as the primary language of instruction. The system is structured similarly to the Netherlands, offering a range of educational opportunities from primary to tertiary levels. Expat families will find several international schools offering various curricula.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "compulsory_education": "Ages 6 to 16",
+      "progression_path": "Primary education (6 years) -> Secondary education (4-6 years) -> Tertiary education"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "British Curriculum",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Dutch"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 5,000-15,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Interview"
+        ],
+        "availability": "Limited to major cities",
+        "notable_examples": [
+          "International Academy of Suriname",
+          "Suriname International School"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Dutch National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Dutch"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Dutch National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British Curriculum",
+        "American Curriculum"
+      ],
+      "language_requirements": "Proficiency in Dutch for public schools; English proficiency for international schools",
+      "examination_systems": [
+        "CSEC",
+        "CAPE",
+        "IB Diploma"
+      ]
+    },
+    "calendar": {
+      "academic_year": "August to July",
+      "terms": [
+        "Term 1: August to December",
+        "Term 2: January to April",
+        "Term 3: May to July"
+      ],
+      "major_holidays": [
+        "Christmas Break",
+        "Easter Break",
+        "Summer Break"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Universities",
+          "description": "Higher education institutions offering undergraduate and postgraduate degrees.",
+          "notable_examples": [
+            "Anton de Kom University of Suriname"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with Dutch universities",
+        "Partnerships with Caribbean universities"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Language proficiency test"
+      ],
+      "visa_information": "Student visa required for international students; application through the Surinamese embassy",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "Dutch government scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Special needs education"
+      ],
+      "schools": [
+        "Stichting Mytylschool Suriname"
+      ],
+      "legal_rights": "Children with disabilities have the right to education under Surinamese law."
+    },
+    "language_considerations": [
+      "Dutch is the primary language of instruction in public schools.",
+      "International schools offer instruction in English."
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide necessary documents",
+      "Attend interview if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "International schools: USD 5,000-15,000 per year"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships for international schools",
+        "Government assistance for low-income families"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are accredited by relevant international bodies.",
+      "Public schools follow the Dutch accreditation system."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is compulsory for children aged 6 to 16.",
+        "title": "2023-01-01"
+      }
+    ]
+  },
+  "employment": {
+    "country": "Suriname",
+    "summary": "Suriname offers a modest job market with opportunities primarily in the mining, agriculture, and service sectors. Foreigners can work in Suriname, but they must comply with local visa and work permit regulations. The tax system is straightforward, but expats should be aware of their tax obligations both in Suriname and their home country.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application to the Ministry of Labor",
+        "Provide proof of employment offer",
+        "Submit personal identification documents"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Surinamese employer",
+        "Proof of qualifications"
+      ],
+      "processing_time": "4-6 weeks",
+      "cost": "USD 100",
+      "renewal_process": [
+        "Submit renewal application before expiration",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are employer-specific and must be renewed annually.",
+          "title": "2023-01-01"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from a Surinamese company",
+          "Valid work permit"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work visa holders must maintain valid employment to stay in Suriname.",
+            "title": "2023-01-01"
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Proof of business activities",
+          "Invitation from a Surinamese business"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Limited to business meetings and negotiations",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Business visas do not allow for employment in Suriname.",
+            "title": "2023-01-01"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals are tax residents if they spend more than 183 days in Suriname within a calendar year."
+      ],
+      "income_tax_rates": "Progressive rates from 0% to 38%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": "April 1st of the following year",
+      "tax_treaties": [
+        "Netherlands",
+        "United States"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt under certain conditions."
+      ],
+      "double_taxation_agreements": [
+        "Netherlands",
+        "United States"
+      ],
+      "legal_notes": [
+        {
+          "note": "Ensure compliance with both Surinamese and home country tax obligations.",
+          "title": "2023-01-01"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Pension"
+      ],
+      "contribution_rates": "Employer: 12%, Employee: 4%",
+      "exemptions": [
+        "Short-term assignments under 6 months"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees.",
+          "title": "2023-01-01"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business Visa",
+        "Self-employment registration"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Chamber of Commerce",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Subject to personal income tax rates",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local business and tax regulations.",
+          "title": "2023-01-01"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "Digital nomads can work remotely on a tourist visa but must not engage in local employment.",
+          "title": "2023-01-01"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "SRD 20 per hour",
+      "working_hours": "40 hours per week",
+      "overtime_regulations": "Overtime paid at 150% of regular rate",
+      "paid_leave_entitlement": "15 days per year",
+      "maternity_paternity_leave": "12 weeks maternity leave, 2 weeks paternity leave",
+      "termination_rules": "Notice period of 1 month required",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with local labor laws.",
+          "title": "2023-01-01"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Certain sectors require local partnership"
+      ],
+      "company_types": [
+        "Sole Proprietorship",
+        "Limited Liability Company (NV)"
+      ],
+      "minimum_capital_requirements": "USD 1,000 for NV",
+      "foreign_ownership_limits": "None for most sectors",
+      "legal_notes": [
+        {
+          "note": "Business registration is required with the Chamber of Commerce.",
+          "title": "2023-01-01"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Ensure compliance with Suriname's labor and immigration laws.",
+        "title": "2023-01-01"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Suriname",
+    "summary": "Suriname is a culturally diverse country with a rich blend of ethnicities, which is reflected in its social customs and etiquette. Understanding and respecting these customs is essential for expatriates to integrate smoothly into the local community.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "A handshake is the most common form of greeting.",
+          "In informal settings, a hug or a kiss on the cheek may be appropriate.",
+          "It is polite to greet everyone individually when entering a room."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family and Community",
+        "practices": [
+          "Family is central to social structures, and extended family gatherings are common.",
+          "Community events and celebrations are important and often involve large groups."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing sensitive political issues",
+        "severity": "Moderate",
+        "context": "Social and professional settings",
+        "recommendation": "Avoid discussing politics unless you are sure of the other person's views."
+      },
+      {
+        "description": "Pointing with the index finger",
+        "severity": "Mild",
+        "context": "Everyday interactions",
+        "recommendation": "Use your whole hand or thumb to point instead."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may not always start on time.",
+        "Begin with small talk before discussing business."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings but are appreciated.",
+        "If giving a gift, avoid overly expensive items."
+      ],
+      "negotiation_style": [
+        "Negotiations can be slow; patience is key.",
+        "Building personal relationships is important for successful business dealings."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Treat business cards with respect; do not write on them in front of the giver."
+      ],
+      "dress_code": "Business attire is generally formal, with suits and ties for men and dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "It is polite to try a little of everything offered."
+      ],
+      "common_dishes": [
+        "Roti",
+        "Pom",
+        "Bami"
+      ],
+      "dining_customs": [
+        "Sharing food is common in social settings.",
+        "Meals are often a social event, and it's common to linger after eating."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated; 10% is customary in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Goedemorgen",
+          "pronunciation": "Khoo-duh-mor-ghen",
+          "meaning": "Good morning",
+          "context": "Used in the morning as a greeting."
+        },
+        {
+          "phrase": "Dank je wel",
+          "pronunciation": "Dank yuh vel",
+          "meaning": "Thank you",
+          "context": "Used to express gratitude."
+        }
+      ],
+      "honorifics": [
+        "Meneer (Mr.)",
+        "Mevrouw (Mrs.)"
+      ],
+      "tone_and_volume": "Generally, a moderate tone and volume are used in conversations.",
+      "taboo_topics": [
+        "Politics",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding",
+          "meaning": "Agreement or understanding",
+          "appropriate_use": "Used to show you are listening or agreeing."
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Used informally to show approval."
+        }
+      ],
+      "personal_space": "An arm's length is generally respected as personal space.",
+      "touching": "Touching is common in social settings, such as a pat on the back.",
+      "eye_contact": "Direct eye contact is important in showing attentiveness and sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "Hinduism",
+        "Islam"
+      ],
+      "common_practices": [
+        "Attending religious services",
+        "Celebrating religious festivals"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting religious sites.",
+        "Remove shoes when entering temples or mosques."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "Varies based on the Islamic lunar calendar",
+          "significance": "Marks the end of Ramadan",
+          "public_observances": "Prayers, family gatherings, and feasting"
+        },
+        {
+          "name": "Diwali",
+          "date_or_period": "Varies based on the Hindu lunar calendar",
+          "significance": "Festival of lights",
+          "public_observances": "Lighting lamps, fireworks, and family gatherings"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual wear is acceptable, but modesty is appreciated.",
+      "business": "Formal business attire is expected.",
+      "religious_sites": "Modest clothing that covers shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches, but cover up when leaving the beach area."
+    },
+    "tipping_culture": "Tipping is appreciated but not mandatory; a 10% tip is customary in restaurants.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings, especially when invited to someone's home.",
+      "Avoid giving overly expensive gifts, as it may be seen as showing off."
+    ],
+    "public_behavior": [
+      "Public displays of affection should be modest.",
+      "Littering is frowned upon, and cleanliness is appreciated."
+    ],
+    "home_visit_customs": [
+      "It is customary to bring a small gift, such as flowers or sweets, when visiting someone's home.",
+      "Remove shoes when entering a home if the host does so."
+    ],
+    "regional_differences": [
+      {
+        "region": "Paramaribo",
+        "notable_differences": [
+          "More cosmopolitan and diverse, with a mix of cultural influences."
+        ]
+      },
+      {
+        "region": "Interior regions",
+        "notable_differences": [
+          "Traditional customs and practices are more prevalent."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Respect for cultural diversity is enshrined in Suriname's laws.",
+        "title": "2023-01-01"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Suriname",
+    "summary": "Suriname's internet infrastructure is developing, with growing access to broadband and mobile internet services. While urban areas like Paramaribo have better connectivity, rural regions may experience limited access. Expats will find basic digital services available, but speeds and reliability can vary.",
+    "introduction": "Suriname's internet landscape is characterized by a mix of broadband and mobile internet services. The country is working towards improving its digital infrastructure, but challenges remain, particularly in rural areas. Expats and digital nomads should be prepared for varying levels of connectivity.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Providers offering broadband and mobile internet services in Suriname.",
+        "apps_websites": [
+          {
+            "name": "Telesur",
+            "type": "both",
+            "description": "The largest telecommunications provider in Suriname, offering a range of internet services including broadband and mobile data.",
+            "languages": [
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on speed and data limits.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by locals and expats for internet and mobile services.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.telesur.sr",
+              "app_store": "https://apps.apple.com/sr/app/telesur/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.telesur"
+            },
+            "media": [
+              {
+                "url": "https://example.com/telesur.jpg",
+                "type": "image",
+                "caption": "Telesur headquarters in Paramaribo",
+                "alt": "Telesur building"
+              }
+            ],
+            "legal_considerations": [
+              "Subject to Suriname's telecommunications regulations."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile Internet",
+        "description": "Mobile internet services provided by local telecom companies.",
+        "apps_websites": [
+          {
+            "name": "Digicel Suriname",
+            "type": "both",
+            "description": "A major provider of mobile internet services in Suriname, offering prepaid and postpaid plans.",
+            "languages": [
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "Web",
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Offers various plans with different data limits.",
+            "popularity_score": 7,
+            "user_base_description": "Popular among locals and expats for mobile connectivity.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.digicelgroup.com/sr/en.html",
+              "app_store": "https://apps.apple.com/sr/app/digicel/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.digicel"
+            },
+            "media": [
+              {
+                "url": "https://example.com/digicel.jpg",
+                "type": "image",
+                "caption": "Digicel store in Paramaribo",
+                "alt": "Digicel store"
+              }
+            ],
+            "legal_considerations": [
+              "Compliance with local telecommunications laws is required."
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 50% of the population has internet access.",
+      "mobile_usage": "Mobile phones are widely used, with a penetration rate of over 80%.",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Internet speeds can vary significantly between urban and rural areas.",
+        "Fiber optic connections are available in some parts of Paramaribo.",
+        "Mobile data coverage is generally good in urban areas but may be spotty in remote regions."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet usage is subject to Suriname's data protection and privacy laws.",
+        "title": "2023-01-01"
+      }
+    ],
+    "cultural_notes": [
+      "Digital communication is common, but face-to-face interactions are still highly valued.",
+      "Social media platforms like Facebook and WhatsApp are widely used for personal and business communication."
+    ],
+    "recent_trends": [
+      "Increasing investment in digital infrastructure to improve broadband access.",
+      "Growing interest in remote work and digital nomadism, especially in urban areas."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for better mobile data rates and coverage.",
+      "Explore different internet service providers to find the best plan for your needs."
+    ]
+  },
+  "language": {
+    "summary": "Suriname is a linguistically diverse country with Dutch as its official language. However, several other languages are widely spoken, reflecting the country's multicultural population. For expatriates, learning Dutch can be beneficial, especially in professional settings, but English is also commonly used in business and tourism.",
+    "official": true,
+    "name": {
+      "english": "Dutch",
+      "native": "Nederlands",
+      "nativeScript": "Nederlands"
+    },
+    "iso639Code": "nl",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Dutch grammar and pronunciation can be challenging for English speakers.",
+      "The language has a number of irregular verbs and complex sentence structures."
+    ],
+    "percentageOfSpeakers": 60,
+    "useInBusiness": "Dutch is predominantly used in business settings, especially in government and formal communications.",
+    "useInTourism": "English is more commonly used in tourism, but knowledge of Dutch can enhance interactions with locals.",
+    "keyPhrases": [
+      {
+        "phrase": "Hallo",
+        "pronunciation": "Hah-loh",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Dank u wel",
+        "pronunciation": "Dank oo vel",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Hoe gaat het?",
+        "pronunciation": "Hoo ghaht het?",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Sranan Tongo",
+        "regions": [
+          "Paramaribo",
+          "Coastal areas"
+        ],
+        "speakers": "300,000",
+        "description": "A creole language that serves as a lingua franca among different ethnic groups in Suriname."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Sranan Tongo",
+        "percentage": 20,
+        "regions": [
+          "Nationwide"
+        ],
+        "usefulnessForExpats": "Useful for informal communication and understanding local culture."
+      },
+      {
+        "name": "English",
+        "percentage": 10,
+        "regions": [
+          "Urban areas"
+        ],
+        "usefulnessForExpats": "Widely used in business and tourism, making it very useful for expatriates."
+      },
+      {
+        "name": "Sarnami Hindustani",
+        "percentage": 15,
+        "regions": [
+          "Paramaribo",
+          "Nickerie"
+        ],
+        "usefulnessForExpats": "Useful for communicating with the Indo-Surinamese community."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering Dutch courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "DutchPod101",
+        "description": "An online platform offering Dutch language lessons and resources.",
+        "link": {
+          "url": "https://www.dutchpod101.com",
+          "description": "DutchPod101 website"
+        },
+        "cost": "Subscription-based",
+        "bestFor": [
+          "Comprehensive learning",
+          "Listening practice"
+        ]
+      },
+      {
+        "type": "Book",
+        "name": "Colloquial Dutch",
+        "description": "A comprehensive guide to learning Dutch, ideal for self-study.",
+        "cost": "Approximately $30",
+        "bestFor": [
+          "Self-learners",
+          "Intermediate learners"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Dutch is the official language of Suriname and is used in all government and legal documents.",
+        "title": "2023-01-01"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Suriname is governed by civil law, and both civil and religious ceremonies are recognized. Foreign marriages are generally recognized, but it is advisable to register the marriage with local authorities for legal purposes. Expatriates should be aware of the implications on residency and property rights.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Suriname must be registered with the Civil Registry (CBB) to be legally recognized.",
+        "title": "2023-01-01"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Suriname",
+      "Basic knowledge of Dutch",
+      "No criminal record"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages performed in Suriname are generally recognized abroad, but it is recommended to check with the relevant foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of birth certificates.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Document proving that there are no legal obstacles to the marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If applicable, proof of termination of previous marriages.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Application",
+          "description": "Submit the marriage application and required documents to the Civil Registry.",
+          "estimated_time": "1-2 weeks",
+          "location": "Civil Registry Office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Certificate of No Impediment",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Attend Interview",
+          "description": "Both parties must attend an interview at the Civil Registry.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office",
+          "documents_needed": []
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Attend the civil ceremony to officially register the marriage.",
+          "estimated_time": "1 day",
+          "location": "Civil Registry Office",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "2-4 weeks",
+      "total_estimated_cost": "USD 100-200"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Hindu",
+        "Muslim"
+      ],
+      "notes": "Religious ceremonies are recognized but must be accompanied by a civil registration to be legally valid."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be notarized",
+        "Both parties must agree"
+      ],
+      "notes": "Prenuptial agreements are recognized and can outline the distribution of assets."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage or acquired by gift or inheritance remains separate.",
+      "inheritance": "Spouses have inheritance rights unless a will specifies otherwise."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Sufficient financial means"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce must be filed in the District Court and can be granted on several grounds.",
+      "grounds": [
+        "Adultery",
+        "Desertion",
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equitable distribution of marital property.",
+      "child_custody": "Decided based on the best interest of the child."
+    }
+  },
+  "media": {
+    "summary": "Suriname's media landscape is diverse, with a mix of traditional and digital media outlets. The country has a variety of newspapers, radio stations, and television channels, primarily in Dutch, but with some English-language content available. The media environment is relatively free, though there are occasional concerns about political influence.",
+    "media_landscape_overview": "Suriname's media landscape includes state-owned and private media outlets, with a strong presence of radio and television. Print media is also significant, though digital platforms are increasingly popular. The media is predominantly in Dutch, with limited English-language options.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Suriname enjoys a relatively free press environment, but there are occasional reports of political pressure and self-censorship. Journalists generally operate without severe restrictions, though financial constraints can impact media independence.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "De Ware Tijd",
+        "type": "newspaper",
+        "language": [
+          "Dutch"
+        ],
+        "website": "https://www.dwtonline.com",
+        "description": "One of the leading newspapers in Suriname, offering comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "SRD 100 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Print",
+          "Online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "ABC Suriname",
+        "type": "radio",
+        "language": [
+          "Dutch"
+        ],
+        "website": "http://www.abcsuriname.com",
+        "description": "A popular radio station known for its news coverage and talk shows.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 5,
+        "available_platforms": [
+          "FM Radio",
+          "Online"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Star Nieuws",
+        "type": "online",
+        "language": [
+          "Dutch",
+          "English"
+        ],
+        "website": "https://www.starnieuws.com",
+        "description": "An online news portal offering news in both Dutch and English, covering a wide range of topics.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Paramaribo",
+        "description": "The capital city of Suriname, where most media outlets are concentrated.",
+        "local_outlets": [
+          {
+            "name": "Apintie Televisie",
+            "type": "television",
+            "language": [
+              "Dutch"
+            ],
+            "website": "http://www.apintie.sr",
+            "description": "A local television station offering a mix of news, entertainment, and cultural programming.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 4,
+            "available_platforms": [
+              "TV",
+              "Online"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Suriname Expat Forum",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat.com/en/destination/south-america/suriname/",
+        "description": "An online forum for expatriates living in Suriname, providing information and support.",
+        "coverage": "international",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Suriname News on Facebook",
+          "type": "online",
+          "language": [
+            "Dutch",
+            "English"
+          ],
+          "website": "https://www.facebook.com/surinamenews",
+          "description": "A Facebook page providing news updates and community discussions.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Facebook"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Suriname News Network",
+          "type": "online",
+          "language": [
+            "Dutch"
+          ],
+          "website": "https://www.surinamenewsnetwork.com",
+          "description": "An aggregator of news from various Surinamese sources.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 5,
+          "available_platforms": [
+            "Online"
+          ],
+          "english_section": false
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/destination/south-america/suriname/",
+          "description": "Expat.com Suriname Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to online news portals for the latest updates.",
+      "Join expat forums and social media groups to stay informed about local events.",
+      "Use translation tools to access Dutch-language content if necessary."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media outlets must comply with Suriname's media regulations, which include provisions for press freedom and restrictions on hate speech.",
+        "title": "2023-01-01"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Suriname offers a variety of meetups and social groups for expatriates, focusing on cultural exchange, language learning, and community integration. The capital city, Paramaribo, is the hub for most activities, providing opportunities for networking and socializing among the diverse expat community.",
+    "legal_notes": [
+      {
+        "note": "Meetup groups and events must comply with local regulations, including any necessary permits for public gatherings.",
+        "title": "2023-01-01"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for finding and building local communities, where expats can join groups based on their interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various groups for expats in Suriname, offering a space to connect, share experiences, and organize events.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Dutch"
+        ],
+        "typical_demographics": "Expats of all ages",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Torarica Resort",
+        "type": "offline",
+        "description": "A popular venue for social events and networking among expats and locals.",
+        "url": "https://www.torarica.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Dutch"
+        ],
+        "typical_demographics": "Professionals and expats",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Café 't Vat",
+        "type": "offline",
+        "description": "A well-known café in Paramaribo that hosts various social gatherings and events.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Dutch"
+        ],
+        "typical_demographics": "Young professionals and expats",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Paramaribo Expat Social",
+        "frequency": "Monthly",
+        "description": "A casual meetup for expatriates to network and socialize.",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Meetup",
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Paramaribo"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Bi-weekly",
+        "description": "An event for language learners to practice Dutch and other languages in an informal setting.",
+        "typical_attendance": "15-30 people",
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Paramaribo"
+        ],
+        "entry_requirements": "Open to all language enthusiasts",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Suriname Expat Network",
+        "focus": [
+          "Networking",
+          "Cultural Exchange"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A community of expatriates living in Suriname, offering support and organizing social events.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Monthly meetups",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.expat.com/en/destination/south-america/suriname/",
+            "description": "Expat Network Website"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Paramaribo Cultural Club",
+        "focus": [
+          "Cultural Activities",
+          "Community Building"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A local community group focused on promoting cultural activities and integration.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural festivals",
+          "Workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/ParamariboCulturalClub",
+            "description": "Cultural Club Facebook Page"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "Dutch",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Suriname Business Network",
+        "industry": "Business",
+        "description": "A network for professionals and entrepreneurs to connect and share business opportunities.",
+        "key_organizations": [
+          {
+            "name": "Chamber of Commerce Suriname",
+            "type": "Government",
+            "description": "Supports local and international businesses in Suriname.",
+            "links": [
+              {
+                "url": "https://www.kvksuriname.sr",
+                "description": "Chamber of Commerce Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Business Networking Breakfast",
+            "frequency": "Monthly",
+            "description": "A networking event for business professionals to connect and discuss industry trends.",
+            "typical_attendance": "30-50 people",
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Paramaribo"
+            ],
+            "entry_requirements": "Open to business professionals",
+            "cost_range": "SRD 50-100"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Suriname has a diverse cultural landscape with influences from various ethnic groups.",
+        "Social interactions may be more formal compared to Western countries."
+      ],
+      "etiquette_tips": [
+        "Greet everyone individually when entering a room.",
+        "Respect cultural diversity and be open to different customs."
+      ],
+      "common_misconceptions": [
+        "That everyone speaks English fluently; Dutch is the primary language."
+      ],
+      "friendship_formation": "Building friendships may take time, but locals are generally welcoming to expats.",
+      "business_networking": "Networking is important, and building personal relationships can be beneficial for business."
+    },
+    "city_specific_info": [
+      {
+        "city": "Paramaribo",
+        "description": "The capital city and the hub for most expat activities and social gatherings.",
+        "popular_areas": [
+          "Waterkant",
+          "Blauwgrond"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in less populated areas at night.",
+        "transportation_tips": "Taxis and buses are common, but having a car can be convenient."
+      }
+    ],
+    "seasonal_considerations": [
+      "Events may be less frequent during the rainy season (May to August)."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Opportunities for language learning and practice are available through informal meetups and organized events.",
+      "options": [
+        "Language Exchange Night",
+        "Online language groups"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Suriname Retiree Group",
+          "focus": [
+            "Retirement",
+            "Community Support"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A group for retirees living in Suriname to connect and support each other.",
+          "membership_requirements": "Retirees only",
+          "typical_activities": [
+            "Monthly lunches",
+            "Day trips"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/SurinameRetireeGroup",
+              "description": "Retiree Group Facebook Page"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social gatherings",
+        "Cultural outings"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Suriname Family Network",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "Medium",
+          "established": "2016",
+          "description": "A community for families to connect and participate in family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/SurinameFamilyNetwork",
+              "description": "Family Network Facebook Page"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English",
+            "Dutch"
+          ]
+        }
+      ],
+      "activities": [
+        "Family picnics",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child-friendly facilities"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Suriname",
+    "summary": "Suriname's real estate market offers a range of options for expatriates, from urban apartments in Paramaribo to more spacious homes in suburban areas. While foreigners can purchase property, there are specific legal requirements and processes to follow. Popular areas for expats include Paramaribo and its suburbs, known for their amenities and international community.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "30 years",
+        "50 years"
+      ],
+      "renewal_options": [
+        "Negotiable upon expiration"
+      ],
+      "notes": [
+        "Leasehold agreements are subject to government approval."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners must obtain permission from the Ministry of Spatial Planning, Land and Forest Management to purchase land.",
+        "title": "2023-01-01"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "USD 50,000-150,000",
+        "notes": [
+          "Condos are popular among expats for their convenience and security."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "USD 100,000-300,000",
+        "notes": [
+          "Houses often come with gardens and are suitable for families."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "USD 200,000-500,000",
+        "notes": [
+          "Villas offer luxury living and are located in upscale neighborhoods."
+        ],
+        "suitable_for": [
+          "High-net-worth individuals",
+          "Large families"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Paramaribo",
+        "description": "The capital city, offering a mix of modern amenities and cultural attractions.",
+        "average_price_per_sqm": 1000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Restaurants",
+          "Shopping malls",
+          "Cultural sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Nieuw Nickerie",
+        "description": "A quieter town with a more relaxed lifestyle, suitable for retirees.",
+        "average_price_per_sqm": 800,
+        "currency": "USD",
+        "popular_with_expats": false,
+        "safety_rating": 8,
+        "amenities": [
+          "Local markets",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": false,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Obtain permission from the Ministry of Spatial Planning, Land and Forest Management.",
+        "Hire a local real estate agent and lawyer.",
+        "Negotiate the purchase agreement.",
+        "Conduct due diligence and property inspection.",
+        "Complete the transaction at the notary's office."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Permission from the Ministry"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "6-8%",
+      "term_lengths": [
+        "15 years",
+        "30 years"
+      ],
+      "notes": [
+        "Foreigners may face higher interest rates and stricter lending criteria."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "90 days",
+        "requirements": [
+          "Valid passport",
+          "Return ticket"
+        ],
+        "allows_property_purchase": false,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Tourist visa holders cannot purchase property directly."
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of income",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Residence permit holders can purchase property and work in Suriname."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 20,
+      "stamp_duty": 3,
+      "inheritance_tax": 2,
+      "notes": [
+        "Tax rates are subject to change and may vary based on property value."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Suriname Realty",
+        "website": "https://www.surinamerealty.sr",
+        "contact": "info@surinamerealty.sr",
+        "email": "info@surinamerealty.sr",
+        "phone": "+597 123 4567",
+        "legal_notes": [
+          {
+            "note": "Suriname Realty complies with all local real estate regulations.",
+            "title": "2023-01-01"
+          }
+        ],
+        "image_url": "https://example.com/surinamerealty.jpg",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial properties"
+        ],
+        "languages_spoken": [
+          "Dutch",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are often in Dutch.",
+        "Limited English proficiency among local agents."
+      ],
+      "tips": [
+        "Hire a bilingual lawyer.",
+        "Use translation services for important documents."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.surinamerealestate.com",
+        "description": "Suriname Real Estate Guide"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Suriname",
+    "summary": "Suriname offers a variety of transportation options for expatriates, including public buses, taxis, and private car rentals. The road infrastructure is developing, with most roads in urban areas being paved, while rural areas may have less reliable conditions. Expats should be aware of the local driving customs and regulations.",
+    "majorCities": [
+      {
+        "name": "Paramaribo",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Central bus terminal",
+          "Frequent taxi services"
+        ]
+      },
+      {
+        "name": "Nieuw Nickerie",
+        "transportationQuality": "Basic",
+        "uniqueFeatures": [
+          "Limited public transport",
+          "Bicycle-friendly"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Paramaribo Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Paramaribo",
+          "Surrounding suburbs"
+        ],
+        "operatingHours": "5:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Prepaid cards"
+        ],
+        "fareEstimates": {
+          "basic": "SRD 5",
+          "monthly": "SRD 150"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [],
+        "websiteLinks": [
+          {
+            "url": "https://www.surinamepublictransport.sr",
+            "description": "Suriname Public Transport"
+          }
+        ],
+        "tips": [
+          "Buses can be crowded during peak hours.",
+          "Keep small change handy for fare payment."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Paramaribo"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "SRD 20 for a 5 km ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "description": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check the driver's rating before booking.",
+          "Confirm the fare estimate before starting the ride."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid international driving permit",
+          "Home country license"
+        ],
+        "residents": [
+          "Surinamese driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies from good in urban areas to poor in rural areas",
+      "trafficLevels": "Moderate, with congestion during peak hours",
+      "parkingAvailability": "Limited in city centers, more available in suburbs",
+      "fuelCost": "SRD 15 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Budget",
+          "Europcar"
+        ],
+        "averageCosts": "USD 50 per day",
+        "insuranceRequirements": "Third-party liability insurance mandatory"
+      },
+      "tips": [
+        "Drive cautiously, as road conditions can change quickly.",
+        "Be aware of local driving customs and traffic signals."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Paramaribo to Nieuw Nickerie",
+            "Paramaribo to Albina"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.surinamebuslines.sr",
+              "description": "Suriname Bus Lines"
+            }
+          ],
+          "averageCost": "SRD 50",
+          "comfort": "Basic",
+          "duration": "3-5 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance for long-distance routes.",
+        "Carry snacks and water for longer journeys."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ride-hailing services",
+        "Car rentals"
+      ],
+      "costEfficiency": "Public buses are the most cost-effective option.",
+      "safetyTips": [
+        "Avoid traveling alone at night in unfamiliar areas.",
+        "Keep valuables secure while using public transport."
+      ],
+      "accessibilityNotes": "Public transport may not be fully accessible for those with mobility challenges."
+    },
+    "seasonalConsiderations": [
+      "Roads may be more difficult to navigate during the rainy season (May to August)."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving without a valid license or insurance is illegal and subject to fines.",
+        "title": "2023-01-01"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Suriname has a tropical rainforest climate, characterized by high temperatures and humidity throughout the year. The country experiences two main seasons: a rainy season and a dry season. Expats should be prepared for the warm and humid conditions and the potential for heavy rainfall during the wet season.",
+    "climate_classification": "Tropical rainforest climate (Af)",
+    "seasons": [
+      {
+        "name": "Short Rainy Season",
+        "months": [
+          "December",
+          "January"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 250,
+          "rainy_days": 20
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "This season is characterized by frequent but short rain showers, with high humidity levels.",
+        "expat_considerations": [
+          "Prepare for sudden rain showers.",
+          "Ensure accommodation has good drainage systems."
+        ]
+      },
+      {
+        "name": "Long Rainy Season",
+        "months": [
+          "April",
+          "May",
+          "June",
+          "July"
+        ],
+        "temperature": {
+          "average_high_celsius": 29,
+          "average_low_celsius": 23,
+          "average_high_fahrenheit": 84,
+          "average_low_fahrenheit": 73
+        },
+        "precipitation": {
+          "average_mm": 350,
+          "rainy_days": 25
+        },
+        "humidity": {
+          "average_percent": 90,
+          "morning_percent": 95,
+          "evening_percent": 85
+        },
+        "description": "The long rainy season brings heavy and prolonged rainfall, often leading to flooding in low-lying areas.",
+        "expat_considerations": [
+          "Consider flood insurance for properties.",
+          "Plan indoor activities during heavy rains."
+        ]
+      },
+      {
+        "name": "Short Dry Season",
+        "months": [
+          "February",
+          "March"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 88,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The short dry season offers a break from the heavy rains, with more sunshine and less humidity.",
+        "expat_considerations": [
+          "Ideal time for outdoor activities.",
+          "Monitor water usage as water levels may drop."
+        ]
+      },
+      {
+        "name": "Long Dry Season",
+        "months": [
+          "August",
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "The long dry season is the hottest period, with minimal rainfall and lower humidity.",
+        "expat_considerations": [
+          "Stay hydrated and use sunscreen.",
+          "Plan travel and outdoor activities during this period."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 50,
+      "seasonal_variations": [
+        {
+          "season": "Rainy Season",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Dry Season",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM10",
+            "Ozone"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with occasional spikes in pollutants.",
+        "Sensitive groups should consider limiting outdoor activities on high AQI days."
+      ],
+      "best_regions": [
+        "Paramaribo",
+        "Nieuw Nickerie"
+      ],
+      "worst_regions": [
+        "Interior regions during dry season"
+      ]
+    },
+    "humidity_overview": "Suriname experiences high humidity year-round, with levels typically above 75%. Humidity is highest during the rainy seasons, contributing to the overall tropical climate.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Coastal areas",
+          "Low-lying regions"
+        ],
+        "typical_season": [
+          "Long Rainy Season"
+        ],
+        "preparation_tips": [
+          "Ensure proper drainage around properties.",
+          "Have an emergency kit ready with essentials."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.suriname.gov.sr",
+            "description": "Government emergency services"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Coastal Areas",
+        "cities": [
+          "Paramaribo",
+          "Nieuw Nickerie"
+        ],
+        "climate_type": "Tropical rainforest",
+        "description": "These areas experience high humidity and significant rainfall, particularly during the rainy seasons.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher risk of flooding during rainy seasons.",
+          "More developed infrastructure compared to interior regions."
+        ]
+      },
+      {
+        "region": "Interior Regions",
+        "cities": [
+          "Brokopondo",
+          "Sipaliwini"
+        ],
+        "climate_type": "Tropical rainforest",
+        "description": "The interior regions are more forested and less developed, with higher rainfall and humidity.",
+        "expat_popularity": 5,
+        "notable_differences": [
+          "Less infrastructure and amenities.",
+          "Higher biodiversity and natural attractions."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "Short Dry Season",
+      "Long Dry Season"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban living",
+        "regions": [
+          "Paramaribo"
+        ],
+        "why": "Offers modern amenities, better infrastructure, and a vibrant expat community."
+      },
+      {
+        "preference": "Quiet lifestyle",
+        "regions": [
+          "Nieuw Nickerie"
+        ],
+        "why": "Provides a more relaxed environment with lower living costs."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Light sweater for cooler evenings"
+        ]
+      },
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Sunglasses"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated to cope with high temperatures and humidity.",
+      "Use mosquito repellent to prevent mosquito-borne diseases."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies should be reported to local authorities.",
+        "title": "2023-01-01"
+      }
+    ]
+  }
+}

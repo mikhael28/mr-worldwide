@@ -1,0 +1,2824 @@
+{
+  "country_code": "CO",
+  "country": "Colombia",
+  "banking": {
+    "country_code": "CO",
+    "country": "Colombia",
+    "summary": "Colombia's banking system is modern and offers a range of services suitable for expats. Foreign banks operate in the country, and accounts can be opened in both Colombian Pesos and foreign currencies. The process is straightforward but requires specific documentation.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of address in Colombia"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking"
+        ],
+        "additional_documents": [
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Resident Visa",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "additional_documents": [
+          "Proof of residence"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Colombian ID (Cedula de Extranjeria)",
+      "Proof of address",
+      "Income proof or employment letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "Spain",
+        "Canada"
+      ],
+      "reporting_requirements": [
+        "Annual tax declaration for residents"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": false,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Quisiera abrir una cuenta bancaria.",
+          "pronunciation": "Kee-see-eh-rah ah-breer oo-nah kwen-tah ban-kah-ree-ah."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "¿Cuáles son las tarifas?",
+          "pronunciation": "Kwah-les son las tah-ree-fahs?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Colombian banks typically require a face-to-face meeting to open an account.",
+      "It is common for banks to have long queues, especially during peak hours.",
+      "Many banks offer online banking services, but the interfaces are primarily in Spanish."
+    ],
+    "legal_notes": [
+      {
+        "note": "All financial transactions over a certain amount are reported to the Colombian tax authorities.",
+        "source": "Colombian Financial Regulation Authority"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bancolombia",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.grupobancolombia.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 50000,
+          "checking": 100000,
+          "currency": "COP"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Cedula de Extranjeria",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Bogotá",
+          "Medellín",
+          "Cartagena"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10000,
+          "international_transfer_outgoing": 50000,
+          "international_transfer_incoming": 30000,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 15000,
+          "currency": "COP"
+        },
+        "locations": {
+          "headquarters": "Medellín",
+          "branch_locator_url": "https://www.grupobancolombia.com/atencion-al-cliente/sucursales"
+        },
+        "legal_notes": [
+          {
+            "note": "Bancolombia requires a minimum balance to avoid monthly fees.",
+            "source": "Bancolombia Terms and Conditions"
+          }
+        ]
+      },
+      {
+        "name": "Davivienda",
+        "international": false,
+        "english_support": false,
+        "website": "https://www.davivienda.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": false,
+        "minimum_balance_requirements": {
+          "savings": 40000,
+          "checking": 80000,
+          "currency": "COP"
+        },
+        "account_types": [
+          "Savings",
+          "Checking"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Cedula de Extranjeria"
+        ],
+        "branches_in_expat_areas": [
+          "Bogotá",
+          "Cali",
+          "Barranquilla"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": false
+        },
+        "fees": {
+          "account_maintenance": 8000,
+          "international_transfer_outgoing": 45000,
+          "international_transfer_incoming": 25000,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 14000,
+          "currency": "COP"
+        },
+        "locations": {
+          "headquarters": "Bogotá",
+          "branch_locator_url": "https://www.davivienda.com/wps/portal/personas/nuestras-oficinas"
+        },
+        "legal_notes": [
+          {
+            "note": "Davivienda does not offer credit cards to non-residents.",
+            "source": "Davivienda Customer Service"
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Colombian cuisine is diverse and flavorful, reflecting the country's rich cultural heritage and varied geography. From the coastal seafood dishes to the hearty meals of the Andean region, there is something for every palate. Expats will find both traditional Colombian food and international options in major cities.",
+    "cost_of_living": {
+      "budget_meal": "COP 10,000 - COP 20,000",
+      "mid_range_meal": "COP 30,000 - COP 60,000",
+      "high_end_meal": "COP 80,000 and above",
+      "grocery_comparison": "Groceries are generally affordable, with local products being cheaper than imported goods."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Caribbean Coast",
+        "description": "Known for its seafood and tropical flavors, the Caribbean Coast offers a unique blend of African, Indigenous, and Spanish influences.",
+        "signature_dishes": [
+          {
+            "name": "Arroz con Coco",
+            "description": "Coconut rice often served with fried fish.",
+            "typical_price_range": "COP 15,000 - COP 25,000",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Mote de Queso",
+            "description": "A cheese and yam soup, popular in the region.",
+            "typical_price_range": "COP 12,000 - COP 20,000",
+            "dietary_notes": [
+              "Vegetarian"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Andean Region",
+        "description": "Characterized by hearty and filling dishes, often featuring potatoes, corn, and meat.",
+        "signature_dishes": [
+          {
+            "name": "Ajiaco",
+            "description": "A chicken and potato soup with corn and a hint of guasca.",
+            "typical_price_range": "COP 20,000 - COP 35,000",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Bandeja Paisa",
+            "description": "A large platter featuring beans, rice, ground meat, chicharrón, plantain, avocado, and arepa.",
+            "typical_price_range": "COP 25,000 - COP 40,000"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Corn",
+      "Potatoes",
+      "Plantains",
+      "Beans",
+      "Cassava",
+      "Avocado"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Frying",
+      "Boiling",
+      "Stewing"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "While Colombian cuisine is traditionally meat-heavy, vegetarian options are increasingly available, especially in urban areas.",
+        "common_options": [
+          "Arepas",
+          "Patacones",
+          "Vegetable soups"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Hidden meat in soups"
+        ],
+        "tips": [
+          "Ask for 'sin carne' to ensure no meat is included."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Veganism is less common, but awareness is growing, with some restaurants catering specifically to vegans.",
+        "common_options": [
+          "Fruit salads",
+          "Grilled vegetables"
+        ],
+        "challenges": [
+          "Limited vegan-specific restaurants",
+          "Dairy in many dishes"
+        ],
+        "tips": [
+          "Look for 'vegano' on menus or ask for modifications."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is cooked thoroughly"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Avoid raw or undercooked items"
+      ],
+      "water_safety": "Tap water is generally safe in major cities, but bottled water is recommended in rural areas.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Hospital Universitario San Ignacio, Bogotá",
+          "Clínica del Country, Bogotá"
+        ],
+        "poison_control": "National Poison Control Center: 01-800-091-1113"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Similar to local mid-range dining",
+        "notable_restaurants": [
+          {
+            "name": "Trattoria de la Plaza",
+            "location": "Bogotá",
+            "price_range": "COP 40,000 - COP 70,000",
+            "description": "Authentic Italian cuisine with a cozy atmosphere."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Available in major cities, with a focus on Chinese and Japanese",
+        "price_comparison": "Slightly higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Wok",
+            "location": "Bogotá",
+            "price_range": "COP 30,000 - COP 50,000",
+            "description": "Popular chain offering a variety of Asian dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Éxito",
+        "Carulla",
+        "Jumbo"
+      ],
+      "local_markets": [
+        {
+          "name": "Plaza de Mercado de Paloquemao",
+          "location": "Bogotá",
+          "specialty": "Fresh produce and flowers",
+          "operating_hours": "5 AM - 4 PM"
+        },
+        {
+          "name": "Mercado de Bazurto",
+          "location": "Cartagena",
+          "specialty": "Seafood and local products",
+          "operating_hours": "6 AM - 3 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are significantly cheaper than imported ones.",
+      "online_options": [
+        "Rappi",
+        "Mercado Libre"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "It's common to share dishes",
+        "Lunch is the main meal of the day"
+      ],
+      "tipping_practices": "A 10% tip is customary in restaurants, often included in the bill.",
+      "table_manners": [
+        "Wait for the host to start eating",
+        "Keep hands visible on the table"
+      ],
+      "cultural_notes": [
+        "Colombians are hospitable and enjoy socializing over meals."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Christmas",
+        "foods": [
+          "Buñuelos",
+          "Natilla",
+          "Tamales"
+        ]
+      },
+      {
+        "season": "Easter",
+        "foods": [
+          "Mazamorra",
+          "Fish dishes"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Colombian Cooking Experience",
+        "location": "Medellín",
+        "focus": "Traditional Colombian dishes",
+        "price_range": "COP 100,000 - COP 150,000",
+        "languages_offered": [
+          "Spanish",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Rappi",
+      "Uber Eats"
+    ]
+  },
+  "cultural": {
+    "country": "Colombia",
+    "summary": "Colombia is a vibrant country with a rich tapestry of cultural events and traditions. Expats have numerous opportunities to engage with local customs, festivals, and holidays, enhancing their cultural integration and understanding of Colombian society.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Día de la Independencia",
+        "description": "Celebrates Colombia's independence from Spain, achieved in 1810.",
+        "date": {
+          "fixed_date": "07-20",
+          "date_description": "July 20th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemorates the start of the fight for independence from Spanish rule.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local parades and festivities.",
+            "Be mindful of crowded areas."
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "local_name": "Navidad",
+        "description": "A major religious and cultural holiday celebrating the birth of Jesus Christ.",
+        "date": {
+          "fixed_date": "12-25",
+          "date_description": "December 25th"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the birth of Jesus Christ, a central figure in Christianity.",
+        "typical_activities": [
+          "Family gatherings",
+          "Gift exchanges",
+          "Religious services"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in local Christmas traditions.",
+            "Respect religious customs."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Barranquilla Carnival",
+        "local_name": "Carnaval de Barranquilla",
+        "description": "One of the largest and most colorful carnivals in the world, featuring parades, music, and dance.",
+        "date": {
+          "lunar_date": "Variable (before Ash Wednesday)",
+          "date_description": "Four days before Ash Wednesday"
+        },
+        "is_public_holiday": false,
+        "duration_days": 4,
+        "significance": "Celebrates Colombian folklore and cultural diversity.",
+        "typical_activities": [
+          "Parades",
+          "Costume contests",
+          "Live music"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Atlántico"
+          ],
+          "main_celebration_locations": [
+            "Barranquilla"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join parades and events.",
+            "Wear costumes and enjoy local music."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Flower Festival",
+        "local_name": "Feria de las Flores",
+        "description": "An annual festival in Medellín celebrating the region's flower industry.",
+        "date": {
+          "fixed_date": "08-01",
+          "date_description": "First week of August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Highlights the importance of flowers to the local economy and culture.",
+        "typical_activities": [
+          "Flower parades",
+          "Music concerts",
+          "Cultural exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Antioquia"
+          ],
+          "main_celebration_locations": [
+            "Medellín"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Participate in flower parades.",
+            "Explore cultural exhibitions."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Holy Week",
+        "local_name": "Semana Santa",
+        "description": "A significant religious observance commemorating the last week of Jesus Christ's life.",
+        "date": {
+          "lunar_date": "Variable (week before Easter)",
+          "date_description": "Week leading up to Easter Sunday"
+        },
+        "is_public_holiday": true,
+        "duration_days": 7,
+        "significance": "Reflects on the passion, death, and resurrection of Jesus Christ.",
+        "typical_activities": [
+          "Religious processions",
+          "Church services",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Attend processions and services.",
+            "Respect religious practices."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays are regulated by the Colombian Ministry of Labor.",
+        "source": "Colombian Ministry of Labor"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Colombia's education system is structured into preschool, primary, secondary, and higher education. The country offers a range of schooling options, including public, private, and international schools, catering to both local and expatriate families.",
+    "structure": {
+      "levels": [
+        "Preschool",
+        "Primary",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 5 to 15",
+      "progression_path": "Preschool (2 years) -> Primary (5 years) -> Secondary (6 years) -> Higher Education"
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, often catering to expatriates.",
+        "curriculum": [
+          "International Baccalaureate",
+          "American",
+          "British"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Spanish"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 5,000 - USD 20,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Major cities",
+        "notable_examples": [
+          "Colegio Anglo Colombiano",
+          "The British School"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Schools offering a variety of curricula, often with religious affiliations.",
+        "curriculum": [
+          "Colombian National Curriculum",
+          "Catholic",
+          "Bilingual"
+        ],
+        "language_of_instruction": [
+          "Spanish",
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 1,000 - USD 10,000 per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Nationwide"
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum.",
+        "curriculum": [
+          "Colombian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Spanish"
+        ],
+        "age_range": "5-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence proof",
+          "Birth certificate"
+        ],
+        "availability": "Nationwide"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Colombian National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "American",
+        "British"
+      ],
+      "language_requirements": "Spanish proficiency required for public schools; English proficiency for some international schools",
+      "examination_systems": [
+        "ICFES",
+        "IB Diploma",
+        "SAT"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January to November",
+      "terms": [
+        "January - June",
+        "July - November"
+      ],
+      "major_holidays": [
+        "Holy Week",
+        "June-July Break",
+        "December Holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded institutions offering a wide range of programs.",
+          "notable_examples": [
+            "Universidad Nacional de Colombia",
+            "Universidad de Antioquia"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded institutions, often with specialized programs.",
+          "notable_examples": [
+            "Universidad de los Andes",
+            "Pontificia Universidad Javeriana"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exam"
+      ],
+      "visa_information": "Student visa required for international students",
+      "scholarship_opportunities": [
+        "Colfuturo",
+        "ICETEX"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Specialized schools",
+        "Inclusion programs",
+        "Therapy services"
+      ],
+      "schools": [
+        "Instituto Pedagógico Nacional",
+        "Colegio Nueva Granada"
+      ],
+      "legal_rights": "Right to inclusive education as per Colombian law"
+    },
+    "language_considerations": [
+      "Spanish is the primary language of instruction in public schools.",
+      "International schools often offer bilingual or English-only programs."
+    ],
+    "registration_process": [
+      "Submit application form",
+      "Provide required documents",
+      "Attend interview or entrance exam"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "USD 1,000 - USD 20,000 for private and international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "Schools accredited by the Ministry of National Education",
+      "International schools may have additional accreditations like CIS or NEASC"
+    ],
+    "legal_notes": [
+      {
+        "note": "Education is compulsory for children aged 5 to 15.",
+        "source": "Colombian Ministry of Education"
+      }
+    ]
+  },
+  "employment": {
+    "country": "Colombia",
+    "summary": "Colombia offers a dynamic job market with opportunities in various sectors such as technology, finance, and tourism. Foreigners can work in Colombia, but they must comply with visa and work permit requirements. The country provides a conducive environment for business startups, although understanding local regulations is crucial.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-3 years",
+      "application_process": [
+        "Obtain a job offer from a Colombian employer",
+        "Submit application through the Ministry of Foreign Affairs",
+        "Provide necessary documentation including passport and job contract"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a Colombian company",
+        "Proof of qualifications"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "USD 300-500",
+      "renewal_process": [
+        "Submit renewal application before expiry",
+        "Provide updated employment contract"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are tied to the sponsoring employer, and changing jobs may require a new permit.",
+          "source": "Colombian Ministry of Foreign Affairs"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "M Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Foreign nationals with a job offer in Colombia"
+        ],
+        "duration": "3 years",
+        "extendable": true,
+        "extension_duration": "3 years",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Holders of the M Work Visa can apply for permanent residency after five years.",
+            "source": "Colombian Immigration Authority"
+          }
+        ]
+      },
+      {
+        "name": "R Resident Visa",
+        "purpose": "Permanent residency",
+        "eligibility": [
+          "Holders of M visas for more than five years"
+        ],
+        "duration": "Indefinite",
+        "extendable": false,
+        "work_rights": "Unrestricted",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "The R Visa allows for unrestricted work rights in Colombia.",
+            "source": "Colombian Immigration Authority"
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in Colombia for more than 183 days in a calendar year"
+      ],
+      "income_tax_rates": "0% to 39%",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "April 1 to June 30",
+      "tax_treaties": [
+        "Spain",
+        "Canada",
+        "Chile"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt under certain conditions"
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom"
+      ],
+      "legal_notes": [
+        {
+          "note": "Colombia has agreements to avoid double taxation with several countries.",
+          "source": "Colombian Tax Authority"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Health insurance",
+        "Pension",
+        "Work injury"
+      ],
+      "contribution_rates": "16% of salary",
+      "exemptions": [
+        "Diplomats"
+      ],
+      "legal_notes": [
+        {
+          "note": "Social security contributions are mandatory for all employees.",
+          "source": "Colombian Social Security Institute"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "M Work Visa",
+        "R Resident Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the Chamber of Commerce",
+        "Obtain a tax identification number"
+      ],
+      "taxation": "Subject to income tax and VAT",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with local tax regulations.",
+          "source": "Colombian Tax Authority"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Digital Nomad Visa",
+      "requirements": [
+        "Proof of remote work",
+        "Minimum income threshold"
+      ],
+      "duration": "1 year",
+      "tax_implications": "Non-resident tax status",
+      "legal_notes": [
+        {
+          "note": "Digital nomads are not subject to Colombian income tax if they do not exceed 183 days in the country.",
+          "source": "Colombian Immigration Authority"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "COP 1,160,000 per month",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "Overtime paid at 125% of regular rate",
+      "paid_leave_entitlement": "15 days per year",
+      "maternity_paternity_leave": "18 weeks maternity, 8 days paternity",
+      "termination_rules": "Severance pay required for unjustified dismissal",
+      "legal_notes": [
+        {
+          "note": "Employment contracts must comply with Colombian labor laws.",
+          "source": "Colombian Ministry of Labor"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "None for most sectors"
+      ],
+      "company_types": [
+        "SAS (Simplified Stock Company)",
+        "LLC (Limited Liability Company)"
+      ],
+      "minimum_capital_requirements": "None for SAS",
+      "foreign_ownership_limits": "None",
+      "legal_notes": [
+        {
+          "note": "Foreigners can fully own businesses in Colombia.",
+          "source": "Colombian Chamber of Commerce"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners must comply with Colombian labor and immigration laws to work legally.",
+        "source": "Colombian Ministry of Foreign Affairs"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Colombia",
+    "summary": "Colombian etiquette is a blend of traditional and modern practices, influenced by its diverse cultural heritage. Understanding social customs, business etiquette, and communication styles is essential for expats to integrate smoothly into Colombian society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "A firm handshake with eye contact is common.",
+          "Friends may greet with a hug or a kiss on the cheek.",
+          "Use formal titles like Señor, Señora, or Doctor when addressing someone."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family",
+        "practices": [
+          "Family is central to Colombian life, and gatherings are frequent.",
+          "Respect for elders is important.",
+          "It's common to live with extended family."
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Punctuality",
+        "practices": [
+          "Being slightly late (15-30 minutes) is often acceptable in social settings.",
+          "Punctuality is more expected in business contexts."
+        ],
+        "importance_level": "Good to know"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing sensitive political issues",
+        "severity": "Moderate",
+        "context": "Social and business settings",
+        "recommendation": "Avoid discussing politics unless you know the views of those involved."
+      },
+      {
+        "description": "Pointing with the index finger",
+        "severity": "Mild",
+        "context": "General social interactions",
+        "recommendation": "Use the whole hand to gesture instead."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Meetings often start with small talk.",
+        "Appointments should be scheduled in advance."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business but appreciated.",
+        "Avoid overly expensive gifts."
+      ],
+      "negotiation_style": [
+        "Building relationships is key.",
+        "Decisions may take time as consensus is valued."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Have one side of your card translated into Spanish."
+      ],
+      "dress_code": "Formal business attire is expected, especially in cities."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Keep hands visible but not elbows on the table.",
+        "Wait for the host to start eating."
+      ],
+      "common_dishes": [
+        "Arepas",
+        "Ajiaco",
+        "Bandeja Paisa"
+      ],
+      "dining_customs": [
+        "Lunch is the main meal of the day.",
+        "It's polite to try everything offered."
+      ],
+      "tipping_practices": "A 10% tip is customary, often included in the bill."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Buenos días",
+          "pronunciation": "Bweh-nohs dee-ahs",
+          "meaning": "Good morning",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "¿Cómo está?",
+          "pronunciation": "Koh-moh es-tah",
+          "meaning": "How are you?",
+          "context": "Polite inquiry"
+        }
+      ],
+      "honorifics": [
+        "Señor",
+        "Señora",
+        "Doctor"
+      ],
+      "tone_and_volume": "Colombians are generally expressive and use a warm tone.",
+      "taboo_topics": [
+        "Politics",
+        "Drug-related issues"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Positive situations"
+        },
+        {
+          "description": "Waving hand",
+          "meaning": "Goodbye",
+          "appropriate_use": "Departures",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Colombians stand closer than in some cultures, especially in social settings.",
+      "touching": "Touching arms or shoulders is common among friends.",
+      "eye_contact": "Direct eye contact is important and shows confidence."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Roman Catholicism",
+        "Protestantism"
+      ],
+      "common_practices": [
+        "Attending mass",
+        "Celebrating religious holidays"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Be respectful and quiet"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebrates the birth of Jesus Christ.",
+          "public_observances": "Family gatherings and religious services"
+        },
+        {
+          "name": "Holy Week",
+          "date_or_period": "Week before Easter",
+          "significance": "Commemorates the last week of Jesus' life.",
+          "public_observances": "Processions and church services"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat; jeans and shirts are common.",
+      "business": "Formal attire, such as suits and dresses, is expected.",
+      "religious_sites": "Modest clothing covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches; casual wear in tourist areas.",
+      "regional_variations": [
+        {
+          "region": "Coastal areas",
+          "specific_guidance": "Lighter clothing due to warmer climate."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is customary in restaurants and for services, typically around 10%.",
+    "gift_giving": [
+      "Gifts are appreciated in social settings, especially when visiting someone's home.",
+      "Flowers, chocolates, or wine are common gifts."
+    ],
+    "public_behavior": [
+      "Colombians are generally friendly and polite.",
+      "Loud or aggressive behavior is frowned upon."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift for the host.",
+      "Compliment the home and food."
+    ],
+    "regional_differences": [
+      {
+        "region": "Bogotá",
+        "notable_differences": [
+          "More formal and punctual compared to coastal areas."
+        ]
+      },
+      {
+        "region": "Medellín",
+        "notable_differences": [
+          "Known for its friendly and welcoming people."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Respect for local customs and traditions is important and legally encouraged.",
+        "source": "Colombian Ministry of Culture"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Colombia",
+    "summary": "Colombia offers a robust internet infrastructure with widespread mobile coverage and competitive internet speeds, making it an attractive destination for digital nomads and expats. The country has seen significant improvements in connectivity, especially in urban areas.",
+    "introduction": "Colombia's internet landscape has evolved rapidly, with major cities offering high-speed internet and extensive mobile networks. The government has invested in expanding digital services, making it easier for expats and digital nomads to stay connected.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Major ISPs in Colombia offer a range of internet plans suitable for different needs.",
+        "apps_websites": [
+          {
+            "name": "Claro",
+            "type": "both",
+            "description": "Claro is one of the largest telecommunications providers in Colombia, offering internet, mobile, and TV services.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start at COP 50,000 per month for basic internet.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across Colombia, particularly in urban areas.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.claro.com.co",
+              "app_store": "https://apps.apple.com/co/app/claro/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.claro"
+            },
+            "media": [],
+            "legal_considerations": []
+          },
+          {
+            "name": "Movistar",
+            "type": "both",
+            "description": "Movistar provides comprehensive telecommunications services, including internet, mobile, and TV.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Internet plans start at COP 45,000 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Popular in both urban and rural areas for its extensive coverage.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.movistar.co",
+              "app_store": "https://apps.apple.com/co/app/movistar/id987654321",
+              "play_store": "https://play.google.com/store/apps/details?id=com.movistar"
+            },
+            "media": [],
+            "legal_considerations": []
+          }
+        ]
+      },
+      {
+        "name": "Mobile Networks",
+        "description": "Colombia has a well-developed mobile network infrastructure with several providers offering competitive plans.",
+        "apps_websites": [
+          {
+            "name": "Tigo",
+            "type": "both",
+            "description": "Tigo is a major mobile network provider in Colombia, known for its reliable service and competitive pricing.",
+            "languages": [
+              {
+                "name": "Spanish",
+                "code": "es",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile plans start at COP 30,000 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used for mobile services across Colombia.",
+            "local_alternatives": [],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.tigo.com.co",
+              "app_store": "https://apps.apple.com/co/app/tigo/id1122334455",
+              "play_store": "https://play.google.com/store/apps/details?id=com.tigo"
+            },
+            "media": [],
+            "legal_considerations": []
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 70% of the population has access to the internet.",
+      "mobile_usage": "Mobile penetration is high, with over 120% mobile subscriptions per capita.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "High-speed internet is widely available in urban areas.",
+        "Rural areas may experience slower speeds and less reliable connections."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet service providers are regulated by the Colombian Communications Regulatory Commission.",
+        "source": "Colombian Communications Regulatory Commission"
+      }
+    ],
+    "cultural_notes": [
+      "Colombians are active on social media, with platforms like WhatsApp and Facebook being particularly popular."
+    ],
+    "recent_trends": [
+      "Increased investment in fiber optic networks.",
+      "Growing popularity of remote work tools and platforms."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for secure internet access.",
+      "Choose a provider with good customer service and coverage in your area."
+    ]
+  },
+  "language": {
+    "summary": "Spanish is the official language of Colombia and is spoken by the vast majority of the population. While English is taught in schools and used in some business contexts, proficiency varies widely. Expats will find that learning Spanish greatly enhances their experience and integration into Colombian society.",
+    "official": true,
+    "name": {
+      "english": "Spanish",
+      "native": "Español",
+      "nativeScript": "Español"
+    },
+    "iso639Code": "es",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Spanish grammar and pronunciation can be challenging for English speakers.",
+      "The language has a complex verb conjugation system.",
+      "There are many regional dialects and slang terms."
+    ],
+    "percentageOfSpeakers": 99,
+    "useInBusiness": "Spanish is the primary language used in business settings, though English may be used in multinational companies.",
+    "useInTourism": "Spanish is predominantly used in tourism, but English is often spoken in major tourist areas and hotels.",
+    "keyPhrases": [
+      {
+        "phrase": "Hola",
+        "pronunciation": "Oh-lah",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Gracias",
+        "pronunciation": "Grah-see-ahs",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "¿Cuánto cuesta?",
+        "pronunciation": "Kwahn-toh kwes-tah",
+        "meaning": "How much does it cost?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Rolo",
+        "regions": [
+          "Bogotá"
+        ],
+        "speakers": "7 million",
+        "description": "Characterized by a clear pronunciation and a slower pace."
+      },
+      {
+        "name": "Paisa",
+        "regions": [
+          "Antioquia",
+          "Medellín"
+        ],
+        "speakers": "6 million",
+        "description": "Known for its musical intonation and unique vocabulary."
+      },
+      {
+        "name": "Costeño",
+        "regions": [
+          "Caribbean Coast"
+        ],
+        "speakers": "5 million",
+        "description": "Features a fast pace and distinct pronunciation."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 4,
+        "regions": [
+          "Major cities",
+          "Tourist areas"
+        ],
+        "usefulnessForExpats": "Useful for communication in business and tourism sectors."
+      },
+      {
+        "name": "Wayuu",
+        "percentage": 0.5,
+        "regions": [
+          "La Guajira"
+        ],
+        "usefulnessForExpats": "Limited usefulness, primarily spoken by indigenous communities."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language-learning app offering Spanish courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo Website"
+        },
+        "cost": "Free with optional in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "BBC Languages",
+        "description": "Offers free resources for learning Spanish, including audio and video materials.",
+        "link": {
+          "url": "https://www.bbc.co.uk/languages/spanish/",
+          "description": "BBC Languages Spanish"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-study",
+          "Supplementary learning"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Instituto Cervantes",
+        "description": "Provides comprehensive Spanish courses at various levels.",
+        "link": {
+          "url": "https://colombia.cervantes.es",
+          "description": "Instituto Cervantes Colombia"
+        },
+        "cost": "Varies by course",
+        "bestFor": [
+          "Structured learning",
+          "In-depth study"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Spanish is the official language as per the Colombian Constitution.",
+        "source": "Colombian Constitution, Article 10"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Colombia is a legally recognized union that can be performed through civil or religious ceremonies. Foreign marriages are recognized, and the process for foreigners to marry in Colombia involves specific legal requirements. The implications of marriage include potential changes in visa status and property rights.",
+    "legal_notes": [
+      {
+        "note": "Marriage in Colombia is governed by the Colombian Civil Code and can be performed by a notary or a religious authority.",
+        "source": "Colombian Civil Code"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "2 years",
+    "naturalization_requirements": [
+      "Continuous residence in Colombia",
+      "Proof of marriage to a Colombian citizen"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Colombian marriages are recognized internationally, but it is advisable to register the marriage with the foreign spouse's home country.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of the foreign spouse.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate of the foreign spouse.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Certificate proving the foreign spouse is single.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree",
+        "description": "If applicable, a decree of divorce from previous marriages.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents.",
+          "estimated_time": "2-4 weeks",
+          "location": "Home country and Colombian consulate",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Single Status Certificate",
+            "Divorce Decree"
+          ]
+        },
+        {
+          "name": "Submit Documents",
+          "description": "Submit documents to a Colombian notary or registrar.",
+          "estimated_time": "1 day",
+          "location": "Colombian notary office",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Single Status Certificate",
+            "Divorce Decree"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Perform the marriage ceremony either civilly or religiously.",
+          "estimated_time": "1 day",
+          "location": "Notary office or religious venue",
+          "documents_needed": [
+            "Marriage License"
+          ]
+        },
+        {
+          "name": "Register Marriage",
+          "description": "Register the marriage with the Colombian civil registry.",
+          "estimated_time": "1-2 weeks",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "Marriage Certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "4-6 weeks",
+      "total_estimated_cost": "COP 500,000 - COP 1,000,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant"
+      ],
+      "notes": "Religious marriages must also be registered civilly to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be signed before the marriage",
+        "Notarized by a Colombian notary"
+      ],
+      "notes": "Prenuptial agreements are legally binding and can outline property division."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during the marriage is considered joint property.",
+      "separate_property": "Property owned before the marriage remains separate.",
+      "inheritance": "Spouses have inheritance rights under Colombian law."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "M Marriage Visa",
+      "duration": "3 years",
+      "extension_options": [
+        "Renewable every 3 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of marriage",
+        "Valid passport",
+        "Proof of financial means"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by mutual agreement or through a court process.",
+      "grounds": [
+        "Mutual agreement",
+        "Irreconcilable differences",
+        "Adultery"
+      ],
+      "property_division": "Equitable distribution of joint property.",
+      "child_custody": "Decided based on the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "Colombia has a diverse media landscape with a mix of traditional and digital platforms. The country offers a range of national and regional news outlets, catering to both local and international audiences. While Spanish is the primary language, there are some English-language options available, particularly online. Press freedom in Colombia has improved, but challenges remain, especially in rural areas.",
+    "media_landscape_overview": "Colombia's media environment is characterized by a variety of newspapers, television channels, radio stations, and online platforms. Major cities like Bogotá and Medellín are media hubs, offering a wide range of content. The rise of digital media has expanded access to information, although traditional media still holds significant influence.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Colombia has made progress in press freedom, but journalists still face threats and violence, particularly in conflict zones and rural areas.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "El Tiempo",
+        "type": "newspaper",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.eltiempo.com",
+        "description": "One of Colombia's leading newspapers, offering comprehensive national and international news coverage.",
+        "coverage": "national",
+        "ownership": "Santo Domingo Group",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "COP 15,000 per month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "web",
+          "mobile app",
+          "print"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Caracol TV",
+        "type": "television",
+        "language": [
+          "Spanish"
+        ],
+        "website": "https://www.caracoltv.com",
+        "description": "A major television network in Colombia, known for its news programs and entertainment shows.",
+        "coverage": "national",
+        "ownership": "Valorem",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "web",
+          "mobile app",
+          "cable"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Bogotá Post",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://thebogotapost.com",
+        "description": "An English-language newspaper providing news and features about Colombia, with a focus on Bogotá.",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "web",
+          "print"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Antioquia",
+        "description": "A region with a vibrant media scene, centered around Medellín.",
+        "local_outlets": [
+          {
+            "name": "El Colombiano",
+            "type": "newspaper",
+            "language": [
+              "Spanish"
+            ],
+            "website": "https://www.elcolombiano.com",
+            "description": "A prominent regional newspaper based in Medellín, covering local and national news.",
+            "coverage": "regional",
+            "ownership": "Independent",
+            "political_leaning": "center-right",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "web",
+              "mobile app",
+              "print"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Colombia Reports",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://colombiareports.com",
+        "description": "An online news platform providing English-language news about Colombia, with a focus on politics and economy.",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false
+        },
+        "expat_relevance": 10,
+        "available_platforms": [
+          "web"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Semana",
+          "type": "online",
+          "language": [
+            "Spanish"
+          ],
+          "website": "https://www.semana.com",
+          "description": "A leading news magazine in Colombia, known for its investigative journalism and in-depth analysis.",
+          "coverage": "national",
+          "ownership": "Publicaciones Semana",
+          "political_leaning": "center-left",
+          "subscription_info": {
+            "has_paywall": true,
+            "price_info": "COP 20,000 per month",
+            "foreign_subscription_available": true
+          },
+          "expat_relevance": 7,
+          "available_platforms": [
+            "web",
+            "mobile app"
+          ],
+          "english_section": false
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Colombia",
+          "type": "online",
+          "language": [
+            "Spanish",
+            "English"
+          ],
+          "website": "https://news.google.com/colombia",
+          "description": "A news aggregator providing a wide range of news from Colombian and international sources.",
+          "coverage": "national",
+          "ownership": "Google",
+          "political_leaning": "neutral",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "web",
+            "mobile app"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/en/destination/south-america/colombia/",
+          "description": "Expat.com Colombia Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider using a VPN for secure access to international news sites.",
+      "Follow local news outlets on social media for real-time updates.",
+      "Subscribe to both local and international media for a balanced perspective."
+    ],
+    "legal_notes": [
+      {
+        "note": "Media outlets in Colombia are subject to regulation by the National Television Authority and the Ministry of Information Technologies and Communications.",
+        "source": "Colombian Ministry of Information Technologies and Communications"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Colombia offers a vibrant and diverse range of meetups and social groups that cater to expats, language enthusiasts, and those looking to integrate into the local community. From language exchanges to industry-specific networking events, there are ample opportunities for socializing and professional growth.",
+    "legal_notes": [
+      {
+        "note": "Meetup events and social gatherings must comply with local health and safety regulations.",
+        "source": "Colombian Ministry of Health"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A popular platform for organizing and discovering local events and groups.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, professionals",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various groups focused on expat life, language exchange, and social activities in Colombia.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, students",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Café Cultor",
+        "type": "offline",
+        "description": "A popular café in Bogotá known for hosting language exchange events and social meetups.",
+        "popularity_score": 7,
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ],
+        "typical_demographics": "Expats, locals, students",
+        "cost": "Free entry, cost of drinks"
+      },
+      {
+        "name": "Parque Lleras",
+        "type": "offline",
+        "description": "A vibrant area in Medellín known for its nightlife and social gatherings.",
+        "popularity_score": 8,
+        "language_requirements": [
+          "Spanish"
+        ],
+        "typical_demographics": "Young professionals, tourists",
+        "cost": "Varies by venue"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Bogotá Language Exchange",
+        "frequency": "Weekly",
+        "description": "A regular event for language enthusiasts to practice different languages in a casual setting.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Bogota-Language-Exchange/",
+            "description": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Chapinero"
+        ],
+        "entry_requirements": "Open to all",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Medellín Expats Social",
+        "frequency": "Monthly",
+        "description": "A social event for expats in Medellín to network and socialize.",
+        "typical_attendance": "30-60 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/MedellinExpats/",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "El Poblado"
+        ],
+        "entry_requirements": "Open to expats",
+        "cost_range": "Free entry, cost of drinks"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Bogotá Expats",
+        "focus": [
+          "Networking",
+          "Socializing"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expats living in Bogotá to connect and share experiences.",
+        "membership_requirements": "Open to expats",
+        "typical_activities": [
+          "Meetups",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/BogotaExpats/",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Colombian Cultural Exchange",
+        "focus": [
+          "Cultural exchange",
+          "Language practice"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group for locals and expats to engage in cultural and language exchanges.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Language meetups",
+          "Cultural workshops"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/Colombian-Cultural-Exchange/",
+            "description": "Meetup Page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "Spanish",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tech in Colombia",
+        "industry": "Technology",
+        "description": "A network for tech professionals in Colombia to connect and share knowledge.",
+        "key_organizations": [
+          {
+            "name": "Ruta N",
+            "type": "Innovation center",
+            "description": "A center for innovation and entrepreneurship in Medellín.",
+            "links": [
+              {
+                "url": "https://www.rutanmedellin.org",
+                "description": "Ruta N Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks Medellín",
+            "frequency": "Monthly",
+            "description": "A series of talks and networking events for tech enthusiasts.",
+            "typical_attendance": "100-200 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/Tech-Talks-Medellin/",
+                "description": "Meetup Page"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Laureles"
+            ],
+            "entry_requirements": "Open to tech professionals",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Colombians are generally warm and friendly, valuing personal relationships.",
+        "Social events often start later than scheduled."
+      ],
+      "etiquette_tips": [
+        "Greet people with a handshake or a kiss on the cheek.",
+        "Be open to small talk before discussing business."
+      ],
+      "common_misconceptions": [
+        "All Colombians are involved in the drug trade.",
+        "Colombia is unsafe everywhere."
+      ],
+      "friendship_formation": "Friendships are often formed through social gatherings and shared activities.",
+      "business_networking": "Building personal relationships is key to successful business networking."
+    },
+    "city_specific_info": [
+      {
+        "city": "Bogotá",
+        "description": "The capital city, known for its cultural diversity and vibrant expat community.",
+        "popular_areas": [
+          "Chapinero",
+          "La Candelaria"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Be cautious in crowded areas and avoid displaying valuables.",
+        "transportation_tips": "Use TransMilenio for efficient public transport."
+      },
+      {
+        "city": "Medellín",
+        "description": "Known as the 'City of Eternal Spring', Medellín is popular among expats for its pleasant climate and welcoming locals.",
+        "popular_areas": [
+          "El Poblado",
+          "Laureles"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Stick to well-known neighborhoods and use registered taxis.",
+        "transportation_tips": "The metro system is reliable and affordable."
+      }
+    ],
+    "seasonal_considerations": [
+      "Rainy seasons can affect outdoor events, typically from April to May and October to November."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular in Colombia, providing opportunities to practice Spanish and other languages.",
+      "options": [
+        "Language meetups",
+        "Tandem partnerships"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Colombia",
+          "focus": [
+            "Retirement",
+            "Social activities"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees living in Colombia to connect and share experiences.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Social gatherings",
+            "Travel excursions"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/RetireesInColombia/",
+              "description": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Social meetups",
+        "Cultural tours"
+      ],
+      "considerations": [
+        "Healthcare access",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Bogotá",
+          "focus": [
+            "Family activities",
+            "Parenting"
+          ],
+          "size": "Medium",
+          "established": "2016",
+          "description": "A group for families living in Bogotá to share resources and organize family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/FamiliesInBogota/",
+              "description": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "Spanish",
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Family outings",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child-friendly venues"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Colombia",
+    "summary": "Colombia's real estate market offers diverse opportunities for expats, with options ranging from urban apartments to rural properties. The market is generally open to foreign investment, and expats can find expat-friendly areas with good amenities and safety ratings.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-30 years"
+      ],
+      "renewal_options": [
+        "Negotiable"
+      ],
+      "notes": [
+        "Leasehold options are common in urban areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Foreigners have the same property rights as Colombian citizens.",
+        "source": "Colombian Property Law"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "COP 200,000,000 - COP 800,000,000",
+        "notes": [
+          "Popular in urban areas.",
+          "Often include amenities like pools and gyms."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "COP 300,000,000 - COP 1,200,000,000",
+        "notes": [
+          "Common in suburban and rural areas.",
+          "May include gardens and parking."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": []
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "COP 800,000,000 - COP 3,000,000,000",
+        "notes": [
+          "Luxury option with large plots.",
+          "Often located in exclusive neighborhoods."
+        ],
+        "suitable_for": [
+          "Wealthy individuals",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": []
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Bogotá",
+        "description": "The capital city, known for its cultural and economic significance.",
+        "average_price_per_sqm": 5000000,
+        "currency": "COP",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Shopping malls",
+          "Restaurants",
+          "Cultural venues"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Medellín",
+        "description": "Known as the 'City of Eternal Spring', popular for its climate and innovation.",
+        "average_price_per_sqm": 4000000,
+        "currency": "COP",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Parks",
+          "Cafes",
+          "Tech hubs"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Cartagena",
+        "description": "A coastal city known for its historic architecture and beaches.",
+        "average_price_per_sqm": 6000000,
+        "currency": "COP",
+        "popular_with_expats": true,
+        "safety_rating": 6,
+        "amenities": [
+          "Beaches",
+          "Historic sites",
+          "Tourist attractions"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Sign a preliminary sales agreement.",
+        "Conduct due diligence and property inspection.",
+        "Sign the final sales contract at a notary.",
+        "Register the property with the public registry."
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Sales agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "30%",
+      "interest_rates": "8-12%",
+      "term_lengths": [
+        "5 years",
+        "10 years",
+        "15 years"
+      ],
+      "notes": [
+        "Mortgages are available from local banks.",
+        "Interest rates can vary based on creditworthiness."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "M Investor Visa",
+        "duration": "3 years",
+        "requirements": [
+          "Investment of at least COP 350,000,000 in real estate"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Can lead to permanent residency after 5 years."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.3,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 20,
+      "stamp_duty": 1.5,
+      "inheritance_tax": 10,
+      "notes": [
+        "Property taxes are based on cadastral value.",
+        "Tax rates may vary by municipality."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Colombia Realty",
+        "website": "https://www.colombiarealty.com",
+        "contact": "info@colombiarealty.com",
+        "email": "info@colombiarealty.com",
+        "phone": "+57 1 234 5678",
+        "legal_notes": [
+          {
+            "note": "Colombia Realty is licensed and regulated by the Colombian Real Estate Association.",
+            "source": "Colombian Real Estate Association"
+          }
+        ],
+        "image_url": "https://www.colombiarealty.com/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Luxury"
+        ],
+        "languages_spoken": [
+          "Spanish",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 150
+        }
+      }
+    ],
+    "currency": "COP",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in Spanish.",
+        "Real estate agents may not speak English."
+      ],
+      "tips": [
+        "Hire a bilingual lawyer.",
+        "Use a translator for important meetings."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.colombianpropertyguide.com",
+        "description": "Comprehensive guide to buying property in Colombia."
+      },
+      {
+        "url": "https://www.investincolombia.com",
+        "description": "Official site for foreign investment in Colombia."
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Colombia",
+    "summary": "Colombia offers a diverse range of transportation options suitable for expats, including public transport systems in major cities, ride-hailing services, and a growing network of intercity travel options. While driving is common, it comes with challenges such as traffic congestion and varying road conditions.",
+    "majorCities": [
+      {
+        "name": "Bogotá",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "TransMilenio BRT system",
+          "Cyclovia events"
+        ]
+      },
+      {
+        "name": "Medellín",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Metro system",
+          "Metrocable"
+        ]
+      },
+      {
+        "name": "Cali",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "MIO bus system"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "TransMilenio",
+        "type": "bus",
+        "coverage": [
+          "Bogotá"
+        ],
+        "operatingHours": "4:30 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Smart card"
+        ],
+        "fareEstimates": {
+          "basic": "COP 2,650",
+          "monthly": "COP 100,000"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://www.transmilenio.gov.co",
+            "description": "Official TransMilenio website"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.transmilenio.gov.co",
+            "description": "Official TransMilenio website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours to reduce travel time.",
+          "Keep an eye on your belongings."
+        ]
+      },
+      {
+        "name": "Medellín Metro",
+        "type": "metro",
+        "coverage": [
+          "Medellín"
+        ],
+        "operatingHours": "4:30 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Smart card"
+        ],
+        "fareEstimates": {
+          "basic": "COP 2,550",
+          "monthly": "COP 95,000"
+        },
+        "accessibility": "Good accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://www.metrodemedellin.gov.co",
+            "description": "Official Medellín Metro website"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.metrodemedellin.gov.co",
+            "description": "Official Medellín Metro website"
+          }
+        ],
+        "tips": [
+          "Use the metro for quick access to major areas.",
+          "Purchase a smart card for easy travel."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Debit card"
+        ],
+        "averageCost": "COP 10,000 - COP 30,000",
+        "apps": [
+          {
+            "url": "https://www.uber.com/co/en/",
+            "description": "Uber Colombia"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check the driver's rating before booking.",
+          "Use the app to track your ride in real-time."
+        ]
+      },
+      {
+        "name": "Cabify",
+        "availability": [
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "COP 12,000 - COP 35,000",
+        "apps": [
+          {
+            "url": "https://cabify.com/co",
+            "description": "Cabify Colombia"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Compare prices with other services for the best deal.",
+          "Use promotions for discounts on rides."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign driver's license"
+        ],
+        "residents": [
+          "Colombian driver's license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies from excellent in cities to poor in rural areas",
+      "trafficLevels": "High in major cities, moderate in smaller towns",
+      "parkingAvailability": "Limited in city centers, better in suburbs",
+      "fuelCost": "COP 9,000 per gallon",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Localiza"
+        ],
+        "averageCosts": "COP 150,000 per day",
+        "insuranceRequirements": "Mandatory third-party liability insurance"
+      },
+      "tips": [
+        "Avoid driving during peak hours to reduce time in traffic.",
+        "Be cautious of motorcyclists and pedestrians."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Bogotá to Medellín",
+            "Bogotá to Cali"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.redbus.co",
+              "description": "RedBus Colombia"
+            }
+          ],
+          "averageCost": "COP 50,000 - COP 100,000",
+          "comfort": "Moderate",
+          "duration": "8-10 hours"
+        },
+        {
+          "type": "Domestic Flight",
+          "routes": [
+            "Bogotá to Cartagena",
+            "Medellín to Cali"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.avianca.com",
+              "description": "Avianca Airlines"
+            }
+          ],
+          "averageCost": "COP 200,000 - COP 400,000",
+          "comfort": "High",
+          "duration": "1-2 hours"
+        }
+      ],
+      "tips": [
+        "Book in advance for the best prices.",
+        "Consider flights for faster travel between major cities."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Metro in Medellín",
+        "Uber for convenience",
+        "Intercity flights"
+      ],
+      "costEfficiency": "Public transport is cost-effective, while ride-hailing offers convenience at a higher cost.",
+      "safetyTips": [
+        "Avoid using public transport late at night.",
+        "Use registered taxis or ride-hailing apps for safety."
+      ],
+      "accessibilityNotes": "Most public transport systems have limited accessibility features."
+    },
+    "seasonalConsiderations": [
+      "Heavy rains can cause delays and disruptions, especially in rural areas.",
+      "Plan extra travel time during holiday seasons due to increased traffic."
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving under the influence of alcohol is strictly prohibited and heavily penalized.",
+        "source": "Colombian Ministry of Transport"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Colombia's climate is diverse due to its varied geography, ranging from tropical rainforests to high-altitude mountains. The country experiences little variation in temperature throughout the year, but rainfall patterns can vary significantly. Expats will find that the best time to visit depends on the region and their weather preferences.",
+    "climate_classification": "Tropical and Equatorial",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "December",
+          "January",
+          "February",
+          "March"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 18,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 64
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "The dry season is characterized by warm temperatures and minimal rainfall, making it ideal for outdoor activities.",
+        "expat_considerations": [
+          "Best time for travel and outdoor exploration.",
+          "Less humidity makes it comfortable for most expats."
+        ]
+      },
+      {
+        "name": "Rainy Season",
+        "months": [
+          "April",
+          "May",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 17,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 63
+        },
+        "precipitation": {
+          "average_mm": 200,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The rainy season brings frequent showers and increased humidity, particularly in the afternoons.",
+        "expat_considerations": [
+          "Plan for indoor activities during heavy rains.",
+          "Be prepared for potential travel delays."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 60,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 55,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Rainy Season",
+          "average_aqi": 65,
+          "primary_pollutants": [
+            "PM10",
+            "Nitrogen Dioxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Sensitive groups may experience minor respiratory issues.",
+        "General population unlikely to be affected."
+      ],
+      "best_regions": [
+        "Medellín",
+        "Cartagena"
+      ],
+      "worst_regions": [
+        "Bogotá",
+        "Cali"
+      ]
+    },
+    "humidity_overview": "Colombia generally experiences high humidity levels, particularly in coastal and rainforest regions. Mountainous areas like Bogotá have lower humidity, providing a more comfortable climate for expats.",
+    "natural_disasters": [
+      {
+        "type": "Earthquakes",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Andean Region",
+          "Pacific Coast"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Have an emergency kit ready.",
+          "Know the evacuation routes."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.sgc.gov.co",
+            "description": "Colombian Geological Service"
+          }
+        ]
+      },
+      {
+        "type": "Flooding",
+        "frequency": "Seasonal",
+        "risk_level": "High",
+        "affected_regions": [
+          "Amazon Basin",
+          "Pacific Coast"
+        ],
+        "typical_season": [
+          "Rainy Season"
+        ],
+        "preparation_tips": [
+          "Avoid low-lying areas during heavy rains.",
+          "Stay informed about weather alerts."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ideam.gov.co",
+            "description": "Institute of Hydrology, Meteorology and Environmental Studies"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Andean Region",
+        "cities": [
+          "Bogotá",
+          "Medellín"
+        ],
+        "climate_type": "Highland",
+        "description": "Characterized by cooler temperatures and less humidity due to high elevation.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Cooler nights in Bogotá.",
+          "Medellín has a more consistent 'spring-like' climate."
+        ]
+      },
+      {
+        "region": "Caribbean Coast",
+        "cities": [
+          "Cartagena",
+          "Barranquilla"
+        ],
+        "climate_type": "Tropical",
+        "description": "Hot and humid with a pronounced dry season.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher humidity levels.",
+          "Less temperature variation."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "December to March",
+      "July to August"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Medellín"
+        ],
+        "why": "Consistent pleasant weather year-round."
+      },
+      {
+        "preference": "Cultural experiences",
+        "regions": [
+          "Bogotá"
+        ],
+        "why": "Rich cultural offerings with a cooler climate."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light clothing",
+          "Sunglasses",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Light jacket for cooler evenings"
+        ]
+      },
+      {
+        "season": "Rainy Season",
+        "essentials": [
+          "Raincoat",
+          "Waterproof shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Quick-dry clothing"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated, especially in high humidity areas.",
+      "Use sunscreen to protect against UV rays.",
+      "Be aware of altitude sickness in highland regions."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies are managed by the National Unit for Disaster Risk Management.",
+        "source": "Colombian Government"
+      }
+    ]
+  }
+}

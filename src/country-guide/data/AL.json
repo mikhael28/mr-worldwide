@@ -1,0 +1,3820 @@
+{
+  "country_code": "AL",
+  "country": "Albania",
+  "banking": {
+    "country_code": "AL",
+    "country": "Albania",
+    "summary": "Albania's banking system has modernized significantly since joining NATO and pursuing EU membership. Major international banks operate alongside local institutions, offering digital services and English support in urban areas. The banking sector is regulated by the Bank of Albania and follows European standards.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Residence permit",
+          "Proof of address in Albania",
+          "Employment contract or proof of income"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings accounts"
+        ],
+        "additional_documents": [
+          "Passport",
+          "Hotel booking or accommodation proof",
+          "Return ticket"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Residence permit or valid visa",
+      "Proof of address in Albania",
+      "Tax number (NIPT)",
+      "Employment contract or proof of income",
+      "Initial deposit (varies by bank)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "US",
+        "Germany",
+        "Italy",
+        "Greece",
+        "Turkey",
+        "UK"
+      ],
+      "reporting_requirements": [
+        "CRS reporting for tax residents",
+        "Annual income tax returns",
+        "Foreign account reporting for Albanian tax residents"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "Good morning",
+          "translation": "Mirëmëngjes",
+          "pronunciation": "mee-ruh-MENG-yes"
+        },
+        {
+          "phrase": "I would like to open an account",
+          "translation": "Do të doja të hap një llogari",
+          "pronunciation": "doh tuh DOH-ya tuh hahp nyuh loh-GAH-ree"
+        },
+        {
+          "phrase": "Thank you",
+          "translation": "Faleminderit",
+          "pronunciation": "fah-leh-meen-DEH-reet"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 4:00 PM, Monday-Friday",
+      "Digital banking services rapidly expanding",
+      "English widely spoken in major banks in Tirana and coastal cities",
+      "Personal relationships important in banking",
+      "Dress formally when visiting banks",
+      "Bring all required documents for initial visit"
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking Regulations",
+        "content": [
+          "All banks regulated by Bank of Albania",
+          "Deposit insurance up to ALL 2.5 million per depositor",
+          "Anti-money laundering laws strictly enforced"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "Raiffeisen Bank Albania",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.raiffeisen.al",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 2000,
+          "currency": "ALL"
+        },
+        "account_types": [
+          "Personal",
+          "Business",
+          "Investment",
+          "Foreign currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Proof of address",
+          "Employment contract",
+          "Tax number"
+        ],
+        "branches_in_expat_areas": [
+          "Tirana",
+          "Durrës",
+          "Vlorë",
+          "Sarandë"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 200,
+          "international_transfer_outgoing": 1500,
+          "international_transfer_incoming": 500,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 300,
+          "currency": "ALL"
+        },
+        "locations": {
+          "headquarters": "Tirana",
+          "branch_locator_url": "https://www.raiffeisen.al/en/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Intesa Sanpaolo Bank Albania",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.intesasanpaolobank.al",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1500,
+          "checking": 2500,
+          "currency": "ALL"
+        },
+        "account_types": [
+          "Personal",
+          "Business",
+          "Premium",
+          "Multi-currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Proof of address",
+          "Income verification"
+        ],
+        "branches_in_expat_areas": [
+          "Tirana",
+          "Durrës",
+          "Shkodër"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 250,
+          "international_transfer_outgoing": 1200,
+          "international_transfer_incoming": 400,
+          "atm_withdrawal_domestic": 50,
+          "atm_withdrawal_international": 350,
+          "currency": "ALL"
+        },
+        "locations": {
+          "headquarters": "Tirana",
+          "branch_locator_url": "https://www.intesasanpaolobank.al/en/branches"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Albanian cuisine reflects its Mediterranean location and Balkan heritage, featuring fresh seafood, grilled meats, dairy products, and abundant use of olive oil and herbs. The food culture emphasizes family gatherings and long, leisurely meals.",
+    "cost_of_living": {
+      "budget_meal": "€3-8",
+      "mid_range_meal": "€12-25",
+      "high_end_meal": "€35-60",
+      "grocery_comparison": "Very affordable compared to Western Europe"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Northern Albania",
+        "description": "Mountain cuisine with hearty meat dishes and dairy products",
+        "signature_dishes": [
+          {
+            "name": "Flija",
+            "description": "Traditional layered pancake cooked over open fire",
+            "typical_price_range": "€4-8",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains dairy",
+              "Can be made vegetarian"
+            ]
+          },
+          {
+            "name": "Kacamak",
+            "description": "Cornmeal porridge with cheese and butter",
+            "typical_price_range": "€3-6",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian",
+              "Contains dairy"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Coastal Albania",
+        "description": "Mediterranean cuisine with fresh seafood and olive oil",
+        "signature_dishes": [
+          {
+            "name": "Tavë Kosi",
+            "description": "Baked lamb with rice and yogurt sauce",
+            "typical_price_range": "€8-15",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains meat",
+              "Contains dairy"
+            ]
+          },
+          {
+            "name": "Mussel Risotto",
+            "description": "Creamy risotto with fresh Adriatic mussels",
+            "typical_price_range": "€10-18",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Seafood",
+              "Contains dairy"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Byrek (phyllo pastry)",
+      "Tavë kosi (lamb and yogurt)",
+      "Fërgesë (peppers and cheese)",
+      "Olive oil",
+      "Fresh herbs (parsley, dill, mint)",
+      "Feta cheese",
+      "Lamb and beef",
+      "Fresh seafood",
+      "Tomatoes",
+      "Peppers"
+    ],
+    "common_cooking_methods": [
+      "Grilling over charcoal",
+      "Slow roasting in clay pots",
+      "Baking in wood-fired ovens",
+      "Stewing with olive oil",
+      "Smoking meats and fish"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian options, especially in cities",
+        "common_options": [
+          "Byrek with spinach or cheese",
+          "Stuffed peppers with rice",
+          "Bean stews",
+          "Fresh salads"
+        ],
+        "challenges": [
+          "Many traditional dishes contain meat",
+          "Limited labeling"
+        ],
+        "tips": [
+          "Learn key Albanian phrases for dietary restrictions",
+          "Coastal areas have more vegetarian options",
+          "Traditional fasting foods are often vegetarian"
+        ]
+      },
+      {
+        "type": "Halal",
+        "description": "Widely available due to Muslim population",
+        "common_options": [
+          "Halal meat readily available",
+          "Many traditional dishes are halal",
+          "Halal restaurants in major cities"
+        ],
+        "challenges": [
+          "Some dishes may contain pork",
+          "Alcohol is common"
+        ],
+        "tips": [
+          "Ask about meat sources",
+          "Look for 'halal' signs in restaurants",
+          "Traditional Muslim areas have more options"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Food safety standards improving rapidly",
+        "Tap water safe in major cities",
+        "Fresh produce should be washed",
+        "Stick to busy restaurants with high turnover"
+      ],
+      "street_food_guidance": [
+        "Street food generally safe in tourist areas",
+        "Look for vendors with good hygiene practices",
+        "Avoid food sitting out in the sun",
+        "Try byrek from established bakeries"
+      ],
+      "water_safety": "Safe in cities, bottled water recommended in rural areas",
+      "common_issues": [
+        "Occasional stomach upset from rich foods",
+        "Dairy products may affect sensitive individuals"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "University Hospital Center 'Mother Teresa': +355 4 2362 962"
+        ],
+        "poison_control": "Emergency Services: 127"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Piazza",
+            "location": "Tirana",
+            "price_range": "€15-30",
+            "description": "Authentic Italian cuisine in the capital"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Turkish",
+        "availability": "Common",
+        "price_comparison": "Affordable",
+        "notable_restaurants": [
+          {
+            "name": "Ottoman",
+            "location": "Tirana",
+            "price_range": "€10-20",
+            "description": "Traditional Turkish dishes"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Greek",
+        "availability": "Good selection",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Santorini",
+            "location": "Sarandë",
+            "price_range": "€12-25",
+            "description": "Greek taverna near the Greek border"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Conad",
+        "SPAR",
+        "Big Market",
+        "Carrefour",
+        "Neptun"
+      ],
+      "local_markets": [
+        {
+          "name": "Pazari i Ri (New Bazaar)",
+          "location": "Tirana",
+          "specialty": "Fresh produce, meat, and local products",
+          "operating_hours": "Daily 6:00 AM - 2:00 PM"
+        },
+        {
+          "name": "Kruja Bazaar",
+          "location": "Kruja",
+          "specialty": "Traditional crafts and local food products",
+          "operating_hours": "Daily 9:00 AM - 6:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Good selection in major cities, limited in rural areas",
+      "cost_comparison": "30-50% cheaper than Western Europe",
+      "online_options": [
+        "Glovo delivery service",
+        "Some supermarkets offer delivery",
+        "Local grocery delivery apps"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are social occasions for extended conversation",
+        "Wait for the host to begin eating",
+        "Finish your plate to show appreciation",
+        "Coffee is served after meals and is a social ritual"
+      ],
+      "tipping_practices": "10% expected in restaurants, round up for cafes",
+      "table_manners": [
+        "Use utensils for most dishes",
+        "Keep hands visible on the table",
+        "Bread is often eaten with meals",
+        "Wine or raki may be offered with dinner"
+      ],
+      "cultural_notes": [
+        "Sunday lunch is an important family tradition",
+        "Guests are always offered food and drink",
+        "Refusing hospitality can be considered rude",
+        "Coffee culture is very important"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring (March-May)",
+        "foods": [
+          "Wild greens",
+          "Fresh herbs",
+          "Spring lamb",
+          "Artichokes"
+        ]
+      },
+      {
+        "season": "Summer (June-August)",
+        "foods": [
+          "Fresh seafood",
+          "Tomatoes",
+          "Peppers",
+          "Stone fruits"
+        ]
+      },
+      {
+        "season": "Autumn (September-November)",
+        "foods": [
+          "Grapes",
+          "Olives",
+          "Chestnuts",
+          "Preserved foods"
+        ]
+      },
+      {
+        "season": "Winter (December-February)",
+        "foods": [
+          "Preserved meats",
+          "Pickled vegetables",
+          "Hearty stews",
+          "Citrus fruits"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Traditional Albanian Cooking",
+        "location": "Tirana",
+        "focus": "Traditional recipes and techniques",
+        "price_range": "€25-40 per class",
+        "languages_offered": [
+          "Albanian",
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Glovo",
+      "Wolt",
+      "Local restaurant delivery",
+      "Taxi drivers often deliver food"
+    ]
+  },
+  "cultural": {
+    "country": "Albania",
+    "summary": "Albanian culture is characterized by strong family bonds, hospitality, and a complex history that blends Mediterranean, Balkan, and Ottoman influences. The concept of 'besa' (honor and trust) is central to Albanian values.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "description": "Celebration of the new year with family gatherings",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Special meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Popular time for travel",
+            "Book accommodations early"
+          ]
+        }
+      },
+      {
+        "name": "Independence Day",
+        "description": "Celebration of Albanian independence from Ottoman Empire",
+        "date": {
+          "fixed_date": "November 28",
+          "date_description": "November 28th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National pride and celebration of independence (1912)",
+        "typical_activities": [
+          "Flag ceremonies",
+          "Parades",
+          "Cultural events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Tirana",
+            "Vlorë",
+            "Shkodër"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation encouraged",
+            "Learn about Albanian history"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Tirana International Film Festival",
+        "local_name": "TIFF",
+        "description": "Annual film festival showcasing international and Albanian cinema",
+        "date": {
+          "date_description": "November-December"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Cultural celebration and international recognition",
+        "typical_activities": [
+          "Film screenings",
+          "Director meetings",
+          "Cultural events",
+          "Awards ceremony"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Tirana"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International audience welcome",
+            "English subtitles available"
+          ]
+        }
+      },
+      {
+        "name": "Kala Festival",
+        "description": "Electronic music festival in historic Dhërmi",
+        "date": {
+          "date_description": "August"
+        },
+        "is_public_holiday": false,
+        "duration_days": 4,
+        "significance": "Modern cultural expression and tourism promotion",
+        "typical_activities": [
+          "Electronic music performances",
+          "Beach parties",
+          "Art installations",
+          "International DJs"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Dhërmi",
+            "Albanian Riviera"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International festival",
+            "Book accommodation well in advance"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Gjirokastër Folk Festival",
+        "description": "Traditional folk music and dance festival",
+        "date": {
+          "date_description": "Every 5 years in May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Preservation of Albanian folk traditions",
+        "typical_activities": [
+          "Folk music performances",
+          "Traditional dances",
+          "Costume displays",
+          "Cultural workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Gjirokastër"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "UNESCO World Heritage site",
+            "Unique cultural experience"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Eid al-Fitr",
+        "description": "Islamic celebration marking the end of Ramadan",
+        "date": {
+          "lunar_date": "Based on Islamic lunar calendar",
+          "date_description": "Varies annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Important for Muslim population (about 60% of Albania)",
+        "typical_activities": [
+          "Family gatherings",
+          "Special meals",
+          "Mosque prayers",
+          "Gift giving"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect religious significance",
+            "Many businesses closed"
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "description": "Christian celebration of the birth of Jesus",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Important for Christian population (about 35% of Albania)",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving",
+          "Special meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Tourist season"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect religious diversity",
+          "Understand the importance of family honor",
+          "Be aware of regional differences"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Albania's education system is undergoing significant reforms to align with European standards. While public education is free, many expat families choose private or international schools for better facilities and English instruction.",
+    "structure": {
+      "levels": [
+        "Pre-primary (ages 3-6)",
+        "Primary (ages 6-10)",
+        "Lower secondary (ages 10-14)",
+        "Upper secondary (ages 14-18)",
+        "Higher education (18+)"
+      ],
+      "compulsory_education": "Ages 6-16",
+      "progression_path": "National curriculum with European alignment"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Free education following the national curriculum",
+        "curriculum": [
+          "Albanian national curriculum",
+          "European-aligned standards"
+        ],
+        "language_of_instruction": [
+          "Albanian"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Birth certificate",
+          "Vaccination records",
+          "Proof of residence",
+          "Previous school records"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Sami Frashëri High School",
+          "Petro Nini Luarasi High School"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Fee-paying schools with smaller classes and additional resources",
+        "curriculum": [
+          "National curriculum",
+          "International curricula",
+          "Bilingual programs"
+        ],
+        "language_of_instruction": [
+          "Albanian",
+          "English",
+          "Italian"
+        ],
+        "age_range": "3-18",
+        "fees_range": "€2,000-8,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Academic records",
+          "Language assessment",
+          "Interview"
+        ],
+        "availability": "Good in major cities",
+        "notable_examples": [
+          "Tirana International School",
+          "Albanian International School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools following international curricula for expat families",
+        "curriculum": [
+          "International Baccalaureate",
+          "British curriculum",
+          "American curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "€5,000-15,000 per year",
+        "admission_requirements": [
+          "Previous school transcripts",
+          "English proficiency test",
+          "Application essay",
+          "Parent interview"
+        ],
+        "availability": "Limited to Tirana and major cities",
+        "notable_examples": [
+          "QSI International School of Tirana",
+          "Tirana International School"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Albanian national curriculum aligned with European standards",
+      "international_curricula": [
+        "International Baccalaureate (IB)",
+        "Cambridge International",
+        "American curriculum"
+      ],
+      "language_requirements": "Albanian required for public schools, English for international schools",
+      "examination_systems": [
+        "State Matura (national graduation exam)",
+        "International Baccalaureate exams",
+        "Cambridge IGCSE and A-levels"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "First semester (September-January)",
+        "Second semester (February-June)"
+      ],
+      "major_holidays": [
+        "Christmas break (2 weeks)",
+        "Easter break (1 week)",
+        "Summer holidays (June-August)",
+        "National holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "State-funded universities with low tuition fees",
+          "notable_examples": [
+            "University of Tirana",
+            "Polytechnic University of Tirana",
+            "University of Shkodër"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions with higher fees but modern facilities",
+          "notable_examples": [
+            "European University of Tirana",
+            "Epoka University",
+            "Canadian Institute of Technology"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+ exchange programs",
+        "Joint degree programs with EU universities",
+        "English-taught master's programs"
+      ],
+      "admission_requirements": [
+        "High school diploma (Matura)",
+        "University entrance exam",
+        "Language proficiency (Albanian or English)",
+        "Application documents"
+      ],
+      "visa_information": "Student visa required for non-EU citizens, residence permit for studies",
+      "scholarship_opportunities": [
+        "Albanian government scholarships",
+        "EU Erasmus+ grants",
+        "University merit scholarships",
+        "Country-specific bilateral agreements"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support in mainstream schools",
+        "Speech and language therapy",
+        "Learning disability support",
+        "Psychological counseling"
+      ],
+      "schools": [
+        "Special education centers in major cities",
+        "Inclusive education programs",
+        "Resource rooms in regular schools"
+      ],
+      "legal_rights": "Equal access to education guaranteed by law, but implementation varies"
+    },
+    "language_considerations": [
+      "Albanian required for public education",
+      "English widely taught as second language",
+      "Italian and German also popular foreign languages",
+      "International schools offer education in English"
+    ],
+    "registration_process": [
+      "Contact school directly for application",
+      "Submit required documents",
+      "Attend entrance exam or assessment (if required)",
+      "Complete registration and pay fees",
+      "Obtain student visa/residence permit (for foreigners)",
+      "Purchase books and uniforms"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public schools: Free",
+        "Private schools: €2,000-8,000/year",
+        "International schools: €5,000-15,000/year",
+        "Universities: €300-3,000/year"
+      ],
+      "additional_costs": [
+        "Books and supplies: €200-500/year",
+        "Uniforms: €100-300",
+        "Transportation: €200-600/year",
+        "Meals: €300-800/year"
+      ],
+      "financial_aid_options": [
+        "Government assistance for low-income families",
+        "Merit-based scholarships",
+        "International scholarship programs",
+        "Payment plans at private schools"
+      ]
+    },
+    "accreditation_information": [
+      "Public schools accredited by Ministry of Education",
+      "Private schools must meet government standards",
+      "International schools often have multiple accreditations",
+      "Universities accredited by national and international bodies"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Rights",
+        "content": [
+          "Free and compulsory education until age 16",
+          "Right to education in mother tongue for minorities",
+          "Equal access regardless of background"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Albania's job market is growing, particularly in tourism, technology, and services. EU citizens have easier access to employment, while non-EU citizens need work permits. The economy is transitioning towards services and technology sectors.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year (renewable)",
+      "application_process": [
+        "Employer applies for work permit on behalf of employee",
+        "Submit application to Ministry of Interior",
+        "Provide employment contract and job description",
+        "Submit required documents",
+        "Pay application fees",
+        "Await approval (1-2 months)",
+        "Apply for residence permit after arrival"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "University degree or professional qualifications",
+        "Clean criminal record",
+        "Medical certificate",
+        "Proof of accommodation in Albania"
+      ],
+      "processing_time": "1-2 months",
+      "cost": "€100-200",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Restrictions",
+          "content": [
+            "Tied to specific employer and position",
+            "Cannot change jobs without new permit",
+            "Must renew annually"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Permit",
+        "purpose": "Employment authorization for foreign workers",
+        "eligibility": [
+          "Job offer from Albanian employer",
+          "Relevant qualifications",
+          "Clean criminal record",
+          "Medical clearance"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year increments",
+        "work_rights": "Limited to specified employer and position",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "Renewal Process",
+            "content": [
+              "Must renew before expiration",
+              "Continued employment required",
+              "Updated documentation needed"
+            ],
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "EU Blue Card",
+        "purpose": "For highly skilled workers (EU program)",
+        "eligibility": [
+          "University degree or 5+ years professional experience",
+          "Job offer with salary 1.5x national average",
+          "Valid employment contract"
+        ],
+        "duration": "2 years",
+        "extendable": true,
+        "extension_duration": "2 year increments",
+        "work_rights": "Can work in specified field",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "title": "EU Blue Card Benefits",
+            "content": [
+              "Easier mobility within EU",
+              "Family reunification rights",
+              "Path to permanent residence"
+            ],
+            "links": []
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Permanent home in Albania",
+        "Center of vital interests in Albania"
+      ],
+      "income_tax_rates": "Progressive: 0% (up to ALL 40,000), 13% (ALL 40,001-150,000), 23% (above ALL 150,000)",
+      "tax_year": "Calendar year (January 1 - December 31)",
+      "filing_deadlines": [
+        "March 31 for individual returns",
+        "March 31 for business returns"
+      ],
+      "tax_treaties": [
+        "US",
+        "Germany",
+        "Italy",
+        "Greece",
+        "Turkey",
+        "UK",
+        "Netherlands"
+      ],
+      "special_expat_provisions": [
+        "Foreign income may be exempt for non-residents",
+        "Double taxation relief available"
+      ],
+      "double_taxation_agreements": [
+        "Most EU countries",
+        "US",
+        "Turkey",
+        "China"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Obligations",
+          "content": [
+            "All residents must file annual returns",
+            "Penalties for late filing",
+            "Social security contributions required"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension benefits",
+        "Unemployment benefits",
+        "Disability benefits",
+        "Healthcare coverage",
+        "Maternity/paternity benefits"
+      ],
+      "contribution_rates": "9.5% employee, 15% employer, 1.7% unemployment insurance",
+      "exemptions": [
+        "Diplomatic personnel",
+        "Temporary workers under 90 days"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Benefits",
+          "content": [
+            "Benefits portable within EU",
+            "Minimum contribution period required",
+            "Healthcare included in contributions"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business registration required",
+        "Tax registration mandatory",
+        "Residence permit needed for long-term work"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with National Registration Center",
+        "Obtain tax number",
+        "Register for VAT (if applicable)",
+        "Open business bank account"
+      ],
+      "taxation": "Same progressive rates as employment income",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Must register as individual business",
+            "Regular tax filings required",
+            "Social security contributions mandatory"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": true,
+      "visa_name": "Digital Nomad Visa",
+      "requirements": [
+        "Proof of remote employment or freelance income",
+        "Minimum monthly income of €2,500",
+        "Health insurance coverage",
+        "Clean criminal record",
+        "Proof of accommodation"
+      ],
+      "duration": "1 year (renewable)",
+      "tax_implications": "Special tax regime with reduced rates available",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Benefits",
+          "content": [
+            "Simplified application process",
+            "Tax incentives available",
+            "No local employment restrictions"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "ALL 40,000/month (€350/month) as of 2024",
+      "working_hours": "40 hours per week, 8 hours per day",
+      "overtime_regulations": "25% extra for first 2 hours, 50% after that",
+      "paid_leave_entitlement": "20 working days per year (increasing with tenure)",
+      "maternity_paternity_leave": "12 months maternity leave, 5 days paternity leave",
+      "termination_rules": "Notice period: 1 week to 2 months depending on tenure",
+      "legal_notes": [
+        {
+          "title": "Worker Protection",
+          "content": [
+            "Protection against unfair dismissal",
+            "Right to join trade unions",
+            "Workplace safety regulations"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors require special permits",
+        "Media ownership restrictions for non-EU citizens",
+        "Real estate development may require local partnerships"
+      ],
+      "company_types": [
+        "Limited Liability Company (SHPK)",
+        "Joint Stock Company (SHA)",
+        "Branch office",
+        "Representative office"
+      ],
+      "minimum_capital_requirements": "ALL 100 (€1) for LLC, ALL 10 million (€85,000) for JSC",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Online registration available",
+            "Must register with tax authorities",
+            "Annual reporting requirements"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law",
+        "content": [
+          "Labor Code protects worker rights",
+          "Collective bargaining agreements common",
+          "Dispute resolution through labor courts"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Albania",
+    "summary": "Albanian culture values hospitality, family honor, and personal relationships. The concept of 'besa' (honor and trust) is fundamental. Albanians are known for their warmth and generosity toward guests.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes are standard for business and formal meetings",
+          "Close friends and family often hug and kiss on both cheeks",
+          "Always greet the eldest person first",
+          "Use titles and surnames until invited to use first names"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Guests are treated with utmost respect and generosity",
+          "Refusing offered food or drink can be considered rude",
+          "Hosts will often insist multiple times - polite refusal is expected",
+          "Bringing small gifts when visiting homes is appreciated"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Family and Honor",
+        "practices": [
+          "Family is the most important social unit",
+          "Respect for elders is paramount",
+          "Personal honor and reputation are highly valued",
+          "Family problems are kept private"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Insulting someone's family or honor",
+        "severity": "Severe",
+        "context": "All social situations",
+        "recommendation": "Always speak respectfully about families and personal matters"
+      },
+      {
+        "description": "Refusing hospitality repeatedly",
+        "severity": "Moderate",
+        "context": "Social visits and gatherings",
+        "recommendation": "Accept at least something small to show respect"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Mild",
+        "context": "Public spaces, especially rural areas",
+        "recommendation": "Keep physical affection private, especially in conservative areas"
+      },
+      {
+        "description": "Discussing politics or ethnic tensions",
+        "severity": "Moderate",
+        "context": "Casual conversations",
+        "recommendation": "Avoid sensitive political topics unless you know people well"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time for business meetings",
+        "Begin with personal conversation and relationship building",
+        "Dress conservatively and professionally",
+        "Business cards should be exchanged formally"
+      ],
+      "gift_giving": [
+        "Small gifts from your home country are appreciated",
+        "Avoid expensive gifts which may be seen as bribes",
+        "Flowers for female colleagues (odd numbers, not chrysanthemums)",
+        "Quality items rather than expensive ones"
+      ],
+      "negotiation_style": [
+        "Relationship-building is crucial before business discussions",
+        "Decisions may take time and involve family consultation",
+        "Direct confrontation should be avoided",
+        "Patience and persistence are important"
+      ],
+      "business_card_etiquette": [
+        "Present cards with both hands",
+        "Take time to read the card when received",
+        "Store cards respectfully",
+        "Include your title and qualifications"
+      ],
+      "dress_code": "Conservative business attire; suits for men, modest professional clothing for women"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to begin eating",
+        "Keep hands visible on the table",
+        "Finish your plate to show appreciation",
+        "Use utensils in European style"
+      ],
+      "common_dishes": [
+        "Byrek (phyllo pastry with various fillings)",
+        "Tavë kosi (baked lamb with yogurt)",
+        "Fërgesë (peppers with cheese)",
+        "Raki (traditional alcoholic drink)"
+      ],
+      "dining_customs": [
+        "Meals are social occasions for extended conversation",
+        "Coffee is served after meals and is important socially",
+        "Toasts are common during meals",
+        "The host will continuously offer more food"
+      ],
+      "tipping_practices": "10% in restaurants, round up for cafes and taxis"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Mirëdita",
+          "pronunciation": "mee-ruh-DEE-tah",
+          "meaning": "Good day (general greeting)",
+          "context": "Used throughout the day"
+        },
+        {
+          "phrase": "Faleminderit",
+          "pronunciation": "fah-leh-meen-DEH-reet",
+          "meaning": "Thank you",
+          "context": "Formal thanks"
+        },
+        {
+          "phrase": "Ju lutem",
+          "pronunciation": "yoo LOO-tem",
+          "meaning": "Please/You're welcome",
+          "context": "Polite requests and responses"
+        },
+        {
+          "phrase": "Me falni",
+          "pronunciation": "meh FAHL-nee",
+          "meaning": "Excuse me/Sorry",
+          "context": "Apologies and getting attention"
+        }
+      ],
+      "honorifics": [
+        "Zoti (Mr.) and Zonja (Mrs.) for formal situations",
+        "Baba (father) and Nënë (mother) for respected elders",
+        "Mësues/Mësuese for teachers",
+        "Doktor for medical doctors and PhDs"
+      ],
+      "tone_and_volume": "Moderate volume, warm and expressive tone common",
+      "taboo_topics": [
+        "Personal income and finances",
+        "Ethnic tensions and conflicts",
+        "Family problems or scandals",
+        "Criticism of Albanian culture or traditions"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Nodding head up and down",
+          "meaning": "No (opposite of many cultures)",
+          "appropriate_use": "Be aware of this difference",
+          "avoid": false
+        },
+        {
+          "description": "Shaking head side to side",
+          "meaning": "Yes (opposite of many cultures)",
+          "appropriate_use": "Be aware of this difference",
+          "avoid": false
+        },
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval, good",
+          "appropriate_use": "Casual situations",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Closer than Northern European standards, but respect individual comfort",
+      "touching": "Common among same gender friends, handshakes and cheek kisses normal",
+      "eye_contact": "Direct eye contact shows respect and sincerity"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam (Sunni and Bektashi)",
+        "Christianity (Orthodox and Catholic)",
+        "Secular/Non-religious"
+      ],
+      "common_practices": [
+        "Religious tolerance is high",
+        "Many Albanians are secular",
+        "Religious holidays are respected by all",
+        "Interfaith marriages are common"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting mosques or churches",
+        "Remove shoes when entering mosques",
+        "Remain quiet and respectful during services",
+        "Ask permission before taking photos"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "End of Ramadan (varies)",
+          "significance": "End of Islamic fasting month",
+          "public_observances": "Family gatherings, special meals"
+        },
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Christian celebration",
+          "public_observances": "Church services, family gatherings"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat, Albanians take pride in appearance",
+      "business": "Conservative professional attire",
+      "religious_sites": "Modest dress, covered shoulders and knees",
+      "beaches_and_tourist_areas": "Casual beachwear acceptable at beaches",
+      "regional_variations": [
+        {
+          "region": "Tirana",
+          "specific_guidance": "More cosmopolitan, fashion-conscious"
+        },
+        {
+          "region": "Rural areas",
+          "specific_guidance": "More conservative dress expected"
+        }
+      ]
+    },
+    "tipping_culture": "10% expected in restaurants, round up for small services",
+    "gift_giving": [
+      "Bring gifts when invited to someone's home",
+      "Flowers for the hostess (odd numbers, avoid chrysanthemums)",
+      "Small souvenirs from your home country",
+      "Quality items rather than expensive ones",
+      "Avoid overly personal gifts"
+    ],
+    "public_behavior": [
+      "Maintain respectful and polite demeanor",
+      "Greet people you encounter",
+      "Dress appropriately for the setting",
+      "Show respect for elders",
+      "Be patient with slower pace of life"
+    ],
+    "home_visit_customs": [
+      "Remove shoes if the host does",
+      "Bring a small gift for the host",
+      "Accept offered refreshments",
+      "Compliment the home and food",
+      "Stay for appropriate amount of time",
+      "Thank the host warmly before leaving"
+    ],
+    "regional_differences": [
+      {
+        "region": "Northern Albania",
+        "notable_differences": [
+          "More traditional customs",
+          "Stronger clan/family structures",
+          "More conservative dress"
+        ]
+      },
+      {
+        "region": "Southern Albania",
+        "notable_differences": [
+          "More Greek influence",
+          "Slightly more relaxed customs",
+          "Different dialect and some customs"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for cultural traditions is important",
+          "Understanding of family honor concepts",
+          "Awareness of religious diversity"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Albania",
+    "summary": "Albania has rapidly improving digital infrastructure with good internet speeds in urban areas. Mobile internet is widely available and affordable, with growing e-commerce and digital services adoption.",
+    "introduction": "Albania's digital transformation has accelerated significantly, with major investments in fiber optic networks and 4G/5G coverage",
+    "categories": [
+      {
+        "name": "Social Media & Communication",
+        "description": "Popular platforms for staying connected with locals and expats",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform for community groups and local news",
+            "languages": [
+              {
+                "name": "Albanian",
+                "code": "sq",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Used by majority of population for social networking and local community groups",
+            "links": {
+              "website": "https://www.facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            },
+            "legal_considerations": [
+              "Standard privacy policies apply"
+            ]
+          },
+          {
+            "name": "Instagram",
+            "type": "both",
+            "description": "Popular for photo sharing and following local influencers",
+            "languages": [
+              {
+                "name": "Albanian",
+                "code": "sq",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Very popular among younger demographics and businesses",
+            "links": {
+              "website": "https://www.instagram.com",
+              "app_store": "https://apps.apple.com/app/instagram/id389801252",
+              "play_store": "https://play.google.com/store/apps/details?id=com.instagram.android"
+            },
+            "legal_considerations": [
+              "Standard privacy policies apply"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Transportation & Navigation",
+        "description": "Apps for getting around Albania",
+        "apps_websites": [
+          {
+            "name": "Google Maps",
+            "type": "both",
+            "description": "Primary navigation tool with local business listings",
+            "languages": [
+              {
+                "name": "Albanian",
+                "code": "sq",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 10,
+            "user_base_description": "Essential for navigation and finding local businesses",
+            "links": {
+              "website": "https://maps.google.com",
+              "app_store": "https://apps.apple.com/app/google-maps/id585027354",
+              "play_store": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps"
+            },
+            "legal_considerations": [
+              "Location data collection"
+            ]
+          },
+          {
+            "name": "Speed Taxi",
+            "type": "app",
+            "description": "Local taxi booking app popular in Tirana",
+            "languages": [
+              {
+                "name": "Albanian",
+                "code": "sq",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 7,
+            "user_base_description": "Used by locals and expats for taxi services in major cities",
+            "links": {
+              "app_store": "https://apps.apple.com/app/speed-taxi/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.speedtaxi.albania"
+            },
+            "legal_considerations": [
+              "Standard ride-hailing terms"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Banking & Finance",
+        "description": "Digital banking and financial services",
+        "apps_websites": [
+          {
+            "name": "Raiffeisen Smart Mobile",
+            "type": "app",
+            "description": "Mobile banking app for Raiffeisen Bank customers",
+            "languages": [
+              {
+                "name": "Albanian",
+                "code": "sq",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Used by Raiffeisen Bank customers for mobile banking",
+            "links": {
+              "website": "https://www.raiffeisen.al",
+              "app_store": "https://apps.apple.com/app/raiffeisen-smart-mobile/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.raiffeisen.albania"
+            },
+            "legal_considerations": [
+              "Bank security protocols apply"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Food & Delivery",
+        "description": "Food delivery and restaurant discovery",
+        "apps_websites": [
+          {
+            "name": "Glovo",
+            "type": "app",
+            "description": "Popular food and goods delivery service",
+            "languages": [
+              {
+                "name": "Albanian",
+                "code": "sq",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used for food delivery in major cities",
+            "links": {
+              "website": "https://glovoapp.com",
+              "app_store": "https://apps.apple.com/app/glovo/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.glovo"
+            },
+            "legal_considerations": [
+              "Standard delivery terms"
+            ]
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "72% of population (2023)",
+      "mobile_usage": "85% mobile phone penetration",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "4G coverage in most urban areas",
+        "Fiber optic expanding rapidly in cities",
+        "Free WiFi available in many cafes and public spaces",
+        "Mobile data is affordable and widely used"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Data Protection",
+        "content": [
+          "Albania follows EU-aligned data protection standards",
+          "GDPR-like regulations in place",
+          "Personal data protection laws enforced"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Social media is primary source of news and information",
+      "Facebook groups are important for community organization",
+      "Online shopping is growing but cash on delivery still preferred",
+      "Digital payments becoming more common in urban areas"
+    ],
+    "recent_trends": [
+      "Rapid growth in e-commerce adoption",
+      "Increased use of digital banking services",
+      "Government digitization initiatives",
+      "Growing startup ecosystem in Tirana"
+    ],
+    "expert_recommendations": [
+      "Join local Facebook groups for expat communities",
+      "Download offline maps before traveling to rural areas",
+      "Set up mobile banking for convenience",
+      "Use Glovo for food delivery in major cities",
+      "Learn basic Albanian for better app navigation"
+    ]
+  },
+  "language": {
+    "summary": "Albanian is the official language with two main dialects. English is widely spoken in business and tourism, while Italian and Greek have regional influence. Learning basic Albanian phrases is appreciated by locals.",
+    "official": true,
+    "name": {
+      "english": "Albanian",
+      "native": "Shqip"
+    },
+    "iso639Code": "sq",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Unique Indo-European language with few cognates",
+      "Complex verb conjugation system",
+      "Two main dialects (Gheg and Tosk)",
+      "Latin alphabet but unique pronunciation rules"
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "English widely used in international business, Albanian required for government",
+    "useInTourism": "English widely spoken in tourist areas, Italian also common",
+    "keyPhrases": [
+      {
+        "phrase": "Mirëdita",
+        "pronunciation": "mee-ruh-DEE-tah",
+        "meaning": "Good day (general greeting)"
+      },
+      {
+        "phrase": "Faleminderit",
+        "pronunciation": "fah-leh-meen-DEH-reet",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Ju lutem",
+        "pronunciation": "yoo LOO-tem",
+        "meaning": "Please / You're welcome"
+      },
+      {
+        "phrase": "Me falni",
+        "pronunciation": "meh FAHL-nee",
+        "meaning": "Excuse me / Sorry"
+      },
+      {
+        "phrase": "A flisni anglisht?",
+        "pronunciation": "ah FLEES-nee ang-LEESHT",
+        "meaning": "Do you speak English?"
+      },
+      {
+        "phrase": "Sa kushton?",
+        "pronunciation": "sah koosh-TOHN",
+        "meaning": "How much does it cost?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Tosk Albanian",
+        "regions": [
+          "Southern Albania",
+          "Official standard"
+        ],
+        "speakers": "3 million",
+        "description": "Official standard Albanian based on southern dialect, used in education and media"
+      },
+      {
+        "name": "Gheg Albanian",
+        "regions": [
+          "Northern Albania",
+          "Kosovo"
+        ],
+        "speakers": "2 million",
+        "description": "Northern dialect with different pronunciation and some vocabulary differences"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 45,
+        "regions": [
+          "Urban areas",
+          "Tourism sector",
+          "Business"
+        ],
+        "usefulnessForExpats": "Essential for business and widely understood in cities"
+      },
+      {
+        "name": "Italian",
+        "percentage": 30,
+        "regions": [
+          "Coastal areas",
+          "Older generation"
+        ],
+        "usefulnessForExpats": "Helpful in coastal regions and with older Albanians"
+      },
+      {
+        "name": "Greek",
+        "percentage": 15,
+        "regions": [
+          "Southern Albania",
+          "Greek minority areas"
+        ],
+        "usefulnessForExpats": "Useful in southern regions near Greek border"
+      },
+      {
+        "name": "German",
+        "percentage": 10,
+        "regions": [
+          "Urban areas",
+          "Diaspora returnees"
+        ],
+        "usefulnessForExpats": "Limited but growing due to Albanian diaspora in Germany"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo Albanian",
+        "description": "Free language learning app with Albanian course",
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Beginners",
+          "Basic vocabulary",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "University of Tirana Language Center",
+        "description": "Formal Albanian language courses for foreigners",
+        "cost": "€200-400 per semester",
+        "bestFor": [
+          "Serious learners",
+          "Academic credit",
+          "Structured learning"
+        ]
+      },
+      {
+        "type": "Online",
+        "name": "Learn Albanian Online",
+        "description": "Comprehensive online Albanian learning platform",
+        "cost": "€15-30 per month",
+        "bestFor": [
+          "Self-paced learning",
+          "Grammar focus",
+          "Cultural context"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language Exchange Groups",
+        "description": "Informal groups where locals and expats practice languages",
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Cultural immersion",
+          "Making friends"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Official Language Requirements",
+        "content": [
+          "Albanian required for government employment",
+          "Legal documents must be in Albanian",
+          "Court proceedings conducted in Albanian"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Albania recognizes both civil and religious marriages. Foreign marriages are valid if legal in the country of origin. The process is straightforward for foreigners with proper documentation.",
+    "legal_notes": [
+      {
+        "title": "Marriage Requirements",
+        "content": [
+          "Both parties must be 18 years or older",
+          "Civil ceremony is legally required",
+          "Divorce decree required if previously married",
+          "Medical certificate may be required"
+        ],
+        "links": []
+      },
+      {
+        "title": "Foreign Marriage Recognition",
+        "content": [
+          "Foreign marriages recognized if valid in country of origin",
+          "Documents must be apostilled and translated",
+          "Registration with Albanian authorities recommended"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years of marriage to Albanian citizen",
+    "naturalization_requirements": [
+      "Continuous residence in Albania for 3 years",
+      "Basic knowledge of Albanian language",
+      "Clean criminal record",
+      "Proof of integration into Albanian society",
+      "Financial stability"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized, especially in EU countries and US",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificate with apostille",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "Must be recent (within 6 months)"
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "Certificate proving single status or divorce decree",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "Within 3 months of issue"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport with at least 6 months validity",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Medical Certificate",
+        "description": "Health certificate from authorized medical facility",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": true,
+        "expiration_period": "Within 30 days"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate all required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "€150-300",
+          "location": "Home country and Albania",
+          "documents_needed": [
+            "Birth certificate with apostille",
+            "Single status certificate",
+            "Passport copies"
+          ]
+        },
+        {
+          "name": "Document Translation",
+          "description": "Translate documents to Albanian by certified translator",
+          "estimated_time": "3-5 days",
+          "estimated_cost": "€100-200",
+          "location": "Albania",
+          "documents_needed": [
+            "All foreign documents"
+          ]
+        },
+        {
+          "name": "Civil Registry Application",
+          "description": "Submit marriage application to local civil registry",
+          "estimated_time": "1 day",
+          "estimated_cost": "€50-100",
+          "location": "Local civil registry office",
+          "documents_needed": [
+            "All translated and authenticated documents"
+          ]
+        },
+        {
+          "name": "Waiting Period",
+          "description": "Mandatory waiting period for publication of banns",
+          "estimated_time": "10 days",
+          "estimated_cost": "€0",
+          "location": "N/A",
+          "documents_needed": []
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Official civil marriage ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "€100-300",
+          "location": "Civil registry office or approved venue",
+          "documents_needed": [
+            "Marriage license",
+            "Two witnesses",
+            "Identity documents"
+          ]
+        },
+        {
+          "name": "Marriage Certificate",
+          "description": "Obtain official marriage certificate",
+          "estimated_time": "1-2 weeks",
+          "estimated_cost": "€20-50",
+          "location": "Civil registry office",
+          "documents_needed": [
+            "Completed marriage ceremony"
+          ]
+        }
+      ],
+      "total_estimated_time": "5-7 weeks",
+      "total_estimated_cost": "€420-950"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Muslim (Sunni and Bektashi)",
+        "Orthodox Christian",
+        "Catholic",
+        "Protestant"
+      ],
+      "notes": "Civil ceremony is legally required; religious ceremony can follow but has no legal effect"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Notarization required",
+        "Both parties must have legal representation",
+        "Full financial disclosure required"
+      ],
+      "notes": "Prenuptial agreements are enforceable under Albanian law with proper execution"
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is generally joint property",
+      "separate_property": "Property owned before marriage remains separate unless commingled",
+      "inheritance": "Surviving spouse has legal inheritance rights under Albanian law"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family Reunification Permit",
+      "duration": "1 year initially, renewable",
+      "extension_options": [
+        "Annual renewals for first 5 years",
+        "Permanent residence after 5 years",
+        "Citizenship after 3 years of marriage"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of genuine relationship",
+        "Financial support evidence",
+        "Medical examination",
+        "Clean criminal record",
+        "Proof of accommodation"
+      ]
+    },
+    "divorce_information": {
+      "process": "Court proceedings through family court system",
+      "grounds": [
+        "Mutual consent",
+        "Irretrievable breakdown of marriage",
+        "Adultery",
+        "Abandonment",
+        "Domestic violence"
+      ],
+      "property_division": "Equitable distribution based on contributions and circumstances",
+      "child_custody": "Best interests of the child standard, joint custody preferred"
+    }
+  },
+  "media": {
+    "summary": "Albania has a diverse media landscape with both traditional and digital outlets. Press freedom has improved significantly, though political influence and economic pressures remain challenges.",
+    "media_landscape_overview": "Mix of public, private, and international media with growing digital presence",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Improving press freedom with some political and economic pressures on media outlets",
+      "source": "Freedom House 2023"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Top Channel",
+        "type": "television",
+        "language": [
+          "Albanian"
+        ],
+        "website": "https://www.top-channel.tv",
+        "description": "Leading private television station with news and entertainment",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Broadcast TV",
+          "Online streaming",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Klan TV",
+        "type": "television",
+        "language": [
+          "Albanian"
+        ],
+        "website": "https://www.klankosova.tv",
+        "description": "Popular private television channel with diverse programming",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "Broadcast TV",
+          "Online streaming"
+        ]
+      },
+      {
+        "name": "Radio Tirana",
+        "type": "radio",
+        "language": [
+          "Albanian",
+          "English"
+        ],
+        "website": "https://www.rtsh.al",
+        "description": "Public radio broadcaster with international service",
+        "coverage": "national",
+        "ownership": "Public",
+        "political_leaning": "state-owned",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "FM Radio",
+          "Online streaming",
+          "Shortwave"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Albanian Daily News",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.albaniandailynews.com",
+        "description": "English-language daily covering Albanian and regional news",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Website",
+          "Email newsletter"
+        ]
+      },
+      {
+        "name": "Exit News",
+        "type": "online",
+        "language": [
+          "English",
+          "Albanian"
+        ],
+        "website": "https://exit.al",
+        "description": "Independent news portal with English content",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "independent",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Website",
+          "Social media"
+        ]
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Tirana",
+        "description": "Capital region with concentration of national media",
+        "local_outlets": [
+          {
+            "name": "Tirana Times",
+            "type": "newspaper",
+            "language": [
+              "Albanian"
+            ],
+            "website": "https://www.tiranatimes.com",
+            "description": "Local newspaper covering Tirana metropolitan area",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 7
+          }
+        ]
+      },
+      {
+        "region_name": "Durrës",
+        "description": "Coastal region with local media focus",
+        "local_outlets": [
+          {
+            "name": "Durrës Observer",
+            "type": "newspaper",
+            "language": [
+              "Albanian"
+            ],
+            "website": "https://www.durresobserver.al",
+            "description": "Local newspaper covering Durrës and coastal region",
+            "coverage": "local",
+            "ownership": "Private",
+            "expat_relevance": 6
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Albania",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat-albania.com",
+        "description": "Online platform for expats living in Albania",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "Website",
+          "Social media",
+          "Newsletter"
+        ]
+      },
+      {
+        "name": "Living in Albania Facebook Group",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.facebook.com/groups/livinginalbania",
+        "description": "Active Facebook community for expats and locals",
+        "coverage": "national",
+        "ownership": "Community",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Facebook"
+        ]
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Top Channel Facebook",
+          "type": "online",
+          "language": [
+            "Albanian"
+          ],
+          "website": "https://www.facebook.com/TopChannelAlbania",
+          "description": "Social media presence of leading TV station",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 6
+        },
+        {
+          "name": "Exit News Facebook",
+          "type": "online",
+          "language": [
+            "English",
+            "Albanian"
+          ],
+          "website": "https://www.facebook.com/exit.al",
+          "description": "Independent news portal's social media",
+          "coverage": "national",
+          "ownership": "Private",
+          "expat_relevance": 8
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Balkan Insight",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://balkaninsight.com",
+          "description": "Regional news covering Balkans including Albania",
+          "coverage": "regional",
+          "ownership": "Private",
+          "expat_relevance": 8
+        }
+      ],
+      "expat_forums": [
+        {
+          "title": "Expat.com Albania Forum",
+          "url": "https://www.expat.com/forum/viewforum.php?id=598",
+          "description": "Online forum for expats living in Albania"
+        },
+        {
+          "title": "Reddit r/albania",
+          "url": "https://www.reddit.com/r/albania",
+          "description": "Reddit community discussing Albanian topics"
+        },
+        {
+          "title": "Albania Expats Facebook Groups",
+          "url": "https://www.facebook.com/groups/albaniaexpats",
+          "description": "Various Facebook groups for expat community"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow multiple sources for balanced news coverage",
+      "Join expat Facebook groups for community-specific information",
+      "Use Google Translate for Albanian-language news",
+      "Subscribe to English-language newsletters",
+      "Follow international news outlets for regional context"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Laws",
+        "content": [
+          "Press freedom protected by constitution",
+          "Defamation laws exist but enforcement varies",
+          "Media ownership transparency requirements"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Albania has a growing expat community, particularly in Tirana and coastal areas. Social opportunities range from informal gatherings to organized business networking events.",
+    "legal_notes": [
+      {
+        "title": "Assembly Rights",
+        "content": [
+          "Freedom of assembly is protected by constitution",
+          "Large public gatherings may require permits",
+          "Private gatherings generally unrestricted"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Primary platform for expat community organization and event planning",
+        "url": "https://www.facebook.com",
+        "popularity_score": 10,
+        "language_requirements": [
+          "English",
+          "Albanian"
+        ],
+        "typical_demographics": "All ages, international expats and locals",
+        "cost": "Free"
+      },
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "Growing platform for organized activities and professional networking",
+        "url": "https://www.meetup.com",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Professionals, younger expats, tech workers",
+        "cost": "Free to join, some events may charge"
+      },
+      {
+        "name": "WhatsApp Groups",
+        "type": "online",
+        "description": "Used for smaller group coordination and real-time communication",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English",
+          "Albanian"
+        ],
+        "typical_demographics": "Close-knit communities and interest groups",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Blloku District, Tirana",
+        "type": "offline",
+        "description": "Trendy area with cafes, bars, and restaurants popular for meetups",
+        "popularity_score": 9,
+        "typical_demographics": "Young professionals, expats, locals"
+      },
+      {
+        "name": "Grand Park of Tirana",
+        "type": "offline",
+        "description": "Large park area suitable for outdoor activities and gatherings",
+        "popularity_score": 7,
+        "typical_demographics": "Families, fitness groups, outdoor enthusiasts"
+      },
+      {
+        "name": "Durrës Waterfront",
+        "type": "offline",
+        "description": "Coastal area popular for beach activities and social events",
+        "popularity_score": 8,
+        "typical_demographics": "Beach lovers, summer residents, tourists"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Tirana Expat Coffee Meetup",
+        "frequency": "Weekly",
+        "description": "Informal coffee meetups for expats to share information and socialize",
+        "typical_attendance": "15-25 people",
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Blloku",
+          "Center of Tirana"
+        ],
+        "cost_range": "€3-8 per person"
+      },
+      {
+        "name": "Albania Business Network",
+        "frequency": "Monthly",
+        "description": "Professional networking event for business community",
+        "typical_attendance": "30-50 people",
+        "links": [
+          {
+            "title": "Albania Business Network",
+            "url": "https://www.facebook.com/groups/albaniabusinessnetwork",
+            "description": "Facebook group for business networking"
+          }
+        ],
+        "neighborhoods": [
+          "Tirana Center"
+        ],
+        "cost_range": "€10-20 per event"
+      },
+      {
+        "name": "Language Exchange Tirana",
+        "frequency": "Bi-weekly",
+        "description": "Language exchange events for practicing Albanian, English, and other languages",
+        "typical_attendance": "20-40 people",
+        "platforms": [
+          "Facebook",
+          "Meetup.com"
+        ],
+        "neighborhoods": [
+          "Blloku",
+          "University area"
+        ],
+        "cost_range": "€5-10 per person"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Expats in Albania",
+        "focus": [
+          "General expat support",
+          "Social activities",
+          "Information sharing",
+          "Cultural integration"
+        ],
+        "size": "500+ members",
+        "established": "2018",
+        "description": "Main Facebook group for expats living in Albania",
+        "links": [
+          {
+            "title": "Facebook Group",
+            "url": "https://www.facebook.com/groups/expatsinalbania",
+            "description": "Primary online community"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "WhatsApp"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Digital Nomads Albania",
+        "focus": [
+          "Remote work",
+          "Co-working",
+          "Tech networking",
+          "Startup community"
+        ],
+        "size": "200+ members",
+        "established": "2020",
+        "description": "Community for digital nomads and remote workers in Albania",
+        "links": [
+          {
+            "title": "Facebook Group",
+            "url": "https://www.facebook.com/groups/digitalnomadsalbania",
+            "description": "Online community for remote workers"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Slack",
+          "Discord"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Tirana International Club",
+        "focus": [
+          "Cultural exchange",
+          "Social activities",
+          "Community service"
+        ],
+        "size": "100+ members",
+        "established": "2015",
+        "description": "International community club promoting cultural exchange",
+        "membership_requirements": "Open to all nationalities",
+        "typical_activities": [
+          "Monthly social events",
+          "Cultural celebrations",
+          "Volunteer activities",
+          "Educational workshops"
+        ],
+        "links": [
+          {
+            "title": "Facebook Page",
+            "url": "https://www.facebook.com/tiranainternationalclub",
+            "description": "Official Facebook page"
+          }
+        ],
+        "language_requirements": [
+          "English",
+          "Albanian"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Albania Tech Community",
+        "industry": "Technology and IT",
+        "description": "Network for tech professionals and entrepreneurs",
+        "key_organizations": [
+          {
+            "name": "STIKK (Albanian Association of ICT)",
+            "type": "Professional Association",
+            "description": "Main ICT industry association",
+            "links": [
+              {
+                "title": "STIKK Website",
+                "url": "https://www.stikk.org.al",
+                "description": "Official website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks Tirana",
+            "frequency": "Monthly",
+            "description": "Technical presentations and networking for IT professionals",
+            "typical_attendance": "50-100 people",
+            "cost_range": "Free"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Easy - open to all skill levels"
+      },
+      {
+        "name": "Tourism Industry Network",
+        "industry": "Tourism and Hospitality",
+        "description": "Network for tourism professionals and business owners",
+        "key_organizations": [
+          {
+            "name": "Albanian Tourism Association",
+            "type": "Industry Association",
+            "description": "Main tourism industry body",
+            "links": [
+              {
+                "title": "ATA Website",
+                "url": "https://www.albaniantourism.com",
+                "description": "Industry association website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tourism Forum Albania",
+            "frequency": "Quarterly",
+            "description": "Industry forum for tourism professionals",
+            "typical_attendance": "100-200 people",
+            "cost_range": "€20-50"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate - industry experience helpful"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Strong emphasis on personal relationships and trust",
+        "Family and honor are highly valued",
+        "Hospitality is central to Albanian culture",
+        "Business often conducted through personal connections"
+      ],
+      "etiquette_tips": [
+        "Always greet people warmly and personally",
+        "Accept offered hospitality graciously",
+        "Show respect for family and elders",
+        "Be patient with slower pace of decision-making"
+      ],
+      "common_misconceptions": [
+        "That Albania is unsafe or unstable",
+        "That English is not widely spoken",
+        "That the country lacks modern amenities",
+        "That business culture is entirely informal"
+      ],
+      "friendship_formation": "Through repeated social interactions, shared meals, and mutual introductions",
+      "business_networking": "Relationship-based with emphasis on trust and personal connections"
+    },
+    "city_specific_info": [
+      {
+        "city": "Tirana",
+        "description": "Capital city with largest expat community and most networking opportunities",
+        "popular_areas": [
+          "Blloku",
+          "Center",
+          "Grand Park area"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, standard urban precautions apply",
+        "transportation_tips": "Walking distance for most venues, taxis readily available"
+      },
+      {
+        "city": "Durrës",
+        "description": "Coastal city popular with expats seeking beach lifestyle",
+        "popular_areas": [
+          "Waterfront",
+          "City center",
+          "Beach areas"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe, tourist-friendly",
+        "transportation_tips": "Car recommended for flexibility, good bus connections to Tirana"
+      },
+      {
+        "city": "Sarandë",
+        "description": "Southern coastal city with growing expat community",
+        "popular_areas": [
+          "Waterfront promenade",
+          "Old town",
+          "Beach areas"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe, relaxed atmosphere",
+        "transportation_tips": "Walkable city center, car useful for exploring region"
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer (June-August) brings influx of diaspora and tourists",
+      "Winter months may have fewer outdoor events",
+      "Spring and fall are ideal for outdoor activities",
+      "Holiday seasons see increased social activities"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Good opportunities for language exchange, especially Albanian-English",
+      "options": [
+        "Formal language exchange meetups",
+        "University student partnerships",
+        "Conversation cafes",
+        "Online language exchange platforms"
+      ],
+      "platforms": [
+        "Facebook groups",
+        "University bulletin boards",
+        "Meetup.com"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Albania Retirees Network",
+          "focus": [
+            "Retirement planning",
+            "Healthcare information",
+            "Social activities",
+            "Cost of living tips"
+          ],
+          "size": "150+ members",
+          "established": "2019",
+          "description": "Network for retirees and those planning retirement in Albania",
+          "membership_requirements": "Age 50+ or planning retirement",
+          "typical_activities": [
+            "Monthly coffee meetings",
+            "Healthcare seminars",
+            "Cultural excursions",
+            "Legal and financial workshops"
+          ],
+          "links": [
+            {
+              "title": "Facebook Group",
+              "url": "https://www.facebook.com/groups/albaniaretireesnetwork",
+              "description": "Online community for retirees"
+            }
+          ]
+        }
+      ],
+      "activities": [
+        "Walking groups in parks and coastal areas",
+        "Cultural site visits and tours",
+        "Health and wellness activities",
+        "Volunteer opportunities with local charities",
+        "Gardening and outdoor activities"
+      ],
+      "considerations": [
+        "Healthcare system quality and accessibility",
+        "Language barriers for complex services",
+        "Banking and financial services for foreigners",
+        "Seasonal weather variations"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Albania",
+          "focus": [
+            "Family activities",
+            "School information",
+            "Childcare",
+            "Parenting support"
+          ],
+          "size": "200+ families",
+          "established": "2017",
+          "description": "Support network for expat families with children",
+          "membership_requirements": "Families with children",
+          "typical_activities": [
+            "Playdates",
+            "School events",
+            "Family outings",
+            "Educational activities"
+          ],
+          "links": [
+            {
+              "title": "Facebook Group",
+              "url": "https://www.facebook.com/groups/familiesinalbania",
+              "description": "Online community for expat families"
+            }
+          ]
+        }
+      ],
+      "activities": [
+        "Beach days and outdoor activities",
+        "Children's sports and activities",
+        "Educational museum visits",
+        "Holiday celebrations and cultural events",
+        "Parenting workshops and support groups"
+      ],
+      "considerations": [
+        "International school options and quality",
+        "Healthcare for children and pediatric services",
+        "Extracurricular activity availability",
+        "Safe play areas and family-friendly venues"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Albania",
+    "summary": "Albania offers attractive real estate opportunities for foreigners with no restrictions on property ownership. The market is growing rapidly with good value for money, especially in coastal and urban areas.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leases available",
+        "Renewable lease agreements",
+        "Commercial leases 10-25 years"
+      ],
+      "renewal_options": [
+        "Automatic renewal clauses possible",
+        "Negotiated renewals",
+        "Market rate adjustments"
+      ],
+      "notes": [
+        "Leasehold less common than freehold",
+        "Commercial properties often leased",
+        "Residential leases typically shorter term"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership",
+        "content": [
+          "No restrictions on foreign property ownership",
+          "Same rights as Albanian citizens",
+          "Property can be inherited and transferred freely"
+        ],
+        "links": []
+      },
+      {
+        "title": "Legal Requirements",
+        "content": [
+          "Property registration mandatory",
+          "Notarized purchase contracts required",
+          "Tax obligations for property owners"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "€800-2,500 per sqm",
+        "notes": [
+          "Most common property type",
+          "New developments offer modern amenities",
+          "Older Soviet-era buildings available at lower prices"
+        ],
+        "suitable_for": [
+          "First-time buyers",
+          "Investors",
+          "City living"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House/Villa",
+        "typical_size_range": "100-500 sqm",
+        "average_price_range": "€80,000-500,000",
+        "notes": [
+          "Popular in suburban and coastal areas",
+          "Often include gardens and parking",
+          "Traditional and modern styles available"
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees",
+          "Luxury buyers"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Commercial Property",
+        "typical_size_range": "50-1000 sqm",
+        "average_price_range": "€1,000-3,000 per sqm",
+        "notes": [
+          "Growing demand in urban areas",
+          "Tourism-related properties popular",
+          "Office spaces in high demand"
+        ],
+        "suitable_for": [
+          "Business investors",
+          "Commercial developers"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Land",
+        "typical_size_range": "500-10,000 sqm",
+        "average_price_range": "€20-200 per sqm",
+        "notes": [
+          "Development potential varies by location",
+          "Coastal land commands premium prices",
+          "Agricultural land available at lower prices"
+        ],
+        "suitable_for": [
+          "Developers",
+          "Agricultural investors",
+          "Long-term investment"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Tirana",
+        "description": "Capital city with strong rental market and appreciation potential",
+        "average_price_per_sqm": 1500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Healthcare facilities",
+          "Shopping centers",
+          "Cultural attractions",
+          "Business district"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Durrës",
+        "description": "Coastal city with beach access and good transport links",
+        "average_price_per_sqm": 1200,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beach access",
+          "Port facilities",
+          "Historical sites",
+          "Restaurants and cafes",
+          "Train connection to Tirana"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Sarandë",
+        "description": "Southern coastal resort town popular with retirees",
+        "average_price_per_sqm": 1000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beautiful beaches",
+          "Greek border proximity",
+          "Tourism infrastructure",
+          "Restaurants and nightlife",
+          "Archaeological sites"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      },
+      {
+        "name": "Vlorë",
+        "description": "Coastal city with university and growing expat community",
+        "average_price_per_sqm": 900,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "University town",
+          "Beach access",
+          "Historical significance",
+          "Growing tourism sector",
+          "Cultural events"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": false,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Hire Albanian lawyer",
+        "Property title verification",
+        "Negotiate purchase price",
+        "Sign preliminary contract",
+        "Obtain financing (if needed)",
+        "Complete due diligence",
+        "Sign final purchase contract",
+        "Transfer funds and complete payment",
+        "Register property with authorities"
+      ],
+      "typical_timeframe": "1-3 months",
+      "required_documents": [
+        "Passport and identification",
+        "Proof of funds",
+        "Bank statements",
+        "Property title documents",
+        "Purchase contract",
+        "Tax clearance certificate"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 0.5
+        },
+        {
+          "description": "Property transfer tax",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Real estate agent commission",
+          "approximate_percentage": 3
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30% for residents, 30-50% for non-residents",
+      "interest_rates": "4-8% annually",
+      "term_lengths": [
+        "10 years",
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to foreigners",
+        "Proof of income required",
+        "Property serves as collateral",
+        "Some international banks provide financing"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "90 days visa-free for many countries",
+        "requirements": [
+          "Valid passport",
+          "Proof of accommodation",
+          "Return ticket"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Sufficient for property viewing and purchase"
+        ]
+      },
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1 year renewable",
+        "requirements": [
+          "Property ownership or rental agreement",
+          "Proof of financial means",
+          "Clean criminal record",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Property ownership can support residence application"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.05,
+      "capital_gains_tax": 15,
+      "rental_income_tax": 15,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "Property tax very low compared to EU standards",
+        "Capital gains tax applies to profits from sale",
+        "Rental income taxed as regular income",
+        "No inheritance tax for direct family members"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Albania Property Group",
+        "website": "https://www.albaniapropertygroup.com",
+        "contact": "info@albaniapropertygroup.com",
+        "email": "info@albaniapropertygroup.com",
+        "phone": "+355 4 2274 611",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Residential properties",
+          "Commercial real estate",
+          "Investment properties",
+          "Property management"
+        ],
+        "languages_spoken": [
+          "Albanian",
+          "English",
+          "Italian"
+        ],
+        "years_in_business": 12,
+        "client_reviews": {
+          "rating": 4.3,
+          "count": 89
+        }
+      },
+      {
+        "name": "Tirana Real Estate",
+        "website": "https://www.tiranarealestate.com",
+        "contact": "sales@tiranarealestate.com",
+        "email": "sales@tiranarealestate.com",
+        "phone": "+355 4 2250 123",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Luxury properties",
+          "New developments",
+          "Expat services",
+          "Legal assistance"
+        ],
+        "languages_spoken": [
+          "Albanian",
+          "English",
+          "German"
+        ],
+        "years_in_business": 8,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 156
+        }
+      }
+    ],
+    "currency": "EUR",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Legal terminology in contracts",
+        "Property registration procedures",
+        "Local real estate terminology"
+      ],
+      "tips": [
+        "Hire English-speaking lawyer",
+        "Use established real estate agents",
+        "Request document translations",
+        "Join expat property groups for advice"
+      ]
+    },
+    "additional_resources": [
+      {
+        "title": "Albanian Property Registry",
+        "url": "https://www.zrpp.gov.al",
+        "description": "Official property registration authority"
+      },
+      {
+        "title": "Ministry of Finance and Economy",
+        "url": "https://www.financa.gov.al",
+        "description": "Tax information and regulations"
+      },
+      {
+        "title": "Expat Property Forums",
+        "url": "https://www.expat.com/forum/viewforum.php?id=598",
+        "description": "Community discussions on property buying"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Albania",
+    "summary": "Albania has a developing transportation infrastructure with improving road networks. Public transport is limited but growing, while car rental and taxis are popular options for expats.",
+    "majorCities": [
+      {
+        "name": "Tirana",
+        "transportationQuality": "Best public transport in the country with buses and taxis",
+        "uniqueFeatures": [
+          "Central bus station",
+          "Bike sharing system",
+          "Pedestrian-friendly city center"
+        ]
+      },
+      {
+        "name": "Durrës",
+        "transportationQuality": "Good connections to Tirana, limited local transport",
+        "uniqueFeatures": [
+          "Train connection to Tirana",
+          "Port facilities",
+          "Coastal road access"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "City Buses",
+        "type": "bus",
+        "coverage": [
+          "Tirana",
+          "Major urban areas"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Bus cards"
+        ],
+        "fareEstimates": {
+          "basic": "€0.30-0.50",
+          "daily": "Not available",
+          "monthly": "€15-25"
+        },
+        "accessibility": "Limited wheelchair accessibility",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Buses can be crowded during peak hours",
+          "Have exact change ready",
+          "Routes may change without notice",
+          "Limited English signage"
+        ]
+      },
+      {
+        "name": "Tirana-Durrës Train",
+        "type": "train",
+        "coverage": [
+          "Tirana to Durrës"
+        ],
+        "operatingHours": "6:00 AM - 8:00 PM",
+        "paymentOptions": [
+          "Cash only"
+        ],
+        "fareEstimates": {
+          "basic": "€1.50"
+        },
+        "accessibility": "Not wheelchair accessible",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Scenic route along countryside",
+          "Limited frequency (few times per day)",
+          "Basic facilities",
+          "Popular with locals"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Speed Taxi",
+        "availability": [
+          "Tirana",
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit card"
+        ],
+        "averageCost": "€3-15 for city trips",
+        "apps": [
+          {
+            "title": "Speed Taxi app",
+            "url": "https://speedtaxi.al",
+            "description": "Taxi booking app"
+          }
+        ],
+        "requirementsForUse": [
+          "Phone booking recommended",
+          "Albanian phone number helpful"
+        ],
+        "tips": [
+          "Negotiate fare in advance",
+          "Taxis don't use meters",
+          "Higher rates for tourists",
+          "Available 24/7 in Tirana"
+        ]
+      },
+      {
+        "name": "Traditional Taxis",
+        "availability": [
+          "Nationwide"
+        ],
+        "paymentOptions": [
+          "Cash primarily"
+        ],
+        "averageCost": "€5-20 for intercity trips",
+        "apps": [],
+        "requirementsForUse": [
+          "Phone booking for longer trips",
+          "Negotiate fare beforehand"
+        ],
+        "tips": [
+          "More expensive than public transport",
+          "Reliable for airport transfers",
+          "Drivers may not speak English",
+          "Tip not expected but appreciated"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit required",
+          "Valid home country license",
+          "Minimum age 18"
+        ],
+        "residents": [
+          "Albanian driving license required after 1 year",
+          "Written and practical test required",
+          "Medical certificate needed"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Good main roads, some rural roads in poor condition",
+      "trafficLevels": "Moderate in cities, light in rural areas",
+      "parkingAvailability": "Limited in city centers, good in suburbs",
+      "fuelCost": "€1.30-1.50 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Europcar",
+          "Local companies"
+        ],
+        "averageCosts": "€25-50 per day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Drive defensively, local driving can be unpredictable",
+        "Watch for pedestrians and animals on roads",
+        "Mountain roads can be challenging",
+        "GPS may not be accurate in rural areas",
+        "Carry cash for tolls and parking"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Bus",
+          "routes": [
+            "Tirana-Durrës",
+            "Tirana-Vlorë",
+            "Tirana-Sarandë"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Central Bus Station Tirana",
+              "url": "https://www.tirana.gov.al",
+              "description": "Main bus terminal for intercity travel"
+            }
+          ],
+          "averageCost": "€3-15 depending on distance",
+          "comfort": "Basic to moderate",
+          "duration": "1-6 hours depending on destination"
+        },
+        {
+          "type": "Rental Car",
+          "routes": [
+            "Nationwide"
+          ],
+          "bookingOptions": [
+            {
+              "title": "Car Rental Companies",
+              "url": "https://www.rentalcars.com",
+              "description": "International and local car rental"
+            }
+          ],
+          "averageCost": "€25-50 per day",
+          "comfort": "High",
+          "duration": "Flexible"
+        },
+        {
+          "type": "Private Transfer",
+          "routes": [
+            "Point-to-point"
+          ],
+          "bookingOptions": [],
+          "averageCost": "€50-150 depending on distance",
+          "comfort": "High",
+          "duration": "Direct routes"
+        }
+      ],
+      "tips": [
+        "Book buses in advance during summer season",
+        "Car rental gives maximum flexibility",
+        "Private transfers good for airport connections",
+        "Mountain roads may be closed in winter"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Rental car for maximum flexibility",
+        "Taxis for city travel",
+        "Buses for budget intercity travel",
+        "Private transfers for comfort"
+      ],
+      "costEfficiency": "Buses most economical, cars most convenient",
+      "safetyTips": [
+        "Always wear seatbelts",
+        "Avoid driving at night on mountain roads",
+        "Keep doors locked in urban areas",
+        "Have emergency contact numbers",
+        "Carry first aid kit"
+      ],
+      "accessibilityNotes": "Limited wheelchair-accessible options, advance planning required"
+    },
+    "seasonalConsiderations": [
+      "Winter weather may affect mountain roads",
+      "Summer brings increased traffic to coastal areas",
+      "Spring and fall ideal for road trips",
+      "Holiday periods see increased bus demand"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Requirements",
+        "content": [
+          "International driving permit mandatory for tourists",
+          "Insurance required for all vehicles",
+          "Speed limits strictly enforced"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Mediterranean climate with continental influences.",
+    "climate_classification": "Mediterranean (Csa) and Continental (Dfb)",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 22,
+          "average_low_celsius": 12,
+          "average_high_fahrenheit": 72,
+          "average_low_fahrenheit": 54
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 80,
+          "evening_percent": 60
+        },
+        "description": "Mild temperatures with increasing rainfall.",
+        "expat_considerations": [
+          "Perfect time for outdoor activities",
+          "Fewer tourists",
+          "Pleasant temperatures"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 32,
+          "average_low_celsius": 22,
+          "average_high_fahrenheit": 90,
+          "average_low_fahrenheit": 72
+        },
+        "precipitation": {
+          "average_mm": 40,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 65,
+          "morning_percent": 70,
+          "evening_percent": 60
+        },
+        "description": "Hot and dry with plenty of sunshine.",
+        "expat_considerations": [
+          "Air conditioning recommended",
+          "Beach season",
+          "High tourist season"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 24,
+          "average_low_celsius": 14,
+          "average_high_fahrenheit": 75,
+          "average_low_fahrenheit": 57
+        },
+        "precipitation": {
+          "average_mm": 120,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 85,
+          "evening_percent": 65
+        },
+        "description": "Warm temperatures with increasing rainfall.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Fewer tourists",
+          "Pleasant temperatures"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 12,
+          "average_low_celsius": 4,
+          "average_high_fahrenheit": 54,
+          "average_low_fahrenheit": 39
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 11
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Mild winters with occasional snow in mountains.",
+        "expat_considerations": [
+          "Heating needed",
+          "Ski season in mountains",
+          "Good time for cultural activities"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 45,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "PM2.5",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 40,
+          "primary_pollutants": [
+            "PM10",
+            "NO2"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Can be poor in major cities",
+        "Better in coastal areas"
+      ],
+      "best_regions": [
+        "Coastal areas",
+        "Mountain regions",
+        "Rural areas"
+      ],
+      "worst_regions": [
+        "Tirana",
+        "Durrës",
+        "Elbasan"
+      ]
+    },
+    "humidity_overview": "Moderate humidity year-round, higher in coastal areas.",
+    "natural_disasters": [
+      {
+        "type": "Earthquakes",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "All regions"
+        ],
+        "typical_season": [
+          "All year"
+        ],
+        "preparation_tips": [
+          "Follow local emergency procedures",
+          "Keep emergency supplies",
+          "Know evacuation routes"
+        ],
+        "emergency_resources": [
+          {
+            "title": "Albanian Civil Protection",
+            "url": "https://www.mbrojtja.gov.al/",
+            "description": "Official emergency information"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Coastal Areas",
+        "cities": [
+          "Durrës",
+          "Vlorë",
+          "Sarandë"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Mild winters, hot summers",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Less rainfall",
+          "Higher temperatures",
+          "More sunshine"
+        ]
+      },
+      {
+        "region": "Inland Areas",
+        "cities": [
+          "Tirana",
+          "Elbasan",
+          "Korçë"
+        ],
+        "climate_type": "Continental",
+        "description": "More extreme temperatures",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "More rainfall",
+          "Colder winters",
+          "Hotter summers"
+        ]
+      },
+      {
+        "region": "Mountain Areas",
+        "cities": [
+          "Theth",
+          "Valbonë",
+          "Kukës"
+        ],
+        "climate_type": "Alpine",
+        "description": "Cooler temperatures year-round",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Snow in winter",
+          "Cooler temperatures",
+          "More precipitation"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April to June for mild weather",
+      "September to October for pleasant temperatures",
+      "December for Christmas season"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild Climate",
+        "regions": [
+          "Tirana",
+          "Durrës",
+          "Vlorë"
+        ],
+        "why": "Moderate temperatures year-round"
+      },
+      {
+        "preference": "Coastal Living",
+        "regions": [
+          "Durrës",
+          "Vlorë",
+          "Sarandë"
+        ],
+        "why": "Beautiful Adriatic and Ionian coasts"
+      },
+      {
+        "preference": "Mountain Living",
+        "regions": [
+          "Theth",
+          "Valbonë",
+          "Kukës"
+        ],
+        "why": "Alpine climate and natural beauty"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable walking shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Light sweater"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing",
+          "Umbrella"
+        ],
+        "optional": [
+          "Sweater",
+          "Raincoat"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Sweaters",
+          "Waterproof boots"
+        ],
+        "optional": [
+          "Gloves",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot summer months",
+      "Protect against sun exposure",
+      "Be aware of pollen in spring",
+      "Consider air quality when exercising in cities"
+    ],
+    "legal_notes": [
+      {
+        "title": "Climate Change Impact",
+        "content": [
+          "Rising temperatures",
+          "More frequent extreme weather",
+          "Changing rainfall patterns"
+        ],
+        "links": [
+          {
+            "title": "Albanian Meteorological Service",
+            "url": "https://www.meteo.gov.al/",
+            "description": "Official climate change information"
+          }
+        ]
+      }
+    ]
+  }
+}

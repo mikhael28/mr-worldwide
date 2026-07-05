@@ -1,0 +1,2915 @@
+{
+  "country_code": "EG",
+  "country": "Egypt",
+  "banking": {
+    "country_code": "EG",
+    "country": "Egypt",
+    "summary": "The banking system in Egypt is well-developed, with a mix of local and international banks offering a variety of services. Expats can open accounts with relative ease, although documentation requirements are strict. English is commonly used in major banks, especially in areas with a high expat population.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Savings Account"
+        ],
+        "additional_documents": [
+          "Proof of address in Egypt"
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Employment contract"
+        ]
+      },
+      {
+        "visa_type": "Residency Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-currency Account"
+        ],
+        "additional_documents": [
+          "Residency permit"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Visa",
+      "Proof of address",
+      "Tax Identification Number"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "أود فتح حساب مصرفي.",
+          "pronunciation": "Awad fath hisab masrafi."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "ما هي الرسوم؟",
+          "pronunciation": "Ma hiya alrusum?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours are typically Sunday to Thursday, 9 AM to 2 PM.",
+      "It is common to be offered tea or coffee during banking appointments.",
+      "Patience is advised as processes can be slower than in Western countries."
+    ],
+    "legal_notes": [
+      {
+        "title": "Currency Regulations",
+        "note": "Egyptian law restricts the amount of foreign currency that can be brought into or taken out of the country."
+      }
+    ],
+    "banks": [
+      {
+        "name": "National Bank of Egypt",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.nbe.com.eg",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 1000,
+          "currency": "EGP"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Zamalek",
+          "Maadi",
+          "Heliopolis"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 50,
+          "international_transfer_outgoing": 100,
+          "international_transfer_incoming": 50,
+          "atm_withdrawal_domestic": 5,
+          "atm_withdrawal_international": 20,
+          "currency": "EGP"
+        },
+        "locations": {
+          "headquarters": "Cairo",
+          "branch_locator_url": "https://www.nbe.com.eg/en/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "title": "Account Closure",
+            "note": "Accounts can be closed with a 30-day notice period."
+          }
+        ]
+      },
+      {
+        "name": "HSBC Egypt",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.com.eg",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 2000,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Multi-currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of address",
+          "Tax Identification Number"
+        ],
+        "branches_in_expat_areas": [
+          "Zamalek",
+          "Maadi",
+          "New Cairo"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 100,
+          "international_transfer_outgoing": 150,
+          "international_transfer_incoming": 75,
+          "atm_withdrawal_domestic": 10,
+          "atm_withdrawal_international": 30,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Cairo",
+          "branch_locator_url": "https://www.hsbc.com.eg/en-gb/branch-locator"
+        },
+        "legal_notes": [
+          {
+            "title": "Foreign Exchange Regulations",
+            "note": "HSBC complies with all local foreign exchange regulations."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Egyptian cuisine is a rich blend of Mediterranean and Middle Eastern flavors, characterized by the use of legumes, vegetables, and spices. It offers a variety of dishes that cater to different dietary preferences, making it accessible for expats. Dining in Egypt is a social affair, often involving family and friends.",
+    "cost_of_living": {
+      "budget_meal": "30-50 EGP",
+      "mid_range_meal": "100-200 EGP",
+      "high_end_meal": "300-600 EGP",
+      "grocery_comparison": "Groceries are generally affordable, with local products being cheaper than imported goods."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Cairo",
+        "description": "Cairo offers a cosmopolitan mix of traditional Egyptian dishes and international cuisine.",
+        "signature_dishes": [
+          {
+            "name": "Koshari",
+            "description": "A popular street food made with rice, pasta, lentils, and topped with tomato sauce and fried onions.",
+            "typical_price_range": "10-20 EGP",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Vegetarian"
+            ]
+          },
+          {
+            "name": "Fattah",
+            "description": "A celebratory dish made with layers of rice, bread, and meat, often served with a garlic vinegar sauce.",
+            "typical_price_range": "50-100 EGP"
+          }
+        ]
+      },
+      {
+        "region": "Alexandria",
+        "description": "Known for its seafood, Alexandria offers a variety of dishes that reflect its Mediterranean influence.",
+        "signature_dishes": [
+          {
+            "name": "Sayadeya",
+            "description": "A fish and rice dish cooked with onions, spices, and tomato sauce.",
+            "typical_price_range": "60-120 EGP",
+            "dietary_notes": [
+              "Contains Fish"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Lentils",
+      "Chickpeas",
+      "Fava Beans",
+      "Garlic",
+      "Onions",
+      "Tomatoes",
+      "Spices"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Baking",
+      "Stewing",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are widely available, with many traditional dishes naturally vegetarian.",
+        "common_options": [
+          "Koshari",
+          "Falafel",
+          "Foul Medames"
+        ],
+        "challenges": [
+          "Limited variety in rural areas"
+        ],
+        "tips": [
+          "Look for mezze platters which often include vegetarian items."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Vegan options are less common but can be found with some effort.",
+        "common_options": [
+          "Koshari without ghee",
+          "Salads"
+        ],
+        "challenges": [
+          "Dairy and eggs are common in many dishes"
+        ],
+        "tips": [
+          "Specify 'no dairy' when ordering."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Gluten-free options are not widely labeled, requiring careful selection.",
+        "common_options": [
+          "Grilled meats",
+          "Rice-based dishes"
+        ],
+        "challenges": [
+          "Cross-contamination in kitchens"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly to restaurant staff."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables thoroughly",
+        "Ensure meat is well-cooked"
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover",
+        "Avoid raw salads"
+      ],
+      "water_safety": "Tap water is not recommended for drinking. Use bottled or filtered water.",
+      "common_issues": [
+        "Traveler's diarrhea",
+        "Foodborne illnesses"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Al Salam International Hospital",
+          "Dar Al Fouad Hospital"
+        ],
+        "poison_control": "123"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Widely available in major cities",
+        "price_comparison": "Similar to local mid-range restaurants",
+        "notable_restaurants": [
+          {
+            "name": "Pomodoro",
+            "location": "Zamalek, Cairo",
+            "price_range": "150-300 EGP",
+            "description": "Known for authentic Italian pasta and pizza."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Asian",
+        "availability": "Available in urban areas",
+        "price_comparison": "Higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Asia Bar",
+            "location": "Maadi, Cairo",
+            "price_range": "200-400 EGP",
+            "description": "Offers a fusion of Asian dishes."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Carrefour",
+        "Spinneys",
+        "Metro"
+      ],
+      "local_markets": [
+        {
+          "name": "Khan el-Khalili",
+          "location": "Cairo",
+          "specialty": "Spices and traditional foods",
+          "operating_hours": "9 AM - 5 PM"
+        },
+        {
+          "name": "Attaba Market",
+          "location": "Cairo",
+          "specialty": "Fresh produce and meats",
+          "operating_hours": "8 AM - 6 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but at a premium price.",
+      "cost_comparison": "Local products are cheaper than imported ones.",
+      "online_options": [
+        "Otlob",
+        "Carrefour Online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Meals are often shared",
+        "Hospitality is highly valued"
+      ],
+      "tipping_practices": "10-15% is customary in restaurants.",
+      "table_manners": [
+        "Eat with the right hand",
+        "Wait for the host to start"
+      ],
+      "cultural_notes": [
+        "It is polite to accept food offered by hosts",
+        "Dress modestly when dining out"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Ramadan",
+        "foods": [
+          "Qatayef",
+          "Khoshaf",
+          "Fattah"
+        ]
+      },
+      {
+        "season": "Eid al-Adha",
+        "foods": [
+          "Roasted lamb",
+          "Baklava"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Taste of Egypt",
+        "location": "Cairo",
+        "focus": "Traditional Egyptian dishes",
+        "price_range": "200-400 EGP",
+        "languages_offered": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Otlob",
+      "Uber Eats",
+      "Talabat"
+    ]
+  },
+  "cultural": {
+    "country": "Egypt",
+    "summary": "Egypt is a country rich in cultural heritage, with a blend of ancient traditions and modern influences. Expats can immerse themselves in a variety of cultural events and festivals that reflect the country's diverse history and social customs.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic Hijri",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Revolution Day",
+        "local_name": "عيد الثورة",
+        "description": "Commemorates the Egyptian Revolution of 1952 which led to the establishment of the modern Republic of Egypt.",
+        "date": {
+          "fixed_date": "July 23",
+          "date_description": "Fixed date every year"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the beginning of modern Egypt and the end of the monarchy.",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Public speeches"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Public offices and some businesses may be closed.",
+            "Expect large crowds in public areas."
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "A religious holiday celebrated by Muslims worldwide that marks the end of Ramadan, the Islamic holy month of fasting.",
+        "date": {
+          "lunar_date": "1 Shawwal",
+          "date_description": "Determined by the sighting of the moon"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Celebrates the conclusion of Ramadan with feasting and festivities.",
+        "typical_activities": [
+          "Family gatherings",
+          "Feasting",
+          "Charity donations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect local customs and dress modestly.",
+            "Be aware of altered business hours during the holiday."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Cairo International Film Festival",
+        "local_name": "مهرجان القاهرة السينمائي الدولي",
+        "description": "An annual film festival held in Cairo, showcasing international and local films.",
+        "date": {
+          "date_description": "Held annually in November"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Promotes cultural exchange and showcases the latest in international cinema.",
+        "typical_activities": [
+          "Film screenings",
+          "Workshops",
+          "Panel discussions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "main_celebration_locations": [
+            "Cairo"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Tickets may be required for certain events.",
+            "Events are often held in English or with English subtitles."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Sham El-Nessim",
+        "local_name": "شم النسيم",
+        "description": "An ancient Egyptian holiday marking the beginning of spring, celebrated with picnics and outdoor activities.",
+        "date": {
+          "date_description": "The Monday following Coptic Easter"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the arrival of spring and renewal of life.",
+        "typical_activities": [
+          "Picnics",
+          "Outdoor gatherings",
+          "Eating traditional foods like salted fish"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Join local families in parks and public spaces.",
+            "Try traditional foods like 'feseekh' (salted fish)."
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "local_name": "رمضان",
+        "description": "The Islamic holy month of fasting, prayer, reflection, and community.",
+        "date": {
+          "lunar_date": "9th month of the Islamic calendar",
+          "date_description": "Determined by the sighting of the moon"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "A time for spiritual reflection, self-improvement, and heightened devotion and worship.",
+        "typical_activities": [
+          "Fasting from dawn to sunset",
+          "Evening prayers",
+          "Iftar meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Respect fasting practices by avoiding eating in public during daylight hours.",
+            "Participate in Iftar dinners to experience local culture."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Regulations",
+        "note": "Public holidays in Egypt may affect business hours and public transportation schedules."
+      }
+    ]
+  },
+  "education": {
+    "summary": "Egypt's education system is a mix of public, private, and international schools, offering a variety of curricula to cater to both local and expatriate families. The system is structured to provide education from kindergarten through university, with a strong emphasis on academic achievement.",
+    "structure": {
+      "levels": [
+        "Kindergarten",
+        "Primary",
+        "Preparatory",
+        "Secondary",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6 to 14",
+      "progression_path": "Students progress from primary to preparatory, then to secondary education, with options for vocational or academic tracks."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering primarily to expatriate families.",
+        "curriculum": [
+          "British",
+          "American",
+          "International Baccalaureate",
+          "French"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French",
+          "German"
+        ],
+        "age_range": "3-18",
+        "fees_range": "50,000-250,000 EGP per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance exams",
+          "Interviews"
+        ],
+        "availability": "Widely available in major cities",
+        "notable_examples": [
+          "Cairo American College",
+          "British International School in Cairo",
+          "Lycée Français du Caire"
+        ]
+      },
+      {
+        "name": "National Schools",
+        "description": "Government-run schools following the national curriculum, primarily for Egyptian students.",
+        "curriculum": [
+          "Egyptian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Arabic"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Low to no fees",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Available nationwide"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Privately funded schools offering a range of curricula, including national and international options.",
+        "curriculum": [
+          "Egyptian National Curriculum",
+          "British",
+          "American"
+        ],
+        "language_of_instruction": [
+          "Arabic",
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "20,000-150,000 EGP per year",
+        "admission_requirements": [
+          "Entrance exams",
+          "Interviews"
+        ],
+        "availability": "Available in urban areas"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "The Egyptian National Curriculum focuses on Arabic, mathematics, science, and social studies, with exams at the end of preparatory and secondary levels.",
+      "international_curricula": [
+        "British",
+        "American",
+        "International Baccalaureate",
+        "French"
+      ],
+      "language_requirements": "Arabic is mandatory in national schools; international schools offer various languages based on their curriculum.",
+      "examination_systems": [
+        "Thanaweya Amma",
+        "IGCSE",
+        "SAT",
+        "IB Diploma"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September to June",
+      "terms": [
+        "First Term: September to January",
+        "Second Term: February to June"
+      ],
+      "major_holidays": [
+        "Winter Break",
+        "Spring Break",
+        "Summer Vacation",
+        "Eid al-Fitr",
+        "Eid al-Adha"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering a wide range of undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Cairo University",
+            "Ain Shams University"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Privately funded universities offering diverse programs, often with international affiliations.",
+          "notable_examples": [
+            "American University in Cairo",
+            "German University in Cairo"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Study abroad programs",
+        "Dual degree programs"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance exams",
+        "Language proficiency tests"
+      ],
+      "visa_information": "Student visas are required for international students, with applications processed through Egyptian embassies.",
+      "scholarship_opportunities": [
+        "Government scholarships",
+        "University-specific scholarships",
+        "International scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs education",
+        "Inclusive education programs",
+        "Speech therapy"
+      ],
+      "schools": [
+        "Al Noor School for the Blind",
+        "The Learning Resource Center"
+      ],
+      "legal_rights": "The Egyptian government mandates access to education for children with disabilities, with varying levels of support."
+    },
+    "language_considerations": [
+      "Arabic is the official language, but English and French are widely used in international schools."
+    ],
+    "registration_process": [
+      "Submit application forms",
+      "Provide previous school records",
+      "Attend interviews or entrance exams"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "20,000-250,000 EGP per year for private and international schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Books",
+        "Transportation"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are often accredited by bodies such as CIS, NEASC, or the British Council."
+    ],
+    "legal_notes": [
+      {
+        "title": "Compulsory Education Law",
+        "note": "Education is compulsory for children aged 6 to 14, with penalties for non-compliance."
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Egypt's job market offers opportunities in sectors such as tourism, education, and information technology. However, the market can be competitive, and knowledge of Arabic is often beneficial. Foreigners can work in Egypt, but they typically require a work permit and a valid visa.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Secure a job offer from an Egyptian employer",
+        "Employer submits application to the Ministry of Manpower",
+        "Provide necessary documents such as passport, employment contract, and medical tests"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Medical examination",
+        "Police clearance certificate"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "500-1000 EGP",
+      "renewal_process": [
+        "Submit renewal application through employer",
+        "Provide updated documents and medical examination"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Regulations",
+          "note": "Work permits in Egypt are employer-specific and must be renewed annually."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Job offer from an Egyptian company",
+          "Approval from the Ministry of Manpower"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Visa Conditions",
+            "note": "Work visas are tied to the employer and require a valid work permit."
+          }
+        ]
+      },
+      {
+        "name": "Tourist Visa",
+        "purpose": "Tourism",
+        "eligibility": [
+          "Valid passport",
+          "Proof of accommodation",
+          "Return ticket"
+        ],
+        "duration": "30-90 days",
+        "extendable": false,
+        "work_rights": "Not permitted",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Tourist Visa Restrictions",
+            "note": "Holders of a tourist visa are not allowed to work in Egypt."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Individuals residing in Egypt for more than 183 days are considered tax residents."
+      ],
+      "income_tax_rates": "Progressive rates from 0% to 25%",
+      "tax_year": "July 1 to June 30",
+      "filing_deadlines": "April 30",
+      "tax_treaties": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "special_expat_provisions": [
+        "Expatriates may qualify for certain tax exemptions depending on their home country's treaties."
+      ],
+      "double_taxation_agreements": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Compliance",
+          "note": "Expatriates must comply with Egyptian tax laws and file annual returns if they qualify as tax residents."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension",
+        "Health insurance"
+      ],
+      "contribution_rates": "Employer: 18.75%, Employee: 11%",
+      "exemptions": [
+        "Foreigners on temporary assignments may be exempt if covered by home country social security."
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Contributions",
+          "note": "Foreign employees must contribute to the Egyptian social security system unless exempt under a bilateral agreement."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Work Visa",
+        "Freelancer Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register as a sole proprietor",
+        "Obtain a tax identification number",
+        "Register with the Chamber of Commerce"
+      ],
+      "taxation": "Subject to income tax on earnings",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "note": "Freelancers must comply with local business registration and tax requirements."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "note": "Egypt does not currently offer a specific visa for digital nomads."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "2400 EGP per month",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "Overtime paid at 135% of normal rate",
+      "paid_leave_entitlement": "21 days per year",
+      "maternity_paternity_leave": "90 days maternity leave, no statutory paternity leave",
+      "termination_rules": "Notice period of 1 month for employees with less than 10 years of service",
+      "legal_notes": [
+        {
+          "title": "Labor Law",
+          "note": "The Egyptian Labor Law governs employment rights, including working hours, leave, and termination."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreigners must have a local partner for certain business types"
+      ],
+      "company_types": [
+        "Limited Liability Company (LLC)",
+        "Joint Stock Company",
+        "Sole Proprietorship"
+      ],
+      "minimum_capital_requirements": "50,000 EGP for LLC",
+      "foreign_ownership_limits": "Up to 100% in certain sectors",
+      "legal_notes": [
+        {
+          "title": "Business Ownership",
+          "note": "Foreign investors can own up to 100% of a business in Egypt, except in restricted sectors."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Regulations",
+        "note": "Employment in Egypt is regulated by the Ministry of Manpower, which oversees work permits and labor rights."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Egypt",
+    "summary": "Egyptian etiquette is deeply rooted in cultural norms and religious practices. Understanding these customs is crucial for expats to integrate smoothly into Egyptian society.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Use a handshake with the right hand, accompanied by a warm smile.",
+          "For close friends and family, a kiss on both cheeks is common.",
+          "Use titles and last names until invited to use first names."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Always accept offers of food and drink as a sign of respect.",
+          "It is polite to bring a small gift when visiting someone's home."
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Public Behavior",
+        "practices": [
+          "Avoid public displays of affection.",
+          "Dress modestly, especially in rural areas and religious sites."
+        ],
+        "importance_level": "Important",
+        "regional_variations": [
+          {
+            "region": "Cairo",
+            "variation": "More liberal dress codes are accepted in urban areas."
+          }
+        ]
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing politics or religion critically.",
+        "severity": "Severe",
+        "context": "Social and public settings",
+        "recommendation": "Avoid these topics unless you are certain of the views of those you are speaking with."
+      },
+      {
+        "description": "Using the left hand for eating or greeting.",
+        "severity": "Moderate",
+        "context": "Dining and social interactions",
+        "recommendation": "Always use the right hand for these activities."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may not start on time.",
+        "Begin meetings with small talk before discussing business."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings, but appreciated if given.",
+        "Avoid overly expensive gifts to prevent embarrassment."
+      ],
+      "negotiation_style": [
+        "Expect lengthy negotiations and be patient.",
+        "Decisions are often made by the highest-ranking person."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Present your card with the right hand or both hands."
+      ],
+      "dress_code": "Formal business attire is expected, with suits and ties for men and conservative dresses or suits for women."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to begin eating.",
+        "Compliment the food as a sign of appreciation."
+      ],
+      "common_dishes": [
+        "Koshari",
+        "Ful Medames",
+        "Molokhia"
+      ],
+      "dining_customs": [
+        "Meals are often shared from a communal dish.",
+        "It is polite to leave a small amount of food on your plate."
+      ],
+      "tipping_practices": "Tipping is customary at 10-15% in restaurants."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "As-salamu alaykum",
+          "pronunciation": "Ah-sah-lah-moo ah-lay-koom",
+          "meaning": "Peace be upon you",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "Shook-rahn",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Dr."
+      ],
+      "tone_and_volume": "Conversations are often animated and expressive, but avoid raising your voice.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal wealth"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Informal settings"
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude or disrespectful",
+          "appropriate_use": "Avoid using"
+        }
+      ],
+      "personal_space": "Close personal space is common, but respect cues for comfort.",
+      "touching": "Men may greet with a handshake; women may greet with a nod or handshake if initiated.",
+      "eye_contact": "Direct eye contact is important, but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam",
+        "Christianity"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly and remove shoes before entering mosques.",
+        "Avoid visiting during prayer times."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1 Shawwal",
+          "significance": "Marks the end of Ramadan",
+          "public_observances": "Family gatherings and feasting"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "10 Dhu al-Hijjah",
+          "significance": "Commemorates the willingness of Ibrahim to sacrifice his son",
+          "public_observances": "Animal sacrifices and charity"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing is recommended, especially for women.",
+      "business": "Formal attire with suits for men and conservative dresses or suits for women.",
+      "religious_sites": "Modest clothing covering arms and legs; women should cover their hair.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable on private beaches, but modesty is advised in public areas.",
+      "regional_variations": [
+        {
+          "region": "Red Sea Resorts",
+          "specific_guidance": "More relaxed dress codes are accepted in tourist areas."
+        }
+      ]
+    },
+    "tipping_culture": "Tipping is expected in many service industries, including restaurants, taxis, and hotels. A tip of 10-15% is customary.",
+    "gift_giving": [
+      "Gifts are appreciated, especially when visiting someone's home.",
+      "Avoid giving alcohol unless you are sure the recipient drinks."
+    ],
+    "public_behavior": [
+      "Avoid public displays of affection.",
+      "Respect local customs and dress modestly."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering the home.",
+      "Bring a small gift, such as sweets or flowers."
+    ],
+    "regional_differences": [
+      {
+        "region": "Upper Egypt",
+        "notable_differences": [
+          "More conservative dress codes and social customs."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Behavior Laws",
+        "note": "Public indecency and disrespect towards religious practices can lead to legal consequences."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Egypt",
+    "summary": "Egypt's internet infrastructure is developing rapidly, with a mix of broadband and mobile services available. While urban areas enjoy better connectivity, rural regions may experience slower speeds and less reliable service. Expats and digital nomads will find a growing number of co-working spaces and cafes offering free Wi-Fi, particularly in major cities like Cairo and Alexandria.",
+    "introduction": "The internet landscape in Egypt is characterized by a growing demand for digital services and improved connectivity. With increasing investments in infrastructure, the country is gradually enhancing its internet speed and coverage, making it more appealing for expats and digital nomads.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "A variety of ISPs offer broadband and mobile internet services across Egypt, catering to different needs and budgets.",
+        "apps_websites": [
+          {
+            "name": "TE Data",
+            "type": "both",
+            "description": "The largest ISP in Egypt, offering a range of broadband and mobile internet services.",
+            "languages": [
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on speed and data limits.",
+            "popularity_score": 8,
+            "user_base_description": "Widely used by both locals and expats for reliable internet services.",
+            "local_alternatives": [
+              {
+                "name": "Orange Egypt",
+                "type": "both",
+                "description": "Offers competitive mobile and broadband internet packages.",
+                "languages": [
+                  {
+                    "name": "Arabic",
+                    "code": "ar",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "partial"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "popularity_score": 7,
+                "user_base_description": "Popular among mobile users for its extensive coverage.",
+                "links": {
+                  "website": "https://www.orange.com.eg",
+                  "app_store": "https://apps.apple.com/eg/app/orange/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.orange"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.tedata.net"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Internet",
+        "description": "Mobile internet is widely used in Egypt, with several providers offering extensive coverage and competitive data packages.",
+        "apps_websites": [
+          {
+            "name": "Vodafone Egypt",
+            "type": "both",
+            "description": "A leading mobile network provider offering extensive 4G coverage across Egypt.",
+            "languages": [
+              {
+                "name": "Arabic",
+                "code": "ar",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "partial"
+              }
+            ],
+            "platforms": [
+              "web",
+              "mobile"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various data plans available, including prepaid and postpaid options.",
+            "popularity_score": 9,
+            "user_base_description": "Preferred by many for its reliable service and extensive network.",
+            "local_alternatives": [
+              {
+                "name": "Etisalat Egypt",
+                "type": "both",
+                "description": "Offers competitive mobile data packages with good coverage.",
+                "languages": [
+                  {
+                    "name": "Arabic",
+                    "code": "ar",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "partial"
+                  }
+                ],
+                "pricing_model": "subscription",
+                "popularity_score": 8,
+                "user_base_description": "Known for its customer service and flexible plans.",
+                "links": {
+                  "website": "https://www.etisalat.com.eg",
+                  "app_store": "https://apps.apple.com/eg/app/etisalat/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.etisalat"
+                }
+              }
+            ],
+            "international_alternatives": [],
+            "links": {
+              "website": "https://www.vodafone.com.eg"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 54% of the population has access to the internet.",
+      "mobile_usage": "Mobile phone penetration is high, with over 90% of the population using mobile phones.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Internet speeds can vary significantly between urban and rural areas.",
+        "Public Wi-Fi is available in many cafes and co-working spaces in major cities."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Censorship",
+        "note": "The Egyptian government monitors internet activity and may block certain websites deemed inappropriate or illegal."
+      }
+    ],
+    "cultural_notes": [
+      "Social media is widely used for communication and news.",
+      "Online shopping is growing in popularity, with many local and international platforms available."
+    ],
+    "recent_trends": [
+      "Increased investment in fiber optic infrastructure to improve internet speeds.",
+      "Growing popularity of remote work and digital nomadism among young professionals."
+    ],
+    "expert_recommendations": [
+      "Consider using a VPN for privacy and to access blocked content.",
+      "Choose a reliable ISP with good customer service and coverage in your area."
+    ]
+  },
+  "language": {
+    "summary": "Arabic is the official language of Egypt, and it is widely used in all aspects of daily life, including government, media, and education. While Modern Standard Arabic is used in formal settings, Egyptian Arabic is the most commonly spoken dialect. English is also widely understood, especially in business and tourist areas, making it easier for expats to communicate.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية",
+      "nativeScript": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Abjad",
+    "writingDirection": "RTL",
+    "difficulty": "Difficult",
+    "difficultyReasoning": [
+      "Arabic uses a different script from Latin alphabets.",
+      "The language has complex grammar and pronunciation.",
+      "There are significant differences between spoken dialects and Modern Standard Arabic."
+    ],
+    "percentageOfSpeakers": 98,
+    "useInBusiness": "Arabic is the primary language used in business, but English is also widely used, especially in multinational companies and in sectors like tourism and finance.",
+    "useInTourism": "English is commonly used in the tourism industry, with many signs, menus, and guides available in English.",
+    "keyPhrases": [
+      {
+        "phrase": "As-salamu alaykum",
+        "pronunciation": "Ah-sah-lah-moo ah-lay-koom",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "Shook-rahn",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Maa as-salama",
+        "pronunciation": "Mah ah-sah-lah-mah",
+        "meaning": "Goodbye"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Egyptian Arabic",
+        "regions": [
+          "Cairo",
+          "Alexandria",
+          "Nile Delta"
+        ],
+        "speakers": "Approximately 90 million",
+        "description": "The most widely spoken dialect in Egypt, used in everyday conversation and media."
+      },
+      {
+        "name": "Sa'idi Arabic",
+        "regions": [
+          "Upper Egypt"
+        ],
+        "speakers": "Approximately 20 million",
+        "description": "Spoken in the southern regions of Egypt, with some differences from Egyptian Arabic."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 35,
+        "usefulnessForExpats": "Widely used in business and tourism, making it very useful for expats."
+      },
+      {
+        "name": "French",
+        "percentage": 3,
+        "usefulnessForExpats": "Used in some international schools and businesses, but not as common as English."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering basic Arabic courses.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Memrise",
+        "description": "Offers courses in Egyptian Arabic with a focus on vocabulary and pronunciation.",
+        "link": {
+          "url": "https://www.memrise.com",
+          "title": "Memrise"
+        },
+        "cost": "Free with premium options",
+        "bestFor": [
+          "Vocabulary building",
+          "Pronunciation practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Arab Academy",
+        "description": "Provides comprehensive online courses in Modern Standard Arabic and Egyptian Arabic.",
+        "link": {
+          "url": "https://www.arabacademy.com",
+          "title": "Arab Academy"
+        },
+        "cost": "Paid",
+        "bestFor": [
+          "Serious learners",
+          "Academic purposes"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Conversation Exchange",
+        "description": "A platform to find language exchange partners for practicing Arabic.",
+        "link": {
+          "url": "https://www.conversationexchange.com",
+          "title": "Conversation Exchange"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Speaking practice",
+          "Cultural exchange"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language in Legal Documents",
+        "note": "Official documents and legal proceedings in Egypt are conducted in Arabic. Expats may need translation services for legal matters."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in Egypt is governed by both civil and religious laws, with specific requirements for foreigners wishing to marry in the country. The process involves several legal steps and documentation, and the recognition of foreign marriages is subject to certain conditions.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "note": "Marriage in Egypt is regulated by civil law for non-Muslims and by Islamic law for Muslims. Foreigners must comply with specific legal requirements to marry in Egypt."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence in Egypt",
+      "Proficiency in Arabic",
+      "Good conduct and reputation"
+    ],
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in Egypt are generally recognized abroad, but it is advisable to check with the relevant foreign authorities for specific requirements.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of the foreigner wishing to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original or certified copy of the birth certificate.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Affidavit of Marital Status",
+        "description": "A document stating the individual's current marital status, issued by the foreigner's embassy.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, proof of divorce or spouse's death.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Obtain Affidavit of Marital Status",
+          "description": "Visit the embassy to obtain an affidavit declaring your marital status.",
+          "estimated_time": "1 day",
+          "estimated_cost": "Varies by embassy",
+          "location": "Embassy of the foreigner's country",
+          "documents_needed": [
+            "Passport"
+          ]
+        },
+        {
+          "name": "Authenticate Documents",
+          "description": "Have your documents authenticated by the Egyptian Ministry of Foreign Affairs.",
+          "estimated_time": "1-2 days",
+          "estimated_cost": "200 EGP",
+          "location": "Ministry of Foreign Affairs, Cairo",
+          "documents_needed": [
+            "Affidavit of Marital Status",
+            "Birth Certificate"
+          ]
+        },
+        {
+          "name": "Civil Marriage Ceremony",
+          "description": "Conduct the marriage ceremony at the Egyptian Ministry of Justice.",
+          "estimated_time": "1 day",
+          "estimated_cost": "500 EGP",
+          "location": "Ministry of Justice, Cairo",
+          "documents_needed": [
+            "Authenticated documents",
+            "Passports"
+          ]
+        }
+      ],
+      "total_estimated_time": "3-5 days",
+      "total_estimated_cost": "700-1000 EGP"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic",
+        "Coptic Christian"
+      ],
+      "notes": "Civil marriage is mandatory for legal recognition, but religious ceremonies can be conducted in addition."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be notarized",
+        "Both parties must agree"
+      ],
+      "notes": "Prenuptial agreements are recognized under Egyptian law but must be clearly defined and agreed upon by both parties."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property unless otherwise specified.",
+      "separate_property": "Property owned before marriage remains separate unless commingled.",
+      "inheritance": "Inheritance is governed by religious laws, with different rules for Muslims and non-Muslims."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Spouse Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of financial stability",
+        "Health insurance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce can be initiated by either party and is processed through the family court system.",
+      "grounds": [
+        "Mutual consent",
+        "Adultery",
+        "Desertion",
+        "Incompatibility"
+      ],
+      "property_division": "Property is divided according to the marriage contract and applicable laws.",
+      "child_custody": "Custody decisions are based on the best interests of the child, with a preference for the mother in early years."
+    }
+  },
+  "media": {
+    "summary": "Egypt's media landscape is diverse, with a mix of state-owned and private outlets. The government maintains significant control over media, which impacts press freedom. However, there are several English-language and expat-focused media sources available.",
+    "media_landscape_overview": "The Egyptian media landscape includes a variety of newspapers, television channels, radio stations, and online platforms. While there is a strong presence of state-owned media, private outlets also play a significant role. The government exercises control over media content, and press freedom is limited.",
+    "press_freedom_info": {
+      "rating": "Not Free",
+      "description": "Press freedom in Egypt is restricted, with significant government control over media content and operations. Journalists often face censorship and legal challenges.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Al-Ahram",
+        "type": "newspaper",
+        "language": [
+          "Arabic"
+        ],
+        "website": "http://www.ahram.org.eg",
+        "description": "One of the oldest and most widely circulated newspapers in Egypt, state-owned.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 3,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Al-Masry Al-Youm",
+        "type": "newspaper",
+        "language": [
+          "Arabic"
+        ],
+        "website": "https://www.almasryalyoum.com",
+        "description": "A leading independent newspaper known for its investigative journalism.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 4,
+        "available_platforms": [
+          "print",
+          "online"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "Nile TV International",
+        "type": "television",
+        "language": [
+          "Arabic",
+          "English",
+          "French"
+        ],
+        "website": "http://www.nileinternational.net",
+        "description": "A state-owned television channel offering news and cultural programming in multiple languages.",
+        "coverage": "international",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "television",
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Egypt Independent",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.egyptindependent.com",
+        "description": "An English-language news website providing coverage of Egyptian and regional news.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Ahram Online",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://english.ahram.org.eg",
+        "description": "The English-language version of Al-Ahram, offering news and analysis.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Cairo",
+        "description": "Cairo, as the capital, hosts a wide range of media outlets, including major newspapers and television stations.",
+        "local_outlets": [
+          {
+            "name": "Cairo Scene",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "http://www.cairoscene.com",
+            "description": "An online magazine focusing on lifestyle, culture, and events in Cairo.",
+            "coverage": "local",
+            "ownership": "Private",
+            "political_leaning": "neutral",
+            "expat_relevance": 9,
+            "available_platforms": [
+              "online"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Alexandria",
+        "description": "Alexandria has a mix of local newspapers and radio stations, catering to the city's diverse population.",
+        "local_outlets": [
+          {
+            "name": "Radio Alexandria",
+            "type": "radio",
+            "language": [
+              "Arabic"
+            ],
+            "website": "http://www.radioalexandria.com",
+            "description": "A local radio station providing news and entertainment.",
+            "coverage": "regional",
+            "ownership": "State-owned",
+            "political_leaning": "state-owned",
+            "expat_relevance": 3,
+            "available_platforms": [
+              "radio"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Cairo Expat",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://www.cairoexpat.com",
+        "description": "A website providing resources and news for expats living in Cairo.",
+        "coverage": "local",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Egypt Today",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.egypttoday.com",
+          "description": "An online magazine providing news and cultural insights about Egypt.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online",
+            "social media"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Mada Masr",
+          "type": "online",
+          "language": [
+            "English",
+            "Arabic"
+          ],
+          "website": "https://www.madamasr.com",
+          "description": "An independent online newspaper known for its investigative journalism.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center-left",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatforum.com/expats/egypt-expat-forum-expats-living-egypt/",
+          "title": "Egypt Expat Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Use a VPN to access a wider range of international news sources.",
+      "Follow multiple outlets to get a balanced view of local and international news.",
+      "Engage with local expat communities online for firsthand information and advice."
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "note": "The Egyptian government regulates media content, and outlets must comply with laws regarding national security and public order."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Egypt offers a vibrant and diverse environment for expats to connect and integrate through various social groups, networking opportunities, and community-building activities. Whether you're looking to engage with fellow expats, practice language skills, or immerse yourself in local culture, Egypt has a range of options to suit your needs.",
+    "legal_notes": [
+      {
+        "title": "Meetup Regulations",
+        "note": "Organizers of public events and meetups must comply with local regulations, including obtaining necessary permits for large gatherings."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A global platform for organizing and joining local groups and events based on shared interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in various activities",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A social media platform with numerous groups dedicated to expats and specific interests in Egypt.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ],
+        "typical_demographics": "Expats, locals, and interest-based communities",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Cairo Jazz Club",
+        "type": "offline",
+        "description": "A popular venue for live music and social events, attracting a diverse crowd of locals and expats.",
+        "url": "http://www.cairojazzclub.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ],
+        "typical_demographics": "Young professionals and music enthusiasts",
+        "cost": "Varies by event"
+      },
+      {
+        "name": "Maadi House",
+        "type": "offline",
+        "description": "A community center offering a range of activities and events for expats and families in the Maadi district.",
+        "url": "https://www.maadihouse.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expat families and professionals",
+        "cost": "Membership fees apply"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Cairo Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A social gathering for expats living in Cairo to network and share experiences.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/Cairo-Expat-Meetup",
+            "title": "Cairo Expat Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Zamalek",
+          "Maadi"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Language Exchange Night",
+        "frequency": "Weekly",
+        "description": "An event for language learners to practice different languages in a casual setting.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/CairoLanguageExchange",
+            "title": "Cairo Language Exchange"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Downtown Cairo"
+        ],
+        "entry_requirements": "Open to all language enthusiasts",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "InterNations Cairo",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "Large",
+        "established": "2007",
+        "description": "A global expat community offering networking opportunities and events for expatriates in Cairo.",
+        "membership_requirements": "Registration on the InterNations website",
+        "typical_activities": [
+          "Networking events",
+          "Cultural outings"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org/cairo-expats",
+            "title": "InterNations Cairo"
+          }
+        ],
+        "platforms": [
+          "InterNations"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Cairo Runners",
+        "focus": [
+          "Running",
+          "Fitness"
+        ],
+        "size": "Medium",
+        "established": "2012",
+        "description": "A community of running enthusiasts organizing weekly runs and events in Cairo.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Weekly runs",
+          "Marathons"
+        ],
+        "links": [
+          {
+            "url": "https://www.cairorunners.com",
+            "title": "Cairo Runners"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Instagram"
+        ],
+        "language_requirements": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Cairo Business Network",
+        "industry": "Business",
+        "description": "A network for professionals to connect and share business opportunities in Cairo.",
+        "key_organizations": [
+          {
+            "name": "American Chamber of Commerce in Egypt",
+            "type": "Chamber of Commerce",
+            "description": "Promotes trade and investment between Egypt and the United States.",
+            "links": [
+              {
+                "url": "http://www.amcham.org.eg",
+                "title": "AmCham Egypt"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Monthly Networking Breakfast",
+            "frequency": "Monthly",
+            "description": "A breakfast event for business professionals to network and discuss industry trends.",
+            "typical_attendance": "30-50 people",
+            "links": [
+              {
+                "url": "http://www.amcham.org.eg/events",
+                "title": "AmCham Events"
+              }
+            ],
+            "platforms": [
+              "AmCham"
+            ],
+            "neighborhoods": [
+              "Zamalek"
+            ],
+            "entry_requirements": "Membership or invitation",
+            "cost_range": "Varies"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Social interactions are often more formal than in Western countries.",
+        "Hospitality is a significant part of Egyptian culture."
+      ],
+      "etiquette_tips": [
+        "Use the right hand for greetings and eating.",
+        "Dress modestly, especially in rural areas."
+      ],
+      "common_misconceptions": [
+        "All Egyptians speak English fluently.",
+        "Egypt is unsafe for foreigners."
+      ],
+      "friendship_formation": "Friendships are often formed through family connections and social gatherings.",
+      "business_networking": "Networking is essential in Egyptian business culture, with a focus on building personal relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Cairo",
+        "description": "The capital city, known for its rich history and vibrant expat community.",
+        "popular_areas": [
+          "Zamalek",
+          "Maadi",
+          "Heliopolis"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Be cautious in crowded areas and avoid political demonstrations.",
+        "transportation_tips": "Use ride-sharing apps for convenience and safety."
+      },
+      {
+        "city": "Alexandria",
+        "description": "A coastal city with a mix of historical sites and modern amenities.",
+        "popular_areas": [
+          "Stanley",
+          "Smouha",
+          "Gleem"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Stay alert in tourist areas and avoid isolated locations at night.",
+        "transportation_tips": "Taxis are widely available, but agree on fares beforehand."
+      }
+    ],
+    "seasonal_considerations": [
+      "During Ramadan, social activities may be limited during the day, but evenings are lively with Iftar gatherings.",
+      "Summer months can be extremely hot, affecting outdoor events."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular among expats and locals looking to improve their language skills.",
+      "options": [
+        "Language cafes",
+        "Tandem partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in Egypt",
+          "focus": [
+            "Retirement",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2015",
+          "description": "A community for retirees living in Egypt to connect and share experiences.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Coffee mornings",
+            "Cultural outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/RetireesInEgypt",
+              "title": "Retirees in Egypt"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Cultural tours",
+        "Volunteer opportunities"
+      ],
+      "considerations": [
+        "Access to healthcare",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Families in Cairo",
+          "focus": [
+            "Family Activities",
+            "Parenting"
+          ],
+          "size": "Medium",
+          "established": "2010",
+          "description": "A group for families in Cairo to connect and participate in family-friendly activities.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Playdates",
+            "Family outings"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/FamiliesInCairo",
+              "title": "Families in Cairo"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Park visits",
+        "Educational workshops"
+      ],
+      "considerations": [
+        "Schooling options",
+        "Child safety"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Egypt",
+    "summary": "The real estate market in Egypt offers a variety of options for expats, with opportunities to buy or rent properties in both urban and suburban areas. While foreign ownership of land is restricted, foreigners can purchase property under specific conditions. Popular expat areas include Cairo, Alexandria, and the Red Sea resorts.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "5-99 years"
+      ],
+      "renewal_options": [
+        "Negotiable"
+      ],
+      "notes": [
+        "Leasehold agreements are common in tourist areas."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Foreign Ownership Restrictions",
+        "note": "Foreigners can purchase property but cannot own land. Properties can be bought in the name of a foreigner but must comply with local regulations."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-200 sqm",
+        "average_price_range": "500,000-3,000,000 EGP",
+        "notes": [
+          "Apartments are common in urban areas.",
+          "High demand in expat-friendly neighborhoods."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Villa",
+        "typical_size_range": "150-500 sqm",
+        "average_price_range": "2,000,000-10,000,000 EGP",
+        "notes": [
+          "Villas offer more privacy and space.",
+          "Often located in gated communities."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Condo",
+        "typical_size_range": "70-250 sqm",
+        "average_price_range": "1,000,000-5,000,000 EGP",
+        "notes": [
+          "Condos often come with amenities like pools and gyms.",
+          "Popular in tourist areas."
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Zamalek, Cairo",
+        "description": "An upscale district on an island in the Nile, known for its cultural venues and embassies.",
+        "average_price_per_sqm": 25000,
+        "currency": "EGP",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Restaurants",
+          "Cafes",
+          "Parks"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Maadi, Cairo",
+        "description": "A leafy suburb popular with expats, offering a quieter lifestyle with easy access to central Cairo.",
+        "average_price_per_sqm": 18000,
+        "currency": "EGP",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "International schools",
+          "Parks",
+          "Shopping centers"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "New Cairo",
+        "description": "A modern suburb with a mix of residential, commercial, and educational facilities.",
+        "average_price_per_sqm": 15000,
+        "currency": "EGP",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Malls",
+          "Restaurants",
+          "Schools"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Hire a lawyer to conduct due diligence.",
+        "Sign a preliminary contract and pay a deposit.",
+        "Complete the property registration with the notary."
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Preliminary contract"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 2
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "8-12%",
+      "term_lengths": [
+        "5-20 years"
+      ],
+      "notes": [
+        "Mortgages are available from local banks for foreigners with residency."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residency Visa",
+        "duration": "1 year",
+        "requirements": [
+          "Proof of property ownership",
+          "Health insurance"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Residency is granted to property owners meeting certain criteria."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 10,
+      "rental_income_tax": 10,
+      "stamp_duty": 2.5,
+      "inheritance_tax": 0,
+      "notes": [
+        "Taxes are subject to change and may vary by region."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Cairo Real Estate",
+        "website": "https://www.cairorealestate.com",
+        "contact": "info@cairorealestate.com",
+        "email": "info@cairorealestate.com",
+        "phone": "+20 2 1234 5678",
+        "legal_notes": [
+          {
+            "title": "Agency Agreement",
+            "note": "All clients must sign an agency agreement before services are provided."
+          }
+        ],
+        "image_url": "https://www.cairorealestate.com/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial"
+        ],
+        "languages_spoken": [
+          "English",
+          "Arabic"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "EGP",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are in Arabic",
+        "Limited English in rural areas"
+      ],
+      "tips": [
+        "Hire a bilingual lawyer",
+        "Use translation services for important documents"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.propertyfinder.eg",
+        "title": "Property Finder Egypt"
+      },
+      {
+        "url": "https://www.expat.com/en/housing/africa/egypt/",
+        "title": "Expat.com Housing in Egypt"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Egypt",
+    "summary": "Egypt's transportation system is a mix of modern and traditional modes, catering to both locals and expats. Major cities like Cairo and Alexandria have extensive public transport networks, while ride-hailing services and taxis offer convenient options for personal travel. Driving is common, but traffic can be intense, especially in urban areas.",
+    "majorCities": [
+      {
+        "name": "Cairo",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Extensive metro system",
+          "Heavy traffic congestion"
+        ]
+      },
+      {
+        "name": "Alexandria",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Tram system",
+          "Coastal road networks"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Cairo Metro",
+        "type": "metro",
+        "coverage": [
+          "Cairo",
+          "Giza"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Cash",
+          "Smart card"
+        ],
+        "fareEstimates": {
+          "basic": "5 EGP",
+          "daily": "15 EGP",
+          "monthly": "150 EGP"
+        },
+        "accessibility": "Limited accessibility for disabled passengers",
+        "apps": [
+          {
+            "url": "https://www.cairometro.gov.eg",
+            "title": "Cairo Metro App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.cairometro.gov.eg",
+            "title": "Cairo Metro Official Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride.",
+          "Keep small change for ticket purchases."
+        ]
+      },
+      {
+        "name": "Alexandria Tram",
+        "type": "tram",
+        "coverage": [
+          "Alexandria"
+        ],
+        "operatingHours": "6:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "3 EGP"
+        },
+        "accessibility": "Not wheelchair accessible",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Trams can be slow; consider alternative transport for faster travel.",
+          "Check schedules as trams can be infrequent."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Cairo",
+          "Alexandria",
+          "Giza"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "Cash"
+        ],
+        "averageCost": "20-50 EGP per trip",
+        "apps": [
+          {
+            "url": "https://www.uber.com/eg/en/",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Uber account"
+        ],
+        "tips": [
+          "Use the fare estimate feature to avoid surprises.",
+          "Check driver ratings before confirming a ride."
+        ]
+      },
+      {
+        "name": "Careem",
+        "availability": [
+          "Cairo",
+          "Alexandria",
+          "Giza"
+        ],
+        "paymentOptions": [
+          "Credit Card",
+          "Cash"
+        ],
+        "averageCost": "20-50 EGP per trip",
+        "apps": [
+          {
+            "url": "https://www.careem.com",
+            "title": "Careem App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Careem account"
+        ],
+        "tips": [
+          "Book in advance during peak hours.",
+          "Use promo codes for discounts."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit",
+          "Passport"
+        ],
+        "residents": [
+          "Egyptian Driving License"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Varies from well-maintained highways to poorly maintained local roads",
+      "trafficLevels": "High in urban areas, moderate in rural areas",
+      "parkingAvailability": "Limited in city centers, better in suburban areas",
+      "fuelCost": "8 EGP per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Sixt"
+        ],
+        "averageCosts": "500-1000 EGP per day",
+        "insuranceRequirements": "Mandatory third-party insurance"
+      },
+      "tips": [
+        "Avoid driving during rush hours to minimize delays.",
+        "Be cautious of aggressive driving behavior."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train",
+          "routes": [
+            "Cairo to Alexandria",
+            "Cairo to Luxor"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://enr.gov.eg",
+              "title": "Egyptian National Railways"
+            }
+          ],
+          "averageCost": "100-200 EGP",
+          "comfort": "Varies by class, with first-class offering more comfort",
+          "duration": "2-10 hours depending on the route"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Cairo to Sharm El Sheikh",
+            "Cairo to Hurghada"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://go-bus.com",
+              "title": "Go Bus"
+            }
+          ],
+          "averageCost": "150-300 EGP",
+          "comfort": "Comfortable with air conditioning and reclining seats",
+          "duration": "6-8 hours"
+        }
+      ],
+      "tips": [
+        "Book tickets in advance, especially during holidays.",
+        "Carry snacks and water for long journeys."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Cairo Metro",
+        "Uber",
+        "Careem"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option, while ride-hailing offers convenience.",
+      "safetyTips": [
+        "Use reputable ride-hailing services for safety.",
+        "Avoid traveling alone late at night."
+      ],
+      "accessibilityNotes": "Public transport has limited accessibility for disabled passengers."
+    },
+    "seasonalConsiderations": [
+      "Traffic may increase during Ramadan and public holidays.",
+      "Extreme heat in summer can affect vehicle performance."
+    ],
+    "legal_notes": [
+      {
+        "title": "Traffic Laws",
+        "note": "Adherence to traffic laws is mandatory, with penalties for violations such as speeding and not wearing seatbelts."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Egypt has a desert climate characterized by hot, dry summers and mild winters. The country experiences minimal rainfall, with most precipitation occurring along the Mediterranean coast. Expats should be prepared for extreme heat during the summer months, especially in southern regions.",
+    "climate_classification": "Hot desert climate (BWh)",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 36,
+          "average_low_celsius": 24,
+          "average_high_fahrenheit": 97,
+          "average_low_fahrenheit": 75
+        },
+        "precipitation": {
+          "average_mm": 0,
+          "rainy_days": 0
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 60,
+          "evening_percent": 40
+        },
+        "description": "Summer in Egypt is extremely hot and dry, especially in the southern regions and desert areas.",
+        "expat_considerations": [
+          "Stay hydrated and avoid outdoor activities during peak heat.",
+          "Use air conditioning to manage indoor temperatures.",
+          "Plan travel to coastal areas for cooler temperatures."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 20,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 68
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 55,
+          "morning_percent": 65,
+          "evening_percent": 45
+        },
+        "description": "Autumn sees a gradual cooling with pleasant temperatures, making it a favorable time for outdoor activities.",
+        "expat_considerations": [
+          "Ideal time for sightseeing and outdoor excursions.",
+          "Lighter clothing is suitable, but carry a light jacket for cooler evenings."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 15,
+          "rainy_days": 3
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 70,
+          "evening_percent": 50
+        },
+        "description": "Winters are mild with cooler temperatures, especially in the north. Rain is more common along the Mediterranean coast.",
+        "expat_considerations": [
+          "A good time for cultural and historical tours.",
+          "Pack warmer clothing for the evenings and northern regions."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 28,
+          "average_low_celsius": 16,
+          "average_high_fahrenheit": 82,
+          "average_low_fahrenheit": 61
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 55,
+          "morning_percent": 65,
+          "evening_percent": 45
+        },
+        "description": "Spring is characterized by warm temperatures and occasional sandstorms known as 'khamsin'.",
+        "expat_considerations": [
+          "Be prepared for sudden sandstorms, especially in desert areas.",
+          "Spring is a popular time for festivals and outdoor events."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 90,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 100,
+          "primary_pollutants": [
+            "PM10",
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 80,
+          "primary_pollutants": [
+            "PM2.5",
+            "Nitrogen Dioxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Individuals with respiratory issues should limit outdoor activities during high pollution days.",
+        "Use air purifiers indoors to improve air quality."
+      ],
+      "best_regions": [
+        "Red Sea Coast",
+        "Sinai Peninsula"
+      ],
+      "worst_regions": [
+        "Cairo",
+        "Giza"
+      ]
+    },
+    "humidity_overview": "Humidity levels in Egypt vary by region, with coastal areas experiencing higher humidity compared to the arid desert interior. The average annual humidity ranges from 50% to 60%, with higher levels in the morning.",
+    "natural_disasters": [
+      {
+        "type": "Sandstorms",
+        "frequency": "Seasonal",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Western Desert",
+          "Sinai Peninsula"
+        ],
+        "typical_season": [
+          "Spring"
+        ],
+        "preparation_tips": [
+          "Stay indoors during sandstorms.",
+          "Use air filters and keep windows closed."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.egyptianweather.gov.eg",
+            "title": "Egyptian Meteorological Authority"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Cairo",
+        "cities": [
+          "Cairo"
+        ],
+        "climate_type": "Desert",
+        "description": "Cairo experiences hot summers and mild winters with minimal rainfall.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher pollution levels compared to other regions."
+        ]
+      },
+      {
+        "region": "Alexandria",
+        "cities": [
+          "Alexandria"
+        ],
+        "climate_type": "Mediterranean",
+        "description": "Alexandria has milder temperatures and more rainfall compared to the interior.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Higher humidity and cooler temperatures."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "October",
+      "November",
+      "March",
+      "April"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Coastal Living",
+        "regions": [
+          "Red Sea Coast",
+          "Alexandria"
+        ],
+        "why": "Milder temperatures and access to beaches."
+      },
+      {
+        "preference": "Cultural Experience",
+        "regions": [
+          "Cairo",
+          "Luxor"
+        ],
+        "why": "Rich historical sites and vibrant city life."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Lightweight clothing",
+          "Sunglasses",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunscreen"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Jacket",
+          "Sweater",
+          "Long pants"
+        ],
+        "optional": [
+          "Scarf",
+          "Gloves"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated and use sunscreen to protect against sunburn.",
+      "Be aware of air quality levels and limit outdoor activities during high pollution days."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Safety",
+        "note": "Expats should be aware of weather advisories and take precautions during extreme weather conditions such as sandstorms."
+      }
+    ]
+  }
+}

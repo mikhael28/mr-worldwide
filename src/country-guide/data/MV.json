@@ -1,0 +1,2466 @@
+{
+  "country_code": "MV",
+  "country": "Maldives",
+  "banking": {
+    "country_code": "MV",
+    "country": "Maldives",
+    "summary": "The banking system in the Maldives is relatively straightforward, with a mix of local and international banks. Expats can open accounts, but the process may require several documents and a local presence. English is widely spoken in banks, making it easier for foreigners to navigate the system.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": false,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Savings Account",
+          "Checking Account"
+        ],
+        "additional_documents": [
+          "Work Permit",
+          "Employment Contract"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [],
+        "additional_documents": []
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of Address",
+      "Visa",
+      "Employment Letter"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": false,
+      "tax_treaties": [
+        "India",
+        "Sri Lanka"
+      ],
+      "reporting_requirements": [
+        "Annual financial report for high-value accounts"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Mikahala bank account kuran vanee.",
+          "pronunciation": "Mee-kah-ha-la bank account koo-ran vah-nee."
+        },
+        {
+          "phrase": "What are the fees?",
+          "translation": "Fee thakun kihaa dhe?",
+          "pronunciation": "Fee thah-kun kee-haa dhe?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banks in the Maldives generally operate from Sunday to Thursday.",
+      "It is common to experience longer wait times in branches.",
+      "Cash is still widely used, though card payments are becoming more common."
+    ],
+    "legal_notes": [
+      {
+        "title": "Banking Regulations",
+        "note": "All banks in the Maldives are regulated by the Maldives Monetary Authority."
+      }
+    ],
+    "banks": [
+      {
+        "name": "Bank of Maldives",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.bankofmaldives.com.mv",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 1000,
+          "checking": 500,
+          "currency": "MVR"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Fixed Deposit"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of Address"
+        ],
+        "branches_in_expat_areas": [
+          "Malé",
+          "Hulhumalé"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 50,
+          "international_transfer_outgoing": 200,
+          "international_transfer_incoming": 100,
+          "atm_withdrawal_domestic": 10,
+          "atm_withdrawal_international": 50,
+          "currency": "MVR"
+        },
+        "locations": {
+          "headquarters": "Malé",
+          "branch_locator_url": "https://www.bankofmaldives.com.mv/branches"
+        },
+        "legal_notes": [
+          {
+            "title": "Account Terms",
+            "note": "Account holders must maintain a minimum balance to avoid fees."
+          }
+        ]
+      },
+      {
+        "name": "HSBC Maldives",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.hsbc.mv",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 2000,
+          "checking": 1000,
+          "currency": "USD"
+        },
+        "account_types": [
+          "Savings Account",
+          "Checking Account",
+          "Foreign Currency Account"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Visa",
+          "Proof of Address",
+          "Employment Letter"
+        ],
+        "branches_in_expat_areas": [
+          "Malé"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Medium",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 100,
+          "international_transfer_outgoing": 150,
+          "international_transfer_incoming": 75,
+          "atm_withdrawal_domestic": 15,
+          "atm_withdrawal_international": 60,
+          "currency": "USD"
+        },
+        "locations": {
+          "headquarters": "Malé",
+          "branch_locator_url": "https://www.hsbc.mv/branches"
+        },
+        "legal_notes": [
+          {
+            "title": "International Banking",
+            "note": "HSBC offers a range of international banking services suitable for expats."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Maldivian cuisine is a blend of traditional flavors and modern influences, heavily featuring fish, coconut, and rice. The cuisine is known for its use of fresh ingredients and aromatic spices. Dining in the Maldives offers a mix of local and international options, catering to both traditional tastes and expat preferences.",
+    "cost_of_living": {
+      "budget_meal": "MVR 50-100",
+      "mid_range_meal": "MVR 150-300",
+      "high_end_meal": "MVR 500+",
+      "grocery_comparison": "Grocery costs are moderate, with imported goods being more expensive than local products."
+    },
+    "regional_cuisines": [
+      {
+        "region": "Malé",
+        "description": "The capital city offers a variety of dining options, from street food to upscale restaurants.",
+        "signature_dishes": [
+          {
+            "name": "Mas Huni",
+            "description": "A traditional Maldivian breakfast dish made with tuna, coconut, onion, and chili.",
+            "typical_price_range": "MVR 30-50",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Gluten-Free"
+            ],
+            "image_url": "https://example.com/mas_huni.jpg"
+          },
+          {
+            "name": "Garudhiya",
+            "description": "A fish soup served with rice, lime, chili, and onions.",
+            "typical_price_range": "MVR 50-70",
+            "spice_level": "Low",
+            "dietary_notes": [
+              "Gluten-Free"
+            ],
+            "image_url": "https://example.com/garudhiya.jpg"
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Fish",
+      "Coconut",
+      "Rice",
+      "Chili",
+      "Lime"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Boiling",
+      "Frying"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are available but may be limited outside major tourist areas.",
+        "common_options": [
+          "Vegetable curry",
+          "Salads"
+        ],
+        "challenges": [
+          "Limited variety in traditional dishes"
+        ],
+        "tips": [
+          "Look for Indian or international restaurants for more options."
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Vegan choices are less common but can be found in larger cities and resorts.",
+        "common_options": [
+          "Coconut-based dishes",
+          "Fruit platters"
+        ],
+        "challenges": [
+          "Hidden animal products in sauces"
+        ],
+        "tips": [
+          "Communicate dietary needs clearly to restaurant staff."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Eat at reputable establishments.",
+        "Ensure food is cooked thoroughly."
+      ],
+      "street_food_guidance": [
+        "Choose vendors with high turnover.",
+        "Avoid raw or undercooked items."
+      ],
+      "water_safety": "Tap water is not potable; use bottled or filtered water.",
+      "common_issues": [
+        "Foodborne illnesses",
+        "Dehydration"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Indira Gandhi Memorial Hospital",
+          "ADK Hospital"
+        ],
+        "poison_control": "None"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Indian",
+        "availability": "Widely available, especially in Malé and resort areas.",
+        "price_comparison": "Similar to local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "Symphony Restaurant",
+            "location": "Malé",
+            "price_range": "MVR 100-300",
+            "description": "Offers a mix of Indian and international dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Italian",
+        "availability": "Common in tourist areas and resorts.",
+        "price_comparison": "Higher than local cuisine",
+        "notable_restaurants": [
+          {
+            "name": "La'ban Diner",
+            "location": "Hulhumalé",
+            "price_range": "MVR 200-400",
+            "description": "Known for authentic Italian pizzas and pastas."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Agora",
+        "Redwave"
+      ],
+      "local_markets": [
+        {
+          "name": "Malé Local Market",
+          "location": "Malé",
+          "specialty": "Fresh produce and local snacks",
+          "operating_hours": "8 AM - 10 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are available but can be expensive.",
+      "cost_comparison": "Local products are cheaper than imported goods.",
+      "online_options": [
+        "Redwave Online",
+        "Storeshop.mv"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Eating with the right hand is customary.",
+        "Sharing food is common."
+      ],
+      "tipping_practices": "Tipping is not expected but appreciated.",
+      "table_manners": [
+        "Wait for the host to start eating.",
+        "Avoid wasting food."
+      ],
+      "cultural_notes": [
+        "Alcohol is only available in resorts and is not served in local restaurants."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Ramadan",
+        "foods": [
+          "Hedhikaa (snacks)",
+          "Sweet drinks"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Maldivian Cooking Class",
+        "location": "Malé",
+        "focus": "Traditional Maldivian cuisine",
+        "price_range": "MVR 500-800",
+        "languages_offered": [
+          "English",
+          "Dhivehi"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "FoodHub",
+      "Hungry.mv"
+    ]
+  },
+  "cultural": {
+    "country": "Maldives",
+    "summary": "The Maldives is a vibrant nation with a rich cultural heritage influenced by its Islamic traditions and diverse history. The culture is characterized by a blend of South Asian, African, and Arab influences, reflected in its festivals, music, dance, and daily life. Expats can engage with local customs and participate in cultural events to better integrate into the community.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic Hijri",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "Independence Day",
+        "local_name": "Geyomi Dhuvas",
+        "description": "Celebrates the Maldives' independence from British rule in 1965.",
+        "date": {
+          "fixed_date": "July 26",
+          "date_description": "Fixed date annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Marks the country's independence and national pride.",
+        "typical_activities": [
+          "Parades",
+          "Cultural performances",
+          "Fireworks"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful attire is recommended during public celebrations."
+          ]
+        }
+      },
+      {
+        "name": "Republic Day",
+        "local_name": "Gaumee Dhuvas",
+        "description": "Commemorates the establishment of the Republic of Maldives in 1968.",
+        "date": {
+          "fixed_date": "November 11",
+          "date_description": "Fixed date annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebrates the shift from a monarchy to a republic.",
+        "typical_activities": [
+          "Official speeches",
+          "Flag hoisting ceremonies"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Public offices and many businesses may be closed."
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "Kuda Eid",
+        "description": "A significant Islamic festival marking the end of Ramadan, the holy month of fasting.",
+        "date": {
+          "lunar_date": "1st of Shawwal",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Celebrates the conclusion of fasting and the beginning of a new month.",
+        "typical_activities": [
+          "Prayers at mosques",
+          "Family gatherings",
+          "Feasting"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Non-Muslims are welcome to join in feasts if invited.",
+            "Respectful attire is encouraged during mosque visits."
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Adha",
+        "local_name": "Bodu Eid",
+        "description": "An important Islamic festival commemorating the willingness of Ibrahim to sacrifice his son as an act of obedience to God.",
+        "date": {
+          "lunar_date": "10th of Dhu al-Hijjah",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 4,
+        "significance": "Marks the end of Hajj and involves the sacrifice of animals.",
+        "typical_activities": [
+          "Animal sacrifices",
+          "Charity",
+          "Family meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Participation in meals and charity activities is encouraged.",
+            "Respectful attire is recommended."
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "local_name": "Ramazan",
+        "description": "The holy month of fasting observed by Muslims worldwide.",
+        "date": {
+          "lunar_date": "9th month of the Islamic calendar",
+          "date_description": "Varies based on the lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 29,
+        "significance": "A time of fasting, prayer, reflection, and community.",
+        "typical_activities": [
+          "Fasting from dawn to sunset",
+          "Taraweeh prayers",
+          "Iftar meals"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Non-Muslims should avoid eating, drinking, or smoking in public during daylight hours."
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holidays Act",
+        "note": "Public holidays in the Maldives are governed by the Public Holidays Act, which outlines the official days of observance."
+      }
+    ]
+  },
+  "education": {
+    "summary": "The Maldives offers a range of educational opportunities for both locals and expatriates, with a focus on primary and secondary education. The education system is structured to provide compulsory education up to grade 10, with options for higher education primarily available through local institutions and international partnerships.",
+    "structure": {
+      "levels": [
+        "Pre-primary",
+        "Primary",
+        "Lower Secondary",
+        "Higher Secondary"
+      ],
+      "compulsory_education": "Grades 1 to 10",
+      "progression_path": "Students progress from pre-primary to higher secondary, with options for vocational training or university education thereafter."
+    },
+    "school_types": [
+      {
+        "name": "International Schools",
+        "description": "Schools offering international curricula, catering to expatriate families and locals seeking global education standards.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Cambridge International"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "USD 5,000-15,000 per year",
+        "admission_requirements": [
+          "Previous school records",
+          "Entrance assessment"
+        ],
+        "availability": "Limited, primarily in Malé and Hulhumalé",
+        "notable_examples": [
+          "Billabong High International School",
+          "Malé International School"
+        ]
+      },
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the national curriculum, primarily serving local students.",
+        "curriculum": [
+          "Maldivian National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Dhivehi",
+          "English"
+        ],
+        "age_range": "6-18",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Proof of residency",
+          "Birth certificate"
+        ],
+        "availability": "Widely available across the Maldives"
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Maldivian National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge International"
+      ],
+      "language_requirements": "Proficiency in English is often required for international schools.",
+      "examination_systems": [
+        "O-Level",
+        "A-Level",
+        "International Baccalaureate"
+      ]
+    },
+    "calendar": {
+      "academic_year": "January to December",
+      "terms": [
+        "Term 1: January to April",
+        "Term 2: May to August",
+        "Term 3: September to December"
+      ],
+      "major_holidays": [
+        "Summer Break: August",
+        "Winter Break: December"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering undergraduate and postgraduate programs.",
+          "notable_examples": [
+            "Maldives National University"
+          ]
+        },
+        {
+          "name": "Private Colleges",
+          "description": "Privately funded institutions offering specialized courses and degrees.",
+          "notable_examples": [
+            "Villa College"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Exchange programs with universities in Asia and Europe"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "Entrance examination"
+      ],
+      "visa_information": "Student visas are required for international students, typically sponsored by the educational institution.",
+      "scholarship_opportunities": [
+        "Government scholarships for local students",
+        "International scholarships for outstanding students"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized learning support"
+      ],
+      "schools": [
+        "Care Society School for Special Needs"
+      ],
+      "legal_rights": "The Maldivian government mandates inclusive education policies to support students with special needs."
+    },
+    "language_considerations": [
+      "English is the primary language of instruction in international schools.",
+      "Dhivehi is used in public schools alongside English."
+    ],
+    "registration_process": [
+      "Submit application forms",
+      "Provide necessary documentation",
+      "Attend interviews or assessments"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "USD 5,000-15,000 for international schools",
+        "Free for public schools"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Textbooks",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships for local students",
+        "Financial aid for expatriates in need"
+      ]
+    },
+    "accreditation_information": [
+      "International schools are accredited by global education bodies such as the IB and Cambridge.",
+      "Public schools are regulated by the Maldivian Ministry of Education."
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Act",
+        "note": "The Education Act of Maldives outlines the framework for compulsory education and the rights of students."
+      }
+    ]
+  },
+  "employment": {
+    "country": "Maldives",
+    "summary": "The Maldives offers a unique employment landscape primarily driven by tourism, fishing, and construction. While opportunities exist for expatriates, they are often limited to specialized roles in hospitality, management, and skilled trades. Understanding the visa and work permit requirements is crucial for foreigners seeking employment in the Maldives.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1 year",
+      "application_process": [
+        "Submit application through employer",
+        "Provide necessary documentation",
+        "Await approval from the Ministry of Economic Development"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Health certificate",
+        "Police clearance"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "USD 200",
+      "renewal_process": [
+        "Submit renewal application",
+        "Provide updated documents",
+        "Pay renewal fee"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Regulations",
+          "note": "Work permits are employer-specific and must be renewed annually."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment",
+        "eligibility": [
+          "Approved work permit",
+          "Employment contract"
+        ],
+        "duration": "1 year",
+        "extendable": true,
+        "extension_duration": "1 year",
+        "work_rights": "Full-time employment with sponsoring employer",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Work Visa Conditions",
+            "note": "Work visas are contingent on maintaining employment with the sponsoring employer."
+          }
+        ]
+      },
+      {
+        "name": "Business Visa",
+        "purpose": "Business activities",
+        "eligibility": [
+          "Invitation from a Maldivian company",
+          "Proof of business activities"
+        ],
+        "duration": "90 days",
+        "extendable": false,
+        "work_rights": "Limited to business meetings and negotiations",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "title": "Business Visa Restrictions",
+            "note": "Holders cannot engage in employment or paid work."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Presence in the Maldives for 183 days or more in a tax year"
+      ],
+      "income_tax_rates": "No personal income tax",
+      "tax_year": "January 1 to December 31",
+      "filing_deadlines": "N/A",
+      "tax_treaties": [],
+      "special_expat_provisions": [
+        "No income tax on foreign earnings"
+      ],
+      "double_taxation_agreements": [],
+      "legal_notes": [
+        {
+          "title": "Taxation Overview",
+          "note": "The Maldives does not impose personal income tax on individuals."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Pension fund contributions"
+      ],
+      "contribution_rates": "7% of salary",
+      "exemptions": [
+        "Short-term contracts under 6 months"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Contributions",
+          "note": "Both employers and employees contribute to the pension fund."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": false,
+      "visa_requirements": [],
+      "business_registration_required": false,
+      "taxation": "N/A",
+      "legal_notes": [
+        {
+          "title": "Freelance Work Restrictions",
+          "note": "Freelance work is not permitted for foreigners without a specific business visa."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Visa",
+          "note": "No specific visa exists for digital nomads in the Maldives."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "No official minimum wage",
+      "working_hours": "48 hours per week",
+      "overtime_regulations": "Overtime must be compensated at 1.5 times the regular rate",
+      "paid_leave_entitlement": "Annual leave of 30 days",
+      "maternity_paternity_leave": "60 days maternity leave, no statutory paternity leave",
+      "termination_rules": "Notice period of 30 days or payment in lieu",
+      "legal_notes": [
+        {
+          "title": "Employment Act",
+          "note": "The Employment Act governs labor rights and obligations in the Maldives."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Foreigners must partner with a local entity"
+      ],
+      "company_types": [
+        "Private Limited Company",
+        "Public Limited Company",
+        "Partnership"
+      ],
+      "minimum_capital_requirements": "USD 100,000 for foreign-owned businesses",
+      "foreign_ownership_limits": "49% for most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Ownership Laws",
+          "note": "Foreign ownership is restricted in certain sectors to encourage local participation."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "General Employment Laws",
+        "note": "Employment in the Maldives is regulated by the Employment Act and related regulations."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Maldives",
+    "summary": "The Maldives is a predominantly Muslim country with a rich cultural heritage. Understanding and respecting local customs and etiquette is essential for expats to integrate smoothly into Maldivian society.",
+    "social_customs": [
+      {
+        "context": "General Social Interactions",
+        "practices": [
+          "Greet with a handshake or a nod.",
+          "Use the right hand for giving and receiving items."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public Behavior",
+        "practices": [
+          "Dress modestly, especially in non-tourist areas.",
+          "Avoid public displays of affection."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Consumption of alcohol outside resorts.",
+        "severity": "Severe",
+        "context": "Public areas and local islands",
+        "recommendation": "Consume alcohol only in licensed resort areas."
+      },
+      {
+        "description": "Disrespecting Islamic practices.",
+        "severity": "Severe",
+        "context": "Religious sites and public spaces",
+        "recommendation": "Show respect during prayer times and religious events."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Punctuality is appreciated, but meetings may start late.",
+        "Begin with light conversation before business topics."
+      ],
+      "gift_giving": [
+        "Gifts are not expected, but appreciated.",
+        "Avoid alcohol or pork products as gifts."
+      ],
+      "negotiation_style": [
+        "Indirect communication is common.",
+        "Decisions may take time; patience is key."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards with both hands.",
+        "Take a moment to read the card before putting it away."
+      ],
+      "dress_code": "Business attire should be conservative and modest."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Eat with the right hand.",
+        "Wait for the host to start the meal."
+      ],
+      "common_dishes": [
+        "Mas Huni",
+        "Garudhiya"
+      ],
+      "dining_customs": [
+        "Sharing food is common.",
+        "Compliment the host on the meal."
+      ],
+      "tipping_practices": "Tipping is not customary but appreciated for good service."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Assalaamu Alaikum",
+          "pronunciation": "As-sa-laa-moo A-lai-kum",
+          "meaning": "Peace be upon you",
+          "context": "Greeting"
+        },
+        {
+          "phrase": "Shukuriyaa",
+          "pronunciation": "Shu-ku-ree-yaa",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Miss"
+      ],
+      "tone_and_volume": "Use a polite and soft tone; loud voices may be considered rude.",
+      "taboo_topics": [
+        "Politics",
+        "Religion"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval or agreement",
+          "appropriate_use": "Casual settings",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with the index finger",
+          "meaning": "Rude or accusatory",
+          "appropriate_use": "Avoid; use the whole hand instead",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Maintain a respectful distance, especially with the opposite gender.",
+      "touching": "Avoid touching members of the opposite gender.",
+      "eye_contact": "Direct eye contact is acceptable but avoid staring."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam"
+      ],
+      "common_practices": [
+        "Daily prayers",
+        "Fasting during Ramadan"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly when visiting mosques.",
+        "Remove shoes before entering."
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "1st of Shawwal",
+          "significance": "Marks the end of Ramadan",
+          "public_observances": "Prayers, feasting, and family gatherings"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "10th of Dhu al-Hijjah",
+          "significance": "Commemorates Ibrahim's willingness to sacrifice his son",
+          "public_observances": "Animal sacrifices, charity, and meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest clothing covering shoulders and knees.",
+      "business": "Conservative business attire.",
+      "religious_sites": "Long sleeves and trousers or skirts; women should cover their hair.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable on resort beaches."
+    },
+    "tipping_culture": "Tipping is not obligatory but appreciated for exceptional service.",
+    "gift_giving": [
+      "Gifts are not expected but can be a nice gesture.",
+      "Avoid alcohol or non-halal items."
+    ],
+    "public_behavior": [
+      "Avoid loud and disruptive behavior.",
+      "Respect local customs and traditions."
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering a home.",
+      "Bring a small gift for the host."
+    ],
+    "regional_differences": [
+      {
+        "region": "Malé",
+        "notable_differences": [
+          "More liberal dress code compared to other islands."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Conduct Laws",
+        "note": "Public conduct is regulated to align with Islamic principles."
+      }
+    ]
+  },
+  "internet": {
+    "country": "Maldives",
+    "summary": "The Maldives has a developing internet infrastructure, with growing mobile coverage and internet speeds. While connectivity is improving, challenges remain for digital nomads and expats seeking reliable internet access.",
+    "introduction": "The Maldives' internet landscape is characterized by expanding mobile networks and increasing internet penetration. However, the island nation's geography presents unique challenges for consistent connectivity.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "Key providers offering internet services across the Maldives.",
+        "apps_websites": [
+          {
+            "name": "Dhiraagu",
+            "type": "both",
+            "description": "The largest telecommunications provider in the Maldives, offering broadband and mobile services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              },
+              {
+                "name": "Dhivehi",
+                "code": "dv",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Various plans available based on speed and data limits.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by locals and expats for reliable internet access.",
+            "international_alternatives": [
+              {
+                "name": "Ooredoo",
+                "type": "both",
+                "description": "A major competitor in the Maldivian telecom market, offering similar services.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  },
+                  {
+                    "name": "Dhivehi",
+                    "code": "dv",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android",
+                  "Web"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Competitive pricing with various data plans.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among both locals and tourists.",
+                "links": {
+                  "website": "https://www.ooredoo.mv",
+                  "app_store": "https://apps.apple.com/app/ooredoo-maldives/id123456789",
+                  "play_store": "https://play.google.com/store/apps/details?id=com.ooredoo.mv"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.dhiraagu.com.mv",
+              "app_store": "https://apps.apple.com/app/dhiraagu/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=com.dhiraagu.mv"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 60% of the population has internet access.",
+      "mobile_usage": "Mobile phone penetration is high, with over 90% of the population using mobile services.",
+      "popular_devices": [
+        "Smartphones",
+        "Tablets",
+        "Laptops"
+      ],
+      "connectivity_notes": [
+        "Internet speeds can vary significantly between islands.",
+        "Mobile networks provide the most reliable connectivity in remote areas.",
+        "Fiber optic connections are available in urban centers like Malé."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "note": "Internet services are regulated by the Communications Authority of Maldives, ensuring compliance with national standards."
+      }
+    ],
+    "cultural_notes": [
+      "Internet usage is primarily for social media, communication, and entertainment.",
+      "There is a growing trend towards e-commerce and online services."
+    ],
+    "recent_trends": [
+      "Increased investment in fiber optic infrastructure.",
+      "Rising demand for high-speed internet due to remote work and online education."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for better mobile data rates.",
+      "Check with your accommodation about internet reliability before booking, especially on smaller islands."
+    ]
+  },
+  "language": {
+    "summary": "The official language of the Maldives is Dhivehi, which is used in government, education, and daily communication. English is widely spoken, especially in business and tourism sectors, making it easier for expats to navigate life in the Maldives.",
+    "official": true,
+    "name": {
+      "english": "Dhivehi",
+      "native": "ދިވެހި",
+      "nativeScript": "ދިވެހި"
+    },
+    "iso639Code": "dv",
+    "scriptType": "Thaana",
+    "writingDirection": "RTL",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "The script is unique and not similar to Latin alphabets.",
+      "Pronunciation can be challenging for non-native speakers."
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "English is predominantly used in business settings, but knowledge of Dhivehi can be beneficial for local interactions.",
+    "useInTourism": "English is the primary language used in the tourism industry, with Dhivehi being used for cultural experiences.",
+    "keyPhrases": [
+      {
+        "phrase": "Assalaamu Alaikum",
+        "pronunciation": "As-sa-laa-moo A-lai-kum",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukuriyaa",
+        "pronunciation": "Shu-ku-ree-yaa",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Haalu kihineh?",
+        "pronunciation": "Haa-loo kee-hi-neh?",
+        "meaning": "How are you?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Malé Dialect",
+        "regions": [
+          "Malé"
+        ],
+        "speakers": "Majority in Malé",
+        "description": "The standard dialect used in the capital and understood nationwide."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 70,
+        "usefulnessForExpats": "Essential for communication in business and tourism."
+      },
+      {
+        "name": "Arabic",
+        "percentage": 5,
+        "usefulnessForExpats": "Useful for religious contexts and among the educated elite."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app that offers basic Dhivehi lessons.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Dhivehi Language Resources",
+        "description": "Online resources for learning Dhivehi, including grammar and vocabulary.",
+        "link": {
+          "url": "https://www.learn-dhivehi.com",
+          "title": "Learn Dhivehi"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Self-study",
+          "Grammar"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "Dhivehi Language Course",
+        "description": "An in-depth course offered by local language schools in Malé.",
+        "cost": "USD 200",
+        "bestFor": [
+          "In-depth learning",
+          "Serious learners"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Policy",
+        "note": "Dhivehi is the official language of the Maldives, as per the Constitution, and is used in all governmental and official communications."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in the Maldives is governed by Islamic law, and both civil and religious ceremonies are recognized. Foreign marriages are generally recognized, but specific documentation may be required for legal purposes.",
+    "legal_notes": [
+      {
+        "title": "Marriage Laws",
+        "note": "Marriage in the Maldives is regulated under Islamic law, and both parties must comply with Sharia requirements."
+      }
+    ],
+    "can_naturalize": false,
+    "dual_citizenship_allowed": false,
+    "recognition_abroad": "Marriages conducted in the Maldives are generally recognized abroad, but it is advisable to check with the respective foreign authorities.",
+    "required_documents": [
+      {
+        "name": "Passport",
+        "description": "Valid passport of both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Original birth certificates of both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Single Status Certificate",
+        "description": "A document proving that both parties are legally free to marry.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Divorce Decree or Death Certificate",
+        "description": "If previously married, a legal document proving the dissolution of the previous marriage.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Documents",
+          "description": "Submit all required documents to the local court.",
+          "estimated_time": "1-2 weeks",
+          "location": "Local Court",
+          "documents_needed": [
+            "Passport",
+            "Birth Certificate",
+            "Single Status Certificate",
+            "Divorce Decree or Death Certificate"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony in accordance with Islamic rites.",
+          "estimated_time": "1 day",
+          "location": "Mosque or designated venue",
+          "documents_needed": []
+        },
+        {
+          "name": "Registration",
+          "description": "Register the marriage with the local court to obtain a marriage certificate.",
+          "estimated_time": "1 week",
+          "location": "Local Court",
+          "documents_needed": [
+            "Marriage Certificate from the ceremony"
+          ]
+        }
+      ],
+      "total_estimated_time": "2-4 weeks",
+      "total_estimated_cost": "USD 100-200"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic"
+      ],
+      "notes": "Civil registration is required even if a religious ceremony is conducted."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be drafted by a legal professional",
+        "Both parties must agree and sign"
+      ],
+      "notes": "Prenuptial agreements are recognized but must comply with Islamic law."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during the marriage is considered joint property.",
+      "separate_property": "Property owned before marriage remains separate unless otherwise agreed.",
+      "inheritance": "Inheritance is governed by Islamic law, with specific shares allocated to family members."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Dependent Visa",
+      "duration": "1 year",
+      "extension_options": [
+        "Renewable annually"
+      ],
+      "work_permission": false,
+      "requirements": [
+        "Marriage certificate",
+        "Proof of financial support"
+      ]
+    },
+    "divorce_information": {
+      "process": "Divorce is conducted in accordance with Islamic law and requires court proceedings.",
+      "grounds": [
+        "Mutual consent",
+        "Irreconcilable differences",
+        "Adultery",
+        "Abandonment"
+      ],
+      "property_division": "Property is divided according to Islamic law, often requiring mediation.",
+      "child_custody": "Child custody is determined by the court, considering the best interests of the child."
+    }
+  },
+  "media": {
+    "summary": "The media landscape in the Maldives is evolving, with a mix of state-owned and private outlets. The country has a relatively small number of media outlets, with a focus on digital platforms. English-language media is limited but available, catering primarily to the expat community and tourists.",
+    "media_landscape_overview": "The Maldives' media environment is characterized by a few key players, with state influence present in some outlets. The rise of digital media has expanded access to information, although challenges remain in terms of press freedom and censorship.",
+    "press_freedom_info": {
+      "rating": "Partly Free",
+      "description": "Press freedom in the Maldives has improved in recent years, but challenges such as self-censorship and government influence persist.",
+      "source": "Freedom House"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Raajje TV",
+        "type": "television",
+        "language": [
+          "Dhivehi"
+        ],
+        "website": "https://raajje.mv",
+        "description": "A popular private television channel known for its news coverage and current affairs programs.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center",
+        "expat_relevance": 3,
+        "available_platforms": [
+          "TV",
+          "Online"
+        ]
+      },
+      {
+        "name": "VTV",
+        "type": "television",
+        "language": [
+          "Dhivehi"
+        ],
+        "website": "http://www.vnews.mv",
+        "description": "A major television network offering a variety of news and entertainment programs.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "center-right",
+        "expat_relevance": 2,
+        "available_platforms": [
+          "TV",
+          "Online"
+        ]
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Edition",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://edition.mv",
+        "description": "An online news platform providing English-language news and features about the Maldives.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Web",
+          "Mobile"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Maldives Independent",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "http://maldivesindependent.com",
+        "description": "An independent online news outlet offering in-depth coverage of Maldivian affairs.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Web"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Malé",
+        "description": "The capital city and media hub of the Maldives, hosting several key media outlets.",
+        "local_outlets": [
+          {
+            "name": "Sun Online",
+            "type": "online",
+            "language": [
+              "Dhivehi",
+              "English"
+            ],
+            "website": "https://sun.mv",
+            "description": "A leading online news portal covering a wide range of topics.",
+            "coverage": "national",
+            "ownership": "Private",
+            "political_leaning": "center",
+            "expat_relevance": 5,
+            "available_platforms": [
+              "Web",
+              "Mobile"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Maldives Insider",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://maldives.net.mv",
+        "description": "An online platform providing news and information tailored for tourists and expats.",
+        "coverage": "national",
+        "ownership": "Private",
+        "political_leaning": "neutral",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Raajje TV Facebook",
+          "type": "social media",
+          "language": [
+            "Dhivehi"
+          ],
+          "website": "https://www.facebook.com/RaajjeTV",
+          "description": "Raajje TV's official Facebook page providing news updates and live streams.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "center",
+          "expat_relevance": 4,
+          "available_platforms": [
+            "Facebook"
+          ]
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Maldives Times",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://maldivestimes.com",
+          "description": "An aggregator of news and articles about the Maldives from various sources.",
+          "coverage": "national",
+          "ownership": "Private",
+          "political_leaning": "neutral",
+          "expat_relevance": 6,
+          "available_platforms": [
+            "Web"
+          ]
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expat.com/forum/viewforum.php?id=426",
+          "title": "Expat.com Maldives Forum"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Verify news from multiple sources to ensure accuracy.",
+      "Use a VPN to access a wider range of international news websites.",
+      "Engage with local media to better understand cultural and societal issues."
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "note": "Media in the Maldives is regulated by the Maldives Broadcasting Commission, which oversees compliance with national laws."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "The Maldives offers a variety of social and networking opportunities for expats, with a focus on community building and cultural integration. While the expat community is relatively small, there are several platforms and events that facilitate social connections and language exchange.",
+    "legal_notes": [
+      {
+        "title": "Social Gatherings Regulations",
+        "note": "Social gatherings in the Maldives must comply with local laws, including restrictions on alcohol consumption and public behavior."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A platform for organizing and joining local events and activities, including expat meetups and language exchanges.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals interested in cultural exchange",
+        "cost": "Free to join; some events may have a fee"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Various Facebook groups dedicated to expats in the Maldives, offering a space for networking and community building.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Malé Social Club",
+        "type": "offline",
+        "description": "A popular venue in Malé for social gatherings, events, and networking opportunities.",
+        "popularity_score": 6,
+        "language_requirements": [
+          "English",
+          "Dhivehi"
+        ],
+        "typical_demographics": "Expats and locals",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Expat Social Night",
+        "frequency": "Monthly",
+        "description": "A monthly gathering for expats to meet, network, and socialize in a relaxed environment.",
+        "typical_attendance": "20-50 people",
+        "platforms": [
+          "Meetup",
+          "Facebook Groups"
+        ],
+        "neighborhoods": [
+          "Malé"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to MVR 100"
+      },
+      {
+        "name": "Language Exchange Meetup",
+        "frequency": "Bi-weekly",
+        "description": "A bi-weekly event for language enthusiasts to practice different languages, including Dhivehi and English.",
+        "typical_attendance": "10-30 people",
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Hulhumalé"
+        ],
+        "entry_requirements": "Open to all language learners",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "Maldives Expat Community",
+        "focus": [
+          "Networking",
+          "Social Events"
+        ],
+        "size": "500+ members",
+        "established": "2015",
+        "description": "A community for expatriates living in the Maldives to connect, share experiences, and support each other.",
+        "membership_requirements": "Open to all expats",
+        "typical_activities": [
+          "Social gatherings",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/maldivesexpatcommunity",
+            "title": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook Groups"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Malé Cultural Club",
+        "focus": [
+          "Cultural Exchange",
+          "Community Building"
+        ],
+        "size": "300+ members",
+        "established": "2010",
+        "description": "A local community group focused on promoting cultural exchange and understanding between locals and expats.",
+        "membership_requirements": "Open to all",
+        "typical_activities": [
+          "Cultural workshops",
+          "Community service"
+        ],
+        "links": [
+          {
+            "url": "https://www.maleculturalclub.mv",
+            "title": "Official Website"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English",
+          "Dhivehi"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Maldives Tourism Network",
+        "industry": "Tourism",
+        "description": "A network for professionals in the tourism industry to connect, share insights, and collaborate on projects.",
+        "key_organizations": [
+          {
+            "name": "Maldives Association of Tourism Industry",
+            "type": "Industry Association",
+            "description": "An organization representing the interests of the tourism industry in the Maldives.",
+            "links": [
+              {
+                "url": "https://www.mati.mv",
+                "title": "Official Website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tourism Networking Evening",
+            "frequency": "Quarterly",
+            "description": "An event for tourism professionals to network and discuss industry trends.",
+            "typical_attendance": "50-100 people",
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Malé"
+            ],
+            "entry_requirements": "Industry professionals",
+            "cost_range": "MVR 200-500"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "The Maldives has a strong Islamic cultural influence, which affects social norms and behaviors.",
+        "Social interactions often occur within close-knit communities."
+      ],
+      "etiquette_tips": [
+        "Dress modestly in public areas.",
+        "Respect local customs and religious practices."
+      ],
+      "common_misconceptions": [
+        "All islands are the same; in reality, each island has its own unique culture and community."
+      ],
+      "friendship_formation": "Friendships are often formed through community events and shared interests.",
+      "business_networking": "Networking is often informal and based on personal relationships."
+    },
+    "city_specific_info": [
+      {
+        "city": "Malé",
+        "description": "The capital city and hub for social and cultural activities in the Maldives.",
+        "popular_areas": [
+          "Henveiru",
+          "Maafannu"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas.",
+        "transportation_tips": "Walking and taxis are common modes of transport."
+      }
+    ],
+    "seasonal_considerations": [
+      "Social events may be less frequent during the monsoon season (May to October)."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange opportunities are available for those interested in learning or practicing Dhivehi and other languages.",
+      "options": [
+        "Language exchange meetups",
+        "Online language partners"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [],
+      "activities": [
+        "Social gatherings",
+        "Cultural events"
+      ],
+      "considerations": [
+        "Limited healthcare facilities on smaller islands."
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Maldives Family Network",
+          "focus": [
+            "Family Activities",
+            "Support"
+          ],
+          "size": "200+ families",
+          "established": "2018",
+          "description": "A network for families living in the Maldives to connect and share resources.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Family outings",
+            "Parenting workshops"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/maldivesfamilynetwork",
+              "title": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook Groups"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Family outings",
+        "Community events"
+      ],
+      "considerations": [
+        "Limited educational facilities on smaller islands."
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Maldives",
+    "summary": "The real estate market in the Maldives is unique, with a focus on resort-style properties and limited options for foreign ownership. While foreigners can lease land, buying property is generally restricted to leasehold agreements. Popular areas for expats include Malé and Hulhumalé, where amenities and services are more accessible.",
+    "foreigners_can_buy_land": false,
+    "foreigners_can_buy_property": false,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": false,
+    "foreign_corporations_can_buy_property": false,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "50-year lease",
+        "Renewable lease agreements"
+      ],
+      "renewal_options": [
+        "Negotiable with the government"
+      ],
+      "notes": [
+        "Lease agreements must be approved by the government.",
+        "Foreigners can lease land for resort development."
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property Ownership Laws",
+        "note": "Foreigners are not allowed to own land in the Maldives but can enter into long-term lease agreements."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Villa",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "USD 500,000-2,000,000",
+        "notes": [
+          "Villas are often part of resort developments.",
+          "Prices vary significantly based on location and amenities."
+        ],
+        "suitable_for": [
+          "High-net-worth individuals",
+          "Resort developers"
+        ],
+        "restrictions_for_foreigners": [
+          "Ownership limited to lease agreements"
+        ]
+      },
+      {
+        "type": "Condo",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "USD 150,000-500,000",
+        "notes": [
+          "Condos are primarily located in Malé and Hulhumalé.",
+          "Limited availability for foreigners."
+        ],
+        "suitable_for": [
+          "Expats",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "Ownership limited to lease agreements"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Malé",
+        "description": "The capital city, offering a mix of local and international amenities.",
+        "average_price_per_sqm": 5000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Hospitals",
+          "International schools",
+          "Shopping centers",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Hulhumalé",
+        "description": "A planned city with modern infrastructure and growing expat community.",
+        "average_price_per_sqm": 4000,
+        "currency": "USD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Beaches",
+          "Parks",
+          "Shopping centers",
+          "Cafes"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Identify a suitable property and negotiate terms.",
+        "Submit lease application to the government.",
+        "Obtain approval from the Ministry of Tourism.",
+        "Finalize lease agreement and make payment."
+      ],
+      "typical_timeframe": "3-6 months",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Lease agreement"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1.5
+        },
+        {
+          "description": "Government fees",
+          "approximate_percentage": 2
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": false,
+      "typical_down_payment": "30%",
+      "interest_rates": "N/A",
+      "term_lengths": [],
+      "notes": [
+        "Financing options for foreigners are limited.",
+        "Most purchases are made in cash or through private financing."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "30 days",
+        "requirements": [
+          "Valid passport",
+          "Return ticket"
+        ],
+        "allows_property_purchase": false,
+        "allows_work": false,
+        "renewable": true,
+        "notes": [
+          "Can be extended for an additional 60 days."
+        ]
+      },
+      {
+        "visa_type": "Business Visa",
+        "duration": "90 days",
+        "requirements": [
+          "Business invitation",
+          "Proof of business activities"
+        ],
+        "allows_property_purchase": false,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Suitable for short-term business activities."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 10,
+      "stamp_duty": 4,
+      "inheritance_tax": 0,
+      "notes": [
+        "Rental income tax applies to income earned from leasing properties.",
+        "No capital gains tax on property sales."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Maldives Real Estate Agency",
+        "website": "https://www.maldivesrealestate.mv",
+        "contact": "info@maldivesrealestate.mv",
+        "email": "info@maldivesrealestate.mv",
+        "phone": "+960 123 4567",
+        "legal_notes": [
+          {
+            "title": "Agency Regulations",
+            "note": "All real estate transactions must comply with Maldivian laws."
+          }
+        ],
+        "image_url": "https://example.com/agency.jpg",
+        "specializes_in": [
+          "Luxury villas",
+          "Leasehold properties"
+        ],
+        "languages_spoken": [
+          "English",
+          "Dhivehi"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "USD",
+    "language_barriers": {
+      "level": "medium",
+      "common_challenges": [
+        "Legal documents are often in Dhivehi.",
+        "Limited English proficiency among local contractors."
+      ],
+      "tips": [
+        "Hire a local translator for legal processes.",
+        "Use English-speaking real estate agents."
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.investmaldives.gov.mv",
+        "title": "Invest Maldives"
+      },
+      {
+        "url": "https://www.tourism.gov.mv",
+        "title": "Ministry of Tourism"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Maldives",
+    "summary": "Transportation in the Maldives is unique due to its island geography. While there are no trains or metros, the country relies heavily on boats and domestic flights for inter-island travel. In major cities like Malé, public buses and taxis are available for local transport. Expats should consider the reliance on water transport and plan accordingly for inter-island mobility.",
+    "majorCities": [
+      {
+        "name": "Malé",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Dense network of ferries",
+          "Limited road space"
+        ]
+      },
+      {
+        "name": "Hulhumalé",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Modern infrastructure",
+          "Connected by bridge to Malé"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "MTCC Ferries",
+        "type": "boat",
+        "coverage": [
+          "Malé",
+          "Hulhumalé",
+          "Villingili"
+        ],
+        "operatingHours": "24/7",
+        "paymentOptions": [
+          "Cash",
+          "Mobile Payment"
+        ],
+        "fareEstimates": {
+          "basic": "MVR 10",
+          "monthly": "MVR 300"
+        },
+        "accessibility": "Limited wheelchair access",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.mtcc.mv",
+            "title": "MTCC App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.mtcc.mv",
+            "title": "MTCC Official Website"
+          }
+        ],
+        "tips": [
+          "Check the schedule in advance as timings can vary.",
+          "Ferries are the most economical way to travel between islands."
+        ]
+      },
+      {
+        "name": "Malé Bus Service",
+        "type": "bus",
+        "coverage": [
+          "Malé",
+          "Hulhumalé"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Cash",
+          "Bus Card"
+        ],
+        "fareEstimates": {
+          "basic": "MVR 5",
+          "monthly": "MVR 200"
+        },
+        "accessibility": "Wheelchair accessible",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.male.bus",
+            "title": "Malé Bus App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.malebus.mv",
+            "title": "Malé Bus Service"
+          }
+        ],
+        "tips": [
+          "Buses are often crowded during peak hours.",
+          "Purchase a bus card for convenience."
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "PickMe",
+        "availability": [
+          "Malé",
+          "Hulhumalé"
+        ],
+        "paymentOptions": [
+          "Cash",
+          "Credit Card"
+        ],
+        "averageCost": "MVR 50 for a short ride",
+        "apps": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.pickme.mv",
+            "title": "PickMe App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Internet connection"
+        ],
+        "tips": [
+          "Use the app to estimate fares before booking.",
+          "Check for promo codes for discounts."
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "International Driving Permit"
+        ],
+        "residents": [
+          "Maldivian Driving License"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good in urban areas",
+      "trafficLevels": "High during peak hours in Malé",
+      "parkingAvailability": "Limited in Malé",
+      "fuelCost": "MVR 12 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis"
+        ],
+        "averageCosts": "USD 50 per day",
+        "insuranceRequirements": "Mandatory third-party insurance"
+      },
+      "tips": [
+        "Driving is not recommended in Malé due to congestion.",
+        "Consider renting a scooter for easier mobility."
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Domestic Flight",
+          "routes": [
+            "Malé to Addu City",
+            "Malé to Hanimaadhoo"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.maldivian.aero",
+              "title": "Maldivian Airlines"
+            }
+          ],
+          "averageCost": "USD 150 one-way",
+          "comfort": "High",
+          "duration": "1 hour"
+        },
+        {
+          "type": "Speedboat",
+          "routes": [
+            "Malé to Maafushi",
+            "Malé to Thulusdhoo"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.speedboat.mv",
+              "title": "Speedboat Services"
+            }
+          ],
+          "averageCost": "USD 25 one-way",
+          "comfort": "Moderate",
+          "duration": "30-45 minutes"
+        }
+      ],
+      "tips": [
+        "Book flights in advance during peak tourist seasons.",
+        "Speedboats are faster but more expensive than ferries."
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Ferries",
+        "Buses",
+        "Ride-hailing services"
+      ],
+      "costEfficiency": "Public transport is affordable and reliable.",
+      "safetyTips": [
+        "Always wear life jackets on boats.",
+        "Be cautious of traffic when walking in busy areas."
+      ],
+      "accessibilityNotes": "Public transport has limited accessibility features."
+    },
+    "seasonalConsiderations": [
+      "Travel may be disrupted during the monsoon season (May to October)."
+    ],
+    "legal_notes": [
+      {
+        "title": "Transportation Regulations",
+        "note": "All public transport services are regulated by the Maldives Transport Authority."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "The Maldives experiences a tropical monsoon climate with warm temperatures year-round. The weather is characterized by two distinct seasons: the dry season and the wet season. Expats should consider the seasonal variations when planning their stay or relocation.",
+    "climate_classification": "Tropical monsoon",
+    "seasons": [
+      {
+        "name": "Dry Season",
+        "months": [
+          "November",
+          "December",
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "temperature": {
+          "average_high_celsius": 31,
+          "average_low_celsius": 25,
+          "average_high_fahrenheit": 88,
+          "average_low_fahrenheit": 77
+        },
+        "precipitation": {
+          "average_mm": 75,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "The dry season is characterized by clear skies, lower humidity, and minimal rainfall, making it the peak tourist season.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and water sports.",
+          "Higher accommodation costs due to peak tourist season.",
+          "Best time for diving and snorkeling."
+        ]
+      },
+      {
+        "name": "Wet Season",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ],
+        "temperature": {
+          "average_high_celsius": 30,
+          "average_low_celsius": 26,
+          "average_high_fahrenheit": 86,
+          "average_low_fahrenheit": 79
+        },
+        "precipitation": {
+          "average_mm": 230,
+          "rainy_days": 15
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "The wet season brings increased humidity, frequent rain showers, and occasional storms, but also offers lush landscapes.",
+        "expat_considerations": [
+          "Lower accommodation costs and fewer tourists.",
+          "Potential for travel disruptions due to weather.",
+          "Good time for surfing due to larger swells."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Dry Season",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        },
+        {
+          "season": "Wet Season",
+          "average_aqi": 45,
+          "primary_pollutants": [
+            "PM2.5",
+            "PM10"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive individuals may experience minor respiratory discomfort during peak pollution days."
+      ],
+      "best_regions": [
+        "Southern Atolls",
+        "Central Atolls"
+      ],
+      "worst_regions": [
+        "Malé"
+      ]
+    },
+    "humidity_overview": "The Maldives experiences high humidity levels throughout the year, averaging between 75% and 85%, with the wet season being more humid.",
+    "natural_disasters": [
+      {
+        "type": "Tropical Cyclones",
+        "frequency": "Rare",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Northern Atolls"
+        ],
+        "typical_season": [
+          "May",
+          "June"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather forecasts.",
+          "Have an emergency kit ready.",
+          "Follow local advisories and evacuation orders."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.ndmc.gov.mv",
+            "title": "National Disaster Management Center"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Northern Atolls",
+        "cities": [
+          "Hanimaadhoo"
+        ],
+        "climate_type": "Tropical",
+        "description": "Slightly cooler and more prone to occasional cyclones compared to southern regions.",
+        "expat_popularity": 5,
+        "notable_differences": [
+          "Higher rainfall during the wet season."
+        ]
+      },
+      {
+        "region": "Southern Atolls",
+        "cities": [
+          "Addu City"
+        ],
+        "climate_type": "Tropical",
+        "description": "Warmer and less affected by cyclones, with consistent weather patterns.",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "More stable weather year-round."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Stable Weather",
+        "regions": [
+          "Southern Atolls"
+        ],
+        "why": "Consistent weather with minimal cyclone risk."
+      },
+      {
+        "preference": "Lower Cost of Living",
+        "regions": [
+          "Central Atolls"
+        ],
+        "why": "Less tourist traffic and more affordable accommodations."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Dry Season",
+        "essentials": [
+          "Light cotton clothing",
+          "Sunglasses",
+          "Hat"
+        ],
+        "optional": [
+          "Light jacket for cooler evenings"
+        ]
+      },
+      {
+        "season": "Wet Season",
+        "essentials": [
+          "Waterproof jacket",
+          "Umbrella",
+          "Quick-dry clothing"
+        ],
+        "optional": [
+          "Waterproof shoes"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated to cope with high humidity.",
+      "Use sunscreen to protect against strong UV rays.",
+      "Be aware of mosquito-borne diseases during the wet season."
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Safety",
+        "note": "Follow local advisories and safety protocols during adverse weather conditions."
+      }
+    ]
+  }
+}

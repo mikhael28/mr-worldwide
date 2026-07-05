@@ -1,0 +1,2853 @@
+{
+  "country_code": "BH",
+  "country": "Bahrain",
+  "banking": {
+    "country_code": "BH",
+    "country": "Bahrain",
+    "summary": "Bahrain has a well-developed banking sector with both local and international banks. The country is a major financial hub in the Middle East, offering modern banking services with English support widely available. Foreigners can open accounts with proper documentation, and many banks offer expat-friendly services.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "additional_documents": [
+          "Employment letter",
+          "Salary certificate"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "eligible_for_accounts": [
+          "Basic savings"
+        ],
+        "additional_documents": [
+          "Proof of address",
+          "Return ticket"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Valid passport",
+      "Residence permit or visa",
+      "Proof of address (utility bill or rental agreement)",
+      "Employment letter or salary certificate",
+      "Bank reference letter from home country",
+      "Initial deposit (varies by bank)"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": false,
+      "tax_treaties": [
+        "GCC countries",
+        "UK",
+        "France",
+        "Germany"
+      ],
+      "reporting_requirements": [
+        "Annual income declaration for residents"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "أريد فتح حساب بنكي",
+          "pronunciation": "Ureed fat-h hisaab banki"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "ما هي الوثائق المطلوبة؟",
+          "pronunciation": "Ma hiya al-wathaa'iq al-matlooba?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 8:00 AM - 3:00 PM, Sunday-Thursday",
+      "Friday and Saturday are weekends",
+      "Arabic is the primary language, but English is widely spoken in major banks",
+      "Personal relationships are important in banking",
+      "Many banks offer Islamic banking options",
+      "Digital banking is well-developed"
+    ],
+    "legal_notes": [
+      {
+        "title": "Central Bank Regulations",
+        "content": [
+          "All banks are regulated by the Central Bank of Bahrain"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "banks": [
+      {
+        "name": "Ahli United Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.ahliunited.com",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 100,
+          "checking": 500,
+          "currency": "BHD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Investment",
+          "Islamic accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Employment letter",
+          "Salary certificate"
+        ],
+        "branches_in_expat_areas": [
+          "Manama",
+          "Juffair",
+          "Seef",
+          "Amwaj Islands"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 5,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 5,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2,
+          "currency": "BHD"
+        },
+        "locations": {
+          "headquarters": "Manama",
+          "branch_locator_url": "https://www.ahliunited.com/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "National Bank of Bahrain (NBB)",
+        "international": false,
+        "english_support": true,
+        "website": "https://www.nbbonline.com",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 200,
+          "checking": 1000,
+          "currency": "BHD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Investment",
+          "Islamic accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Employment letter",
+          "Bank reference"
+        ],
+        "branches_in_expat_areas": [
+          "Manama",
+          "Riffa",
+          "Muharraq",
+          "Seef"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 3,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 3,
+          "currency": "BHD"
+        },
+        "locations": {
+          "headquarters": "Manama",
+          "branch_locator_url": "https://www.nbbonline.com/branches"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "Standard Chartered Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.sc.com/bh",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 500,
+          "checking": 2000,
+          "currency": "BHD"
+        },
+        "account_types": [
+          "Savings",
+          "Checking",
+          "Investment",
+          "Premium accounts"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Employment letter",
+          "Salary certificate",
+          "Bank reference"
+        ],
+        "branches_in_expat_areas": [
+          "Manama",
+          "Seef",
+          "Juffair"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 25,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "BHD"
+        },
+        "locations": {
+          "headquarters": "Manama",
+          "branch_locator_url": "https://www.sc.com/bh/branches"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "Bahraini cuisine is a rich blend of Persian, Indian, and Arab influences, featuring fresh seafood, aromatic spices, and traditional dishes. The cuisine emphasizes hospitality and communal dining, with many dishes designed to be shared.",
+    "cost_of_living": {
+      "budget_meal": "BHD 2-4",
+      "mid_range_meal": "BHD 5-10",
+      "high_end_meal": "BHD 15+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Manama",
+        "description": "Urban cuisine with international influences and traditional Bahraini dishes",
+        "signature_dishes": [
+          {
+            "name": "Machboos",
+            "description": "Spiced rice with meat or fish, similar to biryani",
+            "typical_price_range": "BHD 3-8",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains meat",
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Muhammar",
+            "description": "Sweet rice dish with dates and cardamom",
+            "typical_price_range": "BHD 2-5",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Vegetarian",
+              "Gluten-free"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Muharraq",
+        "description": "Traditional fishing village cuisine with emphasis on seafood",
+        "signature_dishes": [
+          {
+            "name": "Hamour",
+            "description": "Local fish grilled with traditional spices",
+            "typical_price_range": "BHD 8-15",
+            "spice_level": "Medium",
+            "dietary_notes": [
+              "Contains fish",
+              "Gluten-free"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Rice",
+      "Lamb",
+      "Fish",
+      "Dates",
+      "Cardamom",
+      "Saffron",
+      "Turmeric",
+      "Cinnamon"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Stewing",
+      "Slow cooking",
+      "Rice preparation"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Halal",
+        "description": "All meat must be halal in Bahrain",
+        "common_options": [
+          "Halal restaurants",
+          "Halal grocery sections"
+        ],
+        "challenges": [
+          "Limited pork options"
+        ],
+        "tips": [
+          "Look for halal certification",
+          "Most restaurants are halal"
+        ]
+      },
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian options available",
+        "common_options": [
+          "Falafel",
+          "Hummus",
+          "Vegetable stews",
+          "Rice dishes"
+        ],
+        "challenges": [
+          "Limited variety in some areas"
+        ],
+        "tips": [
+          "Ask for vegetarian options",
+          "Many traditional dishes are naturally vegetarian"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink in urban areas",
+        "High food safety standards in restaurants",
+        "Fresh produce should be washed thoroughly"
+      ],
+      "street_food_guidance": [
+        "Generally safe",
+        "Choose busy vendors",
+        "Avoid raw vegetables from street vendors"
+      ],
+      "water_safety": "Bottled water recommended in rural areas",
+      "common_issues": [
+        "Mild stomach upset from spice adjustment"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Salmaniya Medical Complex: +973 17 777 777"
+        ],
+        "poison_control": "+973 17 777 777"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Indian",
+        "availability": "Very widely available",
+        "price_comparison": "Affordable",
+        "notable_restaurants": [
+          {
+            "name": "Saffron by Jena",
+            "location": "Manama",
+            "price_range": "BHD 5-15",
+            "description": "High-end Indian cuisine"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Lebanese",
+        "availability": "Widely available",
+        "price_comparison": "Moderate",
+        "notable_restaurants": [
+          {
+            "name": "Al Abraaj",
+            "location": "Juffair",
+            "price_range": "BHD 3-8",
+            "description": "Traditional Lebanese dishes"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Western",
+        "availability": "Widely available",
+        "price_comparison": "Expensive",
+        "notable_restaurants": [
+          {
+            "name": "The Meat Co",
+            "location": "Seef",
+            "price_range": "BHD 15-30",
+            "description": "International steakhouse"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Carrefour",
+        "LuLu Hypermarket",
+        "Al Jazira",
+        "Al Osra"
+      ],
+      "local_markets": [
+        {
+          "name": "Manama Souq",
+          "location": "Manama",
+          "specialty": "Traditional spices and dates",
+          "operating_hours": "8:00 AM - 8:00 PM"
+        },
+        {
+          "name": "Muharraq Fish Market",
+          "location": "Muharraq",
+          "specialty": "Fresh seafood",
+          "operating_hours": "6:00 AM - 2:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Widely available",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Carrefour online",
+        "LuLu online"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Remove shoes before entering traditional homes",
+        "Accept offered tea or coffee",
+        "Use right hand for eating",
+        "Wait for host to begin eating"
+      ],
+      "tipping_practices": "Expected in restaurants (10-15%)",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Sharing dishes is common",
+        "Finish your plate to show appreciation"
+      ],
+      "cultural_notes": [
+        "Dining is often a social event",
+        "Meals may last several hours",
+        "Guests are treated with great hospitality"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Ramadan",
+        "foods": [
+          "Qatayef",
+          "Kunafa",
+          "Luqaimat",
+          "Dates"
+        ]
+      },
+      {
+        "season": "Eid al-Fitr",
+        "foods": [
+          "Ma'amoul",
+          "Baklava",
+          "Traditional sweets"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Bahrain Culinary School",
+        "location": "Manama",
+        "focus": "Traditional Bahraini cuisine",
+        "price_range": "BHD 50-100",
+        "languages_offered": [
+          "English",
+          "Arabic"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Talabat",
+      "Carriage",
+      "Zomato"
+    ]
+  },
+  "cultural": {
+    "country": "Bahrain",
+    "summary": "Bahrain has a rich cultural heritage blending Arab, Persian, and Indian influences. The country is known for its pearl diving history, traditional crafts, and warm hospitality. Cultural life centers around family, religion, and community celebrations.",
+    "calendar_system": {
+      "primary": "Gregorian",
+      "secondary": "Islamic (Hijri)",
+      "offset": 0
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "رأس السنة الميلادية",
+        "description": "International New Year celebration",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "International celebration",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "Restaurant celebrations"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated by expats",
+            "Many restaurants offer special menus"
+          ]
+        }
+      },
+      {
+        "name": "National Day",
+        "local_name": "اليوم الوطني",
+        "description": "Celebration of Bahrain's independence and national unity",
+        "date": {
+          "fixed_date": "December 16-17",
+          "date_description": "December 16-17 annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "National independence celebration",
+        "typical_activities": [
+          "Parades",
+          "Fireworks",
+          "Cultural performances",
+          "Flag displays"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Manama",
+            "Riffa"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respectful observation encouraged",
+            "Many businesses closed"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Spring of Culture Festival",
+        "local_name": "ربيع الثقافة",
+        "description": "Annual cultural festival featuring arts, music, and international performances",
+        "date": {
+          "date_description": "March-April annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Cultural celebration and international arts",
+        "typical_activities": [
+          "Concerts",
+          "Art exhibitions",
+          "Theater performances",
+          "Workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Manama",
+            "Muharraq"
+          ],
+          "main_celebration_locations": [
+            "Bahrain National Theatre",
+            "Cultural centers"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Excellent opportunity for cultural immersion",
+            "Many events in English"
+          ]
+        }
+      },
+      {
+        "name": "Bahrain International Music Festival",
+        "local_name": "مهرجان البحرين للموسيقى",
+        "description": "International music festival featuring local and international artists",
+        "date": {
+          "date_description": "October-November annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 14,
+        "significance": "International music and cultural exchange",
+        "typical_activities": [
+          "Concerts",
+          "Workshops",
+          "Cultural performances"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Manama"
+          ],
+          "main_celebration_locations": [
+            "Bahrain National Theatre",
+            "Various venues"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Diverse musical genres",
+            "International artists featured"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Pearl Diving Festival",
+        "local_name": "مهرجان الغوص",
+        "description": "Celebration of Bahrain's pearl diving heritage",
+        "date": {
+          "date_description": "September annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Cultural heritage preservation",
+        "typical_activities": [
+          "Pearl diving demonstrations",
+          "Traditional boat races",
+          "Cultural exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Muharraq",
+            "Manama"
+          ],
+          "main_celebration_locations": [
+            "Muharraq waterfront",
+            "Bahrain National Museum"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Educational about local history",
+            "Family-friendly activities"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Ramadan",
+        "local_name": "رمضان",
+        "description": "Islamic holy month of fasting and spiritual reflection",
+        "date": {
+          "lunar_date": "9th month of Islamic calendar",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": false,
+        "duration_days": 30,
+        "significance": "Islamic religious observance",
+        "typical_activities": [
+          "Fasting",
+          "Prayer",
+          "Iftar gatherings",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Respect fasting hours",
+            "Many restaurants closed during day",
+            "Iftar meals available"
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Fitr",
+        "local_name": "عيد الفطر",
+        "description": "Celebration marking the end of Ramadan",
+        "date": {
+          "lunar_date": "1st day of Shawwal",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 3,
+        "significance": "Islamic celebration",
+        "typical_activities": [
+          "Family gatherings",
+          "Gift giving",
+          "Special meals",
+          "Prayer"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Many businesses closed",
+            "Respectful observation encouraged"
+          ]
+        }
+      },
+      {
+        "name": "Eid al-Adha",
+        "local_name": "عيد الأضحى",
+        "description": "Feast of Sacrifice, one of the most important Islamic holidays",
+        "date": {
+          "lunar_date": "10th day of Dhu al-Hijjah",
+          "date_description": "Varies annually based on lunar calendar"
+        },
+        "is_public_holiday": true,
+        "duration_days": 4,
+        "significance": "Islamic religious observance",
+        "typical_activities": [
+          "Prayer",
+          "Sacrifice",
+          "Family gatherings",
+          "Charity"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Many businesses closed",
+            "Respectful observation encouraged"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Religious Observance",
+        "content": [
+          "Respect for Islamic customs and practices is expected",
+          "Business hours may be affected during religious holidays"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "education": {
+    "summary": "Bahrain has a well-developed education system with both public and private schools. Education is compulsory from ages 6-16, with a mix of Arabic and English-medium instruction. International schools are popular among expats, offering various curricula including British, American, and International Baccalaureate programs.",
+    "structure": {
+      "levels": [
+        "Primary (6-11 years)",
+        "Intermediate (12-14 years)",
+        "Secondary (15-17 years)",
+        "Higher Education"
+      ],
+      "compulsory_education": "Ages 6-16",
+      "progression_path": "National curriculum with international options"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following the Bahraini national curriculum",
+        "curriculum": [
+          "Bahraini National Curriculum"
+        ],
+        "language_of_instruction": [
+          "Arabic",
+          "English for some subjects"
+        ],
+        "age_range": "6-17 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Bahraini citizenship or residence permit",
+          "Age-appropriate placement"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Al-Hidaya Al-Khalifiya School",
+          "Al-Noor School"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Fee-paying schools offering various international curricula",
+        "curriculum": [
+          "British Curriculum",
+          "American Curriculum",
+          "International Baccalaureate"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Arabic as second language"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BHD 2,000-8,000 annually",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Available in major cities",
+        "notable_examples": [
+          "British School of Bahrain",
+          "St. Christopher's School",
+          "Al Hekma International School"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools catering specifically to expat communities",
+        "curriculum": [
+          "British Curriculum",
+          "American Curriculum",
+          "International Baccalaureate",
+          "Indian Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Arabic as second language"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "BHD 3,000-12,000 annually",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Entrance exam",
+          "Interview",
+          "Visa documentation"
+        ],
+        "availability": "Available in major cities",
+        "notable_examples": [
+          "British School of Bahrain",
+          "American School of Bahrain",
+          "Indian School Bahrain"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Bahraini national curriculum emphasizing Arabic, Islamic studies, and core subjects",
+      "international_curricula": [
+        "British Curriculum (IGCSE, A-Levels)",
+        "American Curriculum (AP, SAT)",
+        "International Baccalaureate (PYP, MYP, DP)",
+        "Indian Curriculum (CBSE)"
+      ],
+      "language_requirements": "Arabic required in public schools, English primary in international schools",
+      "examination_systems": [
+        "Bahraini Secondary Certificate",
+        "IGCSE/A-Levels",
+        "AP/SAT",
+        "IB Diploma",
+        "CBSE"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First Term (September-December)",
+        "Second Term (January-March)",
+        "Third Term (April-June)"
+      ],
+      "major_holidays": [
+        "Eid al-Fitr (3-4 days)",
+        "Eid al-Adha (4 days)",
+        "National Day (December 16-17)",
+        "Summer break (July-August)"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Public Universities",
+          "description": "Government-funded institutions offering undergraduate and graduate programs",
+          "notable_examples": [
+            "University of Bahrain",
+            "Bahrain Polytechnic"
+          ]
+        },
+        {
+          "name": "Private Universities",
+          "description": "Private institutions offering international programs and partnerships",
+          "notable_examples": [
+            "Ahlia University",
+            "Royal University for Women",
+            "Gulf University"
+          ]
+        },
+        {
+          "name": "International Branch Campuses",
+          "description": "International universities with campuses in Bahrain",
+          "notable_examples": [
+            "DePaul University",
+            "University of Liverpool"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Business Administration",
+        "Engineering",
+        "Information Technology",
+        "Healthcare",
+        "Education"
+      ],
+      "admission_requirements": [
+        "High school diploma or equivalent",
+        "English proficiency (IELTS/TOEFL)",
+        "Entrance exams",
+        "Letters of recommendation"
+      ],
+      "visa_information": "Student visa required for non-Bahraini residents, valid for duration of studies",
+      "scholarship_opportunities": [
+        "Government scholarships for Bahraini students",
+        "Merit-based scholarships",
+        "International student scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support",
+        "Speech therapy",
+        "Occupational therapy",
+        "Specialized programs"
+      ],
+      "schools": [
+        "Al-Amal School",
+        "Bahrain School for Special Education"
+      ],
+      "legal_rights": "Right to education for all children, including those with special needs"
+    },
+    "language_considerations": [
+      "Arabic is the primary language in public schools",
+      "English is the primary language in international schools",
+      "Arabic is taught as a second language in international schools",
+      "English proficiency may be required for admission to international schools"
+    ],
+    "registration_process": [
+      "Contact school directly for application forms",
+      "Submit required documents (birth certificate, passport, previous school records)",
+      "Complete entrance exams and interviews",
+      "Pay registration fees",
+      "Obtain student visa if required"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free (public schools)",
+        "BHD 2,000-8,000 (private schools)",
+        "BHD 3,000-12,000 (international schools)"
+      ],
+      "additional_costs": [
+        "Books and supplies",
+        "Uniforms",
+        "Transportation",
+        "Extracurricular activities",
+        "Technology fees"
+      ],
+      "financial_aid_options": [
+        "Government scholarships for Bahraini students",
+        "Merit-based scholarships",
+        "Sibling discounts",
+        "Payment plans"
+      ]
+    },
+    "accreditation_information": [
+      "Ministry of Education accreditation required for all schools",
+      "International schools may have additional international accreditations",
+      "University programs accredited by Higher Education Council"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Requirements",
+        "content": [
+          "Education is compulsory from ages 6-16",
+          "Parents must ensure children attend school",
+          "International schools must be licensed by Ministry of Education"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Bahrain has a diverse job market with opportunities in finance, oil and gas, tourism, and technology. The country actively seeks skilled foreign workers, particularly in the financial services sector. Work permits are required for foreigners, and the process is relatively straightforward with employer sponsorship.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years",
+      "application_process": [
+        "Employer submits application to Labour Market Regulatory Authority (LMRA)",
+        "Submit required documents including employment contract",
+        "Pay applicable fees",
+        "Undergo medical examination",
+        "Receive work permit and residence permit"
+      ],
+      "requirements": [
+        "Valid passport with minimum 6 months validity",
+        "Employment contract from Bahraini employer",
+        "Educational certificates (attested)",
+        "Police clearance certificate from home country",
+        "Medical examination results",
+        "Proof of professional qualifications if applicable"
+      ],
+      "processing_time": "2-4 weeks",
+      "cost": "BHD 200-500 (varies by permit type)",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Requirements",
+          "content": [
+            "Work permits are tied to specific employers",
+            "Changing employers requires new permit application",
+            "Permits must be renewed before expiration"
+          ],
+          "links": [],
+          "importance": "critical"
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Employment Visa",
+        "purpose": "Work authorization for foreign employees",
+        "eligibility": [
+          "Job offer from Bahraini employer",
+          "Valid passport",
+          "Medical clearance"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Investor Visa",
+        "purpose": "For foreign investors establishing businesses",
+        "eligibility": [
+          "Investment in Bahraini business",
+          "Minimum capital requirements",
+          "Business plan"
+        ],
+        "duration": "2-5 years",
+        "extendable": true,
+        "extension_duration": "2-5 years",
+        "work_rights": "Can work in own business",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present in Bahrain for 90+ days in a year",
+        "Tax residency determined by physical presence",
+        "No income tax on personal income"
+      ],
+      "income_tax_rates": "No personal income tax",
+      "tax_year": "Calendar year (January-December)",
+      "filing_deadlines": [
+        "No personal tax filing required"
+      ],
+      "tax_treaties": [
+        "GCC countries",
+        "UK",
+        "France",
+        "Germany",
+        "India"
+      ],
+      "special_expat_provisions": [
+        "No income tax for individuals",
+        "Corporate tax only for certain sectors"
+      ],
+      "double_taxation_agreements": [
+        "UK",
+        "France",
+        "Germany",
+        "India",
+        "Pakistan"
+      ],
+      "legal_notes": [
+        {
+          "title": "Taxation for Foreigners",
+          "content": [
+            "No personal income tax in Bahrain",
+            "Corporate tax only applies to oil and gas companies",
+            "VAT rate is 5%"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Unemployment benefits (limited)",
+        "Work injury compensation",
+        "End of service benefits"
+      ],
+      "contribution_rates": "5% employee, 12% employer",
+      "exemptions": [
+        "GCC nationals may have different arrangements"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Contributions",
+          "content": [
+            "Mandatory for all employees",
+            "Benefits available to contributors",
+            "End of service benefits calculated based on final salary"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Business registration required",
+        "Trade license needed",
+        "Residence permit for business"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register business with Ministry of Industry and Commerce",
+        "Obtain trade license",
+        "Register for tax purposes if applicable",
+        "Obtain residence permit for business"
+      ],
+      "taxation": "No personal income tax, corporate tax may apply depending on business type",
+      "legal_notes": [
+        {
+          "title": "Freelance Work Requirements",
+          "content": [
+            "Business registration mandatory",
+            "Trade license required",
+            "Residence permit needed for business activities"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa available",
+            "Regular work permit required for remote work",
+            "Business registration needed for freelance work"
+          ],
+          "links": [],
+          "importance": "informational"
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "BHD 300/month (2024)",
+      "working_hours": "48 hours/week maximum",
+      "overtime_regulations": "Paid at 125% of regular rate for overtime",
+      "paid_leave_entitlement": "30 days annual leave",
+      "maternity_paternity_leave": "60 days maternity leave, 3 days paternity leave",
+      "termination_rules": "Notice period required (30 days minimum)",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "Minimum wage applies to all workers",
+            "Overtime pay required for hours beyond 48/week",
+            "Annual leave is mandatory"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors require Bahraini majority ownership",
+        "Professional services may require local partnership"
+      ],
+      "company_types": [
+        "Limited Liability Company (WLL)",
+        "Single Person Company (SPC)",
+        "Branch Office",
+        "Representative Office"
+      ],
+      "minimum_capital_requirements": "BHD 1,000 for WLL, BHD 50,000 for SPC",
+      "foreign_ownership_limits": "100% foreign ownership allowed in most sectors",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Ministry of Industry and Commerce handles registration",
+            "Trade license required for all businesses",
+            "Some sectors have special requirements"
+          ],
+          "links": [],
+          "importance": "important"
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law",
+        "content": [
+          "Labour Law governs employment relationships",
+          "Disputes handled by Labour Courts",
+          "Work permits managed by LMRA"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Bahrain",
+    "summary": "Bahraini culture emphasizes hospitality, respect, and traditional values. The society is conservative but welcoming to foreigners. Understanding local customs helps build positive relationships in both social and business contexts.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Shake hands with same gender",
+          "Use right hand for handshakes",
+          "Greet with 'As-salamu alaykum' (Peace be upon you)",
+          "Wait for women to extend hand first"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Hospitality",
+        "practices": [
+          "Accept offered tea or coffee",
+          "Remove shoes before entering homes",
+          "Compliment the host's home",
+          "Stay for at least one cup of tea"
+        ],
+        "importance_level": "Important"
+      },
+      {
+        "context": "Social Hierarchy",
+        "practices": [
+          "Show respect to elders",
+          "Address people by their titles",
+          "Wait for elders to speak first",
+          "Use formal language with strangers"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Showing soles of feet",
+        "severity": "Moderate",
+        "context": "Social and business settings",
+        "recommendation": "Keep feet flat on ground, avoid pointing feet at people"
+      },
+      {
+        "description": "Public displays of affection",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Avoid kissing, hugging, or holding hands in public"
+      },
+      {
+        "description": "Criticizing Islam or religious practices",
+        "severity": "Severe",
+        "context": "Any setting",
+        "recommendation": "Show respect for religious practices, avoid negative comments"
+      },
+      {
+        "description": "Using left hand for eating or handshakes",
+        "severity": "Mild",
+        "context": "Dining and greetings",
+        "recommendation": "Use right hand for eating, handshakes, and giving/receiving items"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive on time or slightly early",
+        "Dress formally and conservatively",
+        "Begin with small talk and relationship building",
+        "Show respect for hierarchy and titles",
+        "Allow time for relationship building before business"
+      ],
+      "gift_giving": [
+        "Gifts are appreciated but not expected",
+        "Avoid alcohol or pork products",
+        "Quality items from your home country are good choices",
+        "Present gifts with both hands",
+        "Modest gifts are preferred"
+      ],
+      "negotiation_style": [
+        "Relationship-based approach",
+        "Patience is important",
+        "Decisions may take time",
+        "Respect for hierarchy influences decisions",
+        "Personal relationships matter more than contracts"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Include Arabic translation if possible",
+        "Study the card before putting it away",
+        "Never write on someone's business card",
+        "Keep cards in a proper holder"
+      ],
+      "dress_code": "Business formal - conservative suits, modest attire"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Use right hand for eating",
+        "Wait for host to begin eating",
+        "Accept offered food graciously",
+        "Finish your plate to show appreciation",
+        "Use utensils for most dishes"
+      ],
+      "common_dishes": [
+        "Machboos (spiced rice with meat)",
+        "Muhammar (sweet rice)",
+        "Fresh seafood",
+        "Traditional Arabic coffee",
+        "Dates and sweets"
+      ],
+      "dining_customs": [
+        "Remove shoes before entering traditional homes",
+        "Sit on floor cushions in traditional settings",
+        "Share dishes communally",
+        "Compliment the food",
+        "Stay for coffee after the meal"
+      ],
+      "tipping_practices": "Expected in restaurants (10-15%), not expected in homes"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "As-salamu alaykum",
+          "pronunciation": "Ass-salamu alaykum",
+          "meaning": "Peace be upon you",
+          "context": "Standard greeting"
+        },
+        {
+          "phrase": "Wa alaykum as-salam",
+          "pronunciation": "Wa alaykum ass-salam",
+          "meaning": "And peace be upon you",
+          "context": "Response to greeting"
+        },
+        {
+          "phrase": "Shukran",
+          "pronunciation": "Shuk-ran",
+          "meaning": "Thank you",
+          "context": "Expressing gratitude"
+        },
+        {
+          "phrase": "Afwan",
+          "pronunciation": "Af-wan",
+          "meaning": "You're welcome",
+          "context": "Response to thank you"
+        }
+      ],
+      "honorifics": [
+        "Sayyid (Mr.)",
+        "Sayyida (Mrs./Ms.)",
+        "Ustadh (Professor/Teacher)",
+        "Sheikh (for religious leaders or respected elders)"
+      ],
+      "tone_and_volume": "Moderate volume, respectful tone, avoid loud or aggressive speech",
+      "taboo_topics": [
+        "Criticism of Islam or religious practices",
+        "Politics and government criticism",
+        "Personal questions about family",
+        "Negative comments about Bahrain"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Positive approval",
+          "appropriate_use": "Casual settings",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Rude gesture",
+          "appropriate_use": "Avoid",
+          "avoid": true
+        },
+        {
+          "description": "Showing palm",
+          "meaning": "Stop or wait",
+          "appropriate_use": "Traffic or directions",
+          "avoid": false
+        }
+      ],
+      "personal_space": "Closer than Western standards, but respect personal boundaries",
+      "touching": "Same-gender touching is common, opposite-gender touching is avoided",
+      "eye_contact": "Direct eye contact shows respect and attention"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Islam (majority)",
+        "Christianity",
+        "Hinduism",
+        "Other faiths"
+      ],
+      "common_practices": [
+        "Five daily prayers",
+        "Friday prayers at mosques",
+        "Ramadan fasting",
+        "Charity (zakat)",
+        "Pilgrimage to Mecca (hajj)"
+      ],
+      "holy_sites_etiquette": [
+        "Remove shoes before entering mosques",
+        "Dress modestly when visiting religious sites",
+        "Show respect and quiet behavior",
+        "Ask permission before taking photos"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Eid al-Fitr",
+          "date_or_period": "End of Ramadan",
+          "significance": "Breaking of the fast",
+          "public_observances": "Family gatherings, gift giving, special prayers"
+        },
+        {
+          "name": "Eid al-Adha",
+          "date_or_period": "10th day of Dhu al-Hijjah",
+          "significance": "Feast of Sacrifice",
+          "public_observances": "Sacrifice, family gatherings, charity"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Modest casual clothing, avoid revealing attire",
+      "business": "Conservative business attire, suits for men, modest dresses/suits for women",
+      "religious_sites": "Modest clothing, women should cover hair and arms",
+      "beaches_and_tourist_areas": "Modest swimwear, avoid revealing beach attire",
+      "regional_variations": [
+        {
+          "region": "Manama",
+          "specific_guidance": "More international and relaxed dress standards"
+        },
+        {
+          "region": "Traditional areas",
+          "specific_guidance": "More conservative dress expected"
+        }
+      ]
+    },
+    "tipping_culture": "Expected in restaurants and services (10-15%), not expected in homes",
+    "gift_giving": [
+      "Quality items from your home country",
+      "Avoid alcohol or pork products",
+      "Present gifts with both hands",
+      "Modest gifts are preferred",
+      "Flowers or sweets for hosts"
+    ],
+    "public_behavior": [
+      "Dress modestly in public",
+      "Avoid public displays of affection",
+      "Show respect for religious practices",
+      "Be patient and polite in queues",
+      "Avoid loud or aggressive behavior"
+    ],
+    "home_visit_customs": [
+      "Remove shoes before entering",
+      "Bring a small gift for the host",
+      "Accept offered refreshments",
+      "Compliment the home",
+      "Stay for appropriate amount of time"
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for local customs is expected",
+          "Public behavior should be modest and respectful",
+          "Religious practices should be respected"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "internet": {
+    "country": "Bahrain",
+    "summary": "Bahrain has excellent internet infrastructure with high-speed connectivity and widespread mobile usage. The country is a regional technology hub with good digital services and e-government platforms.",
+    "introduction": "Bahrain has one of the most advanced digital landscapes in the Middle East, with high internet penetration and modern digital services.",
+    "categories": [
+      {
+        "name": "Internet Infrastructure",
+        "description": "High-speed fiber optic and 5G networks",
+        "apps_websites": []
+      },
+      {
+        "name": "Digital Services",
+        "description": "Comprehensive e-government and digital platforms",
+        "apps_websites": []
+      },
+      {
+        "name": "Social Media",
+        "description": "High social media usage and digital communication",
+        "apps_websites": []
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Very High (98%+)",
+      "mobile_usage": "Very High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "High-speed fiber optic networks available",
+        "5G coverage in major cities",
+        "Free WiFi in public areas",
+        "Reliable mobile data networks"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Some websites may be blocked",
+          "VPN usage is legal but monitored",
+          "Online content should respect local laws",
+          "Cybersecurity laws apply"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "cultural_notes": [
+      "High social media usage for communication",
+      "Digital payments widely accepted",
+      "Online shopping popular",
+      "E-government services well-developed"
+    ],
+    "recent_trends": [
+      "Increased adoption of digital banking",
+      "Growth in e-commerce platforms",
+      "Expansion of 5G networks",
+      "Development of smart city initiatives"
+    ],
+    "expert_recommendations": [
+      "Use local mobile apps for services",
+      "Register for e-government services",
+      "Consider local payment methods",
+      "Stay updated on digital regulations"
+    ]
+  },
+  "language": {
+    "summary": "Arabic is the official language of Bahrain, with English widely spoken in business and tourism. The country has a diverse linguistic landscape with many expats speaking their native languages.",
+    "official": true,
+    "name": {
+      "english": "Arabic",
+      "native": "العربية"
+    },
+    "iso639Code": "ar",
+    "scriptType": "Arabic",
+    "writingDirection": "RTL",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Complex grammar",
+      "Different script",
+      "Guttural sounds",
+      "Verb conjugation patterns"
+    ],
+    "percentageOfSpeakers": 100,
+    "useInBusiness": "Arabic preferred for local business, English widely used in international companies",
+    "useInTourism": "English widely spoken in tourist areas and hotels",
+    "keyPhrases": [
+      {
+        "phrase": "As-salamu alaykum",
+        "pronunciation": "Ass-salamu alaykum",
+        "meaning": "Peace be upon you"
+      },
+      {
+        "phrase": "Shukran",
+        "pronunciation": "Shuk-ran",
+        "meaning": "Thank you"
+      },
+      {
+        "phrase": "Afwan",
+        "pronunciation": "Af-wan",
+        "meaning": "You're welcome"
+      },
+      {
+        "phrase": "Kaif halak?",
+        "pronunciation": "Kaif ha-lak",
+        "meaning": "How are you?"
+      },
+      {
+        "phrase": "Ma ismuk?",
+        "pronunciation": "Ma is-muk",
+        "meaning": "What is your name?"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Bahraini Arabic",
+        "regions": [
+          "Bahrain"
+        ],
+        "speakers": "Local population",
+        "description": "Local dialect with Persian and Indian influences"
+      },
+      {
+        "name": "Gulf Arabic",
+        "regions": [
+          "GCC countries"
+        ],
+        "speakers": "Regional population",
+        "description": "Regional dialect shared with other GCC countries"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "English",
+        "percentage": 50,
+        "usefulnessForExpats": "Essential for business and daily life"
+      },
+      {
+        "name": "Persian",
+        "percentage": 10,
+        "usefulnessForExpats": "Useful for historical community interactions"
+      },
+      {
+        "name": "Urdu",
+        "percentage": 8,
+        "usefulnessForExpats": "Helpful for South Asian community"
+      },
+      {
+        "name": "Hindi",
+        "percentage": 5,
+        "usefulnessForExpats": "Useful for Indian community interactions"
+      }
+    ],
+    "learningResources": [
+      {
+        "name": "Bahrain Institute for Political Development",
+        "type": "Course",
+        "description": "Arabic language courses for foreigners",
+        "cost": "Free to moderate",
+        "bestFor": [
+          "Beginners",
+          "Government employees"
+        ]
+      },
+      {
+        "name": "University of Bahrain",
+        "type": "Course",
+        "description": "Arabic language programs",
+        "cost": "Moderate",
+        "bestFor": [
+          "Students",
+          "Academic learners"
+        ]
+      },
+      {
+        "name": "Private language schools",
+        "type": "Course",
+        "description": "Various Arabic and English courses",
+        "cost": "Moderate to expensive",
+        "bestFor": [
+          "Working professionals",
+          "Flexible schedules"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Arabic is the official language",
+          "English is widely used in business",
+          "Government documents available in both languages"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Bahrain recognizes both civil and religious marriages. Foreigners can marry in Bahrain with proper documentation, and the process is relatively straightforward. Marriage can lead to residency rights for foreign spouses.",
+    "legal_notes": [
+      {
+        "title": "Marriage Requirements",
+        "content": [
+          "Both parties must be of legal age (18+)",
+          "Foreigners need valid residence permit",
+          "Medical certificate required",
+          "No objection certificate from home country may be required"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years of marriage to Bahraini citizen",
+    "naturalization_requirements": [
+      "Continuous residence in Bahrain",
+      "Good conduct certificate",
+      "Arabic language proficiency",
+      "Knowledge of Bahraini culture and history"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized internationally",
+    "required_documents": [
+      {
+        "name": "Valid passports",
+        "description": "Original passports of both parties",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth certificates",
+        "description": "Original birth certificates",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Medical certificates",
+        "description": "Health certificates from approved medical centers",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "No objection certificate",
+        "description": "Certificate from home country embassy",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit application",
+          "description": "Submit marriage application to Sharia Court",
+          "estimated_time": "1-2 days",
+          "location": "Sharia Court",
+          "documents_needed": [
+            "Application form",
+            "Passports",
+            "Birth certificates"
+          ]
+        },
+        {
+          "name": "Medical examination",
+          "description": "Undergo required medical tests",
+          "estimated_time": "1 day",
+          "estimated_cost": "BHD 50-100",
+          "location": "Approved medical centers",
+          "documents_needed": [
+            "Passport",
+            "Application form"
+          ]
+        },
+        {
+          "name": "Marriage ceremony",
+          "description": "Attend official marriage ceremony",
+          "estimated_time": "1 day",
+          "location": "Sharia Court or approved venue",
+          "documents_needed": [
+            "All required documents",
+            "Witnesses"
+          ]
+        }
+      ],
+      "total_estimated_time": "2-4 weeks",
+      "total_estimated_cost": "BHD 200-500"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Islamic",
+        "Christian",
+        "Other religions"
+      ],
+      "notes": "Religious ceremony can be performed after civil registration"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Notarized by court",
+        "Both parties must have legal representation"
+      ],
+      "notes": "Must be notarized and registered with court"
+    },
+    "property_rights": {
+      "joint_property": "Default regime for marital property",
+      "separate_property": "Individual property remains separate",
+      "inheritance": "Islamic inheritance laws apply unless specified otherwise"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification visa",
+      "duration": "1 year initially",
+      "extension_options": [
+        "Renewable annually",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of financial support",
+        "Medical examination",
+        "Security clearance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court proceedings",
+      "grounds": [
+        "Mutual consent",
+        "Fault-based",
+        "Irretrievable breakdown"
+      ],
+      "property_division": "Equal division of marital property",
+      "child_custody": "Best interests of child standard"
+    }
+  },
+  "media": {
+    "summary": "Bahrain has a diverse media landscape with both state-owned and private outlets. English-language media is widely available, and digital platforms are increasingly popular. The country has some restrictions on press freedom but offers various news sources.",
+    "media_landscape_overview": "Mixed media landscape with state influence and private outlets",
+    "press_freedom_info": {
+      "rating": "Partly free",
+      "description": "Some government influence on media content and ownership",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Bahrain TV",
+        "type": "television",
+        "language": [
+          "Arabic"
+        ],
+        "website": "https://www.bh.batelco.com",
+        "description": "State-owned national television broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "state-owned",
+        "expat_relevance": 6
+      },
+      {
+        "name": "Al-Wasat",
+        "type": "newspaper",
+        "language": [
+          "Arabic"
+        ],
+        "website": "https://www.alwasatnews.com",
+        "description": "Private Arabic-language newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 4
+      },
+      {
+        "name": "Akhbar Al-Khaleej",
+        "type": "newspaper",
+        "language": [
+          "Arabic"
+        ],
+        "website": "https://www.akhbar-alkhaleej.com",
+        "description": "Private Arabic-language newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 4
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Gulf Daily News",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.gulf-daily-news.com",
+        "description": "English-language daily newspaper",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "english_section": true
+      },
+      {
+        "name": "Bahrain This Week",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bahrainthisweek.com",
+        "description": "English-language lifestyle magazine",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 8,
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Manama",
+        "description": "Capital city with concentration of media outlets",
+        "local_outlets": []
+      },
+      {
+        "region_name": "Muharraq",
+        "description": "Traditional area with local community media",
+        "local_outlets": []
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Network Bahrain",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatnetwork.com",
+        "description": "Online platform for expat community",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 10
+      },
+      {
+        "name": "Bahrain Expat Guide",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.bahrainexpatguide.com",
+        "description": "Practical information website for expats",
+        "coverage": "national",
+        "ownership": "Private",
+        "expat_relevance": 9
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [],
+      "news_aggregators": [],
+      "expat_forums": [
+        {
+          "label": "Expat.com Bahrain forum",
+          "url": "https://www.expat.com/forum/viewforum.php?id=123",
+          "title": "Bahrain Expat Forum"
+        },
+        {
+          "label": "Facebook expat groups",
+          "url": "https://www.facebook.com/groups/bahrainexpats",
+          "title": "Bahrain Expats Facebook Group"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow both Arabic and English sources for comprehensive coverage",
+      "Use VPN for unrestricted access to international media",
+      "Join expat social media groups for community news",
+      "Subscribe to local English-language newspapers"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Some international websites may be blocked",
+          "Social media content should respect local laws",
+          "Journalists require proper accreditation",
+          "Defamation laws apply to media content"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Bahrain has active expat communities with various networking opportunities. The country offers both formal business networks and informal social groups, with many events held in major cities like Manama.",
+    "legal_notes": [
+      {
+        "title": "Meeting Regulations",
+        "content": [
+          "Public gatherings may require permits",
+          "Respect local customs in mixed-gender settings",
+          "Business meetings follow local etiquette"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "International platform with Bahrain groups",
+        "url": "https://www.meetup.com",
+        "popularity_score": 8
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Local expat and business groups",
+        "url": "https://www.facebook.com",
+        "popularity_score": 9
+      },
+      {
+        "name": "LinkedIn",
+        "type": "online",
+        "description": "Professional networking",
+        "url": "https://www.linkedin.com",
+        "popularity_score": 7
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "International hotels",
+        "type": "offline",
+        "description": "Business meetings and networking events"
+      },
+      {
+        "name": "Coffee shops and cafes",
+        "type": "offline",
+        "description": "Informal meetups and language exchange"
+      },
+      {
+        "name": "Cultural centers",
+        "type": "offline",
+        "description": "Cultural events and language learning"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Expat Networking Events",
+        "frequency": "Monthly",
+        "description": "Business and social networking",
+        "typical_attendance": "50-100 people"
+      },
+      {
+        "name": "Language Exchange Meetups",
+        "frequency": "Weekly",
+        "description": "Arabic-English language exchange",
+        "typical_attendance": "20-30 people"
+      },
+      {
+        "name": "Professional Association Meetings",
+        "frequency": "Monthly",
+        "description": "Industry-specific networking",
+        "typical_attendance": "30-50 people"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "British Expat Community",
+        "focus": [
+          "Social events",
+          "Business networking",
+          "Cultural activities"
+        ],
+        "size": "Large",
+        "established": "Long-standing",
+        "description": "Active British expat community",
+        "typical_activities": [
+          "Social events",
+          "Business networking",
+          "Cultural activities"
+        ],
+        "links": []
+      },
+      {
+        "name": "Indian Expat Community",
+        "focus": [
+          "Cultural events",
+          "Business networking",
+          "Religious gatherings"
+        ],
+        "size": "Very large",
+        "established": "Long-standing",
+        "description": "Large Indian expat community",
+        "typical_activities": [
+          "Cultural events",
+          "Business networking",
+          "Religious gatherings"
+        ],
+        "links": []
+      },
+      {
+        "name": "American Expat Community",
+        "focus": [
+          "Social events",
+          "Business networking",
+          "Sports activities"
+        ],
+        "size": "Medium",
+        "established": "Growing",
+        "description": "Active American expat community",
+        "typical_activities": [
+          "Social events",
+          "Business networking",
+          "Sports activities"
+        ],
+        "links": []
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Bahrain Business Network",
+        "focus": [
+          "Business networking",
+          "Professional development"
+        ],
+        "size": "Large",
+        "established": "Long-standing",
+        "description": "Local business networking community",
+        "typical_activities": [
+          "Professional development",
+          "Business opportunities",
+          "Mentoring"
+        ],
+        "links": []
+      },
+      {
+        "name": "Cultural Exchange Groups",
+        "focus": [
+          "Cultural understanding",
+          "Language exchange"
+        ],
+        "size": "Medium",
+        "established": "Growing",
+        "description": "Cultural exchange and understanding groups",
+        "typical_activities": [
+          "Language exchange",
+          "Cultural events",
+          "Friendship building"
+        ],
+        "links": []
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Bahrain Chamber of Commerce",
+        "industry": "Business",
+        "description": "Official business networking organization",
+        "key_organizations": []
+      },
+      {
+        "name": "Financial Services Network",
+        "industry": "Finance",
+        "description": "Financial services industry network",
+        "key_organizations": []
+      },
+      {
+        "name": "Technology Community",
+        "industry": "Technology",
+        "description": "Tech industry and startup community",
+        "key_organizations": []
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "More formal business networking than Western countries",
+        "Gender segregation in some traditional settings",
+        "Importance of personal relationships in networking"
+      ],
+      "etiquette_tips": [
+        "Dress appropriately for the setting",
+        "Show respect for local customs",
+        "Be patient with relationship building"
+      ],
+      "common_misconceptions": [
+        "All networking is formal",
+        "Language barriers prevent participation",
+        "Only business-focused events available"
+      ],
+      "friendship_formation": "Through social activities and shared interests",
+      "business_networking": "Formal and informal, relationship-focused"
+    },
+    "city_specific_info": [
+      {
+        "city": "Manama",
+        "description": "Capital city with most networking opportunities",
+        "popular_areas": [
+          "Seef",
+          "Juffair",
+          "Adliya"
+        ],
+        "expat_density": "High"
+      },
+      {
+        "city": "Muharraq",
+        "description": "Traditional area with cultural events",
+        "popular_areas": [
+          "Traditional souq",
+          "Cultural centers"
+        ],
+        "expat_density": "Medium"
+      }
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available through various platforms and venues",
+      "options": [
+        "Formal language exchange programs",
+        "Informal conversation groups",
+        "Cultural center programs"
+      ],
+      "platforms": [
+        "Meetup.com language groups",
+        "Facebook language exchange groups",
+        "University language programs"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Bahrain",
+    "summary": "Bahrain allows foreigners to buy property in designated areas, with relatively straightforward processes. The real estate market offers both residential and commercial properties, with good financing options available.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99-year leases",
+        "Renewable leases"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiated renewal"
+      ],
+      "notes": [
+        "Most foreign purchases are leasehold",
+        "Freehold available in some areas"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property Ownership",
+        "content": [
+          "Foreigners can buy in designated areas",
+          "Leasehold ownership is common",
+          "Legal representation recommended"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartments",
+        "typical_size_range": "60-200 sqm",
+        "average_price_range": "BHD 50,000-200,000",
+        "notes": [
+          "Modern high-rise buildings",
+          "Good for singles and small families"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families"
+        ],
+        "restrictions_for_foreigners": [
+          "Some buildings may have restrictions"
+        ]
+      },
+      {
+        "type": "Villas",
+        "typical_size_range": "200-500 sqm",
+        "average_price_range": "BHD 150,000-500,000",
+        "notes": [
+          "Detached houses with gardens",
+          "Popular with families"
+        ],
+        "suitable_for": [
+          "Families",
+          "High-income expats"
+        ],
+        "restrictions_for_foreigners": [
+          "Available in designated areas"
+        ]
+      },
+      {
+        "type": "Townhouses",
+        "typical_size_range": "150-300 sqm",
+        "average_price_range": "BHD 100,000-300,000",
+        "notes": [
+          "Semi-detached properties",
+          "Good middle option"
+        ],
+        "suitable_for": [
+          "Families",
+          "Medium-income expats"
+        ],
+        "restrictions_for_foreigners": [
+          "Available in designated areas"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Manama",
+        "description": "Capital city with modern properties",
+        "average_price_per_sqm": 800,
+        "currency": "BHD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping centers",
+          "Restaurants",
+          "Business district"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Seef",
+        "description": "Business district with luxury properties",
+        "average_price_per_sqm": 1200,
+        "currency": "BHD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Luxury shopping",
+          "Fine dining",
+          "Business centers"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Amwaj Islands",
+        "description": "Waterfront development",
+        "average_price_per_sqm": 1500,
+        "currency": "BHD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Beach access",
+          "Marina",
+          "Recreational facilities"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": false
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Property search and selection",
+        "Legal due diligence",
+        "Purchase agreement signing",
+        "Property registration"
+      ],
+      "typical_timeframe": "2-4 months",
+      "required_documents": [
+        "Valid passport",
+        "Residence permit",
+        "Bank statements",
+        "Employment letter"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 2
+        },
+        {
+          "description": "Registration fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Agent commission",
+          "approximate_percentage": 3
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "notes": [
+        "Local banks offer mortgages to residents",
+        "International banks may have stricter requirements"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence permit",
+        "duration": "1-2 years",
+        "requirements": [
+          "Valid passport",
+          "Employment contract",
+          "Medical examination"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Required for property purchase",
+          "Must be valid for duration of purchase"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 0,
+      "stamp_duty": 2,
+      "inheritance_tax": 0,
+      "notes": [
+        "No annual property tax",
+        "Capital gains tax may apply on sale"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Bahrain Real Estate Investment Company (Edamah)",
+        "website": "https://www.edamah.bh",
+        "contact": "+973 17 777 777",
+        "email": "info@edamah.bh",
+        "phone": "+973 17 777 777",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Property development",
+          "Investment opportunities"
+        ],
+        "languages_spoken": [
+          "Arabic",
+          "English"
+        ],
+        "years_in_business": 10,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 100
+        }
+      },
+      {
+        "name": "Major real estate agencies",
+        "website": "https://www.bahrainrealestate.com",
+        "contact": "+973 17 888 888",
+        "email": "info@bahrainrealestate.com",
+        "phone": "+973 17 888 888",
+        "legal_notes": [],
+        "image_url": "",
+        "specializes_in": [
+          "Property sales",
+          "Rental services",
+          "Property management"
+        ],
+        "languages_spoken": [
+          "Arabic",
+          "English"
+        ],
+        "years_in_business": 15,
+        "client_reviews": {
+          "rating": 4,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "BHD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Some documents in Arabic",
+        "Legal terminology"
+      ],
+      "tips": [
+        "Use English-speaking agents",
+        "Legal translation services available"
+      ]
+    },
+    "additional_resources": [
+      {
+        "label": "Bahrain Real Estate Regulatory Authority",
+        "url": "https://www.rera.bh",
+        "title": "Government regulatory body"
+      },
+      {
+        "label": "Real Estate Brokers Association",
+        "url": "https://www.reba.bh",
+        "title": "Professional association"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Bahrain",
+    "summary": "Bahrain has a well-developed transportation system with modern roads, public buses, and ride-hailing services. The country is small and easily navigable, with good connectivity between major areas.",
+    "majorCities": [
+      {
+        "name": "Manama",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "Comprehensive bus network",
+          "Modern taxi system",
+          "Ride-hailing services"
+        ]
+      },
+      {
+        "name": "Muharraq",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Causeway connection to Manama",
+          "Local bus services"
+        ]
+      },
+      {
+        "name": "Riffa",
+        "transportationQuality": "Good",
+        "uniqueFeatures": [
+          "Well-connected by highways",
+          "Residential transport options"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Bahrain Public Transport Company",
+        "type": "bus",
+        "coverage": [
+          "Manama",
+          "Muharraq",
+          "Riffa"
+        ],
+        "operatingHours": "6:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "Cash",
+          "Smart card"
+        ],
+        "fareEstimates": {
+          "basic": "BHD 0.25-0.50 per trip"
+        },
+        "accessibility": "Wheelchair accessible buses available",
+        "apps": [],
+        "websiteLinks": [],
+        "tips": [
+          "Use smart cards for convenience",
+          "Check schedules online"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Manama",
+          "Muharraq",
+          "Riffa"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "BHD 2-10 per trip",
+        "apps": [],
+        "requirementsForUse": [
+          "Smartphone",
+          "Valid payment method"
+        ],
+        "tips": [
+          "Book in advance during peak hours",
+          "Check driver rating"
+        ]
+      },
+      {
+        "name": "Careem",
+        "availability": [
+          "Manama",
+          "Muharraq",
+          "Riffa"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Cash"
+        ],
+        "averageCost": "BHD 2-10 per trip",
+        "apps": [],
+        "requirementsForUse": [
+          "Smartphone",
+          "Valid payment method"
+        ],
+        "tips": [
+          "Often cheaper than Uber",
+          "Good for longer trips"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit"
+        ],
+        "residents": [
+          "Local license required"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Excellent",
+      "trafficLevels": "Moderate to heavy in urban areas",
+      "parkingAvailability": "Good",
+      "fuelCost": "BHD 0.20-0.30/liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Budget",
+          "Local agencies"
+        ],
+        "averageCosts": "BHD 20-40/day",
+        "insuranceRequirements": "Required"
+      },
+      "tips": [
+        "Drive defensively",
+        "Be aware of roundabouts",
+        "Follow speed limits",
+        "Use GPS navigation"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Road travel",
+          "routes": [
+            "Manama-Muharraq",
+            "Manama-Riffa",
+            "Muharraq-Riffa"
+          ],
+          "bookingOptions": [],
+          "averageCost": "Fuel costs only",
+          "comfort": "Good",
+          "duration": "15-45 minutes between cities"
+        }
+      ],
+      "tips": [
+        "Highways are well-maintained",
+        "Traffic can be heavy during peak hours",
+        "Use alternative routes during rush hour"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Car rental",
+        "Ride-hailing"
+      ],
+      "costEfficiency": "Moderate",
+      "safetyTips": [
+        "Use licensed taxis",
+        "Avoid driving during peak hours",
+        "Keep emergency numbers handy"
+      ],
+      "accessibilityNotes": "Good in urban areas, some rural areas may have limited access"
+    },
+    "seasonalConsiderations": [
+      "Summer: Air conditioning essential, avoid driving during peak heat",
+      "Winter: Comfortable driving conditions, good visibility"
+    ],
+    "legal_notes": [
+      {
+        "title": "Driving Regulations",
+        "content": [
+          "Valid license required for driving",
+          "Insurance mandatory for all vehicles",
+          "Speed limits must be observed",
+          "Seat belts mandatory"
+        ],
+        "links": [],
+        "importance": "important"
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Desert climate with hot summers and mild winters.",
+    "climate_classification": "Desert",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 40,
+          "average_low_celsius": 30,
+          "average_high_fahrenheit": 104,
+          "average_low_fahrenheit": 86
+        },
+        "precipitation": {
+          "average_mm": 5,
+          "rainy_days": 1
+        },
+        "humidity": {
+          "average_percent": 50,
+          "morning_percent": 55,
+          "evening_percent": 45
+        },
+        "description": "Extremely hot and dry.",
+        "expat_considerations": [
+          "Stay hydrated and avoid outdoor activities during peak heat"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 30,
+          "rainy_days": 5
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild and pleasant weather.",
+        "expat_considerations": [
+          "Ideal for outdoor activities"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 50,
+          "primary_pollutants": []
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 30,
+          "primary_pollutants": []
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality"
+      ],
+      "best_regions": [
+        "Manama",
+        "Riffa"
+      ],
+      "worst_regions": []
+    },
+    "humidity_overview": "Moderate humidity year-round.",
+    "natural_disasters": [],
+    "regional_variations": [],
+    "best_times_to_visit": [
+      "November to March for pleasant weather"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Manama"
+        ],
+        "why": "Major city with international communities"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen"
+        ],
+        "optional": [
+          "Hat",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes"
+        ],
+        "optional": [
+          "Scarf",
+          "Sweater"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months"
+    ],
+    "legal_notes": []
+  }
+}

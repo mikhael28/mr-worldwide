@@ -1,0 +1,2851 @@
+{
+  "country_code": "NZ",
+  "country": "New Zealand",
+  "banking": {
+    "country_code": "NZ",
+    "country": "New Zealand",
+    "summary": "New Zealand offers a robust and modern banking system with a variety of services tailored to both locals and expatriates. The banking sector is well-regulated and provides a range of account types suitable for different needs, including foreign currency accounts.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Work Visa",
+        "eligible_for_accounts": [
+          "Checking",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of employment"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student Account",
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of enrollment"
+        ]
+      },
+      {
+        "visa_type": "Visitor Visa",
+        "eligible_for_accounts": [
+          "Savings"
+        ],
+        "additional_documents": [
+          "Proof of address"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Visa"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "Australia",
+        "United States",
+        "United Kingdom"
+      ],
+      "reporting_requirements": [
+        "Annual tax return"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": false,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account.",
+          "translation": "Me gustaría abrir una cuenta bancaria.",
+          "pronunciation": "May goo-stah-ree-ah ah-breer oon ah-kwen-tah ban-kah-ree-ah."
+        },
+        {
+          "phrase": "What are the fees for international transfers?",
+          "translation": "¿Cuáles son las tarifas para transferencias internacionales?",
+          "pronunciation": "Kwah-les son las tah-ree-fas pah-rah trans-feh-ren-see-ahs een-ter-nah-see-oh-nah-les?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "New Zealand banks are generally open from 9:00 AM to 4:30 PM on weekdays.",
+      "Most banks offer online and mobile banking services, making it easy to manage accounts remotely.",
+      "It is common for banks to have a strong focus on customer service and support."
+    ],
+    "legal_notes": [
+      {
+        "note": "All banks in New Zealand are regulated by the Reserve Bank of New Zealand."
+      }
+    ],
+    "banks": [
+      {
+        "name": "ANZ Bank New Zealand",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.anz.co.nz",
+        "expat_friendly_score": 9,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "NZD"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Foreign Currency"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Auckland",
+          "Wellington",
+          "Christchurch"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 10,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 10,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 5,
+          "currency": "NZD"
+        },
+        "locations": {
+          "headquarters": "Auckland",
+          "branch_locator_url": "https://www.anz.co.nz/locations/"
+        },
+        "legal_notes": [
+          {
+            "note": "ANZ Bank is one of the largest banks in New Zealand and is subject to New Zealand banking regulations."
+          }
+        ]
+      },
+      {
+        "name": "BNZ (Bank of New Zealand)",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bnz.co.nz",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "NZD"
+        },
+        "account_types": [
+          "Checking",
+          "Savings",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Proof of address",
+          "Visa"
+        ],
+        "branches_in_expat_areas": [
+          "Auckland",
+          "Wellington",
+          "Queenstown"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": false,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 12,
+          "international_transfer_outgoing": 20,
+          "international_transfer_incoming": 15,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 6,
+          "currency": "NZD"
+        },
+        "locations": {
+          "headquarters": "Wellington",
+          "branch_locator_url": "https://www.bnz.co.nz/locations"
+        },
+        "legal_notes": [
+          {
+            "note": "BNZ is a subsidiary of the National Australia Bank and complies with New Zealand banking laws."
+          }
+        ]
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "New Zealand's cuisine is a reflection of its diverse cultural heritage, with influences from British, Māori, and Pacific Island traditions. The country's rich agricultural and maritime resources provide a variety of fresh ingredients, making for a vibrant food scene that caters to both locals and expatriates.",
+    "cost_of_living": {
+      "budget_meal": "NZD 10-15",
+      "mid_range_meal": "NZD 25-50",
+      "high_end_meal": "NZD 100+",
+      "grocery_comparison": "Grocery prices in New Zealand are generally higher than in the US but comparable to Australia."
+    },
+    "regional_cuisines": [
+      {
+        "region": "North Island",
+        "description": "The North Island is known for its Māori cuisine, seafood, and fusion dishes.",
+        "signature_dishes": [
+          {
+            "name": "Hāngi",
+            "description": "A traditional Māori method of cooking food using heated rocks buried in a pit oven.",
+            "typical_price_range": "NZD 20-30",
+            "dietary_notes": [
+              "Gluten-free"
+            ]
+          },
+          {
+            "name": "Kina",
+            "description": "Sea urchin, often eaten raw or in a creamy sauce.",
+            "typical_price_range": "NZD 15-25",
+            "dietary_notes": [
+              "Seafood"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "South Island",
+        "description": "Renowned for its lamb, venison, and dairy products, with a focus on farm-to-table dining.",
+        "signature_dishes": [
+          {
+            "name": "Canterbury Lamb",
+            "description": "A popular dish featuring locally sourced lamb, often roasted or grilled.",
+            "typical_price_range": "NZD 30-50",
+            "dietary_notes": [
+              "High protein"
+            ]
+          },
+          {
+            "name": "Paua Fritters",
+            "description": "Fritters made from the meat of the pāua shellfish, a New Zealand delicacy.",
+            "typical_price_range": "NZD 20-30",
+            "dietary_notes": [
+              "Seafood"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Lamb",
+      "Kumara",
+      "Paua",
+      "Kina",
+      "Kiwi fruit",
+      "Manuka honey"
+    ],
+    "common_cooking_methods": [
+      "Grilling",
+      "Roasting",
+      "Baking",
+      "Boiling",
+      "Hāngi"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Vegetarian options are widely available in urban areas and many restaurants offer plant-based dishes.",
+        "common_options": [
+          "Vegetable pies",
+          "Salads",
+          "Kumara fries"
+        ],
+        "challenges": [
+          "Limited options in rural areas"
+        ],
+        "tips": [
+          "Look for vegetarian-friendly restaurants in cities."
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Gluten-free products are commonly available in supermarkets and restaurants.",
+        "common_options": [
+          "Gluten-free bread",
+          "Rice dishes",
+          "Hāngi"
+        ],
+        "challenges": [
+          "Cross-contamination in some dining establishments"
+        ],
+        "tips": [
+          "Inform the staff about your dietary needs when ordering."
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Wash fruits and vegetables before consumption.",
+        "Ensure meat is thoroughly cooked."
+      ],
+      "street_food_guidance": [
+        "Street food is generally safe, but ensure it's freshly prepared and served hot."
+      ],
+      "water_safety": "Tap water is safe to drink throughout New Zealand.",
+      "common_issues": [
+        "Food allergies",
+        "Shellfish poisoning"
+      ],
+      "emergency_contacts": {
+        "hospitals": [
+          "Auckland City Hospital",
+          "Wellington Regional Hospital",
+          "Christchurch Hospital"
+        ],
+        "poison_control": "0800 764 766"
+      }
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Asian",
+        "availability": "Widely available in major cities with a variety of options.",
+        "price_comparison": "Comparable to local cuisine.",
+        "notable_restaurants": [
+          {
+            "name": "The Blue Breeze Inn",
+            "location": "Auckland",
+            "price_range": "NZD 30-60",
+            "description": "Offers a modern take on Chinese cuisine."
+          },
+          {
+            "name": "Dragonfly",
+            "location": "Wellington",
+            "price_range": "NZD 25-50",
+            "description": "Known for its contemporary Asian fusion dishes."
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Indian",
+        "availability": "Common in urban areas with a range of authentic and fusion options.",
+        "price_comparison": "Slightly cheaper than local cuisine.",
+        "notable_restaurants": [
+          {
+            "name": "Cassia",
+            "location": "Auckland",
+            "price_range": "NZD 40-80",
+            "description": "A fine dining experience with Indian flavors."
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Countdown",
+        "New World",
+        "Pak'nSave"
+      ],
+      "local_markets": [
+        {
+          "name": "Auckland Fish Market",
+          "location": "Auckland",
+          "specialty": "Seafood",
+          "operating_hours": "7:00 AM - 4:00 PM"
+        },
+        {
+          "name": "Wellington Night Market",
+          "location": "Wellington",
+          "specialty": "Street food",
+          "operating_hours": "5:00 PM - 11:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Imported goods are widely available, especially in larger supermarkets.",
+      "cost_comparison": "Imported goods tend to be more expensive than local products.",
+      "online_options": [
+        "Countdown Online",
+        "My Food Bag"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Casual dining is common, but formal occasions may require more etiquette."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated for good service, typically around 10%.",
+      "table_manners": [
+        "Wait for everyone to be served before starting to eat.",
+        "Keep elbows off the table."
+      ],
+      "cultural_notes": [
+        "New Zealanders are generally informal and friendly, even in dining settings."
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Summer",
+        "foods": [
+          "Pavlova",
+          "BBQ meats",
+          "Fresh berries"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Roast lamb",
+          "Pumpkin soup",
+          "Hot pies"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Auckland Seafood School",
+        "location": "Auckland",
+        "focus": "Seafood cooking techniques",
+        "price_range": "NZD 80-150",
+        "languages_offered": [
+          "English"
+        ]
+      },
+      {
+        "name": "Ruth Pretty Cooking School",
+        "location": "Wellington",
+        "focus": "New Zealand cuisine",
+        "price_range": "NZD 100-200",
+        "languages_offered": [
+          "English"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Uber Eats",
+      "Menulog",
+      "Delivereasy"
+    ]
+  },
+  "cultural": {
+    "country": "New Zealand",
+    "summary": "New Zealand's culture is a rich tapestry of Māori traditions and European influences, celebrated through various festivals, public holidays, and social customs. Expats have numerous opportunities to participate in cultural events and integrate into the local community.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "Waitangi Day",
+        "local_name": "Te Rā o Waitangi",
+        "description": "Commemorates the signing of the Treaty of Waitangi, New Zealand's founding document.",
+        "date": {
+          "fixed_date": "02-06",
+          "date_description": "6th of February"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday celebrating New Zealand's founding document.",
+        "typical_activities": [
+          "Cultural performances",
+          "Community gatherings",
+          "Educational events"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Waitangi",
+            "Auckland",
+            "Wellington"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Respect cultural protocols",
+            "Participate in local events"
+          ]
+        }
+      },
+      {
+        "name": "ANZAC Day",
+        "local_name": "Rā o ANZAC",
+        "description": "Honors the members of the Australian and New Zealand Army Corps who fought at Gallipoli during WWI.",
+        "date": {
+          "fixed_date": "04-25",
+          "date_description": "25th of April"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Day of remembrance for those who served and died in wars.",
+        "typical_activities": [
+          "Dawn services",
+          "Parades",
+          "Wreath-laying ceremonies"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Auckland",
+            "Wellington",
+            "Christchurch"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Attend respectfully",
+            "Learn about the history"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Auckland Arts Festival",
+        "description": "A biennial festival celebrating the arts with performances, exhibitions, and events.",
+        "date": {
+          "date_description": "March, biennially"
+        },
+        "is_public_holiday": false,
+        "duration_days": 18,
+        "significance": "Showcases local and international artists.",
+        "typical_activities": [
+          "Theatre performances",
+          "Art exhibitions",
+          "Music concerts"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Auckland"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Purchase tickets in advance",
+            "Engage with local artists"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Bluff Oyster Festival",
+        "description": "Celebrates the start of the oyster season with food, music, and entertainment.",
+        "date": {
+          "date_description": "May"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Highlights local seafood and community spirit.",
+        "typical_activities": [
+          "Oyster tasting",
+          "Live music",
+          "Cooking demonstrations"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Bluff"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Try local seafood",
+            "Participate in festivities"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Matariki",
+        "description": "Māori New Year, marked by the rising of the Pleiades star cluster.",
+        "date": {
+          "lunar_date": "Varies",
+          "date_description": "Late June to early July"
+        },
+        "is_public_holiday": false,
+        "duration_days": 7,
+        "significance": "Time for reflection, celebration, and planning for the future.",
+        "typical_activities": [
+          "Star gazing",
+          "Cultural performances",
+          "Family gatherings"
+        ],
+        "locations": {
+          "nationwide": true
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Learn about Māori traditions",
+            "Participate in community events"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Public holidays in New Zealand are regulated by the Holidays Act 2003."
+      }
+    ]
+  },
+  "education": {
+    "summary": "New Zealand's education system is known for its high quality and international recognition. It offers a diverse range of schooling options, including public, private, and international schools, catering to the needs of both local and expatriate families.",
+    "structure": {
+      "levels": [
+        "Early Childhood Education",
+        "Primary Education",
+        "Secondary Education",
+        "Tertiary Education"
+      ],
+      "compulsory_education": "Ages 6 to 16",
+      "progression_path": "Students typically progress from primary to secondary school, and many continue to tertiary education."
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "State-funded schools that follow the national curriculum.",
+        "curriculum": [
+          "New Zealand National Curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "Māori"
+        ],
+        "age_range": "5-18",
+        "fees_range": "NZD 0-500 per year",
+        "admission_requirements": [
+          "Proof of residence",
+          "Birth certificate"
+        ],
+        "availability": "Widely available throughout the country"
+      },
+      {
+        "name": "Private Schools",
+        "description": "Independently funded schools that may offer specialized curricula.",
+        "curriculum": [
+          "New Zealand National Curriculum",
+          "International Baccalaureate",
+          "Cambridge"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "5-18",
+        "fees_range": "NZD 5,000-25,000 per year",
+        "admission_requirements": [
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Available in major cities",
+        "notable_examples": [
+          "St. Cuthbert's College",
+          "King's College"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Schools that offer international curricula and cater to expatriate families.",
+        "curriculum": [
+          "International Baccalaureate",
+          "Cambridge",
+          "American Curriculum"
+        ],
+        "language_of_instruction": [
+          "English"
+        ],
+        "age_range": "3-18",
+        "fees_range": "NZD 10,000-30,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Interview"
+        ],
+        "availability": "Primarily in Auckland and Wellington",
+        "notable_examples": [
+          "Auckland International College",
+          "Scots College"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "New Zealand National Curriculum",
+      "international_curricula": [
+        "International Baccalaureate",
+        "Cambridge",
+        "American Curriculum"
+      ],
+      "language_requirements": "English is the primary language of instruction, with Māori also offered in some schools.",
+      "examination_systems": [
+        "NCEA",
+        "Cambridge International Examinations",
+        "IB Diploma"
+      ]
+    },
+    "calendar": {
+      "academic_year": "Late January to mid-December",
+      "terms": [
+        "Term 1: Late January - April",
+        "Term 2: May - July",
+        "Term 3: July - September",
+        "Term 4: October - December"
+      ],
+      "major_holidays": [
+        "Summer Holidays: December - January",
+        "Easter Holidays: April",
+        "Winter Holidays: July",
+        "Spring Holidays: September"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Universities",
+          "description": "Offer undergraduate and postgraduate degrees across various disciplines.",
+          "notable_examples": [
+            "University of Auckland",
+            "Victoria University of Wellington"
+          ]
+        },
+        {
+          "name": "Polytechnics",
+          "description": "Focus on vocational training and practical skills.",
+          "notable_examples": [
+            "Unitec Institute of Technology",
+            "Otago Polytechnic"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Study Abroad",
+        "Exchange Programs",
+        "International Student Support"
+      ],
+      "admission_requirements": [
+        "High school diploma",
+        "English proficiency test (IELTS/TOEFL)"
+      ],
+      "visa_information": "Student visa required for international students, with proof of enrollment and financial means.",
+      "scholarship_opportunities": [
+        "New Zealand International Scholarships",
+        "University-specific scholarships"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Learning support",
+        "Speech therapy",
+        "Occupational therapy"
+      ],
+      "schools": [
+        "Kimi Ora School",
+        "Ferndale School"
+      ],
+      "legal_rights": "The Education Act 1989 ensures the right to education for all children, including those with special needs."
+    },
+    "language_considerations": [
+      "English is widely used in schools, with Māori language options available in some institutions."
+    ],
+    "registration_process": [
+      "Contact the school directly",
+      "Submit application forms",
+      "Provide necessary documentation"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Public: NZD 0-500",
+        "Private: NZD 5,000-25,000",
+        "International: NZD 10,000-30,000"
+      ],
+      "additional_costs": [
+        "Uniforms",
+        "Stationery",
+        "Extracurricular activities"
+      ],
+      "financial_aid_options": [
+        "Scholarships",
+        "Bursaries",
+        "Government grants"
+      ]
+    },
+    "accreditation_information": [
+      "Schools are accredited by the New Zealand Qualifications Authority (NZQA)."
+    ],
+    "legal_notes": [
+      {
+        "note": "Education in New Zealand is governed by the Education Act 1989 and subsequent amendments."
+      }
+    ]
+  },
+  "employment": {
+    "country": "New Zealand",
+    "summary": "New Zealand offers a dynamic job market with opportunities in various sectors such as technology, agriculture, and tourism. The country has a straightforward process for obtaining work permits and visas, making it an attractive destination for expatriates seeking employment.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-3 years",
+      "application_process": [
+        "Find a job offer from a New Zealand employer",
+        "Submit an online application through the Immigration New Zealand website",
+        "Provide necessary documents such as passport, job offer, and qualifications"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Job offer from a New Zealand employer",
+        "Relevant qualifications and experience"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "NZD 495-635",
+      "renewal_process": [
+        "Submit renewal application before current permit expires",
+        "Provide updated job offer and employment details"
+      ],
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "note": "Work permits are generally tied to a specific employer and position."
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Essential Skills Work Visa",
+        "purpose": "To fill temporary skill shortages",
+        "eligibility": [
+          "Job offer from a New Zealand employer",
+          "Relevant skills and experience"
+        ],
+        "duration": "1-3 years",
+        "extendable": true,
+        "extension_duration": "Up to 3 years",
+        "work_rights": "Full-time work rights with the sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": [
+          {
+            "note": "Applicants may be eligible for permanent residency after two years of employment."
+          }
+        ]
+      },
+      {
+        "name": "Working Holiday Visa",
+        "purpose": "For young people to travel and work in New Zealand",
+        "eligibility": [
+          "Aged 18-30 (35 for some countries)",
+          "Valid passport from a participating country"
+        ],
+        "duration": "12 months",
+        "extendable": false,
+        "work_rights": "Limited work rights, typically casual or temporary jobs",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": [
+          {
+            "note": "Work is intended to supplement travel funds, not as a primary purpose."
+          }
+        ]
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Present in New Zealand for more than 183 days in any 12-month period",
+        "Have a permanent place of abode in New Zealand"
+      ],
+      "income_tax_rates": "10.5% to 39% based on income brackets",
+      "tax_year": "April 1 to March 31",
+      "filing_deadlines": "July 7 for individuals",
+      "tax_treaties": [
+        "Australia",
+        "United States",
+        "United Kingdom"
+      ],
+      "special_expat_provisions": [
+        "Transitional tax residency for new residents"
+      ],
+      "double_taxation_agreements": [
+        "Australia",
+        "United States",
+        "United Kingdom"
+      ],
+      "legal_notes": [
+        {
+          "note": "New residents may qualify for a four-year transitional tax residency exemption."
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare",
+        "Retirement savings (KiwiSaver)"
+      ],
+      "contribution_rates": "3% to 10% of gross salary for KiwiSaver",
+      "exemptions": [
+        "Temporary visa holders may opt out of KiwiSaver"
+      ],
+      "legal_notes": [
+        {
+          "note": "Participation in KiwiSaver is voluntary but encouraged."
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Entrepreneur Work Visa",
+        "Specific Purpose Work Visa"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with the New Zealand Companies Office",
+        "Obtain an IRD number for tax purposes"
+      ],
+      "taxation": "Self-employed individuals must file annual tax returns",
+      "legal_notes": [
+        {
+          "note": "Freelancers must comply with New Zealand tax laws and regulations."
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "legal_notes": [
+        {
+          "note": "No specific digital nomad visa exists, but remote work is possible on other visa types."
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "NZD 22.70 per hour",
+      "working_hours": "Typically 40 hours per week",
+      "overtime_regulations": "Overtime pay is not mandatory but common in employment contracts",
+      "paid_leave_entitlement": "4 weeks of paid annual leave",
+      "maternity_paternity_leave": "26 weeks of paid parental leave",
+      "termination_rules": "Notice period and reasons for termination must comply with employment agreements",
+      "legal_notes": [
+        {
+          "note": "Employment relations are governed by the Employment Relations Act 2000."
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "No restrictions on foreign ownership"
+      ],
+      "company_types": [
+        "Sole trader",
+        "Partnership",
+        "Limited liability company"
+      ],
+      "minimum_capital_requirements": "No minimum capital requirement",
+      "legal_notes": [
+        {
+          "note": "Businesses must comply with the Companies Act 1993."
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Employment laws in New Zealand are designed to protect both employees and employers, ensuring fair treatment and safe working conditions."
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "New Zealand",
+    "summary": "New Zealand is known for its friendly and informal culture, with an emphasis on equality and respect. Expats should be aware of the importance of Māori customs and the relaxed yet professional approach in business settings.",
+    "social_customs": [
+      {
+        "context": "General social interactions",
+        "practices": [
+          "Greet people with a handshake and a smile.",
+          "Use first names unless otherwise specified.",
+          "Respect Māori customs, especially during formal events."
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Public behavior",
+        "practices": [
+          "Queue patiently and wait your turn.",
+          "Be punctual for social and business appointments.",
+          "Respect personal space and privacy."
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Disrespecting Māori culture or symbols",
+        "severity": "Severe",
+        "context": "Cultural",
+        "recommendation": "Learn and respect Māori customs and traditions."
+      },
+      {
+        "description": "Littering in public places",
+        "severity": "Moderate",
+        "context": "Environmental",
+        "recommendation": "Dispose of waste properly and recycle when possible."
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Meetings often start with small talk.",
+        "Be punctual and prepared.",
+        "Decisions are often made collectively."
+      ],
+      "gift_giving": [
+        "Gifts are not expected in business settings.",
+        "If giving a gift, ensure it is modest and thoughtful."
+      ],
+      "negotiation_style": [
+        "Direct and honest communication is valued.",
+        "Be prepared for a collaborative approach."
+      ],
+      "business_card_etiquette": [
+        "Exchange business cards at the beginning of meetings.",
+        "Treat business cards with respect."
+      ],
+      "dress_code": "Smart casual is common, but formal attire may be required for certain occasions."
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Wait for the host to start the meal.",
+        "Keep elbows off the table.",
+        "Offer to share dishes if dining family-style."
+      ],
+      "common_dishes": [
+        "Hāngi",
+        "Pavlova",
+        "Fish and chips"
+      ],
+      "dining_customs": [
+        "Casual dining is common.",
+        "BYO (Bring Your Own) alcohol is accepted in some restaurants."
+      ],
+      "tipping_practices": "Tipping is not mandatory but appreciated for exceptional service, typically around 10%."
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Kia ora",
+          "pronunciation": "Kee-ah or-ah",
+          "meaning": "Hello",
+          "context": "General greeting"
+        },
+        {
+          "phrase": "Cheers",
+          "pronunciation": "Cheers",
+          "meaning": "Thank you",
+          "context": "Informal gratitude"
+        }
+      ],
+      "honorifics": [
+        "Mr.",
+        "Mrs.",
+        "Ms."
+      ],
+      "tone_and_volume": "Generally informal and friendly; avoid speaking too loudly.",
+      "taboo_topics": [
+        "Politics",
+        "Religion",
+        "Personal income"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Approval",
+          "appropriate_use": "Informal settings"
+        },
+        {
+          "description": "Waving",
+          "meaning": "Greeting or farewell",
+          "appropriate_use": "Casual interactions"
+        }
+      ],
+      "personal_space": "An arm's length is generally respected.",
+      "touching": "Handshakes are common; avoid hugging unless familiar.",
+      "eye_contact": "Maintain eye contact to show engagement and sincerity."
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Christianity",
+        "Hinduism",
+        "Buddhism"
+      ],
+      "common_practices": [
+        "Church attendance on Sundays",
+        "Celebration of Christmas and Easter"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Respect religious practices and ceremonies"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Celebration of the birth of Jesus Christ",
+          "public_observances": "Public holiday with family gatherings and gift-giving"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "Varies",
+          "significance": "Commemoration of the resurrection of Jesus",
+          "public_observances": "Public holiday with church services and family meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual and comfortable clothing is common.",
+      "business": "Smart casual, with formal attire for specific occasions.",
+      "religious_sites": "Modest clothing covering shoulders and knees.",
+      "beaches_and_tourist_areas": "Swimwear is acceptable at beaches; casual wear for tourist spots."
+    },
+    "tipping_culture": "Tipping is not customary but appreciated for excellent service, especially in restaurants and cafes.",
+    "gift_giving": [
+      "Gifts are appreciated but not expected.",
+      "Avoid overly expensive gifts."
+    ],
+    "public_behavior": [
+      "Be polite and respectful.",
+      "Avoid loud or disruptive behavior."
+    ],
+    "home_visit_customs": [
+      "Bring a small gift, such as wine or dessert.",
+      "Offer to remove shoes if it seems appropriate."
+    ],
+    "regional_differences": [
+      {
+        "region": "South Island",
+        "notable_differences": [
+          "More laid-back and rural lifestyle compared to North Island."
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "Respect for Māori culture is protected under New Zealand law, including the use of Māori language and symbols."
+      }
+    ]
+  },
+  "internet": {
+    "country": "New Zealand",
+    "summary": "New Zealand offers a robust internet infrastructure with widespread broadband and mobile coverage, making it an attractive destination for digital nomads and expatriates. The country provides reliable internet speeds and a variety of digital services to support both personal and professional needs.",
+    "introduction": "New Zealand's internet landscape is characterized by its advanced infrastructure, extensive mobile network, and a growing digital economy. With a high level of internet penetration and competitive service providers, residents and expats can enjoy seamless connectivity across the country.",
+    "categories": [
+      {
+        "name": "Internet Service Providers",
+        "description": "New Zealand has a competitive market with several major ISPs offering a range of broadband plans.",
+        "apps_websites": [
+          {
+            "name": "Spark",
+            "type": "both",
+            "description": "One of New Zealand's largest telecommunications companies, offering broadband, mobile, and digital services.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Plans start from NZD 75 per month for broadband.",
+            "popularity_score": 9,
+            "user_base_description": "Widely used by both locals and expatriates for reliable internet services.",
+            "international_alternatives": [
+              {
+                "name": "Vodafone",
+                "type": "both",
+                "description": "A global telecommunications provider with a strong presence in New Zealand.",
+                "languages": [
+                  {
+                    "name": "English",
+                    "code": "en",
+                    "support_level": "full"
+                  }
+                ],
+                "platforms": [
+                  "iOS",
+                  "Android",
+                  "Web"
+                ],
+                "pricing_model": "subscription",
+                "pricing_details": "Plans start from NZD 65 per month for broadband.",
+                "popularity_score": 8,
+                "user_base_description": "Popular among expatriates and locals for its international brand recognition.",
+                "links": {
+                  "website": "https://www.vodafone.co.nz"
+                }
+              }
+            ],
+            "links": {
+              "website": "https://www.spark.co.nz",
+              "app_store": "https://apps.apple.com/nz/app/spark-nz/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=nz.co.spark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile Network Operators",
+        "description": "New Zealand has extensive mobile coverage with several operators providing competitive plans.",
+        "apps_websites": [
+          {
+            "name": "2degrees",
+            "type": "both",
+            "description": "A leading mobile network operator known for its competitive pricing and customer service.",
+            "languages": [
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "subscription",
+            "pricing_details": "Mobile plans start from NZD 30 per month.",
+            "popularity_score": 8,
+            "user_base_description": "Favored by cost-conscious consumers and expatriates seeking value for money.",
+            "links": {
+              "website": "https://www.2degrees.nz",
+              "app_store": "https://apps.apple.com/nz/app/2degrees/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=nz.co.2degrees"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Approximately 91% of the population has access to the internet.",
+      "mobile_usage": "Mobile phone usage is widespread, with a high smartphone penetration rate.",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "Fiber broadband is widely available in urban areas.",
+        "Rural areas may have slower internet speeds but are increasingly being connected through government initiatives."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "Internet services in New Zealand are regulated by the Commerce Commission to ensure fair competition and consumer protection."
+      }
+    ],
+    "cultural_notes": [
+      "New Zealanders value digital connectivity and often use online platforms for social and professional interactions."
+    ],
+    "recent_trends": [
+      "Increasing adoption of fiber broadband and 5G technology.",
+      "Growth in remote work and digital nomadism due to reliable internet infrastructure."
+    ],
+    "expert_recommendations": [
+      "Consider using a local SIM card for affordable mobile data plans.",
+      "Explore different ISPs to find the best broadband plan that suits your needs."
+    ]
+  },
+  "language": {
+    "summary": "New Zealand has two official languages: English and Māori. English is the predominant language used in business, education, and daily communication, while Māori is an integral part of the country's cultural heritage and is used in various cultural and ceremonial contexts.",
+    "official": true,
+    "name": {
+      "english": "English",
+      "native": "English",
+      "nativeScript": "English"
+    },
+    "iso639Code": "en",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Very Easy",
+    "difficultyReasoning": [
+      "English is a global language and widely spoken.",
+      "Resources for learning English are abundant and easily accessible."
+    ],
+    "percentageOfSpeakers": 95,
+    "useInBusiness": "English is the primary language used in business settings.",
+    "useInTourism": "English is widely used in the tourism industry, making it easy for tourists to communicate.",
+    "keyPhrases": [
+      {
+        "phrase": "Kia ora",
+        "pronunciation": "Kee-ah or-ah",
+        "meaning": "Hello"
+      },
+      {
+        "phrase": "Thank you",
+        "pronunciation": "Thank you",
+        "meaning": "Expression of gratitude"
+      },
+      {
+        "phrase": "Where is the nearest restroom?",
+        "pronunciation": "Where is the nearest restroom?",
+        "meaning": "Asking for directions to the restroom"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "New Zealand English",
+        "regions": [
+          "Nationwide"
+        ],
+        "speakers": "4.8 million",
+        "description": "New Zealand English is similar to Australian English but has its own unique accent and vocabulary."
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "Māori",
+        "percentage": 3,
+        "regions": [
+          "North Island",
+          "South Island"
+        ],
+        "usefulnessForExpats": "Understanding basic Māori phrases can be beneficial for cultural integration."
+      },
+      {
+        "name": "Samoan",
+        "percentage": 2,
+        "regions": [
+          "Auckland",
+          "Wellington"
+        ],
+        "usefulnessForExpats": "Useful in communities with a high Samoan population."
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "A popular language learning app offering courses in English.",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "description": "Duolingo website"
+        },
+        "cost": "Free with in-app purchases",
+        "bestFor": [
+          "Beginners",
+          "Casual learners"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "English Language Partners New Zealand",
+        "description": "Provides English language courses for migrants and refugees.",
+        "link": {
+          "url": "https://www.englishlanguage.org.nz",
+          "description": "English Language Partners NZ website"
+        },
+        "cost": "Varies",
+        "bestFor": [
+          "New migrants",
+          "Refugees"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Meetup Language Exchange",
+        "description": "Join local groups to practice English and meet new people.",
+        "link": {
+          "url": "https://www.meetup.com",
+          "description": "Meetup website"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Social learners",
+          "Networking"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "note": "The Māori Language Act 1987 recognizes Māori as an official language of New Zealand."
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Marriage in New Zealand is a legally recognized union that can be performed as a civil or religious ceremony. The country recognizes both opposite-sex and same-sex marriages, and foreign marriages are generally recognized if they comply with New Zealand's legal requirements.",
+    "legal_notes": [
+      {
+        "note": "Marriage in New Zealand is governed by the Marriage Act 1955 and the Civil Union Act 2004."
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "3 years",
+    "naturalization_requirements": [
+      "Continuous residence in New Zealand",
+      "Good character",
+      "Basic knowledge of English"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Marriages performed in New Zealand are generally recognized abroad, but it is advisable to check with the specific country's legal requirements.",
+    "required_documents": [
+      {
+        "name": "Notice of Intended Marriage",
+        "description": "A form that must be completed and submitted to a Registrar of Marriages.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Passport",
+        "description": "Valid identification for both parties.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Birth Certificate",
+        "description": "Proof of age and identity.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      },
+      {
+        "name": "Decree Absolute or Death Certificate",
+        "description": "If previously married, proof of divorce or death of spouse.",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Submit Notice of Intended Marriage",
+          "description": "Complete and submit the form to a Registrar of Marriages at least three days before the marriage.",
+          "estimated_time": "1 day",
+          "location": "Registrar of Marriages",
+          "documents_needed": [
+            "Notice of Intended Marriage",
+            "Passport",
+            "Birth Certificate"
+          ]
+        },
+        {
+          "name": "Marriage Ceremony",
+          "description": "Conduct the marriage ceremony in the presence of a registered celebrant and two witnesses.",
+          "estimated_time": "1 hour",
+          "location": "Chosen venue",
+          "documents_needed": [
+            "Marriage License"
+          ]
+        },
+        {
+          "name": "Register the Marriage",
+          "description": "The celebrant will register the marriage with the Department of Internal Affairs.",
+          "estimated_time": "1 day",
+          "location": "Department of Internal Affairs",
+          "documents_needed": []
+        }
+      ],
+      "total_estimated_time": "3-5 days",
+      "total_estimated_cost": "NZD 150-250"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Christian",
+        "Hindu",
+        "Muslim"
+      ],
+      "notes": "Religious ceremonies must be conducted by a registered celebrant to be legally recognized."
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Signed by both parties",
+        "Both parties must have independent legal advice"
+      ],
+      "notes": "Prenuptial agreements are legally binding in New Zealand if properly executed."
+    },
+    "property_rights": {
+      "joint_property": "Property acquired during marriage is considered joint property and subject to equal division upon divorce.",
+      "separate_property": "Property owned before marriage or acquired by gift or inheritance remains separate.",
+      "inheritance": "Spouses have rights to inherit under the Family Protection Act 1955."
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Partnership Visa",
+      "duration": "Up to 2 years",
+      "extension_options": [
+        "Further extensions available",
+        "Can lead to permanent residency"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Proof of genuine and stable relationship",
+        "Living together in New Zealand"
+      ]
+    },
+    "divorce_information": {
+      "process": "File an application with the Family Court after living apart for at least two years.",
+      "grounds": [
+        "Irreconcilable differences"
+      ],
+      "property_division": "Equal division of property acquired during the marriage, unless otherwise agreed.",
+      "child_custody": "Decided based on the best interests of the child, with shared custody being common."
+    }
+  },
+  "media": {
+    "summary": "New Zealand has a diverse and dynamic media landscape, characterized by a mix of public and private media outlets. The country enjoys a high level of press freedom, with a variety of English-language media available to cater to both locals and expatriates.",
+    "media_landscape_overview": "New Zealand's media landscape includes a range of newspapers, television stations, radio channels, and online platforms. The media is largely independent, with both state-owned and private entities operating across the country. The presence of English-language media makes it accessible for expatriates, providing news and information relevant to their needs.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "New Zealand is ranked among the top countries for press freedom, with strong legal protections for journalists and minimal government interference.",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "The New Zealand Herald",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.nzherald.co.nz",
+        "description": "One of New Zealand's leading daily newspapers, providing comprehensive coverage of national and international news.",
+        "coverage": "national",
+        "ownership": "NZME",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "NZD 5 per week",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "print",
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Radio New Zealand",
+        "type": "radio",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.rnz.co.nz",
+        "description": "New Zealand's public service radio broadcaster, offering news, current affairs, and cultural programming.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "FM",
+          "AM",
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "TVNZ",
+        "type": "television",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.tvnz.co.nz",
+        "description": "The state-owned television broadcaster, providing a variety of news, entertainment, and educational programs.",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "terrestrial",
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "Stuff",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.stuff.co.nz",
+        "description": "A major online news platform offering a wide range of news articles, opinion pieces, and multimedia content.",
+        "coverage": "national",
+        "ownership": "Stuff Ltd",
+        "political_leaning": "center-left",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "online",
+          "mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Auckland",
+        "description": "Auckland is New Zealand's largest city and media hub, with a wide range of local media outlets.",
+        "local_outlets": [
+          {
+            "name": "Auckland Now",
+            "type": "online",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.aucklandnow.co.nz",
+            "description": "Provides local news and events coverage specific to the Auckland region.",
+            "coverage": "local",
+            "ownership": "Stuff Ltd",
+            "political_leaning": "neutral",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "online"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Wellington",
+        "description": "As the capital city, Wellington hosts a variety of media outlets focusing on political and cultural news.",
+        "local_outlets": [
+          {
+            "name": "The Dominion Post",
+            "type": "newspaper",
+            "language": [
+              "English"
+            ],
+            "website": "https://www.stuff.co.nz/dominion-post",
+            "description": "A leading newspaper in Wellington, offering in-depth coverage of local and national news.",
+            "coverage": "regional",
+            "ownership": "Stuff Ltd",
+            "political_leaning": "center-left",
+            "subscription_info": {
+              "has_paywall": true,
+              "price_info": "NZD 4 per week",
+              "foreign_subscription_available": true
+            },
+            "expat_relevance": 7,
+            "available_platforms": [
+              "print",
+              "online"
+            ],
+            "english_section": true
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat Focus",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expatfocus.com/new-zealand",
+        "description": "An online platform providing resources and articles for expatriates living in New Zealand.",
+        "coverage": "international",
+        "ownership": "Expat Focus Ltd",
+        "political_leaning": "neutral",
+        "expat_relevance": 10,
+        "available_platforms": [
+          "online"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Newshub",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.newshub.co.nz",
+          "description": "A digital news platform offering breaking news and current affairs coverage.",
+          "coverage": "national",
+          "ownership": "Discovery, Inc.",
+          "political_leaning": "center",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "online",
+            "mobile app",
+            "social media"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Newsroom",
+          "type": "online",
+          "language": [
+            "English"
+          ],
+          "website": "https://www.newsroom.co.nz",
+          "description": "An independent news and current affairs website focusing on in-depth journalism.",
+          "coverage": "national",
+          "ownership": "Independent",
+          "political_leaning": "center-left",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "online"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatforum.com/expats/new-zealand-expat-forum-expats-living-new-zealand/",
+          "description": "A forum for expatriates living in New Zealand to share experiences and advice."
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Consider subscribing to a mix of national and local media outlets to stay informed about both broad and regional news.",
+      "Utilize online platforms and apps for convenient access to news on the go.",
+      "Engage with expat forums and social media groups to connect with other expatriates and share information."
+    ],
+    "legal_notes": [
+      {
+        "note": "The Broadcasting Act 1989 regulates television and radio broadcasting in New Zealand, ensuring content standards and public service obligations."
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "New Zealand offers a vibrant and diverse meetup scene, providing numerous opportunities for expatriates to connect, network, and integrate into local communities. From language exchanges to industry-specific networks, there are various platforms and events catering to different interests and needs.",
+    "legal_notes": [
+      {
+        "note": "Meetup events and groups in New Zealand must comply with local regulations, including health and safety standards."
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup",
+        "type": "online",
+        "description": "A global platform for organizing and discovering local events and groups based on shared interests.",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Diverse age groups and interests",
+        "cost": "Free to join, some events may have fees"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "A social media platform with numerous groups dedicated to expats and specific interests in New Zealand.",
+        "url": "https://www.facebook.com",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Wide range of ages and backgrounds",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Auckland Central Library",
+        "type": "offline",
+        "description": "A popular venue for community events, language exchanges, and cultural activities.",
+        "url": "https://www.aucklandlibraries.govt.nz",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Locals and expats of all ages",
+        "cost": "Free entry"
+      },
+      {
+        "name": "Wellington Community Centre",
+        "type": "offline",
+        "description": "Hosts a variety of community events, workshops, and networking sessions.",
+        "url": "https://wellington.govt.nz",
+        "popularity_score": 7,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Families, professionals, and students",
+        "cost": "Varies by event"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Auckland Expat Meetup",
+        "frequency": "Monthly",
+        "description": "A social gathering for expatriates living in Auckland to network and share experiences.",
+        "typical_attendance": "50-100 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/auckland-expat-meetup",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Auckland CBD"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to NZD 10"
+      },
+      {
+        "name": "Wellington Language Exchange",
+        "frequency": "Weekly",
+        "description": "A casual event for language learners to practice and improve their skills with native speakers.",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/wellington-language-exchange",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "neighborhoods": [
+          "Te Aro"
+        ],
+        "entry_requirements": "Open to all language levels",
+        "cost_range": "Free"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "New Zealand Expats",
+        "focus": [
+          "Networking",
+          "Social Integration"
+        ],
+        "size": "Large",
+        "established": "2010",
+        "description": "A community for expatriates in New Zealand to connect, share advice, and participate in social events.",
+        "membership_requirements": "Open to all expatriates",
+        "typical_activities": [
+          "Social gatherings",
+          "Networking events"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/nzexpats",
+            "description": "Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Kiwi Friends",
+        "focus": [
+          "Cultural Exchange",
+          "Community Building"
+        ],
+        "size": "Medium",
+        "established": "2015",
+        "description": "A group focused on fostering friendships between locals and expatriates through cultural activities and events.",
+        "membership_requirements": "Open to locals and expats",
+        "typical_activities": [
+          "Cultural workshops",
+          "Outdoor activities"
+        ],
+        "links": [
+          {
+            "url": "https://www.meetup.com/kiwi-friends",
+            "description": "Meetup page"
+          }
+        ],
+        "platforms": [
+          "Meetup"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Tech Innovators NZ",
+        "industry": "Technology",
+        "description": "A network for professionals in the tech industry to collaborate, share knowledge, and explore new opportunities.",
+        "key_organizations": [
+          {
+            "name": "NZTech",
+            "type": "Industry Association",
+            "description": "An organization supporting the growth of New Zealand's technology sector.",
+            "links": [
+              {
+                "url": "https://nztech.org.nz",
+                "description": "NZTech website"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Talks",
+            "frequency": "Bi-monthly",
+            "description": "A series of talks and panels featuring industry leaders and innovators.",
+            "typical_attendance": "100-200 people",
+            "links": [
+              {
+                "url": "https://www.meetup.com/tech-innovators-nz",
+                "description": "Meetup page"
+              }
+            ],
+            "platforms": [
+              "Meetup"
+            ],
+            "neighborhoods": [
+              "Auckland",
+              "Wellington"
+            ],
+            "entry_requirements": "Open to tech professionals",
+            "cost_range": "Free to NZD 20"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "New Zealanders value direct communication and honesty.",
+        "There is a strong emphasis on work-life balance."
+      ],
+      "etiquette_tips": [
+        "Be punctual for meetings and social events.",
+        "Respect Māori customs and traditions."
+      ],
+      "common_misconceptions": [
+        "New Zealand is often mistaken for being part of Australia.",
+        "The Kiwi accent can be difficult to understand at first."
+      ],
+      "friendship_formation": "Friendships often form through shared activities and interests, with a focus on outdoor and social events.",
+      "business_networking": "Networking is informal and often occurs in social settings outside of work hours."
+    },
+    "city_specific_info": [
+      {
+        "city": "Auckland",
+        "description": "Auckland is New Zealand's largest city, known for its diverse population and vibrant cultural scene.",
+        "popular_areas": [
+          "Ponsonby",
+          "Newmarket",
+          "Viaduct Harbour"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Generally safe, but be cautious in crowded areas."
+      },
+      {
+        "city": "Wellington",
+        "description": "The capital city, known for its arts and culture, as well as its political significance.",
+        "popular_areas": [
+          "Te Aro",
+          "Thorndon",
+          "Mount Victoria"
+        ],
+        "expat_density": "Moderate",
+        "transportation_tips": "Public transport is reliable, with buses and trains serving most areas."
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer months (December to February) are popular for outdoor meetups and events.",
+      "Winter months (June to August) may see fewer outdoor activities, with more indoor gatherings."
+    ],
+    "language_exchange_opportunities": {
+      "description": "Language exchange events are popular in New Zealand, offering opportunities for both locals and expatriates to practice languages and meet new people.",
+      "options": [
+        "Language cafes",
+        "Tandem partners",
+        "Formal classes"
+      ],
+      "platforms": [
+        "Meetup",
+        "Facebook Groups"
+      ]
+    },
+    "retirement_specific": {
+      "communities": [
+        {
+          "name": "Retirees in New Zealand",
+          "focus": [
+            "Retirement Planning",
+            "Social Activities"
+          ],
+          "size": "Small",
+          "established": "2018",
+          "description": "A community for retirees to connect, share experiences, and participate in social activities.",
+          "membership_requirements": "Open to retirees",
+          "typical_activities": [
+            "Coffee mornings",
+            "Day trips"
+          ],
+          "links": [
+            {
+              "url": "https://www.facebook.com/groups/retireesnz",
+              "description": "Facebook Group"
+            }
+          ],
+          "platforms": [
+            "Facebook"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Gardening clubs",
+        "Walking groups",
+        "Cultural outings"
+      ],
+      "considerations": [
+        "Access to healthcare facilities",
+        "Cost of living"
+      ]
+    },
+    "family_friendly": {
+      "communities": [
+        {
+          "name": "Family Fun NZ",
+          "focus": [
+            "Family Activities",
+            "Parenting Support"
+          ],
+          "size": "Medium",
+          "established": "2016",
+          "description": "A group for families to engage in fun activities and share parenting tips.",
+          "membership_requirements": "Open to families",
+          "typical_activities": [
+            "Picnics",
+            "Playdates"
+          ],
+          "links": [
+            {
+              "url": "https://www.meetup.com/family-fun-nz",
+              "description": "Meetup page"
+            }
+          ],
+          "platforms": [
+            "Meetup"
+          ],
+          "language_requirements": [
+            "English"
+          ]
+        }
+      ],
+      "activities": [
+        "Outdoor adventures",
+        "Craft workshops",
+        "Storytime sessions"
+      ],
+      "considerations": [
+        "Child-friendly venues",
+        "Safety measures"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "New Zealand",
+    "summary": "New Zealand offers a diverse real estate market with options ranging from urban apartments to rural homes. The property market is generally stable, with opportunities for both buying and renting. Expats can find various housing options in expat-friendly areas with good amenities and safety.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "125 years"
+      ],
+      "renewal_options": [
+        "Negotiable",
+        "Subject to agreement"
+      ],
+      "notes": [
+        "Leasehold properties are common in urban areas, especially in Auckland."
+      ]
+    },
+    "legal_notes": [
+      {
+        "note": "The Overseas Investment Act 2005 regulates foreign investment in New Zealand property."
+      }
+    ],
+    "property_types": [
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "NZD 500,000-1,500,000",
+        "notes": [
+          "Detached houses are popular in suburban areas."
+        ],
+        "suitable_for": [
+          "Families",
+          "Retirees"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "NZD 400,000-1,000,000",
+        "notes": [
+          "Apartments are common in city centers."
+        ],
+        "suitable_for": [
+          "Young professionals",
+          "Students"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "80-200 sqm",
+        "average_price_range": "NZD 600,000-1,200,000",
+        "notes": [
+          "Townhouses offer a balance between apartments and houses."
+        ],
+        "suitable_for": [
+          "Small families",
+          "Couples"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Auckland",
+        "description": "New Zealand's largest city, known for its vibrant culture and economic opportunities.",
+        "average_price_per_sqm": 10000,
+        "currency": "NZD",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Shopping centers",
+          "Parks",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Wellington",
+        "description": "The capital city, known for its arts scene and government institutions.",
+        "average_price_per_sqm": 8000,
+        "currency": "NZD",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Museums",
+          "Cafes",
+          "Public libraries"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Christchurch",
+        "description": "A city known for its English heritage and rebuilding efforts post-earthquake.",
+        "average_price_per_sqm": 7000,
+        "currency": "NZD",
+        "popular_with_expats": true,
+        "safety_rating": 7,
+        "amenities": [
+          "Botanical gardens",
+          "Art galleries",
+          "Sports facilities"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find a property and make an offer.",
+        "Conduct due diligence and inspections.",
+        "Sign the Sale and Purchase Agreement.",
+        "Transfer funds and complete the transaction."
+      ],
+      "typical_timeframe": "4-8 weeks",
+      "required_documents": [
+        "Passport",
+        "Proof of funds",
+        "Overseas Investment Office approval (if applicable)"
+      ],
+      "closing_costs": [
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        },
+        {
+          "description": "Stamp duty",
+          "approximate_percentage": 0
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "15 years",
+        "30 years"
+      ],
+      "notes": [
+        "Foreign buyers may face stricter lending criteria."
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Resident Visa",
+        "duration": "Indefinite",
+        "requirements": [
+          "Meet health and character requirements",
+          "Proof of funds"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": false,
+        "notes": [
+          "Allows for permanent residency and property purchase."
+        ]
+      },
+      {
+        "visa_type": "Work Visa",
+        "duration": "1-3 years",
+        "requirements": [
+          "Job offer from a New Zealand employer",
+          "Relevant skills and experience"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Property purchase is allowed but may require additional approval."
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.5,
+      "capital_gains_tax": 0,
+      "rental_income_tax": 33,
+      "stamp_duty": 0,
+      "inheritance_tax": 0,
+      "notes": [
+        "New Zealand does not have a capital gains tax on property sales."
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Barfoot & Thompson",
+        "website": "https://www.barfoot.co.nz",
+        "contact": "John Smith",
+        "email": "john.smith@barfoot.co.nz",
+        "phone": "+64 9 307 6300",
+        "legal_notes": [
+          {
+            "note": "Barfoot & Thompson is one of the largest real estate agencies in New Zealand."
+          }
+        ],
+        "image_url": "https://www.barfoot.co.nz/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial"
+        ],
+        "languages_spoken": [
+          "English",
+          "Mandarin"
+        ],
+        "years_in_business": 95,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 200
+        }
+      }
+    ],
+    "currency": "NZD",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Understanding local slang",
+        "Accents"
+      ],
+      "tips": [
+        "Engage with locals to improve language skills",
+        "Use language apps for practice"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.reinz.co.nz",
+        "description": "Real Estate Institute of New Zealand"
+      },
+      {
+        "url": "https://www.settled.govt.nz",
+        "description": "Government guide to buying a home in New Zealand"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "New Zealand",
+    "summary": "New Zealand offers a comprehensive transportation network that caters to both local and international travelers. The country has a well-developed public transport system in major cities, reliable road infrastructure, and various options for intercity travel, making it convenient for expatriates to navigate.",
+    "majorCities": [
+      {
+        "name": "Auckland",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Extensive ferry network",
+          "Integrated public transport card system"
+        ]
+      },
+      {
+        "name": "Wellington",
+        "transportationQuality": "High",
+        "uniqueFeatures": [
+          "Cable car",
+          "Compact city center"
+        ]
+      },
+      {
+        "name": "Christchurch",
+        "transportationQuality": "Moderate",
+        "uniqueFeatures": [
+          "Rebuilt tram system",
+          "Cycling-friendly"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "Auckland Transport",
+        "type": "bus",
+        "coverage": [
+          "Auckland City",
+          "North Shore",
+          "West Auckland",
+          "South Auckland"
+        ],
+        "operatingHours": "5:00 AM - 11:00 PM",
+        "paymentOptions": [
+          "AT HOP card",
+          "Cash",
+          "Mobile app"
+        ],
+        "fareEstimates": {
+          "basic": "NZD 3.50",
+          "monthly": "NZD 215"
+        },
+        "accessibility": "Wheelchair accessible buses available",
+        "apps": [
+          {
+            "url": "https://at.govt.nz/bus-train-ferry/more-services/mobile-services/",
+            "description": "Auckland Transport Mobile App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://at.govt.nz",
+            "description": "Auckland Transport Official Website"
+          }
+        ],
+        "tips": [
+          "Use the AT HOP card for discounted fares",
+          "Check schedules online for real-time updates"
+        ]
+      },
+      {
+        "name": "Metlink",
+        "type": "train",
+        "coverage": [
+          "Wellington City",
+          "Lower Hutt",
+          "Upper Hutt",
+          "Porirua",
+          "Kapiti Coast"
+        ],
+        "operatingHours": "6:00 AM - 10:00 PM",
+        "paymentOptions": [
+          "Snapper card",
+          "Cash"
+        ],
+        "fareEstimates": {
+          "basic": "NZD 4.00",
+          "monthly": "NZD 150"
+        },
+        "accessibility": "Most trains are wheelchair accessible",
+        "apps": [
+          {
+            "url": "https://www.metlink.org.nz/getting-around/mobile-apps/",
+            "description": "Metlink Mobile App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.metlink.org.nz",
+            "description": "Metlink Official Website"
+          }
+        ],
+        "tips": [
+          "Avoid peak hours for a more comfortable ride",
+          "Use Snapper card for convenience"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Auckland",
+          "Wellington",
+          "Christchurch",
+          "Queenstown"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "Debit card",
+          "PayPal"
+        ],
+        "averageCost": "NZD 15-30 for a 10 km ride",
+        "apps": [
+          {
+            "url": "https://www.uber.com/nz/en/",
+            "description": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone with the app",
+          "Internet connection"
+        ],
+        "tips": [
+          "Check for surge pricing during peak hours",
+          "Use promo codes for discounts"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "left",
+      "licenseRequirements": {
+        "tourists": [
+          "Valid foreign license",
+          "English translation if not in English"
+        ],
+        "residents": [
+          "New Zealand driving license"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Generally good, with well-maintained highways",
+      "trafficLevels": "Moderate to heavy in major cities during peak hours",
+      "parkingAvailability": "Limited in city centers, ample in suburban areas",
+      "fuelCost": "NZD 2.50 per liter",
+      "rentalOptions": {
+        "companies": [
+          "Avis",
+          "Hertz",
+          "Budget"
+        ],
+        "averageCosts": "NZD 50-100 per day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Drive cautiously on rural roads",
+        "Use GPS for navigation"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "bus",
+          "routes": [
+            "Auckland to Wellington",
+            "Christchurch to Queenstown"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.intercity.co.nz",
+              "description": "InterCity Bus Booking"
+            }
+          ],
+          "averageCost": "NZD 40-80",
+          "comfort": "Moderate",
+          "duration": "8-12 hours"
+        },
+        {
+          "type": "train",
+          "routes": [
+            "Auckland to Wellington",
+            "Christchurch to Greymouth"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.greatjourneysofnz.co.nz",
+              "description": "Great Journeys of New Zealand Booking"
+            }
+          ],
+          "averageCost": "NZD 100-200",
+          "comfort": "High",
+          "duration": "10-12 hours"
+        }
+      ],
+      "tips": [
+        "Book in advance for better rates",
+        "Check for scenic route options"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport in cities",
+        "Ride-hailing for convenience",
+        "Car rental for exploring"
+      ],
+      "costEfficiency": "Public transport is the most cost-effective option",
+      "safetyTips": [
+        "Always wear seatbelts",
+        "Be cautious of changing weather conditions"
+      ],
+      "accessibilityNotes": "Major transport services offer accessibility options for those with disabilities"
+    },
+    "seasonalConsiderations": [
+      "Winter may affect road conditions in mountainous areas",
+      "Summer is peak travel season, plan ahead for bookings"
+    ],
+    "legal_notes": [
+      {
+        "note": "Driving in New Zealand requires adherence to local road rules and regulations."
+      }
+    ]
+  },
+  "weather": {
+    "summary": "New Zealand experiences a temperate maritime climate, with mild temperatures, moderate rainfall, and abundant sunshine. The weather can vary significantly across regions, influenced by the country's diverse geography.",
+    "climate_classification": "Temperate Maritime",
+    "seasons": [
+      {
+        "name": "Summer",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 75,
+          "morning_percent": 80,
+          "evening_percent": 70
+        },
+        "description": "Warm and sunny with occasional rain showers, especially in the north.",
+        "expat_considerations": [
+          "Ideal for outdoor activities and beach visits.",
+          "Ensure adequate sun protection."
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 20,
+          "average_low_celsius": 10,
+          "average_high_fahrenheit": 68,
+          "average_low_fahrenheit": 50
+        },
+        "precipitation": {
+          "average_mm": 90,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 80,
+          "morning_percent": 85,
+          "evening_percent": 75
+        },
+        "description": "Mild temperatures with increasing rainfall, especially in the west.",
+        "expat_considerations": [
+          "Great time for hiking and exploring nature.",
+          "Prepare for variable weather conditions."
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 12,
+          "average_low_celsius": 3,
+          "average_high_fahrenheit": 54,
+          "average_low_fahrenheit": 37
+        },
+        "precipitation": {
+          "average_mm": 110,
+          "rainy_days": 12
+        },
+        "humidity": {
+          "average_percent": 85,
+          "morning_percent": 90,
+          "evening_percent": 80
+        },
+        "description": "Cool and wet, with snow in mountainous regions.",
+        "expat_considerations": [
+          "Ideal for skiing and winter sports.",
+          "Ensure homes are well-insulated."
+        ]
+      },
+      {
+        "name": "Spring",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 18,
+          "average_low_celsius": 8,
+          "average_high_fahrenheit": 64,
+          "average_low_fahrenheit": 46
+        },
+        "precipitation": {
+          "average_mm": 80,
+          "rainy_days": 9
+        },
+        "humidity": {
+          "average_percent": 78,
+          "morning_percent": 83,
+          "evening_percent": 73
+        },
+        "description": "Mild and windy with blossoming flora.",
+        "expat_considerations": [
+          "Great for gardening and outdoor festivals.",
+          "Be prepared for sudden weather changes."
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 30,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 25,
+          "primary_pollutants": [
+            "Ozone"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 35,
+          "primary_pollutants": [
+            "Particulate Matter"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality with minimal health impacts.",
+        "Sensitive groups should monitor air quality during winter."
+      ],
+      "best_regions": [
+        "South Island",
+        "Wellington"
+      ],
+      "worst_regions": [
+        "Auckland"
+      ]
+    },
+    "humidity_overview": "Humidity levels are generally moderate, with higher levels in the morning and lower in the evening. Coastal areas tend to be more humid than inland regions.",
+    "natural_disasters": [
+      {
+        "type": "Earthquake",
+        "frequency": "Frequent",
+        "risk_level": "High",
+        "affected_regions": [
+          "Wellington",
+          "Christchurch"
+        ],
+        "typical_season": [
+          "Year-round"
+        ],
+        "preparation_tips": [
+          "Secure heavy furniture and appliances.",
+          "Have an emergency kit ready."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://getready.govt.nz",
+            "description": "New Zealand Civil Defence"
+          }
+        ]
+      },
+      {
+        "type": "Flooding",
+        "frequency": "Occasional",
+        "risk_level": "Moderate",
+        "affected_regions": [
+          "Northland",
+          "West Coast"
+        ],
+        "typical_season": [
+          "Winter",
+          "Spring"
+        ],
+        "preparation_tips": [
+          "Stay informed about weather warnings.",
+          "Have a plan for evacuation if necessary."
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.metservice.com",
+            "description": "MetService Weather Warnings"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "North Island",
+        "cities": [
+          "Auckland",
+          "Wellington"
+        ],
+        "climate_type": "Subtropical",
+        "description": "Warmer and more humid than the South Island, with mild winters and warm summers.",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher humidity levels.",
+          "More rainfall in the winter months."
+        ]
+      },
+      {
+        "region": "South Island",
+        "cities": [
+          "Christchurch",
+          "Queenstown"
+        ],
+        "climate_type": "Temperate",
+        "description": "Cooler and drier than the North Island, with significant snowfall in alpine areas during winter.",
+        "expat_popularity": 8,
+        "notable_differences": [
+          "Lower humidity levels.",
+          "Colder winters with potential for snow."
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "December to February",
+      "March to May"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Mild climate",
+        "regions": [
+          "Auckland",
+          "Wellington"
+        ],
+        "why": "These regions offer a mild climate year-round, with plenty of amenities and cultural activities."
+      },
+      {
+        "preference": "Outdoor activities",
+        "regions": [
+          "Queenstown",
+          "Rotorua"
+        ],
+        "why": "Ideal for those who enjoy outdoor adventures and scenic landscapes."
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Hat"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm jacket",
+          "Thermal layers",
+          "Raincoat"
+        ],
+        "optional": [
+          "Snow boots",
+          "Scarf"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Use sunscreen to protect against UV rays, especially in summer.",
+      "Stay hydrated and dress appropriately for the weather."
+    ],
+    "legal_notes": [
+      {
+        "note": "Weather-related emergencies are managed by the New Zealand Civil Defence."
+      }
+    ]
+  }
+}

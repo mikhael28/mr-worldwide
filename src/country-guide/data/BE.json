@@ -1,0 +1,3926 @@
+{
+  "country_code": "BE",
+  "country": "Belgium",
+  "banking": {
+    "country_code": "BE",
+    "country": "Belgium",
+    "summary": "A well-developed banking system with both local and international banks. Belgium has a strong financial sector with excellent digital banking services.",
+    "foreign_banks_allowed": true,
+    "foreign_currency_accounts_allowed": true,
+    "typical_opening_timeframe": "1-2 weeks",
+    "online_account_opening_available": true,
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "eligible_for_accounts": [
+          "Savings",
+          "Checking",
+          "Investment"
+        ],
+        "additional_documents": [
+          "Residence permit",
+          "Proof of address"
+        ]
+      },
+      {
+        "visa_type": "Student Visa",
+        "eligible_for_accounts": [
+          "Student account",
+          "Basic savings"
+        ],
+        "additional_documents": [
+          "Student ID",
+          "University enrollment letter"
+        ]
+      },
+      {
+        "visa_type": "Work Permit",
+        "eligible_for_accounts": [
+          "All account types"
+        ],
+        "additional_documents": [
+          "Work contract",
+          "Employment letter"
+        ]
+      }
+    ],
+    "required_documents": [
+      "Passport",
+      "Proof of address",
+      "Employment letter",
+      "Residence permit"
+    ],
+    "tax_implications": {
+      "local_taxes_for_foreigners": true,
+      "tax_treaties": [
+        "EU countries",
+        "United States",
+        "Canada",
+        "Australia"
+      ],
+      "reporting_requirements": [
+        "Annual tax return",
+        "Foreign account reporting"
+      ]
+    },
+    "language_barriers": {
+      "english_widely_spoken_in_banks": true,
+      "translation_services_available": true,
+      "recommended_phrases": [
+        {
+          "phrase": "I would like to open a bank account",
+          "translation": "Ik zou graag een bankrekening willen openen",
+          "pronunciation": "Ik zou graag een bankrekening willen openen"
+        },
+        {
+          "phrase": "What documents do I need?",
+          "translation": "Welke documenten heb ik nodig?",
+          "pronunciation": "Welke documenten heb ik nodig?"
+        }
+      ]
+    },
+    "banking_culture_notes": [
+      "Banking hours: 9:00 AM - 4:00 PM, Monday-Friday",
+      "Dutch, French, and German are the primary languages used in banks.",
+      "Appointments are recommended for account opening",
+      "Digital banking is very advanced and widely used"
+    ],
+    "legal_notes": [
+      {
+        "title": "EU Banking Regulations",
+        "content": [
+          "Belgium follows EU banking regulations including PSD2",
+          "Enhanced security and digital banking options"
+        ],
+        "links": []
+      }
+    ],
+    "banks": [
+      {
+        "name": "KBC Bank",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.kbc.be",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Basic",
+          "Premium",
+          "Student",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Brussels",
+          "Antwerp",
+          "Ghent"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 15,
+          "international_transfer_incoming": 5,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2.5,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Brussels",
+          "branch_locator_url": "https://www.kbc.be/en/contact-us"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "BNP Paribas Fortis",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.bnpparibasfortis.be",
+        "expat_friendly_score": 7,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Basic",
+          "Premium",
+          "Business",
+          "Investment"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Brussels",
+          "Antwerp",
+          "Liège"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 12,
+          "international_transfer_incoming": 3,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Brussels",
+          "branch_locator_url": "https://www.bnpparibasfortis.be/en/contact-us"
+        },
+        "legal_notes": []
+      },
+      {
+        "name": "ING Belgium",
+        "international": true,
+        "english_support": true,
+        "website": "https://www.ing.be",
+        "expat_friendly_score": 8,
+        "mobile_app_available": true,
+        "mobile_app_english": true,
+        "minimum_balance_requirements": {
+          "savings": 0,
+          "checking": 0,
+          "currency": "EUR"
+        },
+        "account_types": [
+          "Basic",
+          "Premium",
+          "Student",
+          "Business"
+        ],
+        "document_requirements": [
+          "Passport",
+          "Residence permit",
+          "Proof of address"
+        ],
+        "branches_in_expat_areas": [
+          "Brussels",
+          "Antwerp",
+          "Ghent"
+        ],
+        "services": {
+          "online_banking": true,
+          "international_transfers": true,
+          "multi_currency_accounts": true,
+          "atm_network_size": "Large",
+          "debit_card": true,
+          "credit_card_for_foreigners": true
+        },
+        "fees": {
+          "account_maintenance": 0,
+          "international_transfer_outgoing": 10,
+          "international_transfer_incoming": 2,
+          "atm_withdrawal_domestic": 0,
+          "atm_withdrawal_international": 2,
+          "currency": "EUR"
+        },
+        "locations": {
+          "headquarters": "Brussels",
+          "branch_locator_url": "https://www.ing.be/en/contact-us"
+        },
+        "legal_notes": []
+      }
+    ]
+  },
+  "cuisine": {
+    "summary": "A diverse cuisine known for its chocolates, waffles, and beer. Belgian cuisine combines French finesse with Dutch heartiness.",
+    "cost_of_living": {
+      "budget_meal": "EUR 10-15",
+      "mid_range_meal": "EUR 25-50",
+      "high_end_meal": "EUR 75+",
+      "grocery_comparison": "Moderate"
+    },
+    "regional_cuisines": [
+      {
+        "region": "Flanders",
+        "description": "Northern region with Dutch influences, known for hearty stews and beer",
+        "signature_dishes": [
+          {
+            "name": "Stoofvlees",
+            "description": "Beef stew cooked in beer with onions and spices",
+            "typical_price_range": "EUR 15-20",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains alcohol",
+              "Gluten-free option available"
+            ]
+          },
+          {
+            "name": "Waterzooi",
+            "description": "Creamy chicken or fish stew with vegetables",
+            "typical_price_range": "EUR 18-25",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains dairy",
+              "Can be made vegetarian"
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Wallonia",
+        "description": "Southern region with French influences, known for refined dishes and wine",
+        "signature_dishes": [
+          {
+            "name": "Carbonnade",
+            "description": "Beef stew with beer, onions, and brown sugar",
+            "typical_price_range": "EUR 16-22",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains alcohol",
+              "Gluten-free option available"
+            ]
+          },
+          {
+            "name": "Jambon d'Ardenne",
+            "description": "Cured ham from the Ardennes region",
+            "typical_price_range": "EUR 8-12",
+            "spice_level": "Mild",
+            "dietary_notes": [
+              "Contains pork",
+              "Gluten-free"
+            ]
+          }
+        ]
+      }
+    ],
+    "staple_ingredients": [
+      "Potatoes",
+      "Meat",
+      "Dairy",
+      "Vegetables",
+      "Beer",
+      "Chocolate"
+    ],
+    "common_cooking_methods": [
+      "Boiling",
+      "Frying",
+      "Baking",
+      "Stewing",
+      "Braising"
+    ],
+    "dietary_considerations": [
+      {
+        "type": "Vegetarian",
+        "description": "Growing vegetarian options available in major cities",
+        "common_options": [
+          "Vegetarian stews",
+          "Cheese dishes",
+          "Vegetable sides"
+        ],
+        "challenges": [
+          "Limited options in rural areas",
+          "Many traditional dishes contain meat"
+        ],
+        "tips": [
+          "Look for 'vegetarisch' on menus",
+          "Ask about meat-free options"
+        ]
+      },
+      {
+        "type": "Vegan",
+        "description": "Limited but growing vegan options",
+        "common_options": [
+          "Vegan restaurants in Brussels",
+          "Plant-based alternatives"
+        ],
+        "challenges": [
+          "Very limited traditional options",
+          "Dairy is common in many dishes"
+        ],
+        "tips": [
+          "Use apps like HappyCow",
+          "Call ahead to restaurants"
+        ]
+      },
+      {
+        "type": "Gluten-Free",
+        "description": "Good awareness and options available",
+        "common_options": [
+          "Gluten-free bread",
+          "Rice-based dishes",
+          "Naturally gluten-free stews"
+        ],
+        "challenges": [
+          "Cross-contamination in some restaurants",
+          "Limited traditional options"
+        ],
+        "tips": [
+          "Look for 'glutenvrij' labels",
+          "Many traditional stews are naturally gluten-free"
+        ]
+      }
+    ],
+    "food_safety": {
+      "general_tips": [
+        "Tap water is generally safe to drink",
+        "High food safety standards in restaurants",
+        "Excellent hygiene standards in food establishments"
+      ],
+      "street_food_guidance": [
+        "Generally safe",
+        "Popular at festivals and markets"
+      ],
+      "water_safety": "Tap water is safe throughout the country",
+      "common_issues": [
+        "Rare food safety issues",
+        "High standards maintained"
+      ]
+    },
+    "foreign_food_availability": [
+      {
+        "cuisine_type": "Italian",
+        "availability": "Very common",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Pizza Hut",
+            "location": "Multiple locations",
+            "price_range": "EUR 15-25",
+            "description": "International chain with local adaptations"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Chinese",
+        "availability": "Common",
+        "price_comparison": "Slightly cheaper than local",
+        "notable_restaurants": [
+          {
+            "name": "Various local Chinese restaurants",
+            "location": "Major cities",
+            "price_range": "EUR 12-20"
+          }
+        ]
+      },
+      {
+        "cuisine_type": "Thai",
+        "availability": "Available in major cities",
+        "price_comparison": "Similar to local prices",
+        "notable_restaurants": [
+          {
+            "name": "Thai restaurants",
+            "location": "Brussels, Antwerp",
+            "price_range": "EUR 18-30"
+          }
+        ]
+      }
+    ],
+    "grocery_shopping": {
+      "supermarket_chains": [
+        "Carrefour",
+        "Colruyt",
+        "Delhaize",
+        "Aldi",
+        "Lidl"
+      ],
+      "local_markets": [
+        {
+          "name": "Marché du Midi",
+          "location": "Brussels",
+          "specialty": "Fresh produce and international foods",
+          "operating_hours": "Sunday 6:00 AM - 2:00 PM"
+        },
+        {
+          "name": "Grote Markt",
+          "location": "Antwerp",
+          "specialty": "Local produce and artisanal products",
+          "operating_hours": "Saturday 8:00 AM - 4:00 PM"
+        }
+      ],
+      "imported_goods_availability": "Widely available",
+      "cost_comparison": "Moderate",
+      "online_options": [
+        "Delhaize",
+        "Carrefour",
+        "Colruyt"
+      ]
+    },
+    "dining_etiquette": {
+      "customs": [
+        "Sharing food is common",
+        "Tipping is appreciated (10%)",
+        "Meals are social occasions"
+      ],
+      "tipping_practices": "Expected in restaurants (10-15%)",
+      "table_manners": [
+        "Use of utensils is standard",
+        "Keep hands visible on table",
+        "Wait for host to start eating"
+      ],
+      "cultural_notes": [
+        "Meals are leisurely affairs",
+        "Business lunches are common",
+        "Dinner is typically late (7-8 PM)"
+      ]
+    },
+    "seasonal_specialties": [
+      {
+        "season": "Spring",
+        "foods": [
+          "Asparagus",
+          "Fresh herbs",
+          "Spring lamb"
+        ]
+      },
+      {
+        "season": "Summer",
+        "foods": [
+          "Fresh berries",
+          "Grilled meats",
+          "Light salads"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "foods": [
+          "Game meats",
+          "Mushrooms",
+          "Pumpkin dishes"
+        ]
+      },
+      {
+        "season": "Winter",
+        "foods": [
+          "Hearty stews",
+          "Christmas specialties",
+          "Warm desserts"
+        ]
+      }
+    ],
+    "cooking_classes": [
+      {
+        "name": "Belgian Cooking Workshop",
+        "location": "Brussels",
+        "focus": "Traditional Belgian cuisine",
+        "price_range": "EUR 80-120",
+        "languages_offered": [
+          "English",
+          "French",
+          "Dutch"
+        ]
+      }
+    ],
+    "food_delivery_services": [
+      "Deliveroo",
+      "Uber Eats",
+      "Takeaway.com"
+    ]
+  },
+  "cultural": {
+    "country": "Belgium",
+    "summary": "A rich culture known for its art, architecture, and festivals. Belgium's culture is influenced by its three official languages and its position at the heart of Europe.",
+    "calendar_system": {
+      "primary": "Gregorian"
+    },
+    "public_holidays": [
+      {
+        "name": "New Year's Day",
+        "local_name": "Nieuwjaar",
+        "description": "Celebration of the new year",
+        "date": {
+          "fixed_date": "January 1",
+          "date_description": "January 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "National holiday marking the start of the new year",
+        "typical_activities": [
+          "Family gatherings",
+          "Fireworks",
+          "New Year's parties"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Brussels",
+            "Antwerp",
+            "Ghent"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Good opportunity to meet locals"
+          ]
+        }
+      },
+      {
+        "name": "Labor Day",
+        "local_name": "Dag van de Arbeid",
+        "description": "International Workers' Day",
+        "date": {
+          "fixed_date": "May 1",
+          "date_description": "May 1st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Celebration of workers' rights",
+        "typical_activities": [
+          "Parades",
+          "Political demonstrations",
+          "Family time"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Brussels",
+            "Major cities"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Political nature",
+            "Can be crowded"
+          ]
+        }
+      },
+      {
+        "name": "National Day",
+        "local_name": "Nationale Feestdag",
+        "description": "Belgium's independence day",
+        "date": {
+          "fixed_date": "July 21",
+          "date_description": "July 21st annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemoration of Belgium's independence from the Netherlands",
+        "typical_activities": [
+          "Military parades",
+          "Fireworks",
+          "Concerts",
+          "Street parties"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Brussels",
+            "All major cities"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Major national celebration",
+            "Excellent for cultural immersion"
+          ]
+        }
+      },
+      {
+        "name": "Armistice Day",
+        "local_name": "Wapenstilstand",
+        "description": "Remembrance of World War I armistice",
+        "date": {
+          "fixed_date": "November 11",
+          "date_description": "November 11th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 1,
+        "significance": "Commemoration of the end of World War I",
+        "typical_activities": [
+          "Memorial services",
+          "Wreath laying",
+          "Silent tributes"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "Brussels",
+            "Ypres"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Somber occasion",
+            "Respectful participation encouraged"
+          ]
+        }
+      }
+    ],
+    "major_festivals": [
+      {
+        "name": "Tomorrowland",
+        "local_name": "Tomorrowland",
+        "description": "One of the world's largest electronic dance music festivals",
+        "date": {
+          "date_description": "Late July annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "International music festival attracting visitors worldwide",
+        "typical_activities": [
+          "Electronic music performances",
+          "Camping",
+          "International food",
+          "Art installations"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Flanders"
+          ],
+          "main_celebration_locations": [
+            "Boom, Antwerp"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "International crowd",
+            "Tickets sell out quickly",
+            "Expensive but unique experience"
+          ]
+        }
+      },
+      {
+        "name": "Ghent Festival",
+        "local_name": "Gentse Feesten",
+        "description": "Ten-day cultural festival in Ghent",
+        "date": {
+          "date_description": "Mid-July annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 10,
+        "significance": "Major cultural festival celebrating local arts and music",
+        "typical_activities": [
+          "Street theater",
+          "Music performances",
+          "Food stalls",
+          "Cultural exhibitions"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Flanders"
+          ],
+          "main_celebration_locations": [
+            "Ghent"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Family-friendly",
+            "Free events",
+            "Good for cultural immersion"
+          ]
+        }
+      },
+      {
+        "name": "Brussels Jazz Marathon",
+        "local_name": "Brussels Jazz Marathon",
+        "description": "Annual jazz music festival",
+        "date": {
+          "date_description": "May annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 2,
+        "significance": "Celebration of jazz music in Brussels",
+        "typical_activities": [
+          "Jazz performances",
+          "Street music",
+          "Food and drink",
+          "Cultural workshops"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Brussels"
+          ],
+          "main_celebration_locations": [
+            "Brussels city center"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Free events",
+            "International atmosphere",
+            "Good networking opportunity"
+          ]
+        }
+      }
+    ],
+    "regional_celebrations": [
+      {
+        "name": "Carnival of Binche",
+        "local_name": "Carnaval de Binche",
+        "description": "UNESCO-recognized carnival with traditional Gilles dancers",
+        "date": {
+          "date_description": "February/March (before Lent)"
+        },
+        "is_public_holiday": false,
+        "duration_days": 3,
+        "significance": "Traditional carnival with unique cultural heritage",
+        "typical_activities": [
+          "Traditional Gilles dance",
+          "Parades",
+          "Costume wearing",
+          "Orange throwing"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Wallonia"
+          ],
+          "main_celebration_locations": [
+            "Binche"
+          ]
+        },
+        "expat_participation": {
+          "level": "observer",
+          "considerations": [
+            "Very traditional",
+            "Respect local customs",
+            "Book accommodation early"
+          ]
+        }
+      },
+      {
+        "name": "Antwerp Pride",
+        "local_name": "Antwerp Pride",
+        "description": "LGBTQ+ pride celebration in Antwerp",
+        "date": {
+          "date_description": "August annually"
+        },
+        "is_public_holiday": false,
+        "duration_days": 1,
+        "significance": "Celebration of diversity and LGBTQ+ rights",
+        "typical_activities": [
+          "Pride parade",
+          "Parties",
+          "Cultural events",
+          "Community gatherings"
+        ],
+        "locations": {
+          "nationwide": false,
+          "specific_regions": [
+            "Flanders"
+          ],
+          "main_celebration_locations": [
+            "Antwerp"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Inclusive event",
+            "Good for networking",
+            "Family-friendly"
+          ]
+        }
+      }
+    ],
+    "religious_observances": [
+      {
+        "name": "Easter",
+        "local_name": "Pasen",
+        "description": "Christian celebration of the resurrection of Jesus",
+        "date": {
+          "date_description": "March/April (varies by year)"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Major Christian holiday",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Easter egg hunts",
+          "Traditional meals"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "All regions"
+          ]
+        },
+        "expat_participation": {
+          "level": "partial",
+          "considerations": [
+            "Religious significance",
+            "Family-oriented",
+            "Respectful participation"
+          ]
+        }
+      },
+      {
+        "name": "Christmas",
+        "local_name": "Kerstmis",
+        "description": "Christian celebration of the birth of Jesus",
+        "date": {
+          "fixed_date": "December 25",
+          "date_description": "December 25th annually"
+        },
+        "is_public_holiday": true,
+        "duration_days": 2,
+        "significance": "Major Christian holiday and family celebration",
+        "typical_activities": [
+          "Church services",
+          "Family gatherings",
+          "Gift giving",
+          "Traditional meals"
+        ],
+        "locations": {
+          "nationwide": true,
+          "main_celebration_locations": [
+            "All regions"
+          ]
+        },
+        "expat_participation": {
+          "level": "full",
+          "considerations": [
+            "Widely celebrated",
+            "Family time",
+            "Good for cultural immersion"
+          ]
+        }
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Public Holiday Regulations",
+        "content": [
+          "Most businesses close on public holidays",
+          "Public transport operates on reduced schedules",
+          "Some restaurants and tourist attractions remain open"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "education": {
+    "summary": "Education is compulsory and free until age 18. Belgium has a high-quality education system with both public and private options.",
+    "structure": {
+      "levels": [
+        "Primary",
+        "Secondary",
+        "Higher"
+      ],
+      "compulsory_education": "Ages 6-18",
+      "progression_path": "National curriculum with regional variations"
+    },
+    "school_types": [
+      {
+        "name": "Public Schools",
+        "description": "Government-funded schools following national curriculum",
+        "curriculum": [
+          "Belgian national curriculum"
+        ],
+        "language_of_instruction": [
+          "Dutch",
+          "French",
+          "German"
+        ],
+        "age_range": "6-18 years",
+        "fees_range": "Free",
+        "admission_requirements": [
+          "Residence permit",
+          "Proof of address",
+          "Previous school records"
+        ],
+        "availability": "Widely available",
+        "notable_examples": [
+          "Primary schools in all municipalities",
+          "Secondary schools in major cities"
+        ]
+      },
+      {
+        "name": "International Schools",
+        "description": "Private schools offering international curricula",
+        "curriculum": [
+          "International Baccalaureate",
+          "British curriculum",
+          "American curriculum"
+        ],
+        "language_of_instruction": [
+          "English",
+          "French",
+          "Dutch"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "EUR 8,000-25,000 per year",
+        "admission_requirements": [
+          "Application form",
+          "Previous school records",
+          "Language assessment"
+        ],
+        "availability": "Major cities only",
+        "notable_examples": [
+          "International School of Brussels",
+          "Antwerp International School",
+          "British School of Brussels"
+        ]
+      },
+      {
+        "name": "European Schools",
+        "description": "Schools for children of EU officials and others",
+        "curriculum": [
+          "European curriculum"
+        ],
+        "language_of_instruction": [
+          "Multiple European languages"
+        ],
+        "age_range": "4-18 years",
+        "fees_range": "EUR 5,000-15,000 per year",
+        "admission_requirements": [
+          "EU official status or special admission"
+        ],
+        "availability": "Limited to EU officials and special cases",
+        "notable_examples": [
+          "European School Brussels I",
+          "European School Brussels II",
+          "European School Brussels III"
+        ]
+      },
+      {
+        "name": "Private Schools",
+        "description": "Independent schools with various curricula",
+        "curriculum": [
+          "National curriculum",
+          "International curricula"
+        ],
+        "language_of_instruction": [
+          "Dutch",
+          "French",
+          "English"
+        ],
+        "age_range": "3-18 years",
+        "fees_range": "EUR 3,000-20,000 per year",
+        "admission_requirements": [
+          "Application",
+          "Entrance exam",
+          "Interview"
+        ],
+        "availability": "Major cities",
+        "notable_examples": [
+          "Private Catholic schools",
+          "Montessori schools",
+          "Waldorf schools"
+        ]
+      }
+    ],
+    "curriculum": {
+      "national_curriculum": "Belgian national curriculum with regional variations (Flemish, French, German communities)",
+      "international_curricula": [
+        "International Baccalaureate",
+        "British curriculum",
+        "American curriculum",
+        "French curriculum"
+      ],
+      "language_requirements": "Dutch, French, or German required for public schools; English available in international schools",
+      "examination_systems": [
+        "National examinations",
+        "International Baccalaureate",
+        "Cambridge examinations"
+      ]
+    },
+    "calendar": {
+      "academic_year": "September-June",
+      "terms": [
+        "First term (September-December)",
+        "Second term (January-March)",
+        "Third term (April-June)"
+      ],
+      "major_holidays": [
+        "Christmas break (2 weeks)",
+        "Easter break (2 weeks)",
+        "Summer break (2 months)",
+        "Public holidays"
+      ]
+    },
+    "higher_education": {
+      "university_types": [
+        {
+          "name": "Universities",
+          "description": "Research-focused institutions offering bachelor's, master's, and doctoral degrees",
+          "notable_examples": [
+            "KU Leuven",
+            "Ghent University",
+            "University of Antwerp",
+            "Université Libre de Bruxelles"
+          ]
+        },
+        {
+          "name": "University Colleges",
+          "description": "Professional higher education institutions",
+          "notable_examples": [
+            "Artevelde University College",
+            "Odisee University College"
+          ]
+        }
+      ],
+      "international_programs": [
+        "Erasmus+ programs",
+        "English-taught master's programs",
+        "Exchange programs"
+      ],
+      "admission_requirements": [
+        "Secondary school diploma",
+        "Language proficiency",
+        "Entrance exams for some programs"
+      ],
+      "visa_information": "Student visa required for non-EU residents; EU residents need residence permit",
+      "scholarship_opportunities": [
+        "Belgian government scholarships",
+        "University scholarships",
+        "Erasmus+ grants"
+      ]
+    },
+    "special_education": {
+      "services_available": [
+        "Special needs support",
+        "Learning disability assistance",
+        "Physical disability accommodations"
+      ],
+      "schools": [
+        "Special education schools",
+        "Inclusive education programs"
+      ],
+      "legal_rights": "Right to education for all children, including those with special needs"
+    },
+    "language_considerations": [
+      "Dutch, French, or German required for public schools",
+      "English available in international schools",
+      "Language immersion programs available",
+      "Support for non-native speakers"
+    ],
+    "registration_process": [
+      "Contact local municipality for public schools",
+      "Apply directly to private/international schools",
+      "Submit required documents",
+      "Attend orientation if required",
+      "Complete enrollment forms"
+    ],
+    "costs_and_funding": {
+      "tuition_ranges": [
+        "Free for public schools",
+        "EUR 3,000-25,000 for private/international schools"
+      ],
+      "additional_costs": [
+        "Books and materials",
+        "School uniforms",
+        "Transportation",
+        "Lunch programs"
+      ],
+      "financial_aid_options": [
+        "Government subsidies",
+        "School scholarships",
+        "Need-based assistance"
+      ]
+    },
+    "accreditation_information": [
+      "All public schools accredited by regional governments",
+      "International schools accredited by international organizations",
+      "Higher education institutions accredited by Flemish and French communities"
+    ],
+    "legal_notes": [
+      {
+        "title": "Education Rights",
+        "content": [
+          "Compulsory education from ages 6-18",
+          "Free public education for residents",
+          "Right to education in official languages"
+        ],
+        "links": []
+      },
+      {
+        "title": "International Student Regulations",
+        "content": [
+          "Student visa required for non-EU students",
+          "Health insurance mandatory",
+          "Work restrictions apply"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "employment": {
+    "summary": "Job market is diverse, with opportunities in various sectors. Belgium has a strong economy with high employment standards.",
+    "foreigners_can_work": true,
+    "foreigners_can_work_without_restrictions": false,
+    "work_permit": {
+      "required": true,
+      "validity_period": "1-2 years",
+      "application_process": [
+        "Employer applies for work permit",
+        "Submit required documents",
+        "Pay application fees",
+        "Wait for approval",
+        "Apply for residence permit"
+      ],
+      "requirements": [
+        "Valid passport",
+        "Employment contract",
+        "Educational qualifications",
+        "Clean criminal record",
+        "Health insurance"
+      ],
+      "processing_time": "1-3 months",
+      "cost": "EUR 200-400",
+      "linked_to_employer": true,
+      "legal_notes": [
+        {
+          "title": "Work Permit Regulations",
+          "content": [
+            "Work permit tied to specific employer",
+            "Change of employer requires new permit",
+            "EU citizens have different requirements"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "visa_types": [
+      {
+        "name": "Work Visa",
+        "purpose": "Employment in Belgium",
+        "eligibility": [
+          "Job offer from Belgian employer",
+          "Required qualifications",
+          "Clean background"
+        ],
+        "duration": "1-2 years",
+        "extendable": true,
+        "extension_duration": "1-2 years",
+        "work_rights": "Full work rights with sponsoring employer",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "EU Blue Card",
+        "purpose": "Highly skilled workers",
+        "eligibility": [
+          "University degree",
+          "Job offer with high salary",
+          "Professional experience"
+        ],
+        "duration": "1-4 years",
+        "extendable": true,
+        "extension_duration": "1-4 years",
+        "work_rights": "Full work rights",
+        "can_lead_to_permanent_residency": true,
+        "legal_notes": []
+      },
+      {
+        "name": "Student Visa",
+        "purpose": "Study in Belgium",
+        "eligibility": [
+          "University admission",
+          "Financial means",
+          "Health insurance"
+        ],
+        "duration": "Duration of studies",
+        "extendable": true,
+        "extension_duration": "Duration of studies",
+        "work_rights": "Limited work rights (20 hours/week)",
+        "can_lead_to_permanent_residency": false,
+        "legal_notes": []
+      }
+    ],
+    "tax_information": {
+      "tax_residency_rules": [
+        "Resident if present for 183+ days per year",
+        "Resident if center of vital interests in Belgium",
+        "Resident if habitual abode in Belgium"
+      ],
+      "income_tax_rates": "Progressive 25-50%",
+      "tax_year": "Calendar year",
+      "filing_deadlines": [
+        "May 31 for individual returns",
+        "March 31 for corporate returns"
+      ],
+      "tax_treaties": [
+        "EU countries",
+        "United States",
+        "Canada",
+        "Australia",
+        "Japan"
+      ],
+      "special_expat_provisions": [
+        "30% ruling for certain expats",
+        "Foreign income exemptions"
+      ],
+      "double_taxation_agreements": [
+        "Comprehensive network of DTAs",
+        "EU tax coordination"
+      ],
+      "legal_notes": [
+        {
+          "title": "Tax Residency",
+          "content": [
+            "Residents taxed on worldwide income",
+            "Non-residents taxed on Belgian-source income only",
+            "Special provisions for expats available"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "social_security": {
+      "required_for_foreigners": true,
+      "benefits_available": [
+        "Healthcare coverage",
+        "Unemployment benefits",
+        "Pension contributions",
+        "Disability benefits",
+        "Family allowances"
+      ],
+      "contribution_rates": "13.07% employee, 25% employer",
+      "exemptions": [
+        "EU citizens with A1 certificate",
+        "Short-term assignments"
+      ],
+      "legal_notes": [
+        {
+          "title": "Social Security Coverage",
+          "content": [
+            "Mandatory for all workers",
+            "EU coordination applies",
+            "Benefits portable within EU"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "freelance_work": {
+      "permitted": true,
+      "visa_requirements": [
+        "Work permit",
+        "Business registration",
+        "Professional qualifications"
+      ],
+      "business_registration_required": true,
+      "registration_process": [
+        "Register with Crossroads Bank for Enterprises",
+        "Obtain VAT number",
+        "Register with social security",
+        "Open business bank account"
+      ],
+      "taxation": "Self-employed tax rates apply (progressive scale)",
+      "legal_notes": [
+        {
+          "title": "Freelance Regulations",
+          "content": [
+            "Must register as self-employed",
+            "VAT registration required if turnover exceeds threshold",
+            "Social security contributions mandatory"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "digital_nomad_provisions": {
+      "specific_visa_available": false,
+      "visa_name": "",
+      "requirements": [],
+      "duration": "",
+      "tax_implications": "",
+      "legal_notes": [
+        {
+          "title": "Digital Nomad Status",
+          "content": [
+            "No specific digital nomad visa",
+            "Must obtain work permit or business registration",
+            "Tax obligations apply to Belgian-source income"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "employment_rights": {
+      "minimum_wage": "EUR 1,500/month (2024)",
+      "working_hours": "38-40 hours/week",
+      "overtime_regulations": "Paid overtime at 150% rate",
+      "paid_leave_entitlement": "20 days/year minimum",
+      "maternity_paternity_leave": "15 weeks maternity, 10 days paternity",
+      "termination_rules": "Notice period required (1-6 months depending on seniority)",
+      "legal_notes": [
+        {
+          "title": "Employment Rights",
+          "content": [
+            "Strong worker protection laws",
+            "Collective bargaining agreements common",
+            "Right to unionize protected"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "business_startup": {
+      "foreigner_restrictions": [
+        "Some sectors require Belgian citizenship",
+        "Certain professional services restricted"
+      ],
+      "company_types": [
+        "Limited Liability Company (BV/SRL)",
+        "Sole Proprietorship",
+        "Partnership",
+        "Cooperative"
+      ],
+      "minimum_capital_requirements": "EUR 18,550 for Limited Liability Company",
+      "foreign_ownership_limits": "No general restrictions, some sector-specific limits",
+      "legal_notes": [
+        {
+          "title": "Business Registration",
+          "content": [
+            "Must register with Crossroads Bank for Enterprises",
+            "VAT registration required for most businesses",
+            "Professional qualifications required for certain sectors"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Employment Law Overview",
+        "content": [
+          "Belgian employment law is comprehensive and protective",
+          "EU directives implemented",
+          "Strong emphasis on work-life balance"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "etiquette": {
+    "country": "Belgium",
+    "summary": "Polite and formal culture with strong community ties. Belgians value punctuality, direct communication, and respect for personal space.",
+    "social_customs": [
+      {
+        "context": "Greetings",
+        "practices": [
+          "Handshakes for business",
+          "Cheek kisses (2-3) for friends",
+          "Use titles initially"
+        ],
+        "importance_level": "Essential",
+        "regional_variations": [
+          {
+            "region": "Flanders",
+            "variation": "More reserved, formal handshakes"
+          },
+          {
+            "region": "Wallonia",
+            "variation": "More affectionate, closer personal space"
+          }
+        ]
+      },
+      {
+        "context": "Punctuality",
+        "practices": [
+          "Arrive on time for appointments",
+          "Call if running late",
+          "Respect scheduled times"
+        ],
+        "importance_level": "Essential"
+      },
+      {
+        "context": "Personal Space",
+        "practices": [
+          "Respect personal boundaries",
+          "Don't stand too close",
+          "Maintain appropriate distance"
+        ],
+        "importance_level": "Important"
+      }
+    ],
+    "taboos_and_offenses": [
+      {
+        "description": "Discussing salary or personal finances",
+        "severity": "Moderate",
+        "context": "Social situations",
+        "recommendation": "Avoid unless specifically asked"
+      },
+      {
+        "description": "Making assumptions about language preferences",
+        "severity": "Mild",
+        "context": "All interactions",
+        "recommendation": "Ask which language they prefer"
+      },
+      {
+        "description": "Being overly loud in public",
+        "severity": "Moderate",
+        "context": "Public spaces",
+        "recommendation": "Keep voice at moderate level"
+      }
+    ],
+    "business_etiquette": {
+      "meeting_customs": [
+        "Arrive 5-10 minutes early",
+        "Bring business cards",
+        "Wait to be seated",
+        "Address by title and surname initially"
+      ],
+      "gift_giving": [
+        "Small gifts acceptable for first meetings",
+        "Avoid expensive gifts",
+        "Flowers or chocolates appropriate",
+        "Gifts not expected but appreciated"
+      ],
+      "negotiation_style": [
+        "Direct and straightforward",
+        "Value efficiency",
+        "Prefer facts over emotion",
+        "Decisions made after careful consideration"
+      ],
+      "business_card_etiquette": [
+        "Present with both hands",
+        "Include in local language",
+        "Exchange at beginning of meeting",
+        "Study card before putting away"
+      ],
+      "dress_code": "Business formal"
+    },
+    "dining_etiquette": {
+      "table_manners": [
+        "Keep hands visible on table",
+        "Wait for host to start eating",
+        "Use utensils properly",
+        "Finish everything on plate"
+      ],
+      "common_dishes": [
+        "Moules-frites",
+        "Carbonnade",
+        "Waterzooi",
+        "Waffles",
+        "Chocolate"
+      ],
+      "dining_customs": [
+        "Meals are social occasions",
+        "Business lunches common",
+        "Dinner typically 7-8 PM",
+        "Sharing food is acceptable"
+      ],
+      "tipping_practices": "Expected (10-15%)"
+    },
+    "verbal_communication": {
+      "common_phrases": [
+        {
+          "phrase": "Bonjour / Goedendag",
+          "pronunciation": "bon-ZHOOR / khoo-duhn-DAKH",
+          "meaning": "Good day",
+          "context": "Formal greeting"
+        },
+        {
+          "phrase": "Merci / Dank u",
+          "pronunciation": "mehr-SEE / dahnk oo",
+          "meaning": "Thank you",
+          "context": "Polite expression"
+        },
+        {
+          "phrase": "S'il vous plaît / Alstublieft",
+          "pronunciation": "seel voo PLEH / ahl-stoo-BLEEFT",
+          "meaning": "Please",
+          "context": "Polite request"
+        }
+      ],
+      "honorifics": [
+        "Monsieur/Madame",
+        "Mijnheer/Mevrouw",
+        "Dr.",
+        "Prof."
+      ],
+      "tone_and_volume": "Moderate, respectful",
+      "taboo_topics": [
+        "Personal finances",
+        "Political divisions",
+        "Language disputes"
+      ]
+    },
+    "nonverbal_communication": {
+      "gestures": [
+        {
+          "description": "Thumbs up",
+          "meaning": "Good/OK",
+          "appropriate_use": "Casual situations",
+          "avoid": false
+        },
+        {
+          "description": "Pointing with index finger",
+          "meaning": "Indicating direction",
+          "appropriate_use": "When necessary",
+          "avoid": true
+        }
+      ],
+      "personal_space": "Close but respectful",
+      "touching": "Common among same gender, handshakes for business",
+      "eye_contact": "Direct eye contact is respectful"
+    },
+    "religious_practices": {
+      "major_religions": [
+        "Catholicism",
+        "Protestantism",
+        "Islam",
+        "Judaism"
+      ],
+      "common_practices": [
+        "Sunday church services",
+        "Religious holidays observed"
+      ],
+      "holy_sites_etiquette": [
+        "Dress modestly",
+        "Remove hats in churches",
+        "Maintain quiet behavior",
+        "Follow local customs"
+      ],
+      "religious_holidays": [
+        {
+          "name": "Christmas",
+          "date_or_period": "December 25",
+          "significance": "Christian celebration",
+          "public_observances": "Family gatherings, church services"
+        },
+        {
+          "name": "Easter",
+          "date_or_period": "March/April",
+          "significance": "Christian celebration",
+          "public_observances": "Church services, family meals"
+        }
+      ]
+    },
+    "dress_code": {
+      "everyday": "Casual but neat",
+      "business": "Business formal",
+      "religious_sites": "Modest",
+      "beaches_and_tourist_areas": "Casual",
+      "regional_variations": [
+        {
+          "region": "Brussels",
+          "specific_guidance": "More international, diverse styles"
+        },
+        {
+          "region": "Flanders",
+          "specific_guidance": "Conservative, traditional styles"
+        }
+      ]
+    },
+    "tipping_culture": "Expected (10-15%)",
+    "gift_giving": [
+      "Flowers for dinner invitations",
+      "Chocolates for casual visits",
+      "Wine for formal occasions",
+      "Avoid overly expensive gifts"
+    ],
+    "public_behavior": [
+      "Queue properly",
+      "Keep voice moderate",
+      "Respect public transport etiquette",
+      "Don't litter"
+    ],
+    "home_visit_customs": [
+      "Bring a small gift",
+      "Remove shoes if requested",
+      "Wait to be seated",
+      "Compliment the home"
+    ],
+    "regional_differences": [
+      {
+        "region": "Flanders",
+        "notable_differences": [
+          "More reserved",
+          "Formal business style",
+          "Dutch language preference"
+        ]
+      },
+      {
+        "region": "Wallonia",
+        "notable_differences": [
+          "More affectionate",
+          "French language preference",
+          "Warmer social interactions"
+        ]
+      },
+      {
+        "region": "Brussels",
+        "notable_differences": [
+          "International atmosphere",
+          "Multilingual",
+          "More diverse customs"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Cultural Sensitivity",
+        "content": [
+          "Respect for all religions and cultures",
+          "Anti-discrimination laws in place",
+          "Multilingual society with diverse customs"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "internet": {
+    "country": "Belgium",
+    "summary": "Excellent internet infrastructure with high-speed connectivity and widespread digital adoption.",
+    "introduction": "Belgium has one of the best internet infrastructures in Europe with high-speed broadband and extensive mobile coverage.",
+    "categories": [
+      {
+        "name": "Social Media",
+        "description": "Popular social networking platforms used by Belgians",
+        "apps_websites": [
+          {
+            "name": "Facebook",
+            "type": "both",
+            "description": "Most popular social media platform",
+            "languages": [
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Widely used across all age groups",
+            "links": {
+              "website": "https://facebook.com",
+              "app_store": "https://apps.apple.com/app/facebook/id284882215",
+              "play_store": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+            }
+          },
+          {
+            "name": "Instagram",
+            "type": "both",
+            "description": "Popular photo and video sharing platform",
+            "languages": [
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Popular among younger demographics",
+            "links": {
+              "website": "https://instagram.com",
+              "app_store": "https://apps.apple.com/app/instagram/id389801252",
+              "play_store": "https://play.google.com/store/apps/details?id=com.instagram.android"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Messaging",
+        "description": "Communication apps used for personal and business messaging",
+        "apps_websites": [
+          {
+            "name": "WhatsApp",
+            "type": "both",
+            "description": "Most popular messaging app",
+            "languages": [
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 9,
+            "user_base_description": "Universal messaging platform",
+            "links": {
+              "website": "https://whatsapp.com",
+              "app_store": "https://apps.apple.com/app/whatsapp-messenger/id310633997",
+              "play_store": "https://play.google.com/store/apps/details?id=com.whatsapp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transportation",
+        "description": "Apps for public transport and ride-sharing",
+        "apps_websites": [
+          {
+            "name": "SNCB",
+            "type": "both",
+            "description": "Official Belgian railway app",
+            "languages": [
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "full"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "full"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "free",
+            "popularity_score": 8,
+            "user_base_description": "Essential for train travelers",
+            "links": {
+              "website": "https://www.belgiantrain.be",
+              "app_store": "https://apps.apple.com/app/sncb/id123456789",
+              "play_store": "https://play.google.com/store/apps/details?id=be.sncb.mobile"
+            }
+          },
+          {
+            "name": "Uber",
+            "type": "both",
+            "description": "Ride-sharing service",
+            "languages": [
+              {
+                "name": "Dutch",
+                "code": "nl",
+                "support_level": "partial"
+              },
+              {
+                "name": "French",
+                "code": "fr",
+                "support_level": "partial"
+              },
+              {
+                "name": "English",
+                "code": "en",
+                "support_level": "full"
+              }
+            ],
+            "platforms": [
+              "iOS",
+              "Android",
+              "Web"
+            ],
+            "pricing_model": "paid",
+            "popularity_score": 7,
+            "user_base_description": "Popular in major cities",
+            "links": {
+              "website": "https://uber.com",
+              "app_store": "https://apps.apple.com/app/uber/id368677368",
+              "play_store": "https://play.google.com/store/apps/details?id=com.ubercab"
+            }
+          }
+        ]
+      }
+    ],
+    "digital_landscape": {
+      "internet_penetration": "Very High (95%+)",
+      "mobile_usage": "Very High",
+      "popular_devices": [
+        "Smartphones",
+        "Laptops",
+        "Tablets"
+      ],
+      "connectivity_notes": [
+        "High-speed fiber broadband widely available",
+        "5G coverage in major cities",
+        "Free WiFi in many public spaces",
+        "Excellent mobile network coverage"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Data Protection",
+        "content": [
+          "GDPR compliance mandatory",
+          "Strong privacy protection laws",
+          "Right to data portability"
+        ],
+        "links": []
+      },
+      {
+        "title": "Internet Regulations",
+        "content": [
+          "Net neutrality protected",
+          "Copyright laws enforced",
+          "Online content subject to Belgian law"
+        ],
+        "links": []
+      }
+    ],
+    "cultural_notes": [
+      "Multilingual digital content common",
+      "Strong emphasis on privacy",
+      "High adoption of digital banking",
+      "Active online communities"
+    ],
+    "recent_trends": [
+      "Increased remote work adoption",
+      "Growth in e-commerce",
+      "Digital government services expansion",
+      "5G network rollout"
+    ],
+    "expert_recommendations": [
+      "Use local language apps when possible",
+      "Enable two-factor authentication",
+      "Use VPN for additional security",
+      "Stay updated on digital privacy regulations"
+    ]
+  },
+  "language": {
+    "summary": "Belgium has three official languages: Dutch (Flemish), French, and German. Language choice often depends on the region.",
+    "official": true,
+    "name": {
+      "english": "Dutch",
+      "native": "Nederlands"
+    },
+    "iso639Code": "nl",
+    "scriptType": "Latin",
+    "writingDirection": "LTR",
+    "difficulty": "Moderate",
+    "difficultyReasoning": [
+      "Complex grammar",
+      "Regional dialects",
+      "Gendered nouns",
+      "Verb conjugations"
+    ],
+    "percentageOfSpeakers": 60,
+    "useInBusiness": "Dutch or French required for most jobs, English increasingly common in international companies",
+    "useInTourism": "English widely spoken in tourist areas, especially Brussels",
+    "keyPhrases": [
+      {
+        "phrase": "Goedendag",
+        "pronunciation": "khoo-duhn-DAKH",
+        "meaning": "Good day"
+      },
+      {
+        "phrase": "Dank u wel",
+        "pronunciation": "dahnk oo VEL",
+        "meaning": "Thank you very much"
+      },
+      {
+        "phrase": "Alstublieft",
+        "pronunciation": "ahl-stoo-BLEEFT",
+        "meaning": "Please"
+      },
+      {
+        "phrase": "Spreekt u Engels?",
+        "pronunciation": "SPRAYKT oo ENG-els",
+        "meaning": "Do you speak English?"
+      },
+      {
+        "phrase": "Ik begrijp het niet",
+        "pronunciation": "ik buh-GRAYP het neet",
+        "meaning": "I don't understand"
+      }
+    ],
+    "majorDialects": [
+      {
+        "name": "Flemish",
+        "regions": [
+          "Flanders",
+          "Brussels"
+        ],
+        "speakers": "6 million",
+        "description": "Standard Dutch with Belgian variations"
+      },
+      {
+        "name": "Brabantian",
+        "regions": [
+          "Antwerp",
+          "Brussels"
+        ],
+        "speakers": "2 million",
+        "description": "Regional dialect with distinct vocabulary"
+      }
+    ],
+    "otherSpokenLanguages": [
+      {
+        "name": "French",
+        "percentage": 40,
+        "regions": [
+          "Wallonia",
+          "Brussels"
+        ],
+        "usefulnessForExpats": "Essential for work in French-speaking regions"
+      },
+      {
+        "name": "German",
+        "percentage": 1,
+        "regions": [
+          "Eastern Belgium"
+        ],
+        "usefulnessForExpats": "Limited use, mainly in border regions"
+      },
+      {
+        "name": "English",
+        "percentage": 50,
+        "regions": [
+          "Brussels",
+          "Major cities"
+        ],
+        "usefulnessForExpats": "Very useful for international business and tourism"
+      }
+    ],
+    "learningResources": [
+      {
+        "type": "App",
+        "name": "Duolingo",
+        "description": "Free language learning app with Dutch course",
+        "link": {
+          "url": "https://www.duolingo.com",
+          "title": "Duolingo Dutch Course"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Beginners",
+          "Daily practice"
+        ]
+      },
+      {
+        "type": "Course",
+        "name": "CVO (Centrum voor Volwassenenonderwijs)",
+        "description": "Government-funded Dutch courses for adults",
+        "cost": "Low cost",
+        "bestFor": [
+          "Structured learning",
+          "Official certification"
+        ]
+      },
+      {
+        "type": "Community",
+        "name": "Language Exchange Meetups",
+        "description": "Informal language practice groups",
+        "cost": "Free",
+        "bestFor": [
+          "Conversation practice",
+          "Meeting locals"
+        ]
+      },
+      {
+        "type": "Website",
+        "name": "Taalunie",
+        "description": "Official Dutch language organization resources",
+        "link": {
+          "url": "https://taalunie.org",
+          "title": "Taalunie"
+        },
+        "cost": "Free",
+        "bestFor": [
+          "Grammar reference",
+          "Official resources"
+        ]
+      }
+    ],
+    "legal_notes": [
+      {
+        "title": "Language Requirements",
+        "content": [
+          "Official documents available in all three languages",
+          "Language requirements vary by region",
+          "Some government services require local language proficiency"
+        ],
+        "links": []
+      },
+      {
+        "title": "Language Rights",
+        "content": [
+          "Right to use official languages in government",
+          "Education available in all official languages",
+          "Language choice protected by law"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "marriage": {
+    "summary": "Civil and religious marriages recognized. Belgium has progressive marriage laws with strong protections for both partners.",
+    "legal_notes": [
+      {
+        "title": "Marriage Equality",
+        "content": [
+          "Same-sex marriage legal since 2003",
+          "Equal rights for all married couples",
+          "No discrimination based on sexual orientation"
+        ],
+        "links": []
+      },
+      {
+        "title": "Marriage Requirements",
+        "content": [
+          "Both partners must be 18 or older",
+          "Civil ceremony required before religious ceremony",
+          "Marriage must be registered with local authorities"
+        ],
+        "links": []
+      }
+    ],
+    "can_naturalize": true,
+    "naturalization_period": "5 years",
+    "naturalization_requirements": [
+      "Continuous residence for 5 years",
+      "Basic knowledge of Dutch, French, or German",
+      "Integration into Belgian society",
+      "Clean criminal record",
+      "Stable income"
+    ],
+    "dual_citizenship_allowed": true,
+    "recognition_abroad": "Widely recognized, especially within EU",
+    "required_documents": [
+      {
+        "name": "Birth Certificate",
+        "description": "Official birth certificate with apostille",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Certificate of No Impediment",
+        "description": "Proof of legal capacity to marry",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      },
+      {
+        "name": "Passport",
+        "description": "Valid passport or national ID",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": false,
+        "translation_needed": false
+      },
+      {
+        "name": "Divorce Certificate",
+        "description": "If previously married",
+        "for_foreigner": true,
+        "for_thai": false,
+        "authentication_needed": true,
+        "translation_needed": true,
+        "expiration_period": "6 months"
+      }
+    ],
+    "marriage_registration_process": {
+      "steps": [
+        {
+          "name": "Document Preparation",
+          "description": "Gather and authenticate required documents",
+          "estimated_time": "2-4 weeks",
+          "estimated_cost": "EUR 100-200",
+          "location": "Home country and Belgian embassy",
+          "documents_needed": [
+            "Birth certificate",
+            "Certificate of no impediment",
+            "Passport"
+          ]
+        },
+        {
+          "name": "Civil Ceremony",
+          "description": "Register marriage with local municipality",
+          "estimated_time": "1 day",
+          "estimated_cost": "EUR 50-100",
+          "location": "Local town hall",
+          "documents_needed": [
+            "All authenticated documents",
+            "Witnesses"
+          ]
+        },
+        {
+          "name": "Religious Ceremony",
+          "description": "Optional religious ceremony",
+          "estimated_time": "1 day",
+          "estimated_cost": "EUR 200-500",
+          "location": "Religious institution",
+          "documents_needed": [
+            "Civil marriage certificate"
+          ]
+        }
+      ],
+      "total_estimated_time": "1-2 months",
+      "total_estimated_cost": "EUR 500-1,000"
+    },
+    "religious_vs_civil": {
+      "civil_required": true,
+      "recognized_religious_ceremonies": [
+        "Catholic",
+        "Protestant",
+        "Jewish",
+        "Muslim",
+        "Orthodox"
+      ],
+      "notes": "Civil ceremony must be performed first, religious ceremony optional"
+    },
+    "prenuptial_agreement": {
+      "available": true,
+      "requirements": [
+        "Must be in writing",
+        "Notarized by Belgian notary",
+        "Both parties must have legal representation",
+        "Full disclosure of assets required"
+      ],
+      "notes": "Must be notarized and registered with Belgian authorities"
+    },
+    "property_rights": {
+      "joint_property": "Default regime (community of property)",
+      "separate_property": "Optional through prenuptial agreement",
+      "inheritance": "Belgian inheritance laws apply, spouse has automatic inheritance rights"
+    },
+    "visa_implications": {
+      "marriage_visa_available": true,
+      "visa_type": "Family reunification visa",
+      "duration": "1 year initially",
+      "extension_options": [
+        "Renewable annually",
+        "Can lead to permanent residence after 3 years"
+      ],
+      "work_permission": true,
+      "requirements": [
+        "Valid marriage certificate",
+        "Proof of stable relationship",
+        "Adequate housing",
+        "Sufficient income",
+        "Health insurance"
+      ]
+    },
+    "divorce_information": {
+      "process": "Family court proceedings",
+      "grounds": [
+        "Mutual consent",
+        "Irretrievable breakdown",
+        "Fault-based grounds"
+      ],
+      "property_division": "Equal division of marital property",
+      "child_custody": "Best interests of child, joint custody preferred"
+    }
+  },
+  "media": {
+    "summary": "A diverse media landscape with strong regional and linguistic diversity. Belgium has high-quality journalism with multiple language options.",
+    "media_landscape_overview": "Belgium has a rich media landscape with outlets in Dutch, French, and German, plus international English-language options.",
+    "press_freedom_info": {
+      "rating": "Free",
+      "description": "Strong press freedom with diverse media ownership",
+      "source": "Reporters Without Borders"
+    },
+    "major_national_outlets": [
+      {
+        "name": "Le Soir",
+        "type": "newspaper",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.lesoir.be",
+        "description": "Leading French-language daily newspaper",
+        "coverage": "national",
+        "ownership": "Rossel Group",
+        "political_leaning": "center-left",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "EUR 15/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 7,
+        "available_platforms": [
+          "Print",
+          "Web",
+          "Mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "De Standaard",
+        "type": "newspaper",
+        "language": [
+          "Dutch"
+        ],
+        "website": "https://www.standaard.be",
+        "description": "Leading Dutch-language daily newspaper",
+        "coverage": "national",
+        "ownership": "Mediahuis",
+        "political_leaning": "center",
+        "subscription_info": {
+          "has_paywall": true,
+          "price_info": "EUR 12/month",
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Web",
+          "Mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "RTBF",
+        "type": "television",
+        "language": [
+          "French"
+        ],
+        "website": "https://www.rtbf.be",
+        "description": "French-language public broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 6,
+        "available_platforms": [
+          "TV",
+          "Web",
+          "Mobile app"
+        ],
+        "english_section": false
+      },
+      {
+        "name": "VRT",
+        "type": "television",
+        "language": [
+          "Dutch"
+        ],
+        "website": "https://www.vrt.be",
+        "description": "Dutch-language public broadcaster",
+        "coverage": "national",
+        "ownership": "State-owned",
+        "political_leaning": "neutral",
+        "expat_relevance": 7,
+        "available_platforms": [
+          "TV",
+          "Web",
+          "Mobile app"
+        ],
+        "english_section": false
+      }
+    ],
+    "english_language_outlets": [
+      {
+        "name": "The Brussels Times",
+        "type": "newspaper",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.brusselstimes.com",
+        "description": "English-language news covering Belgium and EU",
+        "coverage": "national",
+        "ownership": "Independent",
+        "political_leaning": "neutral",
+        "subscription_info": {
+          "has_paywall": false,
+          "foreign_subscription_available": true
+        },
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile app"
+        ],
+        "english_section": true
+      },
+      {
+        "name": "Flanders Today",
+        "type": "magazine",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.flanderstoday.eu",
+        "description": "English-language magazine about Flanders",
+        "coverage": "regional",
+        "ownership": "Flanders Information Agency",
+        "political_leaning": "neutral",
+        "expat_relevance": 8,
+        "available_platforms": [
+          "Print",
+          "Web"
+        ],
+        "english_section": true
+      }
+    ],
+    "local_media_by_region": [
+      {
+        "region_name": "Brussels",
+        "description": "International media hub with multilingual coverage",
+        "local_outlets": [
+          {
+            "name": "Bruzz",
+            "type": "newspaper",
+            "language": [
+              "Dutch",
+              "French",
+              "English"
+            ],
+            "website": "https://www.bruzz.be",
+            "description": "Brussels-focused news outlet",
+            "coverage": "local",
+            "ownership": "VGC",
+            "expat_relevance": 8,
+            "available_platforms": [
+              "Web",
+              "Mobile app"
+            ],
+            "english_section": true
+          }
+        ]
+      },
+      {
+        "region_name": "Antwerp",
+        "description": "Major Flemish city with local media",
+        "local_outlets": [
+          {
+            "name": "Gazet van Antwerpen",
+            "type": "newspaper",
+            "language": [
+              "Dutch"
+            ],
+            "website": "https://www.gva.be",
+            "description": "Antwerp-focused daily newspaper",
+            "coverage": "local",
+            "ownership": "Mediahuis",
+            "expat_relevance": 6,
+            "available_platforms": [
+              "Print",
+              "Web",
+              "Mobile app"
+            ],
+            "english_section": false
+          }
+        ]
+      }
+    ],
+    "expat_focused_media": [
+      {
+        "name": "Expat.com",
+        "type": "online",
+        "language": [
+          "English"
+        ],
+        "website": "https://www.expat.com",
+        "description": "Expat community and information platform",
+        "coverage": "international",
+        "ownership": "Private",
+        "expat_relevance": 9,
+        "available_platforms": [
+          "Web",
+          "Mobile app"
+        ],
+        "english_section": true
+      }
+    ],
+    "digital_news_platforms": {
+      "social_media_news_sources": [
+        {
+          "name": "Belgian News on Twitter",
+          "type": "online",
+          "language": [
+            "Dutch",
+            "French",
+            "English"
+          ],
+          "website": "https://twitter.com",
+          "description": "News updates via social media",
+          "coverage": "national",
+          "ownership": "Various",
+          "expat_relevance": 7,
+          "available_platforms": [
+            "Social media"
+          ],
+          "english_section": true
+        }
+      ],
+      "news_aggregators": [
+        {
+          "name": "Google News Belgium",
+          "type": "online",
+          "language": [
+            "Dutch",
+            "French",
+            "English"
+          ],
+          "website": "https://news.google.com",
+          "description": "Aggregated news from Belgian sources",
+          "coverage": "national",
+          "ownership": "Google",
+          "expat_relevance": 8,
+          "available_platforms": [
+            "Web",
+            "Mobile app"
+          ],
+          "english_section": true
+        }
+      ],
+      "expat_forums": [
+        {
+          "url": "https://www.expatica.com/be/",
+          "title": "Expatica Belgium",
+          "description": "Expat community and information"
+        },
+        {
+          "url": "https://www.internations.org/belgium-expats",
+          "title": "InterNations Belgium",
+          "description": "Expat networking and events"
+        }
+      ]
+    },
+    "media_consumption_tips": [
+      "Follow outlets in your preferred language",
+      "Use VPN for accessing home country media",
+      "Subscribe to local news for integration",
+      "Join expat groups for media recommendations"
+    ],
+    "legal_notes": [
+      {
+        "title": "Media Regulations",
+        "content": [
+          "Strong press freedom protections",
+          "Public broadcasters funded by government",
+          "Private media subject to competition laws"
+        ],
+        "links": []
+      },
+      {
+        "title": "Digital Media",
+        "content": [
+          "Online content subject to Belgian law",
+          "GDPR compliance required for media websites",
+          "Right to be forgotten applies"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "meetups": {
+    "summary": "Active expat communities in major cities with diverse networking opportunities and cultural exchange programs.",
+    "legal_notes": [
+      {
+        "title": "Event Regulations",
+        "content": [
+          "Public gatherings may require permits for large events",
+          "Alcohol licensing required for venues serving drinks",
+          "COVID-19 regulations may apply to indoor gatherings"
+        ],
+        "links": []
+      }
+    ],
+    "popular_digital_platforms": [
+      {
+        "name": "Meetup.com",
+        "type": "online",
+        "description": "International platform for organizing and finding local events",
+        "url": "https://www.meetup.com",
+        "popularity_score": 9,
+        "language_requirements": [
+          "English",
+          "Dutch",
+          "French"
+        ],
+        "typical_demographics": "Professionals, expats, locals",
+        "cost": "Free to join, some events may charge"
+      },
+      {
+        "name": "InterNations",
+        "type": "hybrid",
+        "description": "Expat-focused networking platform with events",
+        "url": "https://www.internations.org",
+        "popularity_score": 8,
+        "language_requirements": [
+          "English"
+        ],
+        "typical_demographics": "Expats, international professionals",
+        "cost": "Free basic membership, premium options available"
+      },
+      {
+        "name": "Facebook Groups",
+        "type": "online",
+        "description": "Local community groups and event pages",
+        "url": "https://www.facebook.com",
+        "popularity_score": 7,
+        "language_requirements": [
+          "Dutch",
+          "French",
+          "English"
+        ],
+        "typical_demographics": "Mixed local and expat communities",
+        "cost": "Free"
+      }
+    ],
+    "popular_physical_venues": [
+      {
+        "name": "Brussels Expat Bars",
+        "type": "offline",
+        "description": "Popular bars frequented by expats",
+        "popularity_score": 8,
+        "typical_demographics": "Expats, international professionals",
+        "cost": "Variable drink prices"
+      },
+      {
+        "name": "Coworking Spaces",
+        "type": "offline",
+        "description": "Spaces that host networking events",
+        "popularity_score": 7,
+        "typical_demographics": "Professionals, entrepreneurs",
+        "cost": "Membership fees apply"
+      },
+      {
+        "name": "Cultural Centers",
+        "type": "offline",
+        "description": "Venues hosting cultural events and language exchanges",
+        "popularity_score": 6,
+        "typical_demographics": "Mixed local and expat communities",
+        "cost": "Free to low cost"
+      }
+    ],
+    "regular_events": [
+      {
+        "name": "Brussels Expat Meetup",
+        "frequency": "Weekly",
+        "description": "Regular social gathering for expats in Brussels",
+        "typical_attendance": "20-50 people",
+        "links": [
+          {
+            "url": "https://www.meetup.com/brussels-expats",
+            "title": "Brussels Expat Meetup"
+          }
+        ],
+        "platforms": [
+          "Meetup.com"
+        ],
+        "neighborhoods": [
+          "Ixelles",
+          "Saint-Gilles",
+          "Uccle"
+        ],
+        "entry_requirements": "Open to all expats",
+        "cost_range": "Free to EUR 10"
+      },
+      {
+        "name": "Language Exchange Brussels",
+        "frequency": "Bi-weekly",
+        "description": "Language practice sessions in multiple languages",
+        "typical_attendance": "15-30 people",
+        "platforms": [
+          "Meetup.com",
+          "Facebook"
+        ],
+        "neighborhoods": [
+          "Brussels Center",
+          "Ixelles"
+        ],
+        "entry_requirements": "Open to all language levels",
+        "cost_range": "Free"
+      },
+      {
+        "name": "Antwerp International Club",
+        "frequency": "Monthly",
+        "description": "Networking and social events for international professionals",
+        "typical_attendance": "30-60 people",
+        "neighborhoods": [
+          "Antwerp Center"
+        ],
+        "entry_requirements": "Professional background preferred",
+        "cost_range": "EUR 15-25"
+      }
+    ],
+    "expat_communities": [
+      {
+        "name": "InterNations Brussels",
+        "focus": [
+          "Networking",
+          "Social events",
+          "Professional development"
+        ],
+        "size": "Large (1000+ members)",
+        "established": "2007",
+        "description": "International expat community with regular events",
+        "membership_requirements": "Free registration",
+        "typical_activities": [
+          "Monthly drinks",
+          "Professional networking",
+          "Cultural events"
+        ],
+        "links": [
+          {
+            "url": "https://www.internations.org/brussels-expats",
+            "title": "InterNations Brussels"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Mobile app"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      },
+      {
+        "name": "Expatica Belgium",
+        "focus": [
+          "Information sharing",
+          "Community support",
+          "Cultural integration"
+        ],
+        "size": "Medium (500+ members)",
+        "established": "2000",
+        "description": "Online community providing information and support for expats",
+        "typical_activities": [
+          "Online forums",
+          "Information sharing",
+          "Local advice"
+        ],
+        "links": [
+          {
+            "url": "https://www.expatica.com/be/",
+            "title": "Expatica Belgium"
+          }
+        ],
+        "platforms": [
+          "Website",
+          "Social media"
+        ],
+        "language_requirements": [
+          "English"
+        ]
+      }
+    ],
+    "local_communities": [
+      {
+        "name": "Brussels Locals",
+        "focus": [
+          "Cultural events",
+          "Local activities",
+          "Community building"
+        ],
+        "size": "Large (2000+ members)",
+        "established": "2015",
+        "description": "Community for locals and expats interested in Brussels culture",
+        "typical_activities": [
+          "Cultural tours",
+          "Local festivals",
+          "Community projects"
+        ],
+        "links": [
+          {
+            "url": "https://www.facebook.com/groups/brusselslocals",
+            "title": "Brussels Locals Facebook Group"
+          }
+        ],
+        "platforms": [
+          "Facebook",
+          "Instagram"
+        ],
+        "language_requirements": [
+          "Dutch",
+          "French",
+          "English"
+        ]
+      }
+    ],
+    "industry_networks": [
+      {
+        "name": "Belgian Tech Community",
+        "industry": "Technology",
+        "description": "Network for tech professionals and entrepreneurs",
+        "key_organizations": [
+          {
+            "name": "Startup.be",
+            "type": "Startup ecosystem",
+            "description": "Belgian startup community and events",
+            "links": [
+              {
+                "url": "https://www.startup.be",
+                "title": "Startup.be"
+              }
+            ]
+          }
+        ],
+        "regular_events": [
+          {
+            "name": "Tech Meetup Brussels",
+            "frequency": "Monthly",
+            "description": "Technology networking and presentations",
+            "typical_attendance": "50-100 people",
+            "cost_range": "Free to EUR 20"
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "Moderate"
+      },
+      {
+        "name": "EU Affairs Network",
+        "industry": "European Union",
+        "description": "Network for EU professionals and policy experts",
+        "key_organizations": [
+          {
+            "name": "European Movement Belgium",
+            "type": "EU advocacy",
+            "description": "Organization promoting European integration",
+            "links": [
+              {
+                "url": "https://www.europeanmovement.be",
+                "title": "European Movement Belgium"
+              }
+            ]
+          }
+        ],
+        "employment_opportunities": true,
+        "entry_difficulty": "High"
+      }
+    ],
+    "social_cultural_context": {
+      "key_differences": [
+        "Belgians tend to be more reserved initially",
+        "Business networking is more formal",
+        "Social circles are often language-based",
+        "Punctuality is highly valued"
+      ],
+      "etiquette_tips": [
+        "Arrive on time for events",
+        "Learn basic greetings in local languages",
+        "Respect personal space",
+        "Follow up after networking events"
+      ],
+      "common_misconceptions": [
+        "All Belgians speak English fluently",
+        "Brussels is only French-speaking",
+        "Belgians are not friendly to foreigners"
+      ],
+      "friendship_formation": "Through social activities, work, and shared interests",
+      "business_networking": "Formal and informal, with strong emphasis on professional relationships"
+    },
+    "city_specific_info": [
+      {
+        "city": "Brussels",
+        "description": "International hub with diverse expat community",
+        "popular_areas": [
+          "Ixelles",
+          "Saint-Gilles",
+          "Uccle",
+          "Brussels Center"
+        ],
+        "expat_density": "Very High",
+        "safety_considerations": "Generally safe, avoid certain areas at night",
+        "transportation_tips": "Excellent public transport, cycling popular"
+      },
+      {
+        "city": "Antwerp",
+        "description": "Major Flemish city with growing international community",
+        "popular_areas": [
+          "Antwerp Center",
+          "Zuid",
+          "Berchem"
+        ],
+        "expat_density": "High",
+        "safety_considerations": "Very safe city",
+        "transportation_tips": "Good public transport, walkable city center"
+      },
+      {
+        "city": "Ghent",
+        "description": "University town with international student population",
+        "popular_areas": [
+          "Ghent Center",
+          "Sint-Pieters",
+          "Dampoort"
+        ],
+        "expat_density": "Medium",
+        "safety_considerations": "Very safe",
+        "transportation_tips": "Excellent cycling infrastructure, good public transport"
+      }
+    ],
+    "seasonal_considerations": [
+      "Summer events often held outdoors",
+      "Winter activities focus on indoor venues",
+      "Festival season (July-August) offers many events",
+      "Holiday season (December) has special events"
+    ],
+    "language_exchange_opportunities": {
+      "description": "Widely available through various platforms and venues",
+      "options": [
+        "Formal language schools",
+        "Informal conversation groups",
+        "Online language exchange platforms",
+        "Cultural centers"
+      ],
+      "platforms": [
+        "Tandem",
+        "HelloTalk",
+        "Meetup language groups",
+        "Local cultural associations"
+      ]
+    }
+  },
+  "real_estate": {
+    "country": "Belgium",
+    "summary": "Foreigners can buy property with minimal restrictions. Belgium has a stable real estate market with good investment opportunities.",
+    "foreigners_can_buy_land": true,
+    "foreigners_can_buy_property": true,
+    "foreigners_can_rent_out_property": true,
+    "foreign_corporations_can_buy_land": true,
+    "foreign_corporations_can_buy_property": true,
+    "leasehold_options": {
+      "available": true,
+      "typical_terms": [
+        "99 years",
+        "Long-term leases available"
+      ],
+      "renewal_options": [
+        "Automatic renewal",
+        "Negotiable terms"
+      ],
+      "notes": [
+        "Leasehold less common than freehold",
+        "More common in urban areas"
+      ]
+    },
+    "legal_notes": [
+      {
+        "title": "Property Rights",
+        "content": [
+          "Strong property rights protection",
+          "Equal rights for foreign and local buyers",
+          "No restrictions on property types for foreigners"
+        ],
+        "links": []
+      },
+      {
+        "title": "Notary Requirements",
+        "content": [
+          "All property transactions require notary",
+          "Notary fees are mandatory",
+          "Legal representation recommended for foreigners"
+        ],
+        "links": []
+      }
+    ],
+    "property_types": [
+      {
+        "type": "Apartment",
+        "typical_size_range": "50-150 sqm",
+        "average_price_range": "EUR 200,000-500,000",
+        "notes": [
+          "Most common in urban areas",
+          "Good investment potential"
+        ],
+        "suitable_for": [
+          "Singles",
+          "Couples",
+          "Small families",
+          "Investors"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "House",
+        "typical_size_range": "100-300 sqm",
+        "average_price_range": "EUR 300,000-800,000",
+        "notes": [
+          "Popular in suburbs",
+          "Garden space common"
+        ],
+        "suitable_for": [
+          "Families",
+          "Long-term residents"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      },
+      {
+        "type": "Townhouse",
+        "typical_size_range": "120-200 sqm",
+        "average_price_range": "EUR 250,000-600,000",
+        "notes": [
+          "Good compromise between house and apartment"
+        ],
+        "suitable_for": [
+          "Families",
+          "Professionals"
+        ],
+        "restrictions_for_foreigners": [
+          "None"
+        ]
+      }
+    ],
+    "popular_locations": [
+      {
+        "name": "Ixelles",
+        "description": "Popular expat neighborhood in Brussels",
+        "average_price_per_sqm": 4500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "International schools",
+          "Restaurants",
+          "Parks",
+          "Shopping"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Uccle",
+        "description": "Affluent residential area in Brussels",
+        "average_price_per_sqm": 5000,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 9,
+        "amenities": [
+          "Parks",
+          "Schools",
+          "Shopping",
+          "Restaurants"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      },
+      {
+        "name": "Antwerp Center",
+        "description": "Historic city center with modern amenities",
+        "average_price_per_sqm": 3500,
+        "currency": "EUR",
+        "popular_with_expats": true,
+        "safety_rating": 8,
+        "amenities": [
+          "Cultural sites",
+          "Shopping",
+          "Restaurants",
+          "Universities"
+        ],
+        "proximity_to_services": {
+          "hospitals": true,
+          "international_schools": true,
+          "shopping_centers": true,
+          "public_transportation": true
+        }
+      }
+    ],
+    "purchase_process": {
+      "steps": [
+        "Find property and make offer",
+        "Sign preliminary contract",
+        "Obtain financing approval",
+        "Complete due diligence",
+        "Sign final deed with notary",
+        "Register property with authorities"
+      ],
+      "typical_timeframe": "2-3 months",
+      "required_documents": [
+        "Passport or ID",
+        "Proof of funds",
+        "Bank statements",
+        "Employment contract",
+        "Residence permit (if applicable)"
+      ],
+      "closing_costs": [
+        {
+          "description": "Notary fees",
+          "approximate_percentage": 2.5
+        },
+        {
+          "description": "Registration tax",
+          "approximate_percentage": 10
+        },
+        {
+          "description": "Legal fees",
+          "approximate_percentage": 1
+        }
+      ]
+    },
+    "financing_options": {
+      "foreign_mortgages_available": true,
+      "typical_down_payment": "20-30%",
+      "interest_rates": "3-5%",
+      "term_lengths": [
+        "20 years",
+        "25 years",
+        "30 years"
+      ],
+      "notes": [
+        "EU residents have easier access to financing",
+        "Non-EU residents may face stricter requirements",
+        "Proof of income and employment required"
+      ]
+    },
+    "visa_requirements": [
+      {
+        "visa_type": "Residence Permit",
+        "duration": "1-5 years",
+        "requirements": [
+          "Valid residence permit",
+          "Proof of income"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": true,
+        "renewable": true,
+        "notes": [
+          "Easier financing options with residence permit"
+        ]
+      },
+      {
+        "visa_type": "Tourist Visa",
+        "duration": "90 days",
+        "requirements": [
+          "Valid passport"
+        ],
+        "allows_property_purchase": true,
+        "allows_work": false,
+        "renewable": false,
+        "notes": [
+          "Can purchase property but limited financing options"
+        ]
+      }
+    ],
+    "tax_information": {
+      "property_tax_rate": 0.1,
+      "capital_gains_tax": 16.5,
+      "rental_income_tax": 30,
+      "stamp_duty": 10,
+      "inheritance_tax": 3,
+      "notes": [
+        "Property tax varies by municipality",
+        "Capital gains tax applies after 5 years of ownership",
+        "Rental income subject to progressive tax rates"
+      ]
+    },
+    "real_estate_partners": [
+      {
+        "name": "Century 21 Belgium",
+        "website": "https://www.century21.be",
+        "contact": "Century 21 Belgium",
+        "email": "info@century21.be",
+        "phone": "+32 2 123 4567",
+        "legal_notes": [],
+        "image_url": "https://www.century21.be/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Commercial",
+          "Investment"
+        ],
+        "languages_spoken": [
+          "Dutch",
+          "French",
+          "English"
+        ],
+        "years_in_business": 25,
+        "client_reviews": {
+          "rating": 4.5,
+          "count": 150
+        }
+      },
+      {
+        "name": "ERA Belgium",
+        "website": "https://www.era.be",
+        "contact": "ERA Belgium",
+        "email": "info@era.be",
+        "phone": "+32 2 234 5678",
+        "legal_notes": [],
+        "image_url": "https://www.era.be/logo.png",
+        "specializes_in": [
+          "Residential",
+          "Luxury properties"
+        ],
+        "languages_spoken": [
+          "Dutch",
+          "French",
+          "English"
+        ],
+        "years_in_business": 20,
+        "client_reviews": {
+          "rating": 4.3,
+          "count": 120
+        }
+      }
+    ],
+    "currency": "EUR",
+    "language_barriers": {
+      "level": "low",
+      "common_challenges": [
+        "Legal documents in local languages",
+        "Notary communication",
+        "Property descriptions"
+      ],
+      "tips": [
+        "Hire bilingual real estate agent",
+        "Use professional translator for documents",
+        "Work with expat-friendly agencies"
+      ]
+    },
+    "additional_resources": [
+      {
+        "url": "https://www.notaris.be",
+        "title": "Belgian Notary Federation",
+        "description": "Official notary information and services"
+      },
+      {
+        "url": "https://www.immoweb.be",
+        "title": "Immoweb",
+        "description": "Major Belgian real estate portal"
+      }
+    ]
+  },
+  "transportation": {
+    "country": "Belgium",
+    "summary": "Excellent transportation infrastructure with comprehensive public transport, cycling networks, and well-maintained roads.",
+    "majorCities": [
+      {
+        "name": "Brussels",
+        "transportationQuality": "Excellent",
+        "uniqueFeatures": [
+          "EU capital with extensive international connections",
+          "Comprehensive metro system",
+          "Extensive cycling infrastructure"
+        ]
+      },
+      {
+        "name": "Antwerp",
+        "transportationQuality": "Very Good",
+        "uniqueFeatures": [
+          "Major port city",
+          "Excellent tram network",
+          "Good cycling infrastructure"
+        ]
+      },
+      {
+        "name": "Ghent",
+        "transportationQuality": "Very Good",
+        "uniqueFeatures": [
+          "University city",
+          "Extensive cycling network",
+          "Pedestrian-friendly center"
+        ]
+      }
+    ],
+    "publicTransportation": [
+      {
+        "name": "SNCB/NMBS",
+        "type": "train",
+        "coverage": [
+          "National",
+          "International connections"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Contactless card",
+          "Mobile app",
+          "Ticket machines",
+          "Online"
+        ],
+        "fareEstimates": {
+          "basic": "EUR 2.50-25",
+          "daily": "EUR 8.50",
+          "monthly": "EUR 86"
+        },
+        "accessibility": "Good - most stations have elevators and ramps",
+        "apps": [
+          {
+            "url": "https://www.belgiantrain.be/en",
+            "title": "SNCB Mobile App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.belgiantrain.be",
+            "title": "SNCB Official Website"
+          }
+        ],
+        "tips": [
+          "Book in advance for international trips",
+          "Use mobile app for real-time updates",
+          "Validate tickets before boarding"
+        ]
+      },
+      {
+        "name": "STIB/MIVB",
+        "type": "metro",
+        "coverage": [
+          "Brussels metropolitan area"
+        ],
+        "operatingHours": "5:30 AM - 12:30 AM",
+        "paymentOptions": [
+          "Contactless card",
+          "Mobile app",
+          "Ticket machines"
+        ],
+        "fareEstimates": {
+          "basic": "EUR 2.10",
+          "daily": "EUR 7.50",
+          "monthly": "EUR 49"
+        },
+        "accessibility": "Good - most stations accessible",
+        "apps": [
+          {
+            "url": "https://www.stib-mivb.be/en",
+            "title": "STIB Mobile App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.stib-mivb.be",
+            "title": "STIB Official Website"
+          }
+        ],
+        "tips": [
+          "Validate ticket at entrance",
+          "Keep ticket for entire journey",
+          "Use app for real-time updates"
+        ]
+      },
+      {
+        "name": "De Lijn",
+        "type": "bus",
+        "coverage": [
+          "Flanders"
+        ],
+        "operatingHours": "5:00 AM - 12:00 AM",
+        "paymentOptions": [
+          "Contactless card",
+          "Mobile app",
+          "Ticket machines"
+        ],
+        "fareEstimates": {
+          "basic": "EUR 2.50",
+          "daily": "EUR 7.50",
+          "monthly": "EUR 49"
+        },
+        "accessibility": "Good - most buses have wheelchair access",
+        "apps": [
+          {
+            "url": "https://www.delijn.be/en",
+            "title": "De Lijn Mobile App"
+          }
+        ],
+        "websiteLinks": [
+          {
+            "url": "https://www.delijn.be",
+            "title": "De Lijn Official Website"
+          }
+        ],
+        "tips": [
+          "Validate ticket on board",
+          "Signal driver when approaching stop",
+          "Use app for real-time updates"
+        ]
+      }
+    ],
+    "rideHailingServices": [
+      {
+        "name": "Uber",
+        "availability": [
+          "Brussels",
+          "Antwerp",
+          "Ghent",
+          "Major cities"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "PayPal",
+          "Cash"
+        ],
+        "averageCost": "EUR 10-25 for typical city trips",
+        "apps": [
+          {
+            "url": "https://www.uber.com",
+            "title": "Uber App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Valid payment method",
+          "Account registration"
+        ],
+        "tips": [
+          "Book in advance during peak hours",
+          "Check driver rating",
+          "Use for airport transfers"
+        ]
+      },
+      {
+        "name": "Bolt",
+        "availability": [
+          "Brussels",
+          "Antwerp"
+        ],
+        "paymentOptions": [
+          "Credit card",
+          "PayPal"
+        ],
+        "averageCost": "EUR 8-20 for typical city trips",
+        "apps": [
+          {
+            "url": "https://bolt.eu",
+            "title": "Bolt App"
+          }
+        ],
+        "requirementsForUse": [
+          "Smartphone",
+          "Valid payment method",
+          "Account registration"
+        ],
+        "tips": [
+          "Often cheaper than Uber",
+          "Good for short trips",
+          "Check availability in advance"
+        ]
+      }
+    ],
+    "drivingInfo": {
+      "drivingSide": "right",
+      "licenseRequirements": {
+        "tourists": [
+          "International driving permit",
+          "Valid home country license"
+        ],
+        "residents": [
+          "EU license valid",
+          "Non-EU must exchange after 6 months"
+        ],
+        "internationalPermit": true
+      },
+      "roadConditions": "Excellent",
+      "trafficLevels": "Moderate to heavy in cities",
+      "parkingAvailability": "Good in most areas, limited in city centers",
+      "fuelCost": "EUR 1.5-2/liter",
+      "rentalOptions": {
+        "companies": [
+          "Hertz",
+          "Avis",
+          "Europcar",
+          "Sixt"
+        ],
+        "averageCosts": "EUR 50-100/day",
+        "insuranceRequirements": "Comprehensive insurance recommended"
+      },
+      "tips": [
+        "Always carry driving license and insurance",
+        "Parking meters common in cities",
+        "Residential parking permits required in some areas",
+        "Speed cameras are common"
+      ]
+    },
+    "intercityTravel": {
+      "options": [
+        {
+          "type": "Train",
+          "routes": [
+            "Brussels-Antwerp",
+            "Brussels-Ghent",
+            "Brussels-Bruges",
+            "International connections"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.belgiantrain.be",
+              "title": "SNCB Official Booking"
+            }
+          ],
+          "averageCost": "EUR 10-30",
+          "comfort": "High",
+          "duration": "30 minutes to 2 hours"
+        },
+        {
+          "type": "Bus",
+          "routes": [
+            "Intercity connections",
+            "Airport transfers"
+          ],
+          "bookingOptions": [
+            {
+              "url": "https://www.flixbus.be",
+              "title": "FlixBus"
+            }
+          ],
+          "averageCost": "EUR 5-20",
+          "comfort": "Medium",
+          "duration": "1-3 hours"
+        }
+      ],
+      "tips": [
+        "Book trains in advance for better prices",
+        "Use mobile apps for real-time updates",
+        "Consider rail passes for frequent travel",
+        "Check for strikes or delays"
+      ]
+    },
+    "forExpats": {
+      "recommendedOptions": [
+        "Public transport",
+        "Cycling",
+        "Car rental for longer trips"
+      ],
+      "costEfficiency": "Very good - public transport is affordable and comprehensive",
+      "safetyTips": [
+        "Keep valuables secure on public transport",
+        "Be aware of pickpockets in tourist areas",
+        "Use well-lit areas at night",
+        "Follow local traffic rules when cycling"
+      ],
+      "accessibilityNotes": "Excellent in urban areas, good in rural areas"
+    },
+    "seasonalConsiderations": [
+      "Winter weather can affect train schedules",
+      "Cycling less popular in winter",
+      "Summer brings more tourists and crowded transport",
+      "Festival season affects transport schedules"
+    ],
+    "legal_notes": [
+      {
+        "title": "Transportation Regulations",
+        "content": [
+          "Valid ticket required for all public transport",
+          "Fines for fare evasion",
+          "Cycling helmets recommended but not mandatory",
+          "Speed limits strictly enforced"
+        ],
+        "links": []
+      },
+      {
+        "title": "Environmental Considerations",
+        "content": [
+          "Strong emphasis on sustainable transport",
+          "Cycling infrastructure well-developed",
+          "Public transport heavily subsidized",
+          "Low-emission zones in major cities"
+        ],
+        "links": []
+      }
+    ]
+  },
+  "weather": {
+    "summary": "Temperate maritime climate with mild winters and cool summers. Belgium experiences four distinct seasons with moderate rainfall throughout the year.",
+    "climate_classification": "Maritime",
+    "seasons": [
+      {
+        "name": "Spring",
+        "months": [
+          "March",
+          "April",
+          "May"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 50,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Mild temperatures with occasional rain. Cherry blossoms and tulips bloom.",
+        "expat_considerations": [
+          "Good time for outdoor activities",
+          "Fewer tourists",
+          "Perfect for cycling and walking tours",
+          "Easter celebrations and spring festivals"
+        ]
+      },
+      {
+        "name": "Summer",
+        "months": [
+          "June",
+          "July",
+          "August"
+        ],
+        "temperature": {
+          "average_high_celsius": 25,
+          "average_low_celsius": 15,
+          "average_high_fahrenheit": 77,
+          "average_low_fahrenheit": 59
+        },
+        "precipitation": {
+          "average_mm": 70,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Warm temperatures with occasional rain. Long daylight hours.",
+        "expat_considerations": [
+          "Ideal for outdoor festivals and events",
+          "Plan for occasional thunderstorms",
+          "Peak tourist season",
+          "Many outdoor dining options"
+        ]
+      },
+      {
+        "name": "Autumn",
+        "months": [
+          "September",
+          "October",
+          "November"
+        ],
+        "temperature": {
+          "average_high_celsius": 15,
+          "average_low_celsius": 5,
+          "average_high_fahrenheit": 59,
+          "average_low_fahrenheit": 41
+        },
+        "precipitation": {
+          "average_mm": 60,
+          "rainy_days": 8
+        },
+        "humidity": {
+          "average_percent": 60,
+          "morning_percent": 65,
+          "evening_percent": 55
+        },
+        "description": "Cool temperatures with increasing rainfall. Beautiful fall colors.",
+        "expat_considerations": [
+          "Good time for cultural events",
+          "Fewer tourists",
+          "Mushroom foraging season",
+          "Cozy indoor activities"
+        ]
+      },
+      {
+        "name": "Winter",
+        "months": [
+          "December",
+          "January",
+          "February"
+        ],
+        "temperature": {
+          "average_high_celsius": 5,
+          "average_low_celsius": -5,
+          "average_high_fahrenheit": 41,
+          "average_low_fahrenheit": 23
+        },
+        "precipitation": {
+          "average_mm": 100,
+          "rainy_days": 10
+        },
+        "humidity": {
+          "average_percent": 70,
+          "morning_percent": 75,
+          "evening_percent": 65
+        },
+        "description": "Cold temperatures with snow in some regions. Short daylight hours.",
+        "expat_considerations": [
+          "Dress warmly",
+          "Expect snow in mountainous areas",
+          "Christmas markets and winter festivals",
+          "Indoor cultural activities"
+        ]
+      }
+    ],
+    "air_quality": {
+      "annual_average_aqi": 40,
+      "seasonal_variations": [
+        {
+          "season": "Summer",
+          "average_aqi": 30,
+          "primary_pollutants": [
+            "Ozone",
+            "Particulate matter"
+          ]
+        },
+        {
+          "season": "Winter",
+          "average_aqi": 50,
+          "primary_pollutants": [
+            "Particulate matter",
+            "Nitrogen dioxide"
+          ]
+        }
+      ],
+      "health_impacts": [
+        "Generally good air quality",
+        "Minor respiratory issues possible in winter"
+      ],
+      "best_regions": [
+        "Brussels",
+        "Antwerp",
+        "Ghent"
+      ],
+      "worst_regions": [
+        "Industrial areas in winter"
+      ]
+    },
+    "humidity_overview": "Moderate humidity year-round with higher levels in coastal areas.",
+    "natural_disasters": [
+      {
+        "type": "Flooding",
+        "frequency": "Rare",
+        "risk_level": "Low",
+        "affected_regions": [
+          "Low-lying areas",
+          "Coastal regions"
+        ],
+        "typical_season": [
+          "Winter",
+          "Spring"
+        ],
+        "preparation_tips": [
+          "Check flood warnings",
+          "Avoid low-lying areas during heavy rain"
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.meteo.be",
+            "title": "Belgian Meteorological Institute"
+          }
+        ]
+      },
+      {
+        "type": "Severe Storms",
+        "frequency": "Occasional",
+        "risk_level": "Low",
+        "affected_regions": [
+          "All regions"
+        ],
+        "typical_season": [
+          "Summer",
+          "Autumn"
+        ],
+        "preparation_tips": [
+          "Stay indoors during storms",
+          "Secure outdoor objects"
+        ],
+        "emergency_resources": [
+          {
+            "url": "https://www.meteo.be",
+            "title": "Belgian Meteorological Institute"
+          }
+        ]
+      }
+    ],
+    "regional_variations": [
+      {
+        "region": "Coastal Areas",
+        "cities": [
+          "Ostend",
+          "Knokke",
+          "Zeebrugge"
+        ],
+        "climate_type": "Maritime",
+        "description": "Slightly warmer winters, cooler summers due to sea influence",
+        "expat_popularity": 7,
+        "notable_differences": [
+          "Less temperature variation",
+          "Higher humidity",
+          "Sea breezes"
+        ]
+      },
+      {
+        "region": "Ardennes",
+        "cities": [
+          "Bastogne",
+          "La Roche-en-Ardenne"
+        ],
+        "climate_type": "Continental",
+        "description": "Cooler temperatures, more snow in winter",
+        "expat_popularity": 6,
+        "notable_differences": [
+          "Colder winters",
+          "More snow",
+          "Mountainous terrain"
+        ]
+      },
+      {
+        "region": "Urban Areas",
+        "cities": [
+          "Brussels",
+          "Antwerp",
+          "Ghent"
+        ],
+        "climate_type": "Urban",
+        "description": "Warmer due to heat island effect",
+        "expat_popularity": 9,
+        "notable_differences": [
+          "Higher temperatures",
+          "Less green space",
+          "More pollution"
+        ]
+      }
+    ],
+    "best_times_to_visit": [
+      "April to June for pleasant weather",
+      "September to October for cultural experiences",
+      "December for Christmas markets",
+      "July-August for festivals"
+    ],
+    "best_regions_for_expats": [
+      {
+        "preference": "Urban Living",
+        "regions": [
+          "Brussels",
+          "Antwerp"
+        ],
+        "why": "Major cities with international communities and moderate climate"
+      },
+      {
+        "preference": "Quiet Living",
+        "regions": [
+          "Ghent",
+          "Leuven"
+        ],
+        "why": "University towns with good amenities and milder weather"
+      },
+      {
+        "preference": "Nature Access",
+        "regions": [
+          "Ardennes",
+          "Coastal areas"
+        ],
+        "why": "Beautiful natural areas with distinct seasonal changes"
+      }
+    ],
+    "clothing_recommendations": [
+      {
+        "season": "Spring",
+        "essentials": [
+          "Light jacket",
+          "Comfortable shoes",
+          "Umbrella"
+        ],
+        "optional": [
+          "Sunglasses",
+          "Hat",
+          "Light scarf"
+        ]
+      },
+      {
+        "season": "Summer",
+        "essentials": [
+          "Light clothing",
+          "Sunscreen",
+          "Comfortable walking shoes"
+        ],
+        "optional": [
+          "Swimwear",
+          "Sunglasses",
+          "Light rain jacket"
+        ]
+      },
+      {
+        "season": "Autumn",
+        "essentials": [
+          "Medium-weight jacket",
+          "Layered clothing",
+          "Waterproof shoes"
+        ],
+        "optional": [
+          "Scarf",
+          "Light sweater",
+          "Umbrella"
+        ]
+      },
+      {
+        "season": "Winter",
+        "essentials": [
+          "Warm coat",
+          "Waterproof shoes",
+          "Gloves",
+          "Scarf"
+        ],
+        "optional": [
+          "Thermal underwear",
+          "Winter hat",
+          "Warm socks"
+        ]
+      }
+    ],
+    "health_considerations": [
+      "Stay hydrated during hot months",
+      "Protect against cold exposure in winter",
+      "Consider vitamin D supplements in winter",
+      "Be prepared for seasonal allergies in spring"
+    ],
+    "legal_notes": [
+      {
+        "title": "Weather-Related Regulations",
+        "content": [
+          "No specific weather-related legal requirements",
+          "Driving conditions may require winter tires in some areas",
+          "Building codes account for local weather patterns"
+        ],
+        "links": []
+      }
+    ]
+  }
+}
