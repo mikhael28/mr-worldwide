@@ -50,6 +50,27 @@ export {
   type Immigration,
 } from "./immigration/programs.js";
 
+// Export healthcare types + enums (the shape of the healthcare datasets).
+// Data lives behind the `national-metadata/healthcare` subpath; this is types-only.
+export {
+  HealthcareSystemModel,
+  CoverageLevel,
+  WaitingPeriod,
+} from "./healthcare/systems-types.js";
+export type {
+  CountryHealthcareSystem,
+  HealthcareCosts,
+  CoverageRules,
+  HealthcareHash,
+} from "./healthcare/systems-types.js";
+export type {
+  CountryHealthcareData,
+  CountryHealthData,
+  CountryHealthExpenditureData,
+  HealthMetric,
+  YearlyData,
+} from "./healthcare/stats-types.js";
+
 // Export rankings data
 export { legatum_2023, type Legatum2023 } from "./rankings/legatum_2023.js";
 
